@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -9155,6 +9155,99 @@
         "1000Hz"
       ],
       "excerpt": "11月26日，中国国际高新技术成果交易会（简称“高交会”）在深圳国际会展中心开幕。具微科技集中展示了具身智能在高危特种工业场景的全栈创新成果，并线下首展新一代工业特种作业移动底座 MOVENEW P3S ，首发模块化换装补能基站 MICBOT PANDORA，重构工业无人化作业的技术底座与落地路径，重塑高危特种工业领域的生产范式。"
+    },
+    {
+      "id": "arxiv:2611.34538",
+      "date": "2026-11-29",
+      "published": "2026-11-25",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.34538",
+      "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2611.34538",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "95.8%",
+        "1.6%",
+        "2%",
+        "38%"
+      ],
+      "excerpt": "Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied."
+    },
+    {
+      "id": "arxiv:2611.34287",
+      "date": "2026-11-29",
+      "published": "2026-11-25",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.34287",
+      "title": "DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training",
+      "url": "https://arxiv.org/abs/2611.34287",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "340 episodes",
+        "80%",
+        "90%"
+      ],
+      "excerpt": "We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training."
+    },
+    {
+      "id": "arxiv:2611.34655",
+      "date": "2026-11-29",
+      "published": "2026-11-25",
+      "lane": "systems",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.34655",
+      "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
+      "url": "https://arxiv.org/abs/2611.34655",
+      "signals": [
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments."
+    },
+    {
+      "id": "arxiv:2611.33579",
+      "date": "2026-11-29",
+      "published": "2026-11-25",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.33579",
+      "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
+      "url": "https://arxiv.org/abs/2611.33579",
+      "signals": [
+        "real_robot"
+      ],
+      "numbers": [
+        "65,000 trajectories",
+        "325,000 episodes",
+        "10x"
+      ],
+      "excerpt": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…"
+    },
+    {
+      "id": "tri:bdd5cc2ece89",
+      "date": "2026-11-29",
+      "published": "2026-11-23",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "tri",
+      "publisher": "Toyota Research Institute",
+      "title": "FastMap: Revisiting Dense and Scalable Structure from Motion",
+      "url": "http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…"
     }
   ]
 }

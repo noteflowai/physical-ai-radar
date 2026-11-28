@@ -404,16 +404,6 @@
       "date": "2026-10-29",
       "count": 8,
       "lanes": 6,
-      "urls": [
-        "https://arxiv.org/abs/2610.37543",
-        "https://arxiv.org/abs/2610.36791",
-        "https://arxiv.org/abs/2610.37381",
-        "https://arxiv.org/abs/2610.37378",
-        "https://aws.amazon.com/blogs/physical-ai/industrial-sensor-data-to-operational-intelligence-with-archetype-ai-on-aws",
-        "https://news.mit.edu/2026/soft-robot-could-help-doctors-diagnose-treat-small-intestine-disorders-1028",
-        "https://www.therobotreport.com/worldoracle-tests-whether-world-models-can-reliably-predict-real-world-executions",
-        "https://www.therobotreport.com/warp-sciences-emerges-stealth-apply-robotics-drug-research"
-      ],
       "failed": [],
       "fallback": [],
       "unavailable": [
@@ -1909,6 +1899,70 @@
           "safety": 1,
           "systems": 0,
           "hardware": 2
+        }
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "count": 5,
+      "lanes": 4,
+      "urls": [
+        "https://arxiv.org/abs/2611.34538",
+        "https://arxiv.org/abs/2611.34287",
+        "https://arxiv.org/abs/2611.34655",
+        "https://arxiv.org/abs/2611.33579",
+        "https://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion"
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [],
+      "robots_reasons": {},
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": null,
+          "hot": null,
+          "event": null,
+          "event#2": null
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "hot",
+          "official"
+        ]
+      },
+      "pool": {
+        "live": 198,
+        "eligible": 30,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 6,
+          "data": 5,
+          "training": 2,
+          "simeval": 9,
+          "edge": 3,
+          "safety": 1,
+          "systems": 3,
+          "hardware": 1
+        },
+        "picked_by_lane": {
+          "foundation": 2,
+          "data": 1,
+          "training": 0,
+          "simeval": 1,
+          "edge": 0,
+          "safety": 0,
+          "systems": 1,
+          "hardware": 0
         }
       }
     }

@@ -62,37 +62,31 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-11-28
+### 今日雷达 · 2026-11-29
 
-`生成时间: 2026-11-27 23:40 UTC` ｜ `统计窗口: 论文 2026-11-24 → 2026-11-28 · 博客与报道 2026-10-29 → 2026-11-28 · 30 天内不重复 (UTC)`
+`生成时间: 2026-11-28 23:40 UTC` ｜ `统计窗口: 论文 2026-11-25 → 2026-11-29 · 博客与报道 2026-10-30 → 2026-11-29 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation](https://arxiv.org/abs/2611.34046)**<br>`82.3%`&nbsp; `84%`<br><sub>训练与自我改进 · arXiv 2611.34046 · 2026‑11‑25</sub> |
-| 02<br>🔵&nbsp;`R` | **[Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs](https://arxiv.org/abs/2611.34914)**<br>`24.5%`&nbsp; `95.1%`&nbsp; `27.3%`<br><sub>基座模型 · arXiv 2611.34914 · 2026‑11‑25</sub> |
-| 03<br>🔵&nbsp;`R` | **[HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449)**<br>`10,000 hours`&nbsp; `56.77%`&nbsp; `49.71%`<br><sub>仿真与评测 · arXiv 2611.34449 · 2026‑11‑25</sub> |
-| 04<br>🔵&nbsp;`R` | **[Reference-Model-Guided Distributed MPC for UAV Swarm Formation Flying Under Switching Directed Graphs](https://arxiv.org/abs/2611.34540)**<br><sub>安全、权限与合规 · arXiv 2611.34540 · 2026‑11‑25</sub> |
-| 05<br>🟡&nbsp;`M` | **[江行智能基模 CTO 陈龙：当「物理 AI 大脑」进厂，如何实现可靠落地？\| ACM MM 2026](https://www.leiphone.com/category/private/O7QLSVU8zvpfzY6B.html)**<br><sub>仿真与评测 · 雷峰网 Leiphone · 2026‑11‑27</sub> |
-| 06<br>🟡&nbsp;`M` | **[RoboScience 机器科学发布 GenSight：如何在一个模型，搞定生成和感知？](https://www.leiphone.com/category/ai/yVUjZ1Pgo80vJ5T0.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑11‑27</sub> |
-| 07<br>🔵&nbsp;`R` | **[Exploring nonlinear body oscillations for natural quadruped gaits](https://www.nature.com/articles/s42256-026-01320-x)**<br><sub>本体与供应链 · Nature Machine Intelligence · 2026‑11‑27</sub> |
-| 08<br>🟡&nbsp;`M` | **[具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题](https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html)**<br>`1000Hz`<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑11‑27</sub> |
+| 01<br>🔵&nbsp;`R` | **[Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538)**<br>`95.8%`&nbsp; `1.6%`&nbsp; `2%`<br><sub>基座模型 · arXiv 2611.34538 · 2026‑11‑25</sub> |
+| 02<br>🔵&nbsp;`R` | **[DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training](https://arxiv.org/abs/2611.34287)**<br>`340 episodes`&nbsp; `80%`&nbsp; `90%`<br><sub>基座模型 · arXiv 2611.34287 · 2026‑11‑25</sub> |
+| 03<br>🔵&nbsp;`R` | **[Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution](https://arxiv.org/abs/2611.34655)**<br><sub>系统与编排 · arXiv 2611.34655 · 2026‑11‑25</sub> |
+| 04<br>🔵&nbsp;`R` | **[DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data](https://arxiv.org/abs/2611.33579)**<br>`65,000 trajectories`&nbsp; `325,000 episodes`&nbsp; `10x`<br><sub>数据引擎 · arXiv 2611.33579 · 2026‑11‑25</sub> |
+| 05<br>🔵&nbsp;`R` | **[FastMap: Revisiting Dense and Scalable Structure from Motion](http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion)**<br><sub>仿真与评测 · Toyota Research Institute · 2026‑11‑23</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–08</summary>
+<details><summary><b>为什么重要</b> · 01–05</summary>
 
-1. **End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State D…** — `AI 起草` 想让无人机凭一张目标照片飞到对应视角、又不想依赖地图或目标位姿的团队，可把这条路线列入评估；作者自报成功率 82.3% 和 84%，但页面摘录没有交代各自的测试条件。
-2. **Cairn** — `AI 起草` 若现有 VLA 在物体挪位或路径被挡时就把东西送错地方，可先试在冻结模型外加引导，而不急于重训；作者自报冻结的 π0.5 从 24.5% 升到 95.1%、另一设置从 27.3% 升到 38.0%，均未经同行评审。
-3. **HoloBrain-0.5 Technical Report** — `AI 起草` 为跨本体操作 VLA 选动作表示的团队可参考这份报告的两种策略对比，但摘录只写“连续策略（56.77% vs 49.71%）”，看不出哪个数字属于谁；无任务专门后训练时的 87.76% 是平均进度分而非成功率，均为自报。
-4. **Reference-Model-Guided Distributed MPC for UAV Swarm Formation Flying Under…** — `AI 起草` 要在通信受限、连接拓扑会切换且有外部扰动的环境里编队飞行的团队，可关注这种分布式 MPC 思路；页面标出含真机实验，但没有给出任何数字，安全裕度无从判断。
-5. **江行智能基模 CTO 陈龙：当「物理 AI 大脑」进厂，如何实现可靠落地？| ACM MM 2026** — `AI 起草` 给工厂部署模型的团队，可按这位 CTO 的说法把验收重点放在够用、可靠、可验证上，并把识别出异常之后的处置也纳入方案；这是二手访谈观点，没有数据支撑。
-6. **RoboScience 机器科学发布 GenSight：如何在一个模型，搞定生成和感知？** — `AI 起草` 押注世界模型的团队可以留意这篇二手报道对热潮退去的判断，但页面只有叙事、没有结果或数字，还不足以改变选型，应等 RoboScience 公开评测再说。
-7. **Exploring nonlinear body oscillations for natural quadruped gaits** — `AI 起草` 设计柔顺四足的团队可考虑借助机体自身力学、用非线性正规模态生成多种自然步态；页面只有一句摘要、没有数字，收益大小需读原文判断。
-8. **具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题** — `AI 起草` 为高危特种工业场景选移动底座的团队，可把 P3S 与可换装补能的 PANDORA 基站一起列入候选；运动控制器闭环 1000Hz 以上是厂商负责人经二手报道转述的说法，采购前应要实测。
+1. **Dynamic Task Update Benchmark (DTU-Bench)** — 预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。
+2. **DataForgeVLA** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。
+3. **Nav4Manip** — 预印本，尚未经过同行评审；原文未提及闭环结果、量化数据。关注在没有人工重置的长程任务中是否可靠。
+4. **DexEngine** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注这些数据能否在作者自己的机器人之外复用。
+5. **FastMap** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-11-28.zh.md)** · [每周汇总 ›](radar/weekly/2026-W48.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-11-29.zh.md)** · [每周汇总 ›](radar/weekly/2026-W48.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

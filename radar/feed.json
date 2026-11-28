@@ -13,6 +13,199 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34538",
+      "url": "https://arxiv.org/abs/2611.34538",
+      "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.34538 · 2026-11-25<br><b>Key numbers</b>: 95.8% · 1.6% · 2% · 38%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.34538 · 2026-11-25\nKey numbers: 95.8% · 1.6% · 2% · 38%\nSignals: quantitative results · closed-loop success reported\n\nVision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
+      "summary": "Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.",
+      "date_published": "2026-11-28T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.34538"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-29",
+        "id": "arxiv:2611.34538",
+        "url": "https://arxiv.org/abs/2611.34538",
+        "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
+        "publisher": "arXiv 2611.34538",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-11-25",
+        "radar_published": "2026-11-28T23:40:00Z",
+        "numbers": [
+          "95.8%",
+          "1.6%",
+          "2%",
+          "38%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop"
+        ],
+        "excerpt": "Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34287",
+      "url": "https://arxiv.org/abs/2611.34287",
+      "title": "DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.34287 · 2026-11-25<br><b>Key numbers</b>: 340 episodes · 80% · 90%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.34287 · 2026-11-25\nKey numbers: 340 episodes · 80% · 90%\nSignals: quantitative results · real-robot experiments\n\nWe present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
+      "summary": "We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.",
+      "date_published": "2026-11-28T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.34287"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-29",
+        "id": "arxiv:2611.34287",
+        "url": "https://arxiv.org/abs/2611.34287",
+        "title": "DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training",
+        "publisher": "arXiv 2611.34287",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-11-25",
+        "radar_published": "2026-11-28T23:40:00Z",
+        "numbers": [
+          "340 episodes",
+          "80%",
+          "90%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot"
+        ],
+        "excerpt": "We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34655",
+      "url": "https://arxiv.org/abs/2611.34655",
+      "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
+      "content_html": "<p><b>Lane</b>: Systems &amp; orchestration (long-horizon / multi-policy)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.34655 · 2026-11-25<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
+      "content_text": "Lane: Systems & orchestration (long-horizon / multi-policy)\nEvidence: [R]\nSource: arXiv 2611.34655 · 2026-11-25\nSignals: real-robot experiments\n\nDexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
+      "summary": "Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.",
+      "date_published": "2026-11-28T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.34655"
+        }
+      ],
+      "tags": [
+        "Systems & orchestration (long-horizon / multi-policy)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-29",
+        "id": "arxiv:2611.34655",
+        "url": "https://arxiv.org/abs/2611.34655",
+        "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
+        "publisher": "arXiv 2611.34655",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "systems",
+        "published": "2026-11-25",
+        "radar_published": "2026-11-28T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "real_robot"
+        ],
+        "excerpt": "Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.33579",
+      "url": "https://arxiv.org/abs/2611.33579",
+      "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
+      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.33579 · 2026-11-25<br><b>Key numbers</b>: 65,000 trajectories · 325,000 episodes · 10x<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
+      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.33579 · 2026-11-25\nKey numbers: 65,000 trajectories · 325,000 episodes · 10x\nSignals: real-robot experiments\n\nA growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
+      "summary": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…",
+      "date_published": "2026-11-28T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.33579"
+        }
+      ],
+      "tags": [
+        "Data engine (collection / curation / scaling)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-29",
+        "id": "arxiv:2611.33579",
+        "url": "https://arxiv.org/abs/2611.33579",
+        "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
+        "publisher": "arXiv 2611.33579",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "data",
+        "published": "2026-11-25",
+        "radar_published": "2026-11-28T23:40:00Z",
+        "numbers": [
+          "65,000 trajectories",
+          "325,000 episodes",
+          "10x"
+        ],
+        "signals": [
+          "real_robot"
+        ],
+        "excerpt": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:tri:bdd5cc2ece89",
+      "url": "http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion",
+      "title": "FastMap: Revisiting Dense and Scalable Structure from Motion",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: Toyota Research Institute · 2026-11-23</p>\n<blockquote>We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: Toyota Research Institute · 2026-11-23\n\nWe propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
+      "summary": "We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…",
+      "date_published": "2026-11-28T23:40:00Z",
+      "authors": [
+        {
+          "name": "Toyota Research Institute"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-29",
+        "id": "tri:bdd5cc2ece89",
+        "url": "http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion",
+        "title": "FastMap: Revisiting Dense and Scalable Structure from Motion",
+        "publisher": "Toyota Research Institute",
+        "source_id": "tri",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-11-23",
+        "radar_published": "2026-11-28T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…"
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34046",
       "url": "https://arxiv.org/abs/2611.34046",
       "title": "End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation",
@@ -3661,199 +3854,6 @@
         "numbers": [],
         "signals": [],
         "excerpt": ""
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:1afdea874395",
-      "url": "https://www.leiphone.com/category/ai/1jG5k34DSlHSSJE9.html",
-      "title": "英伟达博客发声：她不一样，她懂显卡 ( bushi )，她懂端到端！",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-11-13<br><b>Key numbers</b>: 48.9%<br><b>Signals</b>: quantitative results</p>\n<blockquote>她叫Alpamayo 2 Edge，因果推理结合扩散动作，端到端输出闭环表现提升 48.9%。点开前，你以为老黄家的惊天大瓜又有了什么后续； 点开后才发现：这个“她”连人都不是。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html\">Full radar for 2026-11-15</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-11-13\nKey numbers: 48.9%\nSignals: quantitative results\n\n她叫Alpamayo 2 Edge，因果推理结合扩散动作，端到端输出闭环表现提升 48.9%。点开前，你以为老黄家的惊天大瓜又有了什么后续； 点开后才发现：这个“她”连人都不是。\n\nFull radar for 2026-11-15: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html",
-      "summary": "她叫Alpamayo 2 Edge，因果推理结合扩散动作，端到端输出闭环表现提升 48.9%。点开前，你以为老黄家的惊天大瓜又有了什么后续； 点开后才发现：这个“她”连人都不是。",
-      "date_published": "2026-11-14T23:40:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-15",
-        "id": "leiphone:1afdea874395",
-        "url": "https://www.leiphone.com/category/ai/1jG5k34DSlHSSJE9.html",
-        "title": "英伟达博客发声：她不一样，她懂显卡 ( bushi )，她懂端到端！",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "edge",
-        "published": "2026-11-13",
-        "radar_published": "2026-11-14T23:40:00Z",
-        "numbers": [
-          "48.9%"
-        ],
-        "signals": [
-          "numbers"
-        ],
-        "excerpt": "她叫Alpamayo 2 Edge，因果推理结合扩散动作，端到端输出闭环表现提升 48.9%。点开前，你以为老黄家的惊天大瓜又有了什么后续； 点开后才发现：这个“她”连人都不是。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.16205",
-      "url": "https://arxiv.org/abs/2611.16205",
-      "title": "QVS-LIVO RiskMap: Health- and Information-Aware View Selection for Multi-Camera LIVO and Off-Road Risk Mapping",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.16205 · 2026-11-12<br><b>Key numbers</b>: 43.3% · 60 ms · 9.94 Hz · 2.00 Hz<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers</p>\n<blockquote>Multi-camera observations in off-road environments vary significantly in reliability, posing challenges when complementing degraded geometric constraints.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html\">Full radar for 2026-11-14</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2611.16205 · 2026-11-12\nKey numbers: 43.3% · 60 ms · 9.94 Hz · 2.00 Hz\nSignals: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers\n\nMulti-camera observations in off-road environments vary significantly in reliability, posing challenges when complementing degraded geometric constraints.\n\nFull radar for 2026-11-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html",
-      "summary": "Multi-camera observations in off-road environments vary significantly in reliability, posing challenges when complementing degraded geometric constraints.",
-      "date_published": "2026-11-13T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.16205"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-14",
-        "id": "arxiv:2611.16205",
-        "url": "https://arxiv.org/abs/2611.16205",
-        "title": "QVS-LIVO RiskMap: Health- and Information-Aware View Selection for Multi-Camera LIVO and Off-Road Risk Mapping",
-        "publisher": "arXiv 2611.16205",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "edge",
-        "published": "2026-11-12",
-        "radar_published": "2026-11-13T23:40:00Z",
-        "numbers": [
-          "43.3%",
-          "60 ms",
-          "9.94 Hz",
-          "2.00 Hz"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "open_release",
-          "latency"
-        ],
-        "excerpt": "Multi-camera observations in off-road environments vary significantly in reliability, posing challenges when complementing degraded geometric constraints."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.15020",
-      "url": "https://arxiv.org/abs/2611.15020",
-      "title": "Genie Sim Benchmark: Real-to-Sim Fidelity and Evaluation",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.15020 · 2026-11-11<br><b>Signals</b>: closed-loop success reported</p>\n<blockquote>We evaluate Genie Sim Benchmark through paired real-simulation tasks and complementary system-identification studies.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html\">Full radar for 2026-11-14</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.15020 · 2026-11-11\nSignals: closed-loop success reported\n\nWe evaluate Genie Sim Benchmark through paired real-simulation tasks and complementary system-identification studies.\n\nFull radar for 2026-11-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html",
-      "summary": "We evaluate Genie Sim Benchmark through paired real-simulation tasks and complementary system-identification studies.",
-      "date_published": "2026-11-13T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.15020"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-14",
-        "id": "arxiv:2611.15020",
-        "url": "https://arxiv.org/abs/2611.15020",
-        "title": "Genie Sim Benchmark: Real-to-Sim Fidelity and Evaluation",
-        "publisher": "arXiv 2611.15020",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-11",
-        "radar_published": "2026-11-13T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "closed_loop"
-        ],
-        "excerpt": "We evaluate Genie Sim Benchmark through paired real-simulation tasks and complementary system-identification studies."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.17163",
-      "url": "https://arxiv.org/abs/2611.17163",
-      "title": "UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.17163 · 2026-11-12<br><b>Key numbers</b>: 75.58% · 93.16%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Language-guided UAV navigation has largely focused on long-horizon route planning, leaving short-range, object-relative flight maneuvers underexplored.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html\">Full radar for 2026-11-14</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.17163 · 2026-11-12\nKey numbers: 75.58% · 93.16%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nLanguage-guided UAV navigation has largely focused on long-horizon route planning, leaving short-range, object-relative flight maneuvers underexplored.\n\nFull radar for 2026-11-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html",
-      "summary": "Language-guided UAV navigation has largely focused on long-horizon route planning, leaving short-range, object-relative flight maneuvers underexplored.",
-      "date_published": "2026-11-13T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.17163"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-14",
-        "id": "arxiv:2611.17163",
-        "url": "https://arxiv.org/abs/2611.17163",
-        "title": "UAV-Flow++: A Unified Suite for Benchmarking and Learning Language-Guided UAV Flight",
-        "publisher": "arXiv 2611.17163",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-12",
-        "radar_published": "2026-11-13T23:40:00Z",
-        "numbers": [
-          "75.58%",
-          "93.16%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Language-guided UAV navigation has largely focused on long-horizon route planning, leaving short-range, object-relative flight maneuvers underexplored."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:nvidia-developer-robotics:a05643d8281c",
-      "url": "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/",
-      "title": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [O]<br><b>Source</b>: NVIDIA Technical Blog (Robotics) · 2026-11-13</p>\n<blockquote>AI applications at the edge often need to run multiple neural networks within limited compute and power budgets.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html\">Full radar for 2026-11-14</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [O]\nSource: NVIDIA Technical Blog (Robotics) · 2026-11-13\n\nAI applications at the edge often need to run multiple neural networks within limited compute and power budgets.\n\nFull radar for 2026-11-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-14.en.html",
-      "summary": "AI applications at the edge often need to run multiple neural networks within limited compute and power budgets.",
-      "date_published": "2026-11-13T23:40:00Z",
-      "authors": [
-        {
-          "name": "NVIDIA Technical Blog (Robotics)"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-14",
-        "id": "nvidia-developer-robotics:a05643d8281c",
-        "url": "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/",
-        "title": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
-        "publisher": "NVIDIA Technical Blog (Robotics)",
-        "source_id": "nvidia-developer-robotics",
-        "evidence": "O",
-        "lane": "edge",
-        "published": "2026-11-13",
-        "radar_published": "2026-11-13T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "AI applications at the edge often need to run multiple neural networks within limited compute and power budgets."
       }
     }
   ]

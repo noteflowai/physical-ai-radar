@@ -60,37 +60,31 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-11-28
+### Today's radar · 2026-11-29
 
-`Generated: 2026-11-27 23:40 UTC` ｜ `Window: papers 2026-11-24 → 2026-11-28 · posts 2026-10-29 → 2026-11-28 · no repeats within 30 days (UTC)`
+`Generated: 2026-11-28 23:40 UTC` ｜ `Window: papers 2026-11-25 → 2026-11-29 · posts 2026-10-30 → 2026-11-29 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State Distillation](https://arxiv.org/abs/2611.34046)**<br>`82.3%`&nbsp; `84%`<br><sub>Training & self-improvement · arXiv 2611.34046 · 2026‑11‑25</sub> |
-| 02<br>🔵&nbsp;`R` | **[Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs](https://arxiv.org/abs/2611.34914)**<br>`24.5%`&nbsp; `95.1%`&nbsp; `27.3%`<br><sub>Foundation models · arXiv 2611.34914 · 2026‑11‑25</sub> |
-| 03<br>🔵&nbsp;`R` | **[HoloBrain-0.5 Technical Report](https://arxiv.org/abs/2611.34449)**<br>`10,000 hours`&nbsp; `56.77%`&nbsp; `49.71%`<br><sub>Simulation & evaluation · arXiv 2611.34449 · 2026‑11‑25</sub> |
-| 04<br>🔵&nbsp;`R` | **[Reference-Model-Guided Distributed MPC for UAV Swarm Formation Flying Under Switching Directed Graphs](https://arxiv.org/abs/2611.34540)**<br><sub>Safety, permissions & compliance · arXiv 2611.34540 · 2026‑11‑25</sub> |
-| 05<br>🟡&nbsp;`M` | **[江行智能基模 CTO 陈龙：当「物理 AI 大脑」进厂，如何实现可靠落地？\| ACM MM 2026](https://www.leiphone.com/category/private/O7QLSVU8zvpfzY6B.html)**<br><sub>Simulation & evaluation · 雷峰网 Leiphone · 2026‑11‑27</sub> |
-| 06<br>🟡&nbsp;`M` | **[RoboScience 机器科学发布 GenSight：如何在一个模型，搞定生成和感知？](https://www.leiphone.com/category/ai/yVUjZ1Pgo80vJ5T0.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑11‑27</sub> |
-| 07<br>🔵&nbsp;`R` | **[Exploring nonlinear body oscillations for natural quadruped gaits](https://www.nature.com/articles/s42256-026-01320-x)**<br><sub>Embodiment & supply chain · Nature Machine Intelligence · 2026‑11‑27</sub> |
-| 08<br>🟡&nbsp;`M` | **[具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题](https://www.leiphone.com/category/robot/UTZbbw7CrHpZvIS7.html)**<br>`1000Hz`<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑11‑27</sub> |
+| 01<br>🔵&nbsp;`R` | **[Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538)**<br>`95.8%`&nbsp; `1.6%`&nbsp; `2%`<br><sub>Foundation models · arXiv 2611.34538 · 2026‑11‑25</sub> |
+| 02<br>🔵&nbsp;`R` | **[DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training](https://arxiv.org/abs/2611.34287)**<br>`340 episodes`&nbsp; `80%`&nbsp; `90%`<br><sub>Foundation models · arXiv 2611.34287 · 2026‑11‑25</sub> |
+| 03<br>🔵&nbsp;`R` | **[Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution](https://arxiv.org/abs/2611.34655)**<br><sub>Systems & orchestration · arXiv 2611.34655 · 2026‑11‑25</sub> |
+| 04<br>🔵&nbsp;`R` | **[DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data](https://arxiv.org/abs/2611.33579)**<br>`65,000 trajectories`&nbsp; `325,000 episodes`&nbsp; `10x`<br><sub>Data engine · arXiv 2611.33579 · 2026‑11‑25</sub> |
+| 05<br>🔵&nbsp;`R` | **[FastMap: Revisiting Dense and Scalable Structure from Motion](http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion)**<br><sub>Simulation & evaluation · Toyota Research Institute · 2026‑11‑23</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–08</summary>
+<details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **End-to-End Image-Goal Navigation for Agile Quadrotors via Recurrent State D…** — `AI draft` Drone teams that want to fly to a photographed viewpoint without a map or goal pose can put this approach on their evaluation list; the authors self-report 82.3% and 84% success, but the excerpt does not say under which conditions each was measured.
-2. **Cairn** — `AI draft` If your VLA delivers objects to the wrong place once they are moved or the path is blocked, steering the frozen model may be worth trying before retraining; the authors self-report a frozen π0.5 rising from 24.5% to 95.1% and another result from 27.3% to 38.0%.
-3. **HoloBrain-0.5 Technical Report** — `AI draft` Teams choosing an action representation for a cross-embodiment manipulation VLA get a two-policy comparison, but the excerpt only shows the continuous policy beside 56.77% vs 49.71% without saying which is which; the 87.76% is a self-reported mean progress score, not success.
-4. **Reference-Model-Guided Distributed MPC for UAV Swarm Formation Flying Under…** — `AI draft` Swarm operators facing switching connectivity, limited communication and disturbances may track this distributed MPC preprint; the page flags real-robot experiments but shows no figures, so its safety margins cannot be judged from here.
-5. **江行智能基模 CTO 陈龙：当「物理 AI 大脑」进厂，如何实现可靠落地？| ACM MM 2026** — `AI draft` Teams putting models on a factory floor can take this CTO's view as a procurement criterion, favouring adequate, reliable and verifiable over smartest, and plan what happens after an anomaly is spotted; it is an opinion relayed secondhand, without data.
-6. **RoboScience 机器科学发布 GenSight：如何在一个模型，搞定生成和感知？** — `AI draft` Teams betting on world models may note this secondary report's view that the hype has cooled, but the page carries framing only, no results or figures, so it is a reason to wait for RoboScience's own evaluations, not to change a model choice.
-7. **Exploring nonlinear body oscillations for natural quadruped gaits** — `AI draft` Designers of compliant quadrupeds can consider using nonlinear normal modes to draw several natural gaits from the robot's inherent mechanics; the page gives a one-line summary and no figures, so read the paper before sizing the benefit.
-8. **具微科技高交会双新品首秀，全栈方案破解工业机器人连续作业难题** — `AI draft` Teams sourcing mobile bases for hazardous industrial work can shortlist the P3S together with the PANDORA swap-and-recharge station; the motion-controller loop above 1000Hz is a company claim relayed by a secondary report, so ask for measurements.
+1. **Dynamic Task Update Benchmark (DTU-Bench)** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
+2. **DataForgeVLA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+3. **Nav4Manip** — Preprint, not yet peer-reviewed; the text gives no closed-loop results or figures. Watch whether it holds up over long tasks without human resets.
+4. **DexEngine** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the data is reusable beyond the authors' own robot.
+5. **FastMap** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch how well the simulated result predicts real-robot performance.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-11-28.en.md)** · [Weekly roundup ›](radar/weekly/2026-W48.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-11-29.en.md)** · [Weekly roundup ›](radar/weekly/2026-W48.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
