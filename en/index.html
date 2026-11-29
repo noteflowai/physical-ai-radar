@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34538" rel="noopener" target="_blank">Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation</a></h3>
 <p class="figure"><strong>95.8%</strong><span class="context">“average task success is 95.8% on the original”</span></p><p class="chips"><span class="chip">1.6%</span><span class="chip">2%</span><span class="chip">38%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> If operators will change instructions mid-task, a high fixed-instruction score is no basis for deployment: the authors self-report 95.8% average success on the original task against 1.6% after the instruction changes, and the page does not say what lifts π0.5 from 2% to 38%.</p>
 <p class="excerpt">Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34287" rel="noopener" target="_blank">DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training</a></h3>
 <p class="figure"><strong>340 episodes</strong><span class="context">“screening accepted 300 of 340 episodes for policy fine-tuning”</span></p><p class="chips"><span class="chip">80%</span><span class="chip">90%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> Teams short on real demonstrations could evaluate fine-tuning a VLA on synthetic demonstrations generated from real seed data; the authors self-report screening 300 of 340 episodes for fine-tuning and 16/20 (80%) real-world pick-and-place, while the page does not state the condition behind 18/20 (90%).</p>
 <p class="excerpt">We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li></ul>
 <footer>
@@ -127,7 +127,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34655" rel="noopener" target="_blank">Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results or figures. Watch whether it holds up over long tasks without human resets.</p>
+<p class="why"><span class="draft">AI draft</span> Teams building mobile dexterous manipulators can add this preprint to the reading list but should not change their architecture on it yet: the page shows one motivating sentence and a real-robot flag, with no figures to check.</p>
 <p class="excerpt">Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.</p>
 <ul class="signals"><li>real-robot experiments</li></ul>
 <footer>
@@ -143,7 +143,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.33579" rel="noopener" target="_blank">DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data</a></h3>
 <p class="figure"><strong>65,000 trajectories</strong><span class="context">“augmented into 65,000 trajectories (116 h) and”</span></p><p class="chips"><span class="chip">325,000 episodes</span><span class="chip">10x</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> Teams retargeting human hand demonstrations should check that motions are kinematically feasible and physically executable for the whole robot, not just the hand; the authors self-report augmenting to 65,000 trajectories and 325,000 episodes, running over 10x faster than RL-based methods.</p>
 <p class="excerpt">A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…</p>
 <ul class="signals"><li>real-robot experiments</li></ul>
 <footer>
@@ -158,7 +158,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion" rel="noopener" target="_blank">FastMap: Revisiting Dense and Scalable Structure from Motion</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If your mapping or reconstruction pipeline runs COLMAP or GLOMAP and stalls as it scales, this speed-focused global structure-from-motion method is worth evaluating, though the page gives no speed or accuracy figures, so benchmark it on your own data first.</p>
 <p class="excerpt">We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…</p>
 <footer>
 <span class="source">Toyota Research Institute · 2026-11-23</span>

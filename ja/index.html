@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34538" rel="noopener" target="_blank">Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation</a></h3>
 <p class="figure"><strong>95.8%</strong><span class="context">“average task success is 95.8% on the original”</span></p><p class="chips"><span class="chip">1.6%</span><span class="chip">2%</span><span class="chip">38%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 実行中に指示が変わる運用なら、固定指示ベンチマークの高得点は導入判断の根拠にならない。著者報告では元タスクの平均成功率95.8%に対し、指示変更時は1.6%。π0.5を2%から38%へ引き上げた手法はページからは分からない。</p>
 <p class="excerpt">Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34287" rel="noopener" target="_blank">DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training</a></h3>
 <p class="figure"><strong>340 episodes</strong><span class="context">“screening accepted 300 of 340 episodes for policy fine-tuning”</span></p><p class="chips"><span class="chip">80%</span><span class="chip">90%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 実機デモが不足しているチームは、実データを種に生成した合成デモでVLAを微調整する案を検討できる。著者報告では340エピソードから300を微調整用に選別し、実機ピック・アンド・プレースで16/20（80%）。18/20（90%）の試験条件はページに書かれていない。</p>
 <p class="excerpt">We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -127,7 +127,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34655" rel="noopener" target="_blank">Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution</a></h3>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果、定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 移動型の巧緻マニピュレーションに取り組むチームは読む候補に入れてよいが、これを根拠に構成を変えるのはまだ早い。ページにあるのは動機を述べた一文と実機実験の印だけで、確認できる数値はない。</p>
 <p class="excerpt">Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.</p>
 <ul class="signals"><li>実機実験あり</li></ul>
 <footer>
@@ -143,7 +143,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.33579" rel="noopener" target="_blank">DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data</a></h3>
 <p class="figure"><strong>65,000 trajectories</strong><span class="context">“augmented into 65,000 trajectories (116 h) and”</span></p><p class="chips"><span class="chip">325,000 episodes</span><span class="chip">10x</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 人の手のデモをリターゲットして方策を学習させるなら、手先だけでなく機体全体で運動学的に可能かつ物理的に実行できるかを確認すべきだ。著者は65,000軌道と325,000エピソードへの拡張、RLベース手法より10x以上の高速化を自己報告している。</p>
 <p class="excerpt">A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…</p>
 <ul class="signals"><li>実機実験あり</li></ul>
 <footer>
@@ -158,7 +158,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion" rel="noopener" target="_blank">FastMap: Revisiting Dense and Scalable Structure from Motion</a></h3>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> マッピングや三次元復元にCOLMAPやGLOMAPを使っていて、規模が大きくなると詰まるなら、速度と簡潔さを重視したこの大域SfM手法は検討に値する。ただし速度や精度の数値はページになく、まず自前のデータで測るべきだ。</p>
 <p class="excerpt">We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…</p>
 <footer>
 <span class="source">Toyota Research Institute · 2026-11-23</span>

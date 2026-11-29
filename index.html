@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34538" rel="noopener" target="_blank">Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation</a></h3>
 <p class="figure"><strong>95.8%</strong><span class="context">“average task success is 95.8% on the original”</span></p><p class="chips"><span class="chip">1.6%</span><span class="chip">2%</span><span class="chip">38%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果操作员会在执行途中改指令，固定指令基准上的高分不能当作上线依据：作者自报原任务平均成功率 95.8%，换指令时仅 1.6%；页面没说明让 π0.5 从 2% 升到 38% 的是什么方法。</p>
 <p class="excerpt">Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34287" rel="noopener" target="_blank">DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training</a></h3>
 <p class="figure"><strong>340 episodes</strong><span class="context">“screening accepted 300 of 340 episodes for policy fine-tuning”</span></p><p class="chips"><span class="chip">80%</span><span class="chip">90%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 真实示教不够的团队可以评估用真实种子数据生成的合成示教来微调 VLA；作者自报 340 条中筛选出 300 条用于微调，真机抓放 20 次成功 16 次（80%），另一项 90%（18/20）的测试条件页面没有写明。</p>
 <p class="excerpt">We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -127,7 +127,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2611.34655" rel="noopener" target="_blank">Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果、量化数据。关注在没有人工重置的长程任务中是否可靠。</p>
+<p class="why"><span class="draft">AI 起草</span> 做移动灵巧操作的团队可以先把它放进阅读清单，暂不据此调整架构：页面只有一句动机陈述和真机实验标记，没有任何可核对的数字。</p>
 <p class="excerpt">Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.</p>
 <ul class="signals"><li>含真机实验</li></ul>
 <footer>
@@ -143,7 +143,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.33579" rel="noopener" target="_blank">DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data</a></h3>
 <p class="figure"><strong>65,000 trajectories</strong><span class="context">“augmented into 65,000 trajectories (116 h) and”</span></p><p class="chips"><span class="chip">325,000 episodes</span><span class="chip">10x</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 用人手示教重定向训练机器人策略的团队应注意：要训练全身策略，动作必须运动学可行且能在物理上执行，只对齐手部还不够；作者自报扩增出 65,000 条轨迹和 325,000 个 episode，运行速度比基于 RL 的方法快 10x 以上。</p>
 <p class="excerpt">A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…</p>
 <ul class="signals"><li>含真机实验</li></ul>
 <footer>
@@ -158,7 +158,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion" rel="noopener" target="_blank">FastMap: Revisiting Dense and Scalable Structure from Motion</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果建图或重建流程用的是 COLMAP 或 GLOMAP，且在规模增大时成为瓶颈，可以把这个注重速度与简洁的全局 SfM 方法列入评估；页面没有给出速度或精度数字，需要先在自己的数据上测试。</p>
 <p class="excerpt">We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…</p>
 <footer>
 <span class="source">Toyota Research Institute · 2026-11-23</span>

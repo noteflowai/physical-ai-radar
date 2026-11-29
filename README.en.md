@@ -76,11 +76,11 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **Dynamic Task Update Benchmark (DTU-Bench)** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
-2. **DataForgeVLA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-3. **Nav4Manip** — Preprint, not yet peer-reviewed; the text gives no closed-loop results or figures. Watch whether it holds up over long tasks without human resets.
-4. **DexEngine** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the data is reusable beyond the authors' own robot.
-5. **FastMap** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch how well the simulated result predicts real-robot performance.
+1. **Dynamic Task Update Benchmark (DTU-Bench)** — `AI draft` If operators will change instructions mid-task, a high fixed-instruction score is no basis for deployment: the authors self-report 95.8% average success on the original task against 1.6% after the instruction changes, and the page does not say what lifts π0.5 from 2% to 38%.
+2. **DataForgeVLA** — `AI draft` Teams short on real demonstrations could evaluate fine-tuning a VLA on synthetic demonstrations generated from real seed data; the authors self-report screening 300 of 340 episodes for fine-tuning and 16/20 (80%) real-world pick-and-place, while the page does not state the condition behind 18/20 (90%).
+3. **Nav4Manip** — `AI draft` Teams building mobile dexterous manipulators can add this preprint to the reading list but should not change their architecture on it yet: the page shows one motivating sentence and a real-robot flag, with no figures to check.
+4. **DexEngine** — `AI draft` Teams retargeting human hand demonstrations should check that motions are kinematically feasible and physically executable for the whole robot, not just the hand; the authors self-report augmenting to 65,000 trajectories and 325,000 episodes, running over 10x faster than RL-based methods.
+5. **FastMap** — `AI draft` If your mapping or reconstruction pipeline runs COLMAP or GLOMAP and stalls as it scales, this speed-focused global structure-from-motion method is worth evaluating, though the page gives no speed or accuracy figures, so benchmark it on your own data first.
 
 </details>
 
