@@ -1,0 +1,43 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-11-29",
+  "generated": "2026-11-29 13:39 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2611.34538": {
+      "zh": "如果操作员会在执行途中改指令，固定指令基准上的高分不能当作上线依据：作者自报原任务平均成功率 95.8%，换指令时仅 1.6%；页面没说明让 π0.5 从 2% 升到 38% 的是什么方法。",
+      "en": "If operators will change instructions mid-task, a high fixed-instruction score is no basis for deployment: the authors self-report 95.8% average success on the original task against 1.6% after the instruction changes, and the page does not say what lifts π0.5 from 2% to 38%.",
+      "ja": "実行中に指示が変わる運用なら、固定指示ベンチマークの高得点は導入判断の根拠にならない。著者報告では元タスクの平均成功率95.8%に対し、指示変更時は1.6%。π0.5を2%から38%へ引き上げた手法はページからは分からない。"
+    },
+    "https://arxiv.org/abs/2611.34287": {
+      "zh": "真实示教不够的团队可以评估用真实种子数据生成的合成示教来微调 VLA；作者自报 340 条中筛选出 300 条用于微调，真机抓放 20 次成功 16 次（80%），另一项 90%（18/20）的测试条件页面没有写明。",
+      "en": "Teams short on real demonstrations could evaluate fine-tuning a VLA on synthetic demonstrations generated from real seed data; the authors self-report screening 300 of 340 episodes for fine-tuning and 16/20 (80%) real-world pick-and-place, while the page does not state the condition behind 18/20 (90%).",
+      "ja": "実機デモが不足しているチームは、実データを種に生成した合成デモでVLAを微調整する案を検討できる。著者報告では340エピソードから300を微調整用に選別し、実機ピック・アンド・プレースで16/20（80%）。18/20（90%）の試験条件はページに書かれていない。"
+    },
+    "https://arxiv.org/abs/2611.34655": {
+      "zh": "做移动灵巧操作的团队可以先把它放进阅读清单，暂不据此调整架构：页面只有一句动机陈述和真机实验标记，没有任何可核对的数字。",
+      "en": "Teams building mobile dexterous manipulators can add this preprint to the reading list but should not change their architecture on it yet: the page shows one motivating sentence and a real-robot flag, with no figures to check.",
+      "ja": "移動型の巧緻マニピュレーションに取り組むチームは読む候補に入れてよいが、これを根拠に構成を変えるのはまだ早い。ページにあるのは動機を述べた一文と実機実験の印だけで、確認できる数値はない。"
+    },
+    "https://arxiv.org/abs/2611.33579": {
+      "zh": "用人手示教重定向训练机器人策略的团队应注意：要训练全身策略，动作必须运动学可行且能在物理上执行，只对齐手部还不够；作者自报扩增出 65,000 条轨迹和 325,000 个 episode，运行速度比基于 RL 的方法快 10x 以上。",
+      "en": "Teams retargeting human hand demonstrations should check that motions are kinematically feasible and physically executable for the whole robot, not just the hand; the authors self-report augmenting to 65,000 trajectories and 325,000 episodes, running over 10x faster than RL-based methods.",
+      "ja": "人の手のデモをリターゲットして方策を学習させるなら、手先だけでなく機体全体で運動学的に可能かつ物理的に実行できるかを確認すべきだ。著者は65,000軌道と325,000エピソードへの拡張、RLベース手法より10x以上の高速化を自己報告している。"
+    },
+    "http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion": {
+      "zh": "如果建图或重建流程用的是 COLMAP 或 GLOMAP，且在规模增大时成为瓶颈，可以把这个注重速度与简洁的全局 SfM 方法列入评估；页面没有给出速度或精度数字，需要先在自己的数据上测试。",
+      "en": "If your mapping or reconstruction pipeline runs COLMAP or GLOMAP and stalls as it scales, this speed-focused global structure-from-motion method is worth evaluating, though the page gives no speed or accuracy figures, so benchmark it on your own data first.",
+      "ja": "マッピングや三次元復元にCOLMAPやGLOMAPを使っていて、規模が大きくなると詰まるなら、速度と簡潔さを重視したこの大域SfM手法は検討に値する。ただし速度や精度の数値はページになく、まず自前のデータで測るべきだ。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
