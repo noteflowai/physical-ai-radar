@@ -60,31 +60,33 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-11-29
+### 本日のレーダー · 2026-11-30
 
-`生成時刻: 2026-11-28 23:40 UTC` ｜ `対象期間: 論文 2026-11-25 → 2026-11-29 · ブログ・報道 2026-10-30 → 2026-11-29 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-11-30 09:59 UTC` ｜ `対象期間: 論文 2026-11-26 → 2026-11-30 · ブログ・報道 2026-10-31 → 2026-11-30 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538)**<br>`95.8%`&nbsp; `1.6%`&nbsp; `2%`<br><sub>基盤モデル · arXiv 2611.34538 · 2026‑11‑25</sub> |
-| 02<br>🔵&nbsp;`R` | **[DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training](https://arxiv.org/abs/2611.34287)**<br>`340 episodes`&nbsp; `80%`&nbsp; `90%`<br><sub>基盤モデル · arXiv 2611.34287 · 2026‑11‑25</sub> |
-| 03<br>🔵&nbsp;`R` | **[Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution](https://arxiv.org/abs/2611.34655)**<br><sub>システムとオーケストレーション · arXiv 2611.34655 · 2026‑11‑25</sub> |
-| 04<br>🔵&nbsp;`R` | **[DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data](https://arxiv.org/abs/2611.33579)**<br>`65,000 trajectories`&nbsp; `325,000 episodes`&nbsp; `10x`<br><sub>データエンジン · arXiv 2611.33579 · 2026‑11‑25</sub> |
-| 05<br>🔵&nbsp;`R` | **[FastMap: Revisiting Dense and Scalable Structure from Motion](http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion)**<br><sub>シミュレーションと評価 · Toyota Research Institute · 2026‑11‑23</sub> |
+| 01<br>🔵&nbsp;`R` | **[Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference](https://arxiv.org/abs/2611.36267)**<br>`50 episodes`&nbsp; `68.6%`&nbsp; `78%`<br><sub>エッジとリアルタイム · arXiv 2611.36267 · 2026‑11‑26</sub> |
+| 02<br>🔵&nbsp;`R` | **[EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)**<br>`57%`&nbsp; `52%`<br><sub>データエンジン · arXiv 2611.35934 · 2026‑11‑26</sub> |
+| 03<br>🔵&nbsp;`R` | **[Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025)**<br>`74.3%`&nbsp; `69.4%`<br><sub>基盤モデル · arXiv 2611.37025 · 2026‑11‑27</sub> |
+| 04<br>🔵&nbsp;`R` | **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**<br>`89.2%`&nbsp; `37.9%`&nbsp; `75.0%`<br><sub>シミュレーションと評価 · arXiv 2611.35867 · 2026‑11‑26</sub> |
+| 05<br>🟡&nbsp;`M` | **[小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市](https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑11‑30</sub> |
+| 06<br>🟡&nbsp;`M` | **[第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办](https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html)**<br><sub>システムとオーケストレーション · 雷峰网 Leiphone · 2026‑11‑30</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–05</summary>
+<details><summary><b>重要な理由</b> · 01–06</summary>
 
-1. **Dynamic Task Update Benchmark (DTU-Bench)** — `AI 下書き` 実行中に指示が変わる運用なら、固定指示ベンチマークの高得点は導入判断の根拠にならない。著者報告では元タスクの平均成功率95.8%に対し、指示変更時は1.6%。π0.5を2%から38%へ引き上げた手法はページからは分からない。
-2. **DataForgeVLA** — `AI 下書き` 実機デモが不足しているチームは、実データを種に生成した合成デモでVLAを微調整する案を検討できる。著者報告では340エピソードから300を微調整用に選別し、実機ピック・アンド・プレースで16/20（80%）。18/20（90%）の試験条件はページに書かれていない。
-3. **Nav4Manip** — `AI 下書き` 移動型の巧緻マニピュレーションに取り組むチームは読む候補に入れてよいが、これを根拠に構成を変えるのはまだ早い。ページにあるのは動機を述べた一文と実機実験の印だけで、確認できる数値はない。
-4. **DexEngine** — `AI 下書き` 人の手のデモをリターゲットして方策を学習させるなら、手先だけでなく機体全体で運動学的に可能かつ物理的に実行できるかを確認すべきだ。著者は65,000軌道と325,000エピソードへの拡張、RLベース手法より10x以上の高速化を自己報告している。
-5. **FastMap** — `AI 下書き` マッピングや三次元復元にCOLMAPやGLOMAPを使っていて、規模が大きくなると詰まるなら、速度と簡潔さを重視したこの大域SfM手法は検討に値する。ただし速度や精度の数値はページになく、まず自前のデータで測るべきだ。
+1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+2. **EgoMirror** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。
+3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **GeoAlign** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-11-29.ja.md)** · [週間まとめ ›](radar/weekly/2026-W48.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-11-30.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

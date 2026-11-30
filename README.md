@@ -62,31 +62,33 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-11-29
+### 今日雷达 · 2026-11-30
 
-`生成时间: 2026-11-28 23:40 UTC` ｜ `统计窗口: 论文 2026-11-25 → 2026-11-29 · 博客与报道 2026-10-30 → 2026-11-29 · 30 天内不重复 (UTC)`
+`生成时间: 2026-11-30 09:59 UTC` ｜ `统计窗口: 论文 2026-11-26 → 2026-11-30 · 博客与报道 2026-10-31 → 2026-11-30 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538)**<br>`95.8%`&nbsp; `1.6%`&nbsp; `2%`<br><sub>基座模型 · arXiv 2611.34538 · 2026‑11‑25</sub> |
-| 02<br>🔵&nbsp;`R` | **[DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training](https://arxiv.org/abs/2611.34287)**<br>`340 episodes`&nbsp; `80%`&nbsp; `90%`<br><sub>基座模型 · arXiv 2611.34287 · 2026‑11‑25</sub> |
-| 03<br>🔵&nbsp;`R` | **[Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution](https://arxiv.org/abs/2611.34655)**<br><sub>系统与编排 · arXiv 2611.34655 · 2026‑11‑25</sub> |
-| 04<br>🔵&nbsp;`R` | **[DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data](https://arxiv.org/abs/2611.33579)**<br>`65,000 trajectories`&nbsp; `325,000 episodes`&nbsp; `10x`<br><sub>数据引擎 · arXiv 2611.33579 · 2026‑11‑25</sub> |
-| 05<br>🔵&nbsp;`R` | **[FastMap: Revisiting Dense and Scalable Structure from Motion](http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion)**<br><sub>仿真与评测 · Toyota Research Institute · 2026‑11‑23</sub> |
+| 01<br>🔵&nbsp;`R` | **[Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference](https://arxiv.org/abs/2611.36267)**<br>`50 episodes`&nbsp; `68.6%`&nbsp; `78%`<br><sub>边缘与实时性 · arXiv 2611.36267 · 2026‑11‑26</sub> |
+| 02<br>🔵&nbsp;`R` | **[EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)**<br>`57%`&nbsp; `52%`<br><sub>数据引擎 · arXiv 2611.35934 · 2026‑11‑26</sub> |
+| 03<br>🔵&nbsp;`R` | **[Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025)**<br>`74.3%`&nbsp; `69.4%`<br><sub>基座模型 · arXiv 2611.37025 · 2026‑11‑27</sub> |
+| 04<br>🔵&nbsp;`R` | **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**<br>`89.2%`&nbsp; `37.9%`&nbsp; `75.0%`<br><sub>仿真与评测 · arXiv 2611.35867 · 2026‑11‑26</sub> |
+| 05<br>🟡&nbsp;`M` | **[小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市](https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑11‑30</sub> |
+| 06<br>🟡&nbsp;`M` | **[第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办](https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html)**<br><sub>系统与编排 · 雷峰网 Leiphone · 2026‑11‑30</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–05</summary>
+<details><summary><b>为什么重要</b> · 01–06</summary>
 
-1. **Dynamic Task Update Benchmark (DTU-Bench)** — `AI 起草` 如果操作员会在执行途中改指令，固定指令基准上的高分不能当作上线依据：作者自报原任务平均成功率 95.8%，换指令时仅 1.6%；页面没说明让 π0.5 从 2% 升到 38% 的是什么方法。
-2. **DataForgeVLA** — `AI 起草` 真实示教不够的团队可以评估用真实种子数据生成的合成示教来微调 VLA；作者自报 340 条中筛选出 300 条用于微调，真机抓放 20 次成功 16 次（80%），另一项 90%（18/20）的测试条件页面没有写明。
-3. **Nav4Manip** — `AI 起草` 做移动灵巧操作的团队可以先把它放进阅读清单，暂不据此调整架构：页面只有一句动机陈述和真机实验标记，没有任何可核对的数字。
-4. **DexEngine** — `AI 起草` 用人手示教重定向训练机器人策略的团队应注意：要训练全身策略，动作必须运动学可行且能在物理上执行，只对齐手部还不够；作者自报扩增出 65,000 条轨迹和 325,000 个 episode，运行速度比基于 RL 的方法快 10x 以上。
-5. **FastMap** — `AI 起草` 如果建图或重建流程用的是 COLMAP 或 GLOMAP，且在规模增大时成为瓶颈，可以把这个注重速度与简洁的全局 SfM 方法列入评估；页面没有给出速度或精度数字，需要先在自己的数据上测试。
+1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
+2. **EgoMirror** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。
+3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。
+4. **GeoAlign** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-11-29.zh.md)** · [每周汇总 ›](radar/weekly/2026-W48.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-11-30.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

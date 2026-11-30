@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -9248,6 +9248,124 @@
       "signals": [],
       "numbers": [],
       "excerpt": "We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…"
+    },
+    {
+      "id": "arxiv:2611.36267",
+      "date": "2026-11-30",
+      "published": "2026-11-26",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.36267",
+      "title": "Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference",
+      "url": "https://arxiv.org/abs/2611.36267",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "50 episodes",
+        "68.6%",
+        "78%",
+        "72%"
+      ],
+      "excerpt": "Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop."
+    },
+    {
+      "id": "arxiv:2611.35934",
+      "date": "2026-11-30",
+      "published": "2026-11-26",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.35934",
+      "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
+      "url": "https://arxiv.org/abs/2611.35934",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "57%",
+        "52%"
+      ],
+      "excerpt": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly."
+    },
+    {
+      "id": "arxiv:2611.37025",
+      "date": "2026-11-30",
+      "published": "2026-11-27",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.37025",
+      "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+      "url": "https://arxiv.org/abs/2611.37025",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "74.3%",
+        "69.4%"
+      ],
+      "excerpt": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing."
+    },
+    {
+      "id": "arxiv:2611.35867",
+      "date": "2026-11-30",
+      "published": "2026-11-26",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.35867",
+      "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
+      "url": "https://arxiv.org/abs/2611.35867",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "89.2%",
+        "37.9%",
+        "75.0%"
+      ],
+      "excerpt": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness."
+    },
+    {
+      "id": "leiphone:ed8732d603a3",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
+      "url": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。"
+    },
+    {
+      "id": "leiphone:1a56d00f34f0",
+      "date": "2026-11-30",
+      "published": "2026-11-30",
+      "lane": "systems",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
+      "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。"
     }
   ]
 }

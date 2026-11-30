@@ -13,6 +13,244 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.36267",
+      "url": "https://arxiv.org/abs/2611.36267",
+      "title": "Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.36267 · 2026-11-26<br><b>Key numbers</b>: 50 episodes · 68.6% · 78% · 72%<br><b>Signals</b>: quantitative results · closed-loop success reported · open code or weights · latency or control-rate numbers</p>\n<blockquote>Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2611.36267 · 2026-11-26\nKey numbers: 50 episodes · 68.6% · 78% · 72%\nSignals: quantitative results · closed-loop success reported · open code or weights · latency or control-rate numbers\n\nInference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
+      "summary": "Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.",
+      "date_published": "2026-11-30T09:59:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.36267"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-30",
+        "id": "arxiv:2611.36267",
+        "url": "https://arxiv.org/abs/2611.36267",
+        "title": "Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference",
+        "publisher": "arXiv 2611.36267",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-11-26",
+        "radar_published": "2026-11-30T09:59:00Z",
+        "numbers": [
+          "50 episodes",
+          "68.6%",
+          "78%",
+          "72%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "open_release",
+          "latency"
+        ],
+        "excerpt": "Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.35934",
+      "url": "https://arxiv.org/abs/2611.35934",
+      "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
+      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.35934 · 2026-11-26<br><b>Key numbers</b>: 57% · 52%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
+      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.35934 · 2026-11-26\nKey numbers: 57% · 52%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nGeneral-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
+      "summary": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.",
+      "date_published": "2026-11-30T09:59:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.35934"
+        }
+      ],
+      "tags": [
+        "Data engine (collection / curation / scaling)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-30",
+        "id": "arxiv:2611.35934",
+        "url": "https://arxiv.org/abs/2611.35934",
+        "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
+        "publisher": "arXiv 2611.35934",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "data",
+        "published": "2026-11-26",
+        "radar_published": "2026-11-30T09:59:00Z",
+        "numbers": [
+          "57%",
+          "52%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.37025",
+      "url": "https://arxiv.org/abs/2611.37025",
+      "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.37025 · 2026-11-27<br><b>Key numbers</b>: 74.3% · 69.4%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.37025 · 2026-11-27\nKey numbers: 74.3% · 69.4%\nSignals: quantitative results · real-robot experiments\n\nHumanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
+      "summary": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.",
+      "date_published": "2026-11-30T09:59:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.37025"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-30",
+        "id": "arxiv:2611.37025",
+        "url": "https://arxiv.org/abs/2611.37025",
+        "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
+        "publisher": "arXiv 2611.37025",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-11-27",
+        "radar_published": "2026-11-30T09:59:00Z",
+        "numbers": [
+          "74.3%",
+          "69.4%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot"
+        ],
+        "excerpt": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.35867",
+      "url": "https://arxiv.org/abs/2611.35867",
+      "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.35867 · 2026-11-26<br><b>Key numbers</b>: 89.2% · 37.9% · 75.0%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.35867 · 2026-11-26\nKey numbers: 89.2% · 37.9% · 75.0%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nImitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
+      "summary": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.",
+      "date_published": "2026-11-30T09:59:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.35867"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-30",
+        "id": "arxiv:2611.35867",
+        "url": "https://arxiv.org/abs/2611.35867",
+        "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
+        "publisher": "arXiv 2611.35867",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-11-26",
+        "radar_published": "2026-11-30T09:59:00Z",
+        "numbers": [
+          "89.2%",
+          "37.9%",
+          "75.0%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:ed8732d603a3",
+      "url": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
+      "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-11-30<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-11-30\nSignals: industry event (funding, M&A, listing, production, policy)\n\n2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
+      "summary": "2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。",
+      "date_published": "2026-11-30T09:59:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-30",
+        "id": "leiphone:ed8732d603a3",
+        "url": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
+        "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-11-30",
+        "radar_published": "2026-11-30T09:59:00Z",
+        "numbers": [],
+        "signals": [
+          "industry_event"
+        ],
+        "excerpt": "2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:1a56d00f34f0",
+      "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
+      "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
+      "content_html": "<p><b>Lane</b>: Systems &amp; orchestration (long-horizon / multi-policy)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-11-30</p>\n<blockquote>导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
+      "content_text": "Lane: Systems & orchestration (long-horizon / multi-policy)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-11-30\n\n导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
+      "summary": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。",
+      "date_published": "2026-11-30T09:59:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Systems & orchestration (long-horizon / multi-policy)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-11-30",
+        "id": "leiphone:1a56d00f34f0",
+        "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
+        "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "systems",
+        "published": "2026-11-30",
+        "radar_published": "2026-11-30T09:59:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。"
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34538",
       "url": "https://arxiv.org/abs/2611.34538",
       "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
@@ -3629,231 +3867,6 @@
         "numbers": [],
         "signals": [],
         "excerpt": "Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:nvidia-blog:baf7193e75c1",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [O]<br><b>Source</b>: NVIDIA Blog · 2026-11-05</p>\n<blockquote>Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html\">Full radar for 2026-11-16</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [O]\nSource: NVIDIA Blog · 2026-11-05\n\nTurning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.\n\nFull radar for 2026-11-16: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.",
-      "date_published": "2026-11-15T23:49:00Z",
-      "authors": [
-        {
-          "name": "NVIDIA Blog"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-16",
-        "id": "nvidia-blog:baf7193e75c1",
-        "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-        "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-        "publisher": "NVIDIA Blog",
-        "source_id": "nvidia-blog",
-        "evidence": "O",
-        "lane": "simeval",
-        "published": "2026-11-05",
-        "radar_published": "2026-11-15T23:49:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.16374",
-      "url": "https://arxiv.org/abs/2611.16374",
-      "title": "ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.16374 · 2026-11-12<br><b>Signals</b>: closed-loop success reported · real-robot experiments</p>\n<blockquote>Recent advances in robotic manipulation have enabled increasingly complex and dexterous behaviors, yet existing benchmarks still focus on simple pick-and-place tasks and lack a systematic framework for measuring progress in robot learning…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html\">Full radar for 2026-11-15</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.16374 · 2026-11-12\nSignals: closed-loop success reported · real-robot experiments\n\nRecent advances in robotic manipulation have enabled increasingly complex and dexterous behaviors, yet existing benchmarks still focus on simple pick-and-place tasks and lack a systematic framework for measuring progress in robot learning…\n\nFull radar for 2026-11-15: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html",
-      "summary": "Recent advances in robotic manipulation have enabled increasingly complex and dexterous behaviors, yet existing benchmarks still focus on simple pick-and-place tasks and lack a systematic framework for measuring progress in robot learning…",
-      "date_published": "2026-11-14T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.16374"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-15",
-        "id": "arxiv:2611.16374",
-        "url": "https://arxiv.org/abs/2611.16374",
-        "title": "ManiLadder: Benchmarking Robot Manipulation Through a Categorized and Multi-Difficulty Level Task Ladder",
-        "publisher": "arXiv 2611.16374",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-12",
-        "radar_published": "2026-11-14T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Recent advances in robotic manipulation have enabled increasingly complex and dexterous behaviors, yet existing benchmarks still focus on simple pick-and-place tasks and lack a systematic framework for measuring progress in robot learning…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.17110",
-      "url": "https://arxiv.org/abs/2611.17110",
-      "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.17110 · 2026-11-12<br><b>Signals</b>: closed-loop success reported · real-robot experiments</p>\n<blockquote>Embodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html\">Full radar for 2026-11-15</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.17110 · 2026-11-12\nSignals: closed-loop success reported · real-robot experiments\n\nEmbodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging…\n\nFull radar for 2026-11-15: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html",
-      "summary": "Embodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging…",
-      "date_published": "2026-11-14T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.17110"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-15",
-        "id": "arxiv:2611.17110",
-        "url": "https://arxiv.org/abs/2611.17110",
-        "title": "SALA: Semantically Aligned Latent Actions Enable Dual-Axis Scaling of Embodied Foundation Models",
-        "publisher": "arXiv 2611.17110",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-11-12",
-        "radar_published": "2026-11-14T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Embodied foundation models hinge on diverse robot interaction data, which are costly to collect. Egocentric human videos offer a complementary source of experience, and latent action models (LAMs) provide a popular means of leveraging…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.15937",
-      "url": "https://arxiv.org/abs/2611.15937",
-      "title": "MOSAIC: Modular Obstacle and Spatial-Aware Framework for Manipulation In Cluttered Scenes",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.15937 · 2026-11-11<br><b>Key numbers</b>: 5.1% · 9.7% · 25.0%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Vision-Language-Action (VLA) models have demonstrated strong performance in robotic manipulation, yet most rely primarily on 2D visual observations and language instructions, leaving scene geometry and obstacle relationships to be…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html\">Full radar for 2026-11-15</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.15937 · 2026-11-11\nKey numbers: 5.1% · 9.7% · 25.0%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nVision-Language-Action (VLA) models have demonstrated strong performance in robotic manipulation, yet most rely primarily on 2D visual observations and language instructions, leaving scene geometry and obstacle relationships to be…\n\nFull radar for 2026-11-15: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html",
-      "summary": "Vision-Language-Action (VLA) models have demonstrated strong performance in robotic manipulation, yet most rely primarily on 2D visual observations and language instructions, leaving scene geometry and obstacle relationships to be…",
-      "date_published": "2026-11-14T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.15937"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-15",
-        "id": "arxiv:2611.15937",
-        "url": "https://arxiv.org/abs/2611.15937",
-        "title": "MOSAIC: Modular Obstacle and Spatial-Aware Framework for Manipulation In Cluttered Scenes",
-        "publisher": "arXiv 2611.15937",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-11-11",
-        "radar_published": "2026-11-14T23:40:00Z",
-        "numbers": [
-          "5.1%",
-          "9.7%",
-          "25.0%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Vision-Language-Action (VLA) models have demonstrated strong performance in robotic manipulation, yet most rely primarily on 2D visual observations and language instructions, leaving scene geometry and obstacle relationships to be…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.16439",
-      "url": "https://arxiv.org/abs/2611.16439",
-      "title": "HALO: Human-Aligned Data Collection for WhoLe-body MObile Manipulation",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.16439 · 2026-11-12<br><b>Key numbers</b>: 2.9x · 73.3%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Learning whole-body mobile manipulation requires demonstrations that coordinate bimanual actions with locomotion across extended workspaces.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html\">Full radar for 2026-11-15</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.16439 · 2026-11-12\nKey numbers: 2.9x · 73.3%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nLearning whole-body mobile manipulation requires demonstrations that coordinate bimanual actions with locomotion across extended workspaces.\n\nFull radar for 2026-11-15: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html",
-      "summary": "Learning whole-body mobile manipulation requires demonstrations that coordinate bimanual actions with locomotion across extended workspaces.",
-      "date_published": "2026-11-14T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.16439"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-15",
-        "id": "arxiv:2611.16439",
-        "url": "https://arxiv.org/abs/2611.16439",
-        "title": "HALO: Human-Aligned Data Collection for WhoLe-body MObile Manipulation",
-        "publisher": "arXiv 2611.16439",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-11-12",
-        "radar_published": "2026-11-14T23:40:00Z",
-        "numbers": [
-          "2.9x",
-          "73.3%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Learning whole-body mobile manipulation requires demonstrations that coordinate bimanual actions with locomotion across extended workspaces."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:huggingface-blog:2427bacb74a9",
-      "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-      "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [O]<br><b>Source</b>: Hugging Face Blog · 2026-11-13</p>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html\">Full radar for 2026-11-15</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [O]\nSource: Hugging Face Blog · 2026-11-13\n\nFull radar for 2026-11-15: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-15.en.html",
-      "summary": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-      "date_published": "2026-11-14T23:40:00Z",
-      "authors": [
-        {
-          "name": "Hugging Face Blog"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-15",
-        "id": "huggingface-blog:2427bacb74a9",
-        "url": "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-        "title": "Build a Robot Pick-and-Place Simulation with SimReady Assets",
-        "publisher": "Hugging Face Blog",
-        "source_id": "huggingface-blog",
-        "evidence": "O",
-        "lane": "simeval",
-        "published": "2026-11-13",
-        "radar_published": "2026-11-14T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": ""
       }
     }
   ]

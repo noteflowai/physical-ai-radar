@@ -60,31 +60,33 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-11-29
+### Today's radar · 2026-11-30
 
-`Generated: 2026-11-28 23:40 UTC` ｜ `Window: papers 2026-11-25 → 2026-11-29 · posts 2026-10-30 → 2026-11-29 · no repeats within 30 days (UTC)`
+`Generated: 2026-11-30 09:59 UTC` ｜ `Window: papers 2026-11-26 → 2026-11-30 · posts 2026-10-31 → 2026-11-30 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation](https://arxiv.org/abs/2611.34538)**<br>`95.8%`&nbsp; `1.6%`&nbsp; `2%`<br><sub>Foundation models · arXiv 2611.34538 · 2026‑11‑25</sub> |
-| 02<br>🔵&nbsp;`R` | **[DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training](https://arxiv.org/abs/2611.34287)**<br>`340 episodes`&nbsp; `80%`&nbsp; `90%`<br><sub>Foundation models · arXiv 2611.34287 · 2026‑11‑25</sub> |
-| 03<br>🔵&nbsp;`R` | **[Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution](https://arxiv.org/abs/2611.34655)**<br><sub>Systems & orchestration · arXiv 2611.34655 · 2026‑11‑25</sub> |
-| 04<br>🔵&nbsp;`R` | **[DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data](https://arxiv.org/abs/2611.33579)**<br>`65,000 trajectories`&nbsp; `325,000 episodes`&nbsp; `10x`<br><sub>Data engine · arXiv 2611.33579 · 2026‑11‑25</sub> |
-| 05<br>🔵&nbsp;`R` | **[FastMap: Revisiting Dense and Scalable Structure from Motion](http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion)**<br><sub>Simulation & evaluation · Toyota Research Institute · 2026‑11‑23</sub> |
+| 01<br>🔵&nbsp;`R` | **[Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference](https://arxiv.org/abs/2611.36267)**<br>`50 episodes`&nbsp; `68.6%`&nbsp; `78%`<br><sub>Edge & real-time · arXiv 2611.36267 · 2026‑11‑26</sub> |
+| 02<br>🔵&nbsp;`R` | **[EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)**<br>`57%`&nbsp; `52%`<br><sub>Data engine · arXiv 2611.35934 · 2026‑11‑26</sub> |
+| 03<br>🔵&nbsp;`R` | **[Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025)**<br>`74.3%`&nbsp; `69.4%`<br><sub>Foundation models · arXiv 2611.37025 · 2026‑11‑27</sub> |
+| 04<br>🔵&nbsp;`R` | **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**<br>`89.2%`&nbsp; `37.9%`&nbsp; `75.0%`<br><sub>Simulation & evaluation · arXiv 2611.35867 · 2026‑11‑26</sub> |
+| 05<br>🟡&nbsp;`M` | **[小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市](https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑11‑30</sub> |
+| 06<br>🟡&nbsp;`M` | **[第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办](https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html)**<br><sub>Systems & orchestration · 雷峰网 Leiphone · 2026‑11‑30</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–05</summary>
+<details><summary><b>Why it matters</b> · 01–06</summary>
 
-1. **Dynamic Task Update Benchmark (DTU-Bench)** — `AI draft` If operators will change instructions mid-task, a high fixed-instruction score is no basis for deployment: the authors self-report 95.8% average success on the original task against 1.6% after the instruction changes, and the page does not say what lifts π0.5 from 2% to 38%.
-2. **DataForgeVLA** — `AI draft` Teams short on real demonstrations could evaluate fine-tuning a VLA on synthetic demonstrations generated from real seed data; the authors self-report screening 300 of 340 episodes for fine-tuning and 16/20 (80%) real-world pick-and-place, while the page does not state the condition behind 18/20 (90%).
-3. **Nav4Manip** — `AI draft` Teams building mobile dexterous manipulators can add this preprint to the reading list but should not change their architecture on it yet: the page shows one motivating sentence and a real-robot flag, with no figures to check.
-4. **DexEngine** — `AI draft` Teams retargeting human hand demonstrations should check that motions are kinematically feasible and physically executable for the whole robot, not just the hand; the authors self-report augmenting to 65,000 trajectories and 325,000 episodes, running over 10x faster than RL-based methods.
-5. **FastMap** — `AI draft` If your mapping or reconstruction pipeline runs COLMAP or GLOMAP and stalls as it scales, this speed-focused global structure-from-motion method is worth evaluating, though the page gives no speed or accuracy figures, so benchmark it on your own data first.
+1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
+2. **EgoMirror** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
+3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+4. **GeoAlign** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-11-29.en.md)** · [Weekly roundup ›](radar/weekly/2026-W48.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-11-30.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
