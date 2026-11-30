@@ -77,12 +77,12 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–06</summary>
 
-1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-2. **EgoMirror** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
-3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-4. **GeoAlign** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — `AI draft` Before crediting a VLA inference speed-up, measure it in the closed loop rather than at the policy call: the authors self-report 50 episodes per closed-loop configuration and 78% versus 72% success with overlapping Wilson intervals, so that gap alone does not pick a winner.
+2. **EgoMirror** — `AI draft` Teams that find robot-side demonstration collection too costly could trial egocentric data as a source; the authors self-report a 57% average success rate, comparable to 52%, though the page does not make clear what the 52% comparison was.
+3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — `AI draft` For humanoid loco-manipulation, consider modelling when the torso, arms, wrists, hands and base each engage instead of treating the body as one action stream; the authors self-report 74.3% average success and 69.4% on the real robot, and the page flags no closed-loop result.
+4. **GeoAlign** — `AI draft` If a geometry-aware policy is too heavy to deploy, distillation may be the trade to evaluate: the authors self-report retaining 89.2% of the non-deployable model's rate while requiring only 37.9% of its observation encoding, with 75.0% average success.
+5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — `AI draft` Interacting with auto-show visitors is not productive work, so treat this secondhand report only as a launch-timing signal: it says 8 IRON units were on duty at the stand, while price and production volume are absent from the page; check Xpeng's own release before citing it.
+6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — `AI draft` This secondhand forum report offers no figures to act on; its use is as a planning reminder that, in its own words, one grasp at a booth and continuously handling boxes of different sizes in a warehouse are different things, so acceptance tests should target the latter.
 
 </details>
 

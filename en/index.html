@@ -97,7 +97,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.36267" rel="noopener" target="_blank">Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference</a></h3>
 <p class="figure"><strong>50 episodes</strong><span class="context">“each closed-loop configuration contains 50 episodes”</span></p><p class="chips"><span class="chip">68.6%</span><span class="chip">78%</span><span class="chip">72%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Before crediting a VLA inference speed-up, measure it in the closed loop rather than at the policy call: the authors self-report 50 episodes per closed-loop configuration and 78% versus 72% success with overlapping Wilson intervals, so that gap alone does not pick a winner.</p>
 <p class="excerpt">Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>open code or weights</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.35934" rel="noopener" target="_blank">EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data</a></h3>
 <p class="figure"><strong>57%</strong><span class="context">“per task achieve a 57% average success rate”</span></p><p class="chips"><span class="chip">52%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> Teams that find robot-side demonstration collection too costly could trial egocentric data as a source; the authors self-report a 57% average success rate, comparable to 52%, though the page does not make clear what the 52% comparison was.</p>
 <p class="excerpt">General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.37025" rel="noopener" target="_blank">Predicting Body-Part Engagement for Humanoid Loco-Manipulation</a></h3>
 <p class="figure"><strong>74.3%</strong><span class="context">“IMPEL reaches 74.3% average success in”</span></p><p class="chips"><span class="chip">69.4%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> For humanoid loco-manipulation, consider modelling when the torso, arms, wrists, hands and base each engage instead of treating the body as one action stream; the authors self-report 74.3% average success and 69.4% on the real robot, and the page flags no closed-loop result.</p>
 <p class="excerpt">Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li></ul>
 <footer>
@@ -145,7 +145,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.35867" rel="noopener" target="_blank">GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation</a></h3>
 <p class="figure"><strong>89.2%</strong><span class="context">“retains 89.2% of the non-deployable”</span></p><p class="chips"><span class="chip">37.9%</span><span class="chip">75.0%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If a geometry-aware policy is too heavy to deploy, distillation may be the trade to evaluate: the authors self-report retaining 89.2% of the non-deployable model&#x27;s rate while requiring only 37.9% of its observation encoding, with 75.0% average success.</p>
 <p class="excerpt">Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -160,7 +160,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html" rel="noopener" target="_blank">小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Interacting with auto-show visitors is not productive work, so treat this secondhand report only as a launch-timing signal: it says 8 IRON units were on duty at the stand, while price and production volume are absent from the page; check Xpeng&#x27;s own release before citing it.</p>
 <p class="excerpt">2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -175,7 +175,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html" rel="noopener" target="_blank">第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.</p>
+<p class="why"><span class="draft">AI draft</span> This secondhand forum report offers no figures to act on; its use is as a planning reminder that, in its own words, one grasp at a booth and continuously handling boxes of different sizes in a warehouse are different things, so acceptance tests should target the latter.</p>
 <p class="excerpt">导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-11-30</span>
