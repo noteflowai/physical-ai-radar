@@ -60,33 +60,35 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-11-30
+### 本日のレーダー · 2026-12-01
 
-`生成時刻: 2026-11-30 09:59 UTC` ｜ `対象期間: 論文 2026-11-26 → 2026-11-30 · ブログ・報道 2026-10-31 → 2026-11-30 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-11-30 23:40 UTC` ｜ `対象期間: 論文 2026-11-27 → 2026-12-01 · ブログ・報道 2026-11-01 → 2026-12-01 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference](https://arxiv.org/abs/2611.36267)**<br>`50 episodes`&nbsp; `68.6%`&nbsp; `78%`<br><sub>エッジとリアルタイム · arXiv 2611.36267 · 2026‑11‑26</sub> |
-| 02<br>🔵&nbsp;`R` | **[EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)**<br>`57%`&nbsp; `52%`<br><sub>データエンジン · arXiv 2611.35934 · 2026‑11‑26</sub> |
-| 03<br>🔵&nbsp;`R` | **[Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025)**<br>`74.3%`&nbsp; `69.4%`<br><sub>基盤モデル · arXiv 2611.37025 · 2026‑11‑27</sub> |
-| 04<br>🔵&nbsp;`R` | **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**<br>`89.2%`&nbsp; `37.9%`&nbsp; `75.0%`<br><sub>シミュレーションと評価 · arXiv 2611.35867 · 2026‑11‑26</sub> |
-| 05<br>🟡&nbsp;`M` | **[小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市](https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑11‑30</sub> |
-| 06<br>🟡&nbsp;`M` | **[第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办](https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html)**<br><sub>システムとオーケストレーション · 雷峰网 Leiphone · 2026‑11‑30</sub> |
+| 01<br>🔵&nbsp;`R` | **[MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034)**<br>`87.8%`&nbsp; `64.2%`&nbsp; `66.0%`<br><sub>データエンジン · arXiv 2611.37034 · 2026‑11‑27</sub> |
+| 02<br>🔵&nbsp;`R` | **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)**<br>`6.7%`&nbsp; `76.7%`<br><sub>エッジとリアルタイム · arXiv 2611.37941 · 2026‑11‑27</sub> |
+| 03<br>🔵&nbsp;`R` | **[Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation](https://arxiv.org/abs/2611.37013)**<br>`11.67%`&nbsp; `23.00%`&nbsp; `36.33%`<br><sub>基盤モデル · arXiv 2611.37013 · 2026‑11‑27</sub> |
+| 04<br>🔵&nbsp;`R` | **[Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830)**<br>`17.4%`&nbsp; `71.3%`&nbsp; `24.0%`<br><sub>基盤モデル · arXiv 2611.37830 · 2026‑11‑27</sub> |
+| 05<br>🟡&nbsp;`M` | **[Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑11‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[From VR Teleoperation to Scalable Physical-AI Data Generation](https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/)**<br><sub>データエンジン · AWS Physical AI Blog · 2026‑11‑30</sub> |
+| 07<br>🟡&nbsp;`M` | **[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)**<br><sub>安全・権限・コンプライアンス · The Robot Report · 2026‑11‑30</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–06</summary>
+<details><summary><b>重要な理由</b> · 01–07</summary>
 
-1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — `AI 下書き` VLAの推論高速化は、方策呼び出し単位ではなく閉ループで測ってから評価すべきだ。著者報告では閉ループ構成ごとに50エピソード、成功率78%対72%だがWilson区間は重なっており、この差だけでは優劣を決められない。
-2. **EgoMirror** — `AI 下書き` 実機でのデモ収集コストが重いチームは、一人称視点のデータを供給源として試す価値がある。著者報告の平均成功率は57%で52%と同程度とされるが、52%が何との比較かはページから読み取れない。
-3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — `AI 下書き` ヒューマノイドの移動マニピュレーションでは、胴体・腕・手首・手・ベースがそれぞれいつ関与するかを明示的に扱う設計を検討したい。著者報告は平均成功率74.3%、実機で69.4%。ページに閉ループ結果の表示はない。
-4. **GeoAlign** — `AI 下書き` 幾何情報を使う方策が重くて配備できないなら、蒸留という選択肢を検討できる。著者報告では、配備できないモデルの指標の89.2%を保ちつつ観測エンコードはその37.9%で済み、平均成功率は75.0%。
-5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — `AI 下書き` モーターショーで来場者と触れ合うことは実作業ではないため、この二次報道は発売時期の手がかりとしてだけ扱うのが妥当だ。8台のIRONが展示ブースで「勤務」したとあるが、価格や量産規模はページになく、引用前に小鵬の一次発表を確認したい。
-6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — `AI 下書き` このフォーラム報道（二次情報）に判断材料となる数値はない。役立つのは計画面の指摘で、展示ブースでの一度の把持と、倉庫で大きさの異なる箱を連続処理することは別物だという点だ。受け入れ試験は後者を基準に組むべきだろう。
+1. **MXI-ReTac** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。
+2. **COMPASS** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+3. **Beyond Global Instructions** — 査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **Metric-VLA** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+5. **Why humanoids need more than position feedback** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+7. **China imposes export controls on robotics** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。認証や導入承認に何が変わるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-11-30.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-01.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

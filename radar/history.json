@@ -457,16 +457,6 @@
       "date": "2026-10-31",
       "count": 8,
       "lanes": 5,
-      "urls": [
-        "https://arxiv.org/abs/2610.39385",
-        "https://arxiv.org/abs/2610.39287",
-        "https://arxiv.org/abs/2610.38661",
-        "https://arxiv.org/abs/2610.39054",
-        "https://spectrum.ieee.org/video-friday-whole-body-manipulation",
-        "https://www.leiphone.com/category/academic/oi5net93wcuwwfr8.html",
-        "https://www.leiphone.com/category/robot/jv4zjumqr2wkon0i.html",
-        "https://www.leiphone.com/category/robot/9ntmjvmwkiyllzaj.html"
-      ],
       "failed": [
         "deepmind"
       ],
@@ -2020,6 +2010,72 @@
           "edge": 1,
           "safety": 0,
           "systems": 1,
+          "hardware": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "count": 7,
+      "lanes": 5,
+      "urls": [
+        "https://arxiv.org/abs/2611.37034",
+        "https://arxiv.org/abs/2611.37941",
+        "https://arxiv.org/abs/2611.37013",
+        "https://arxiv.org/abs/2611.37830",
+        "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback",
+        "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation",
+        "https://www.therobotreport.com/china-imposes-export-controls-on-robotics"
+      ],
+      "failed": [
+        "deepmind"
+      ],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [],
+      "robots_reasons": {},
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": "aws-physical-ai:66d90b39a592",
+          "hot": null,
+          "event": "the-robot-report:5242669ea944",
+          "event#2": null
+        },
+        "unmet": [
+          "event#2",
+          "hot"
+        ]
+      },
+      "pool": {
+        "live": 193,
+        "eligible": 43,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 9,
+          "data": 6,
+          "training": 4,
+          "simeval": 16,
+          "edge": 4,
+          "safety": 2,
+          "systems": 0,
+          "hardware": 2
+        },
+        "picked_by_lane": {
+          "foundation": 2,
+          "data": 2,
+          "training": 0,
+          "simeval": 0,
+          "edge": 1,
+          "safety": 1,
+          "systems": 0,
           "hardware": 1
         }
       }

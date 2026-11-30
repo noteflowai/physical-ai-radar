@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:en</id>
   <title>Physical AI Radar</title>
   <subtitle>A daily radar on the Physical AI frontier: eight lanes, trilingual digests, traceable evidence.</subtitle>
-  <updated>2026-11-30T09:59:00Z</updated>
+  <updated>2026-11-30T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/en/" />
   <author>
@@ -11,6 +11,125 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.37034</id>
+    <title>MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2611.37034" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html" />
+    <published>2026-11-30T23:40:00Z</published>
+    <updated>2026-11-30T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2611.37034</name>
+    </author>
+    <category term="data" label="Data engine (collection / curation / scaling)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Data engine (collection / curation / scaling)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.37034 · 2026-11-27&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 87.8% · 64.2% · 66.0% · 77.7%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments&lt;/p&gt;
+&lt;blockquote&gt;Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html"&gt;Full radar for 2026-12-01&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.37941</id>
+    <title>COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2611.37941" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html" />
+    <published>2026-11-30T23:40:00Z</published>
+    <updated>2026-11-30T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2611.37941</name>
+    </author>
+    <category term="edge" label="Edge &amp; real-time (on-device inference / control rate)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise,…</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Edge &amp;amp; real-time (on-device inference / control rate)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.37941 · 2026-11-27&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 6.7% · 76.7%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers&lt;/p&gt;
+&lt;blockquote&gt;Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise,…&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html"&gt;Full radar for 2026-12-01&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.37013</id>
+    <title>Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2611.37013" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html" />
+    <published>2026-11-30T23:40:00Z</published>
+    <updated>2026-11-30T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2611.37013</name>
+    </author>
+    <category term="foundation" label="Foundation models (VLA / WAM)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Despite recent progress in VLA models, achieving reliable long-horizon manipulation remains a significant challenge.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Foundation models (VLA / WAM)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.37013 · 2026-11-27&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 11.67% · 23.00% · 36.33% · 40.00%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported&lt;/p&gt;
+&lt;blockquote&gt;Despite recent progress in VLA models, achieving reliable long-horizon manipulation remains a significant challenge.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html"&gt;Full radar for 2026-12-01&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.37830</id>
+    <title>Metric-VLA: Closing the Loop Between 3D Object Pose and Action</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2611.37830" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html" />
+    <published>2026-11-30T23:40:00Z</published>
+    <updated>2026-11-30T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2611.37830</name>
+    </author>
+    <category term="foundation" label="Foundation models (VLA / WAM)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as "move the bottle 10 cm to the right".</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Foundation models (VLA / WAM)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.37830 · 2026-11-27&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 17.4% · 71.3% · 24.0% · 72.7%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · real-robot experiments&lt;/p&gt;
+&lt;blockquote&gt;Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as &amp;quot;move the bottle 10 cm to the right&amp;quot;.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html"&gt;Full radar for 2026-12-01&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:4579b25c7913</id>
+    <title>Why humanoids need more than position feedback</title>
+    <link rel="alternate" href="https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html" />
+    <published>2026-11-30T23:40:00Z</published>
+    <updated>2026-11-30T23:40:00Z</updated>
+    <author>
+      <name>The Robot Report</name>
+    </author>
+    <category term="hardware" label="Embodiment &amp; supply chain (hardware / cost)" />
+    <category term="M" label="[M]" />
+    <summary type="text">Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: The Robot Report · 2026-11-30&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: latency or control-rate numbers&lt;/p&gt;
+&lt;blockquote&gt;Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html"&gt;Full radar for 2026-12-01&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:66d90b39a592</id>
+    <title>From VR Teleoperation to Scalable Physical-AI Data Generation</title>
+    <link rel="alternate" href="https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html" />
+    <published>2026-11-30T23:40:00Z</published>
+    <updated>2026-11-30T23:40:00Z</updated>
+    <author>
+      <name>AWS Physical AI Blog</name>
+    </author>
+    <category term="data" label="Data engine (collection / curation / scaling)" />
+    <category term="O" label="[O]" />
+    <summary type="text">Overview Physical AI (also known as embodied AI) is advancing rapidly, but progress remains constrained by the cost and time required to collect high-quality, diverse robot-interaction data in the real world.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Data engine (collection / curation / scaling)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: AWS Physical AI Blog · 2026-11-30&lt;/p&gt;
+&lt;blockquote&gt;Overview Physical AI (also known as embodied AI) is advancing rapidly, but progress remains constrained by the cost and time required to collect high-quality, diverse robot-interaction data in the real world.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html"&gt;Full radar for 2026-12-01&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:5242669ea944</id>
+    <title>China imposes export controls on robotics</title>
+    <link rel="alternate" href="https://www.therobotreport.com/china-imposes-export-controls-on-robotics/" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html" />
+    <published>2026-11-30T23:40:00Z</published>
+    <updated>2026-11-30T23:40:00Z</updated>
+    <author>
+      <name>The Robot Report</name>
+    </author>
+    <category term="safety" label="Safety, permissions &amp; compliance" />
+    <category term="M" label="[M]" />
+    <summary type="text">China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Safety, permissions &amp;amp; compliance&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: The Robot Report · 2026-11-30&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: industry event (funding, M&amp;amp;A, listing, production, policy)&lt;/p&gt;
+&lt;blockquote&gt;China&amp;#x27;s new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-01.en.html"&gt;Full radar for 2026-12-01&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.36267</id>
     <title>Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference</title>
@@ -1587,124 +1706,5 @@
     <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Edge &amp;amp; real-time (on-device inference / control rate)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: NVIDIA Blog · 2026-11-16&lt;/p&gt;
 &lt;blockquote&gt;Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents.&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html"&gt;Full radar for 2026-11-17&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:c9da46c837ee</id>
-    <title>Agile Robots raises $500M to increase production capacity</title>
-    <link rel="alternate" href="https://www.therobotreport.com/agile-robots-raises-500m-to-increase-production-capacity/" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html" />
-    <published>2026-11-16T23:40:00Z</published>
-    <updated>2026-11-16T23:40:00Z</updated>
-    <author>
-      <name>The Robot Report</name>
-    </author>
-    <category term="hardware" label="Embodiment &amp; supply chain (hardware / cost)" />
-    <category term="M" label="[M]" />
-    <summary type="text">Agile Robots builds and deploys a range of robots, including humanoids, mobile robots, robotic arms, and robotics hands.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: The Robot Report · 2026-11-16&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: industry event (funding, M&amp;amp;A, listing, production, policy)&lt;/p&gt;
-&lt;blockquote&gt;Agile Robots builds and deploys a range of robots, including humanoids, mobile robots, robotic arms, and robotics hands.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html"&gt;Full radar for 2026-11-17&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.18003</id>
-    <title>Reusing Locomotion Training Recipes Across Humanoids via Body-Aligned Virtual Joints</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.18003" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html" />
-    <published>2026-11-16T23:40:00Z</published>
-    <updated>2026-11-16T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2611.18003</name>
-    </author>
-    <category term="hardware" label="Embodiment &amp; supply chain (hardware / cost)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Reinforcement learning has enabled robust humanoid locomotion, yet training recipes (rewards, architectures, hyperparameters) remain hard to reuse across robots with different native joint coordinates, since policies output native joint…</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.18003 · 2026-11-13&lt;/p&gt;
-&lt;blockquote&gt;Reinforcement learning has enabled robust humanoid locomotion, yet training recipes (rewards, architectures, hyperparameters) remain hard to reuse across robots with different native joint coordinates, since policies output native joint…&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html"&gt;Full radar for 2026-11-17&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.16589</id>
-    <title>STVLA: Spatial-aware and Temporal-memory forVision-Language-Action Models</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.16589" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html" />
-    <published>2026-11-15T23:49:00Z</published>
-    <updated>2026-11-15T23:49:00Z</updated>
-    <author>
-      <name>arXiv 2611.16589</name>
-    </author>
-    <category term="simeval" label="Simulation &amp; evaluation (sim2real / closed-loop)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Robotic manipulation often requires both spatial scene understanding and task history. However, many vision-language-action (VLA) policies rely primarily on current observations, without explicitly integrating spatial structure and task…</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Simulation &amp;amp; evaluation (sim2real / closed-loop)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.16589 · 2026-11-12&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: closed-loop success reported · real-robot experiments&lt;/p&gt;
-&lt;blockquote&gt;Robotic manipulation often requires both spatial scene understanding and task history. However, many vision-language-action (VLA) policies rely primarily on current observations, without explicitly integrating spatial structure and task…&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html"&gt;Full radar for 2026-11-16&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.16422</id>
-    <title>BlinkMimic: Training a Humanoid Motion Tracker in Minutes on a Single GPU</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.16422" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html" />
-    <published>2026-11-15T23:49:00Z</published>
-    <updated>2026-11-15T23:49:00Z</updated>
-    <author>
-      <name>arXiv 2611.16422</name>
-    </author>
-    <category term="hardware" label="Embodiment &amp; supply chain (hardware / cost)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Whole-body motion tracking lets a humanoid robot follow reference motions, but training a tracking policy for a library of motions has usually taken hours of GPU time.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.16422 · 2026-11-12&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: real-robot experiments · open code or weights&lt;/p&gt;
-&lt;blockquote&gt;Whole-body motion tracking lets a humanoid robot follow reference motions, but training a tracking policy for a library of motions has usually taken hours of GPU time.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html"&gt;Full radar for 2026-11-16&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.16419</id>
-    <title>I See What You Want: Decoding Hierarchical Operator Intent from Visual Teleoperation History</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.16419" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html" />
-    <published>2026-11-15T23:49:00Z</published>
-    <updated>2026-11-15T23:49:00Z</updated>
-    <author>
-      <name>arXiv 2611.16419</name>
-    </author>
-    <category term="data" label="Data engine (collection / curation / scaling)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Vision-language models (VLMs) have become a powerful foundation for robotic scene understanding, task planning, and language-conditioned control.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Data engine (collection / curation / scaling)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.16419 · 2026-11-12&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 6,600 episodes · 35.4% · 34.6% · 39.8%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · real-robot experiments · latency or control-rate numbers&lt;/p&gt;
-&lt;blockquote&gt;Vision-language models (VLMs) have become a powerful foundation for robotic scene understanding, task planning, and language-conditioned control.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html"&gt;Full radar for 2026-11-16&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.16386</id>
-    <title>Remember What Changes the Odds: Critic-Gated Event Memory for Long-Horizon Manipulation</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.16386" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html" />
-    <published>2026-11-15T23:49:00Z</published>
-    <updated>2026-11-15T23:49:00Z</updated>
-    <author>
-      <name>arXiv 2611.16386</name>
-    </author>
-    <category term="systems" label="Systems &amp; orchestration (long-horizon / multi-policy)" />
-    <category term="R" label="[R]" />
-    <summary type="text">In long-horizon manipulation, a robot may need to take different actions under identical observations, depending on task progress and the outcomes of earlier attempts.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Systems &amp;amp; orchestration (long-horizon / multi-policy)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.16386 · 2026-11-12&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 88.0% · 0.0% · 1.7%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported&lt;/p&gt;
-&lt;blockquote&gt;In long-horizon manipulation, a robot may need to take different actions under identical observations, depending on task progress and the outcomes of earlier attempts.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html"&gt;Full radar for 2026-11-16&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:2bfebb9afa93</id>
-    <title>Why Skydio Built a Lopsided Drone</title>
-    <link rel="alternate" href="https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html" />
-    <published>2026-11-15T23:49:00Z</published>
-    <updated>2026-11-15T23:49:00Z</updated>
-    <author>
-      <name>IEEE Spectrum Robotics</name>
-    </author>
-    <category term="safety" label="Safety, permissions &amp; compliance" />
-    <category term="M" label="[M]" />
-    <summary type="text">Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Safety, permissions &amp;amp; compliance&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: IEEE Spectrum Robotics · 2026-11-15&lt;/p&gt;
-&lt;blockquote&gt;Skydio’s drones have always been magical. From MIT research and early prototypes to what I would argue is still the most advanced consumer drone ever made , this is a company that makes very cool stuff.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-16.en.html"&gt;Full radar for 2026-11-16&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

@@ -60,33 +60,35 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-11-30
+### Today's radar · 2026-12-01
 
-`Generated: 2026-11-30 09:59 UTC` ｜ `Window: papers 2026-11-26 → 2026-11-30 · posts 2026-10-31 → 2026-11-30 · no repeats within 30 days (UTC)`
+`Generated: 2026-11-30 23:40 UTC` ｜ `Window: papers 2026-11-27 → 2026-12-01 · posts 2026-11-01 → 2026-12-01 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference](https://arxiv.org/abs/2611.36267)**<br>`50 episodes`&nbsp; `68.6%`&nbsp; `78%`<br><sub>Edge & real-time · arXiv 2611.36267 · 2026‑11‑26</sub> |
-| 02<br>🔵&nbsp;`R` | **[EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)**<br>`57%`&nbsp; `52%`<br><sub>Data engine · arXiv 2611.35934 · 2026‑11‑26</sub> |
-| 03<br>🔵&nbsp;`R` | **[Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025)**<br>`74.3%`&nbsp; `69.4%`<br><sub>Foundation models · arXiv 2611.37025 · 2026‑11‑27</sub> |
-| 04<br>🔵&nbsp;`R` | **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**<br>`89.2%`&nbsp; `37.9%`&nbsp; `75.0%`<br><sub>Simulation & evaluation · arXiv 2611.35867 · 2026‑11‑26</sub> |
-| 05<br>🟡&nbsp;`M` | **[小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市](https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑11‑30</sub> |
-| 06<br>🟡&nbsp;`M` | **[第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办](https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html)**<br><sub>Systems & orchestration · 雷峰网 Leiphone · 2026‑11‑30</sub> |
+| 01<br>🔵&nbsp;`R` | **[MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034)**<br>`87.8%`&nbsp; `64.2%`&nbsp; `66.0%`<br><sub>Data engine · arXiv 2611.37034 · 2026‑11‑27</sub> |
+| 02<br>🔵&nbsp;`R` | **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)**<br>`6.7%`&nbsp; `76.7%`<br><sub>Edge & real-time · arXiv 2611.37941 · 2026‑11‑27</sub> |
+| 03<br>🔵&nbsp;`R` | **[Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation](https://arxiv.org/abs/2611.37013)**<br>`11.67%`&nbsp; `23.00%`&nbsp; `36.33%`<br><sub>Foundation models · arXiv 2611.37013 · 2026‑11‑27</sub> |
+| 04<br>🔵&nbsp;`R` | **[Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830)**<br>`17.4%`&nbsp; `71.3%`&nbsp; `24.0%`<br><sub>Foundation models · arXiv 2611.37830 · 2026‑11‑27</sub> |
+| 05<br>🟡&nbsp;`M` | **[Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑11‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[From VR Teleoperation to Scalable Physical-AI Data Generation](https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/)**<br><sub>Data engine · AWS Physical AI Blog · 2026‑11‑30</sub> |
+| 07<br>🟡&nbsp;`M` | **[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)**<br><sub>Safety, permissions & compliance · The Robot Report · 2026‑11‑30</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–06</summary>
+<details><summary><b>Why it matters</b> · 01–07</summary>
 
-1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — `AI draft` Before crediting a VLA inference speed-up, measure it in the closed loop rather than at the policy call: the authors self-report 50 episodes per closed-loop configuration and 78% versus 72% success with overlapping Wilson intervals, so that gap alone does not pick a winner.
-2. **EgoMirror** — `AI draft` Teams that find robot-side demonstration collection too costly could trial egocentric data as a source; the authors self-report a 57% average success rate, comparable to 52%, though the page does not make clear what the 52% comparison was.
-3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — `AI draft` For humanoid loco-manipulation, consider modelling when the torso, arms, wrists, hands and base each engage instead of treating the body as one action stream; the authors self-report 74.3% average success and 69.4% on the real robot, and the page flags no closed-loop result.
-4. **GeoAlign** — `AI draft` If a geometry-aware policy is too heavy to deploy, distillation may be the trade to evaluate: the authors self-report retaining 89.2% of the non-deployable model's rate while requiring only 37.9% of its observation encoding, with 75.0% average success.
-5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — `AI draft` Interacting with auto-show visitors is not productive work, so treat this secondhand report only as a launch-timing signal: it says 8 IRON units were on duty at the stand, while price and production volume are absent from the page; check Xpeng's own release before citing it.
-6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — `AI draft` This secondhand forum report offers no figures to act on; its use is as a planning reminder that, in its own words, one grasp at a booth and continuously handling boxes of different sizes in a warehouse are different things, so acceptance tests should target the latter.
+1. **MXI-ReTac** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
+2. **COMPASS** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
+3. **Beyond Global Instructions** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
+4. **Metric-VLA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+5. **Why humanoids need more than position feedback** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+7. **China imposes export controls on robotics** — Secondary report, so check the primary source before citing; the text gives no figures. Watch what it changes for certification and deployment approval.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-11-30.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-01.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

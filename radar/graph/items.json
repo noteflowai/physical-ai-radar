@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -9366,6 +9366,141 @@
       "signals": [],
       "numbers": [],
       "excerpt": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。"
+    },
+    {
+      "id": "arxiv:2611.37034",
+      "date": "2026-12-01",
+      "published": "2026-11-27",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.37034",
+      "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+      "url": "https://arxiv.org/abs/2611.37034",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "87.8%",
+        "64.2%",
+        "66.0%",
+        "77.7%"
+      ],
+      "excerpt": "Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored."
+    },
+    {
+      "id": "arxiv:2611.37941",
+      "date": "2026-12-01",
+      "published": "2026-11-27",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.37941",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "url": "https://arxiv.org/abs/2611.37941",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "6.7%",
+        "76.7%"
+      ],
+      "excerpt": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise,…"
+    },
+    {
+      "id": "arxiv:2611.37013",
+      "date": "2026-12-01",
+      "published": "2026-11-27",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.37013",
+      "title": "Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation",
+      "url": "https://arxiv.org/abs/2611.37013",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "11.67%",
+        "23.00%",
+        "36.33%",
+        "40.00%"
+      ],
+      "excerpt": "Despite recent progress in VLA models, achieving reliable long-horizon manipulation remains a significant challenge."
+    },
+    {
+      "id": "arxiv:2611.37830",
+      "date": "2026-12-01",
+      "published": "2026-11-27",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.37830",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "url": "https://arxiv.org/abs/2611.37830",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "17.4%",
+        "71.3%",
+        "24.0%",
+        "72.7%"
+      ],
+      "excerpt": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\"."
+    },
+    {
+      "id": "the-robot-report:4579b25c7913",
+      "date": "2026-12-01",
+      "published": "2026-11-30",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "Why humanoids need more than position feedback",
+      "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+      "signals": [
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control."
+    },
+    {
+      "id": "aws-physical-ai:66d90b39a592",
+      "date": "2026-12-01",
+      "published": "2026-11-30",
+      "lane": "data",
+      "evidence": "O",
+      "source_id": "aws-physical-ai",
+      "publisher": "AWS Physical AI Blog",
+      "title": "From VR Teleoperation to Scalable Physical-AI Data Generation",
+      "url": "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Overview Physical AI (also known as embodied AI) is advancing rapidly, but progress remains constrained by the cost and time required to collect high-quality, diverse robot-interaction data in the real world."
+    },
+    {
+      "id": "the-robot-report:5242669ea944",
+      "date": "2026-12-01",
+      "published": "2026-11-30",
+      "lane": "safety",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "China imposes export controls on robotics",
+      "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations."
     }
   ]
 }

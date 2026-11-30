@@ -62,33 +62,35 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-11-30
+### 今日雷达 · 2026-12-01
 
-`生成时间: 2026-11-30 09:59 UTC` ｜ `统计窗口: 论文 2026-11-26 → 2026-11-30 · 博客与报道 2026-10-31 → 2026-11-30 · 30 天内不重复 (UTC)`
+`生成时间: 2026-11-30 23:40 UTC` ｜ `统计窗口: 论文 2026-11-27 → 2026-12-01 · 博客与报道 2026-11-01 → 2026-12-01 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference](https://arxiv.org/abs/2611.36267)**<br>`50 episodes`&nbsp; `68.6%`&nbsp; `78%`<br><sub>边缘与实时性 · arXiv 2611.36267 · 2026‑11‑26</sub> |
-| 02<br>🔵&nbsp;`R` | **[EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)**<br>`57%`&nbsp; `52%`<br><sub>数据引擎 · arXiv 2611.35934 · 2026‑11‑26</sub> |
-| 03<br>🔵&nbsp;`R` | **[Predicting Body-Part Engagement for Humanoid Loco-Manipulation](https://arxiv.org/abs/2611.37025)**<br>`74.3%`&nbsp; `69.4%`<br><sub>基座模型 · arXiv 2611.37025 · 2026‑11‑27</sub> |
-| 04<br>🔵&nbsp;`R` | **[GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation](https://arxiv.org/abs/2611.35867)**<br>`89.2%`&nbsp; `37.9%`&nbsp; `75.0%`<br><sub>仿真与评测 · arXiv 2611.35867 · 2026‑11‑26</sub> |
-| 05<br>🟡&nbsp;`M` | **[小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市](https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑11‑30</sub> |
-| 06<br>🟡&nbsp;`M` | **[第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办](https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html)**<br><sub>系统与编排 · 雷峰网 Leiphone · 2026‑11‑30</sub> |
+| 01<br>🔵&nbsp;`R` | **[MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034)**<br>`87.8%`&nbsp; `64.2%`&nbsp; `66.0%`<br><sub>数据引擎 · arXiv 2611.37034 · 2026‑11‑27</sub> |
+| 02<br>🔵&nbsp;`R` | **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)**<br>`6.7%`&nbsp; `76.7%`<br><sub>边缘与实时性 · arXiv 2611.37941 · 2026‑11‑27</sub> |
+| 03<br>🔵&nbsp;`R` | **[Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation](https://arxiv.org/abs/2611.37013)**<br>`11.67%`&nbsp; `23.00%`&nbsp; `36.33%`<br><sub>基座模型 · arXiv 2611.37013 · 2026‑11‑27</sub> |
+| 04<br>🔵&nbsp;`R` | **[Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830)**<br>`17.4%`&nbsp; `71.3%`&nbsp; `24.0%`<br><sub>基座模型 · arXiv 2611.37830 · 2026‑11‑27</sub> |
+| 05<br>🟡&nbsp;`M` | **[Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)**<br><sub>本体与供应链 · The Robot Report · 2026‑11‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[From VR Teleoperation to Scalable Physical-AI Data Generation](https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/)**<br><sub>数据引擎 · AWS Physical AI Blog · 2026‑11‑30</sub> |
+| 07<br>🟡&nbsp;`M` | **[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)**<br><sub>安全、权限与合规 · The Robot Report · 2026‑11‑30</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–06</summary>
+<details><summary><b>为什么重要</b> · 01–07</summary>
 
-1. **Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budg…** — `AI 起草` 评估 VLA 推理加速时，应在闭环里测，而不是只看单次策略调用：作者自报每种闭环配置跑 50 个 episode，成功率 78% 对 72%，但 Wilson 区间重叠，仅凭这个差距还不能判定哪种配置更好。
-2. **EgoMirror** — `AI 起草` 嫌真机示教采集太贵的团队，可以把第一人称视角数据列为候选数据源来试：作者自报平均成功率 57%，与 52% 相当，但页面没写清 52% 对应的是哪种对照。
-3. **Predicting Body-Part Engagement for Humanoid Loco-Manipulation** — `AI 起草` 做人形移动操作的团队，可以考虑显式建模躯干、手臂、手腕、手和底盘各自何时参与，而不是把全身当成一路动作输出；作者自报平均成功率 74.3%，真机上 69.4%，页面未标出闭环结果。
-4. **GeoAlign** — `AI 起草` 如果带几何先验的策略太重、部署不了，可以考虑蒸馏这条路：作者自报保留了不可部署模型 89.2% 的指标，观测编码只需其 37.9%，平均成功率 75.0%。
-5. **小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市** — `AI 起草` 车展上与观众互动不等于干活，这条只能当作上市时间信号：报道称 8 台 IRON 在展台“上岗”，标题提到明年下半年全球上市，价格和量产规模页面都没有，引用前应找小鹏的一手发布核对。
-6. **第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用…** — `AI 起草` 这篇论坛报道没有可据以决策的数字，价值在于提醒做部署规划的人：按它的说法，展台上抓取一次，和在仓库里连续处理不同尺寸的货箱是两回事，验收应按后者设计。
+1. **MXI-ReTac** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。
+2. **COMPASS** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+3. **Beyond Global Instructions** — 预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。
+4. **Metric-VLA** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。
+5. **Why humanoids need more than position feedback** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+7. **China imposes export controls on robotics** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它对认证和上线审批意味着什么。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-11-30.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-01.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

@@ -1,96 +1,51 @@
 {
-  "date": "2026-11-30",
-  "generated": "2026-11-30 09:59 UTC",
-  "window": "papers 2026-11-26 → 2026-11-30 · posts 2026-10-31 → 2026-11-30 (UTC)",
+  "date": "2026-12-01",
+  "generated": "2026-11-30 23:40 UTC",
+  "window": "papers 2026-11-27 → 2026-12-01 · posts 2026-11-01 → 2026-12-01 (UTC)",
   "window_detail": {
-    "day": "2026-11-30",
-    "papers_from": "2026-11-26",
-    "posts_from": "2026-10-31",
+    "day": "2026-12-01",
+    "papers_from": "2026-11-27",
+    "posts_from": "2026-11-01",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2611.36267",
-      "title": "Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference",
-      "url": "https://arxiv.org/abs/2611.36267",
-      "publisher": "arXiv 2611.36267",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-11-26",
-      "lane": "edge",
-      "score": 3.862,
-      "numbers": [
-        "50 episodes",
-        "68.6%",
-        "78%",
-        "72%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "open_release",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop. We trace optimisation transfer for one SmolVLA checkpoint across fixed-shape components, policy calls, PC-Jetson requests and LIBERO-Spatial episodes. The PC retains simulation and evaluation, while a Jetson Orin Nano serves policy inference over HTTP; each closed-loop configuration contains 50 episodes. Relative to the released (N,E,H)=(10,1,50) setting, the selected (2,20,20) schedule reduced mean PC-local episode time from 90.8 to 28.5 s (68.6%), with observed success of 78% versus 72% and overlapping Wilson intervals. Weight-only post-training quantisation reduced stored-parameter size by up to 35.3% and peak allocation by 25.0%, but none of the configurations beat FP16 mean policy latency in Jetson-hosted hardware-in-the-loop (HIL). A TensorRT connector recovered 3.1% relative to language INT8, yet the integrated policy remained 3.5% slower than the FP16 full-policy baseline. Policy inference contributed 96.1-96.8% of mean request latency, whereas completed remote requests accounted for only 18.7-22.7% of mean episode duration. Counterfactual trace replay at E=20 covered 395/395 FP16 requests but 0/423 mixed 4/8-bit requests under a 1 s deadline. These results show that optimisation decisions change with measurement boundary and request budget. They do not constitute asynchronous control validation and are limited to one checkpoint, one edge device and simulated tasks."
-    },
-    {
-      "id": "arxiv:2611.35934",
-      "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
-      "url": "https://arxiv.org/abs/2611.35934",
-      "publisher": "arXiv 2611.35934",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-11-26",
-      "lane": "data",
-      "score": 3.638,
-      "numbers": [
-        "57%",
-        "52%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly. Egocentric human videos offer a scalable alternative, but converting them into robot demonstrations remains challenging due to the observation gap between human egocentric views and multi-view robotic observations. To bridge this gap, we propose EgoMirror, a framework that converts egocentric human demonstrations into multi-view robot demonstrations. Our multi-view video generation model jointly generates head and wrist videos conditioned on shared 4D scene geometry, robot renderings, and human hand poses. To train this model without collecting human-robot paired data, we construct paired supervision through reverse synthesis, retargeting robot gripper motions into diverse human hand poses and reconstructing 4D scenes. We further develop an end-to-end system that converts VR-collected human videos into multi-view robot demonstrations with robot actions. Experiments on five real-world manipulation tasks show that policies trained on 50 converted human demonstrations per task achieve a 57% average success rate, comparable to 52% with the same number of real-robot demonstrations. Further experiments on spatial and texture editing highlight the potential of EgoMirror for generating diverse robot demonstrations."
-    },
-    {
-      "id": "arxiv:2611.37025",
-      "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
-      "url": "https://arxiv.org/abs/2611.37025",
-      "publisher": "arXiv 2611.37025",
+      "id": "arxiv:2611.37034",
+      "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
+      "url": "https://arxiv.org/abs/2611.37034",
+      "publisher": "arXiv 2611.37034",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-11-27",
-      "lane": "foundation",
-      "score": 3.3,
+      "lane": "data",
+      "score": 2.902,
       "numbers": [
-        "74.3%",
-        "69.4%"
+        "87.8%",
+        "64.2%",
+        "66.0%",
+        "77.7%"
       ],
       "signals": [
         "numbers",
+        "closed_loop",
         "real_robot"
       ],
       "heat": 0.0,
-      "summary": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing. The prevailing approaches use vision-language-action models (VLAs) or world action models (WAMs) to generate high-dimensional whole-body actions directly from their intermediate representations. However, this paradigm leaves the action head to implicitly infer when and how strongly each body part should engage, which can limit how well VLAs and WAMs learn loco-manipulation. We propose IMPEL to explicitly predict body-part engagement over the action horizon before generating whole-body actions. Body-part engagement describes each part's target-directed participation and the hands' contact state. For training, we recover it from teleoperation demonstrations without annotation or external models by anchoring part targets to later events. An engagement forecaster predicts it from vision-language features and proprioception, and its latent representation conditions the action head as a prior. We validate IMPEL across eight simulated loco-manipulation tasks against GR00T N1.7, $Ψ_0$, $π_{0.5}$ and DreamZero, and eight real-world Unitree G1 tasks spanning loco-manipulation and standing manipulation. IMPEL reaches 74.3% average success in simulation, 5.0 points above the strongest baseline $Ψ_0$, and 69.4% on the real robot, 14.4 points above the best of the evaluated baselines. Our project page is available at https://impel-humanoid.github.io/."
+      "summary": "Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored. We first build Tactile Simple Baseline from existing designs as a reference policy with both tactile history and within-chunk residual feedback. To address how to correct, we extract correction targets from disagreements between overlapping successive plans without additional data collection. From these targets, Replanning-Disagreement Distillation (RD) trains a lightweight head for execution-time residual correction. To address when to correct, we integrate this head into ReTac, a reliability-aware visuotactile policy. During planning, its Action Validity Expert (AVE) weights visual and tactile attention by observation reliability. During execution, AVE chooses among keeping the plan, applying residual corrections, and replanning early, while continuously adjusting residual strength. Across nine simulated tasks, ReTac achieves mean success rates of 87.8% on six UniVTAC tasks and 64.2% on three OpenViTac tasks. In zero-shot cross-embodiment transfer without target fine-tuning, it reaches 66.0% across arms and 77.7% across grippers. Finally, it averages 63.8% across four real-world UMI tasks."
     },
     {
-      "id": "arxiv:2611.35867",
-      "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
-      "url": "https://arxiv.org/abs/2611.35867",
-      "publisher": "arXiv 2611.35867",
+      "id": "arxiv:2611.37941",
+      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "url": "https://arxiv.org/abs/2611.37941",
+      "publisher": "arXiv 2611.37941",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-11-26",
-      "lane": "simeval",
-      "score": 3.155,
+      "published": "2026-11-27",
+      "lane": "edge",
+      "score": 2.805,
       "numbers": [
-        "89.2%",
-        "37.9%",
-        "75.0%"
+        "6.7%",
+        "76.7%"
       ],
       "signals": [
         "numbers",
@@ -99,69 +54,130 @@
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness. Large 3D vision foundation models can recover rich geometric priors directly from multi-view RGB observations, but their high computational cost precludes per-frame use in real-time control. We present GeoAlign, a spatial compression framework that distills the last-block features of VGGT into a lightweight, patch-aligned geometry tokenizer without additional 3D sensors. To integrate the resulting geometry tokens with 2D semantic features, we introduce Dual-Gated Cross-Attention, which performs input-adaptive, bidirectional alignment: geometric cues highlight spatially relevant semantic features, while semantic context selects task-relevant geometry before patch-level cross-attention. Experiments on four RoboTwin benchmark tasks and two real-world bimanual manipulation tasks show that GeoAlign outperforms simple feature concatenation, retains 89.2% of the non-deployable teacher's simulation success rate while requiring only 37.9% of its observation-encoding time, and achieves a 75.0% average success rate on the real robot."
+      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io"
     },
     {
-      "id": "leiphone:ed8732d603a3",
-      "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
-      "url": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
-      "publisher": "雷峰网 Leiphone",
-      "source_id": "leiphone",
+      "id": "arxiv:2611.37013",
+      "title": "Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation",
+      "url": "https://arxiv.org/abs/2611.37013",
+      "publisher": "arXiv 2611.37013",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-11-27",
+      "lane": "foundation",
+      "score": 2.8,
+      "numbers": [
+        "11.67%",
+        "23.00%",
+        "36.33%",
+        "40.00%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "heat": 0.0,
+      "summary": "Despite recent progress in VLA models, achieving reliable long-horizon manipulation remains a significant challenge. Our experiments reveal that model success rates drop sharply as task length increases; we hypothesize that as execution unfolds, both task progress and cross-stage dependencies become obscured, posing challenges that current end-to-end approaches have yet to resolve. Based on this observation, we first identify two interrelated bottlenecks in coordinating the different stages of a task: (1) \"When to switch\": verifying both current-stage completion and next-stage readiness without privileged simulator states or frequent VLM queries; (2) \"How to switch\": conveying stage information without disrupting the pretrained executor's action generation. To address these issues, we introduce a lightweight stage manager that can be integrated into pretrained VLAs. For \"when\", a fast monitor combines execution-status predictions and temporal action discrepancy to invoke VLM-based semantic verification. For \"how\", we employ context-preserving prompting or a lightweight stage residual adapter for prompt-sensitive executors. Experiments show our approach achieves increasingly pronounced gains on longer task compositions. On six RoboCasa365 tasks with at least six subtasks, our stage management improves GR00T N1.5 success from 11.67% to 23.00%, and XR-1 success from 36.33% to 40.00%. On five RoboTwin 2.0 tasks, pi0.5 improves from 58.00% to 67.60%. These findings highlight explicit stage coordination and executor-compatible conditioning as important directions for reliable long-horizon VLA manipulation."
+    },
+    {
+      "id": "arxiv:2611.37830",
+      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "url": "https://arxiv.org/abs/2611.37830",
+      "publisher": "arXiv 2611.37830",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-11-27",
+      "lane": "foundation",
+      "score": 2.7,
+      "numbers": [
+        "17.4%",
+        "71.3%",
+        "24.0%",
+        "72.7%"
+      ],
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the loop directly between 3D object pose and action. A goal reasoner combines visual grounding with geometric composition to translate the instruction into a 3D object goal pose. Two continuous pose tokens provide the action expert with the current pose of the commanded object and its remaining residual to the goal. After each action chunk, a CAD-free tracker fuses visual tracks with gripper kinematics to update the object pose and goal residual. The consequence of acting becomes the next condition for planning. We evaluate metric instructions, spatial relations, and their compositions using the achieved object pose. For this, we introduce LIBERO-Pose and ROP to benchmark simulated and real robot actions. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over $π_{0.5}$ from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/"
+    },
+    {
+      "id": "the-robot-report:4579b25c7913",
+      "title": "Why humanoids need more than position feedback",
+      "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+      "publisher": "The Robot Report",
+      "source_id": "the-robot-report",
       "evidence": "M",
       "published": "2026-11-30",
       "lane": "hardware",
-      "score": 2.115,
+      "score": 2.048,
+      "numbers": [],
+      "signals": [
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control."
+    },
+    {
+      "id": "aws-physical-ai:66d90b39a592",
+      "title": "From VR Teleoperation to Scalable Physical-AI Data Generation",
+      "url": "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/",
+      "publisher": "AWS Physical AI Blog",
+      "source_id": "aws-physical-ai",
+      "evidence": "O",
+      "published": "2026-11-30",
+      "lane": "data",
+      "score": 2.018,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "Overview Physical AI (also known as embodied AI) is advancing rapidly, but progress remains constrained by the cost and time required to collect high-quality, diverse robot-interaction data in the real world. Modern robot-learning systems rely on demonstrations that combine visual observations, robot states, actions, and task information. Collecting these demonstrations using physical hardware can be […]"
+    },
+    {
+      "id": "the-robot-report:5242669ea944",
+      "title": "China imposes export controls on robotics",
+      "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "publisher": "The Robot Report",
+      "source_id": "the-robot-report",
+      "evidence": "M",
+      "published": "2026-11-30",
+      "lane": "safety",
+      "score": 1.774,
       "numbers": [],
       "signals": [
         "industry_event"
       ],
-      "heat": 0.0,
-      "summary": "2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。汽车产品方面，小鹏集团携小鹏GX、G9L、X9、P7及MONA家族等多款车型亮相。其中，小鹏P7正式推出暮金灰、晨曦粉两款全新外观色，选装价格均为6,000元，并同步推出云境灰全新内饰色；MONA L05、MONA L03的新月银ROAM套装版也正式亮相。 小鹏IRON广州车展正式“上岗”，加速物理AI应用落地 继小鹏科技日后，IRON广州车展上再次登台演讲。车展期间，IRON和伙伴们在小鹏展台全时段“营业”，承担迎宾接待、展区导览、车辆讲解等工作，让观众近距离感受人形机器人在真实服务场景中的应用价值。同时，小鹏公布了IRON商业化时间表：2027年1月进入硬件量产阶段，第一季度率先以导购身份进入部分小鹏门店实习，目标于第二季度正式对商业客户发布，将于2027年下半年全球上市。 …"
-    },
-    {
-      "id": "leiphone:1a56d00f34f0",
-      "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
-      "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
-      "publisher": "雷峰网 Leiphone",
-      "source_id": "leiphone",
-      "evidence": "M",
-      "published": "2026-11-30",
-      "lane": "systems",
-      "score": 1.3,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。医疗模型答对一道题，也不等于能进入临床。 AI要真正进入产业，还得适应复杂任务、融入行业流程，并创造实际价值。 2026年11月27日下午，第二十八届中国国际高新技术成果交易会AI先锋论坛之“大模型与智能体行业前沿应用论坛”，在深圳国际会展中心举行。论坛由陈清财博士主持。雷峰网现场观察发现，九位来自高校、科研机构和企业的嘉宾，围绕AI在多模态交互、机器人、医疗、物流、文旅和空天数据等领域的实践进行了分享。 哈尔滨工业大学教授 陈清财 博士 本次论坛由深圳市科学技术协会指导，深圳市人工智能学会、福田实验室主办，振威国际会展集团股份有限公司主办，深圳市人工智能学会具身智能专业委员会、深圳市人工智能学会大模型技术及应用专业委员会承办，清华大学深圳国际研究生院、哈尔滨工业大学（深圳）协办、深圳时空壶技术有限公司、蓝鲸新闻协办。 开场致辞中，北京大学教授/博士生导师，深圳市人工智能学会常务副理事长兼秘书长邹月娴博士提出了一个贯穿全场的产业命题： 如何把通用智能转化为行业的专业能力？ 邹月娴 她提到，大模型正在从理解知识、回答问题，走向工具调用、任务规划和复杂工作协同。要让这些能力真正进入行业场景，还需要 行业知识、业务流程、工程系统和可靠性评价 等环节支撑。 如何推动这些能力与产业需求结合，也是深圳市人工智能学会关注的重点。 …"
+      "heat": 0.049,
+      "summary": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations."
     }
   ],
   "lane_counts": {
-    "foundation": 10,
+    "foundation": 11,
     "data": 7,
     "training": 2,
-    "simeval": 12,
+    "simeval": 10,
     "edge": 3,
-    "safety": 2,
-    "systems": 4,
+    "safety": 3,
+    "systems": 3,
     "hardware": 6
   },
   "evidence_mix": {
-    "O": 1,
-    "R": 33,
+    "O": 2,
+    "R": 31,
     "M": 12
   },
   "fetch": {
-    "items": 637,
-    "attempted": 21,
-    "answered": 21,
-    "failed": [],
+    "items": 530,
+    "attempted": 25,
+    "answered": 24,
+    "failed": [
+      "deepmind"
+    ],
     "fallback": [],
     "unavailable": [],
-    "robots_skipped": [
-      "tri"
-    ],
-    "robots_reasons": {
-      "tri": "forbidden"
-    },
+    "robots_skipped": [],
+    "robots_reasons": {},
     "robots_detail": {},
     "robots_newly_denied": {},
     "failed_reasons": {},
@@ -183,18 +199,18 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 27,
+      "hn_stories": 29,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 69,
+      "arxiv": 50,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
-      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
+      "tri": 10,
       "leiphone": 20,
       "openai": 21,
       "bair": 7,
@@ -203,19 +219,28 @@
       "techcrunch-robotics": 14,
       "robohub": 75,
       "qbitai": 2,
-      "import-ai": 1,
+      "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
-      "github-mujoco": 1
+      "github-mujoco": 1,
+      "1x": 1
     },
     "page_watch": {
       "enabled": true,
-      "attempted": [],
-      "checked": [],
+      "attempted": [
+        "figure",
+        "1x",
+        "unitree"
+      ],
+      "checked": [
+        "figure",
+        "1x",
+        "unitree"
+      ],
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 0
+      "items": 1
     }
   },
   "baseline_count": 29,
