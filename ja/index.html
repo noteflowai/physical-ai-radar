@@ -97,7 +97,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.36267" rel="noopener" target="_blank">Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference</a></h3>
 <p class="figure"><strong>50 episodes</strong><span class="context">“each closed-loop configuration contains 50 episodes”</span></p><p class="chips"><span class="chip">68.6%</span><span class="chip">78%</span><span class="chip">72%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> VLAの推論高速化は、方策呼び出し単位ではなく閉ループで測ってから評価すべきだ。著者報告では閉ループ構成ごとに50エピソード、成功率78%対72%だがWilson区間は重なっており、この差だけでは優劣を決められない。</p>
 <p class="excerpt">Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.35934" rel="noopener" target="_blank">EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data</a></h3>
 <p class="figure"><strong>57%</strong><span class="context">“per task achieve a 57% average success rate”</span></p><p class="chips"><span class="chip">52%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 実機でのデモ収集コストが重いチームは、一人称視点のデータを供給源として試す価値がある。著者報告の平均成功率は57%で52%と同程度とされるが、52%が何との比較かはページから読み取れない。</p>
 <p class="excerpt">General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.37025" rel="noopener" target="_blank">Predicting Body-Part Engagement for Humanoid Loco-Manipulation</a></h3>
 <p class="figure"><strong>74.3%</strong><span class="context">“IMPEL reaches 74.3% average success in”</span></p><p class="chips"><span class="chip">69.4%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ヒューマノイドの移動マニピュレーションでは、胴体・腕・手首・手・ベースがそれぞれいつ関与するかを明示的に扱う設計を検討したい。著者報告は平均成功率74.3%、実機で69.4%。ページに閉ループ結果の表示はない。</p>
 <p class="excerpt">Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -145,7 +145,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.35867" rel="noopener" target="_blank">GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation</a></h3>
 <p class="figure"><strong>89.2%</strong><span class="context">“retains 89.2% of the non-deployable”</span></p><p class="chips"><span class="chip">37.9%</span><span class="chip">75.0%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 幾何情報を使う方策が重くて配備できないなら、蒸留という選択肢を検討できる。著者報告では、配備できないモデルの指標の89.2%を保ちつつ観測エンコードはその37.9%で済み、平均成功率は75.0%。</p>
 <p class="excerpt">Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -160,7 +160,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html" rel="noopener" target="_blank">小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> モーターショーで来場者と触れ合うことは実作業ではないため、この二次報道は発売時期の手がかりとしてだけ扱うのが妥当だ。8台のIRONが展示ブースで「勤務」したとあるが、価格や量産規模はページになく、引用前に小鵬の一次発表を確認したい。</p>
 <p class="excerpt">2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -175,7 +175,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html" rel="noopener" target="_blank">第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> このフォーラム報道（二次情報）に判断材料となる数値はない。役立つのは計画面の指摘で、展示ブースでの一度の把持と、倉庫で大きさの異なる箱を連続処理することは別物だという点だ。受け入れ試験は後者を基準に組むべきだろう。</p>
 <p class="excerpt">导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-11-30</span>

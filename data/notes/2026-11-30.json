@@ -1,0 +1,48 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-11-30",
+  "generated": "2026-11-30 14:06 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2611.36267": {
+      "zh": "评估 VLA 推理加速时，应在闭环里测，而不是只看单次策略调用：作者自报每种闭环配置跑 50 个 episode，成功率 78% 对 72%，但 Wilson 区间重叠，仅凭这个差距还不能判定哪种配置更好。",
+      "en": "Before crediting a VLA inference speed-up, measure it in the closed loop rather than at the policy call: the authors self-report 50 episodes per closed-loop configuration and 78% versus 72% success with overlapping Wilson intervals, so that gap alone does not pick a winner.",
+      "ja": "VLAの推論高速化は、方策呼び出し単位ではなく閉ループで測ってから評価すべきだ。著者報告では閉ループ構成ごとに50エピソード、成功率78%対72%だがWilson区間は重なっており、この差だけでは優劣を決められない。"
+    },
+    "https://arxiv.org/abs/2611.35934": {
+      "zh": "嫌真机示教采集太贵的团队，可以把第一人称视角数据列为候选数据源来试：作者自报平均成功率 57%，与 52% 相当，但页面没写清 52% 对应的是哪种对照。",
+      "en": "Teams that find robot-side demonstration collection too costly could trial egocentric data as a source; the authors self-report a 57% average success rate, comparable to 52%, though the page does not make clear what the 52% comparison was.",
+      "ja": "実機でのデモ収集コストが重いチームは、一人称視点のデータを供給源として試す価値がある。著者報告の平均成功率は57%で52%と同程度とされるが、52%が何との比較かはページから読み取れない。"
+    },
+    "https://arxiv.org/abs/2611.37025": {
+      "zh": "做人形移动操作的团队，可以考虑显式建模躯干、手臂、手腕、手和底盘各自何时参与，而不是把全身当成一路动作输出；作者自报平均成功率 74.3%，真机上 69.4%，页面未标出闭环结果。",
+      "en": "For humanoid loco-manipulation, consider modelling when the torso, arms, wrists, hands and base each engage instead of treating the body as one action stream; the authors self-report 74.3% average success and 69.4% on the real robot, and the page flags no closed-loop result.",
+      "ja": "ヒューマノイドの移動マニピュレーションでは、胴体・腕・手首・手・ベースがそれぞれいつ関与するかを明示的に扱う設計を検討したい。著者報告は平均成功率74.3%、実機で69.4%。ページに閉ループ結果の表示はない。"
+    },
+    "https://arxiv.org/abs/2611.35867": {
+      "zh": "如果带几何先验的策略太重、部署不了，可以考虑蒸馏这条路：作者自报保留了不可部署模型 89.2% 的指标，观测编码只需其 37.9%，平均成功率 75.0%。",
+      "en": "If a geometry-aware policy is too heavy to deploy, distillation may be the trade to evaluate: the authors self-report retaining 89.2% of the non-deployable model's rate while requiring only 37.9% of its observation encoding, with 75.0% average success.",
+      "ja": "幾何情報を使う方策が重くて配備できないなら、蒸留という選択肢を検討できる。著者報告では、配備できないモデルの指標の89.2%を保ちつつ観測エンコードはその37.9%で済み、平均成功率は75.0%。"
+    },
+    "https://www.leiphone.com/category/transportation/dk0pshxewuw1dear.html": {
+      "zh": "车展上与观众互动不等于干活，这条只能当作上市时间信号：报道称 8 台 IRON 在展台“上岗”，标题提到明年下半年全球上市，价格和量产规模页面都没有，引用前应找小鹏的一手发布核对。",
+      "en": "Interacting with auto-show visitors is not productive work, so treat this secondhand report only as a launch-timing signal: it says 8 IRON units were on duty at the stand, while price and production volume are absent from the page; check Xpeng's own release before citing it.",
+      "ja": "モーターショーで来場者と触れ合うことは実作業ではないため、この二次報道は発売時期の手がかりとしてだけ扱うのが妥当だ。8台のIRONが展示ブースで「勤務」したとあるが、価格や量産規模はページになく、引用前に小鵬の一次発表を確認したい。"
+    },
+    "https://www.leiphone.com/category/aijuejinzhi/pwdtzfnlrt3zitrs.html": {
+      "zh": "这篇论坛报道没有可据以决策的数字，价值在于提醒做部署规划的人：按它的说法，展台上抓取一次，和在仓库里连续处理不同尺寸的货箱是两回事，验收应按后者设计。",
+      "en": "This secondhand forum report offers no figures to act on; its use is as a planning reminder that, in its own words, one grasp at a booth and continuously handling boxes of different sizes in a warehouse are different things, so acceptance tests should target the latter.",
+      "ja": "このフォーラム報道（二次情報）に判断材料となる数値はない。役立つのは計画面の指摘で、展示ブースでの一度の把持と、倉庫で大きさの異なる箱を連続処理することは別物だという点だ。受け入れ試験は後者を基準に組むべきだろう。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

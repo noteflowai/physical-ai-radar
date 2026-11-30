@@ -97,7 +97,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.36267" rel="noopener" target="_blank">Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference</a></h3>
 <p class="figure"><strong>50 episodes</strong><span class="context">“each closed-loop configuration contains 50 episodes”</span></p><p class="chips"><span class="chip">68.6%</span><span class="chip">78%</span><span class="chip">72%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 评估 VLA 推理加速时，应在闭环里测，而不是只看单次策略调用：作者自报每种闭环配置跑 50 个 episode，成功率 78% 对 72%，但 Wilson 区间重叠，仅凭这个差距还不能判定哪种配置更好。</p>
 <p class="excerpt">Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>有开放代码或权重</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.35934" rel="noopener" target="_blank">EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data</a></h3>
 <p class="figure"><strong>57%</strong><span class="context">“per task achieve a 57% average success rate”</span></p><p class="chips"><span class="chip">52%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 嫌真机示教采集太贵的团队，可以把第一人称视角数据列为候选数据源来试：作者自报平均成功率 57%，与 52% 相当，但页面没写清 52% 对应的是哪种对照。</p>
 <p class="excerpt">General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.37025" rel="noopener" target="_blank">Predicting Body-Part Engagement for Humanoid Loco-Manipulation</a></h3>
 <p class="figure"><strong>74.3%</strong><span class="context">“IMPEL reaches 74.3% average success in”</span></p><p class="chips"><span class="chip">69.4%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 做人形移动操作的团队，可以考虑显式建模躯干、手臂、手腕、手和底盘各自何时参与，而不是把全身当成一路动作输出；作者自报平均成功率 74.3%，真机上 69.4%，页面未标出闭环结果。</p>
 <p class="excerpt">Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -145,7 +145,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.35867" rel="noopener" target="_blank">GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation</a></h3>
 <p class="figure"><strong>89.2%</strong><span class="context">“retains 89.2% of the non-deployable”</span></p><p class="chips"><span class="chip">37.9%</span><span class="chip">75.0%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果带几何先验的策略太重、部署不了，可以考虑蒸馏这条路：作者自报保留了不可部署模型 89.2% 的指标，观测编码只需其 37.9%，平均成功率 75.0%。</p>
 <p class="excerpt">Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -160,7 +160,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html" rel="noopener" target="_blank">小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 车展上与观众互动不等于干活，这条只能当作上市时间信号：报道称 8 台 IRON 在展台“上岗”，标题提到明年下半年全球上市，价格和量产规模页面都没有，引用前应找小鹏的一手发布核对。</p>
 <p class="excerpt">2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -175,7 +175,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html" rel="noopener" target="_blank">第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。</p>
+<p class="why"><span class="draft">AI 起草</span> 这篇论坛报道没有可据以决策的数字，价值在于提醒做部署规划的人：按它的说法，展台上抓取一次，和在仓库里连续处理不同尺寸的货箱是两回事，验收应按后者设计。</p>
 <p class="excerpt">导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-11-30</span>
