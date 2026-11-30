@@ -5,6 +5,13 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when a promptfoo result row, its testCase or its gradingResult is not a JSON object</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.6/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.6/</guid>
+      <description>For promptfoo --output files, load_results and evalarc diff now name the malformed field in three cases: a row in results.results is not a JSON object, a row's testCase is a truthy non-object, or a row's gradingResult is a truthy non-object. A validation pass runs in _promptfoo right after the existing results.results list check. It walks the rows in file order and stops at the first failure. It raises ValueError with a message such as "promptfoo output field results.results[0].gradingResult must be an object (got string) (test '&lt;row 0 label&gt;'): the result row cannot be read. Re-export with promptfoo eval --output instead of editing results." Only the gradingResult message includes the test label. Before this change, these inputs raised AttributeError, and evalarc diff printed the raw Python text, for example "evalarc: 'str' object has no attribute 'get'". evalarc diff still prints the message after 'evalarc: ' on stderr and exits 2. Null, false, 0 and empty testCase or gradingResult values still count as absent. cli.py is unchanged. docs/ci-gate.md lists the three checked fields and says which fields are not checked.</description>
+      <pubDate>Mon, 30 Nov 2026 18:30:18 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when an Inspect log's results headline section crashes the loader</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.5/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.5/</guid>
