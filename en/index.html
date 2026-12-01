@@ -74,7 +74,7 @@
 <g clip-path="url(#rim)"><g class="sweep"><path d="M0,0 L0,-165.0 A165.0,165.0 0 0,1 106.1,-126.4 Z" fill="url(#sweep-fade)"/><line x1="0" y1="0" x2="106.1" y2="-126.4" class="beam"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/></g></g>
 <a href="#p1" class="blip" style="--lane:#38bdf8;--delay:0.35s"><circle cx="95.5" cy="-113.8" r="11" class="halo"/><circle cx="95.5" cy="-113.8" r="5"/><title>MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation</title></a>
 <a href="#p2" class="blip" style="--lane:#f472b6;--delay:0.70s"><circle cx="0.0" cy="145.5" r="11" class="halo"/><circle cx="0.0" cy="145.5" r="5"/><title>COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</title></a>
-<a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="-12.7" cy="-144.7" r="11" class="halo"/><circle cx="-12.7" cy="-144.7" r="5"/><title>Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation</title></a>
+<a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="-12.7" cy="-144.8" r="11" class="halo"/><circle cx="-12.7" cy="-144.8" r="5"/><title>Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation</title></a>
 <a href="#p4" class="blip" style="--lane:#8b5cf6;--delay:1.40s"><circle cx="12.4" cy="-141.6" r="11" class="halo"/><circle cx="12.4" cy="-141.6" r="5"/><title>Metric-VLA: Closing the Loop Between 3D Object Pose and Action</title></a>
 <a href="#p5" class="blip" style="--lane:#22d3ee;--delay:1.75s"><circle cx="-86.1" cy="-86.1" r="11" class="halo"/><circle cx="-86.1" cy="-86.1" r="5"/><title>Why humanoids need more than position feedback</title></a>
 <a href="#p6" class="blip" style="--lane:#38bdf8;--delay:2.10s"><circle cx="92.6" cy="-77.7" r="11" class="halo"/><circle cx="92.6" cy="-77.7" r="5"/><title>From VR Teleoperation to Scalable Physical-AI Data Generation</title></a>
@@ -98,7 +98,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.37034" rel="noopener" target="_blank">MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation</a></h3>
 <p class="figure"><strong>87.8%</strong><span class="context">“mean success rates of 87.8% on six UniVTAC”</span></p><p class="chips"><span class="chip">64.2%</span><span class="chip">66.0%</span><span class="chip">77.7%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> Adding touch to an action-chunked VLA policy means deciding when a correction fires mid-chunk; the authors self-report 87.8% mean success on six UniVTAC tasks, but 66.0% across arms and 77.7% across grippers, so test on your own embodiment first.</p>
 <p class="excerpt">Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -114,7 +114,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.37941" rel="noopener" target="_blank">COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields</a></h3>
 <p class="figure"><strong>6.7%</strong><span class="context">“average success rate from 6.7% to 76.7%”</span></p><p class="chips"><span class="chip">76.7%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> For tasks that combine vague instructions, look-alike distractors and progress tracking with precise manipulation, this approach is worth evaluating; the authors self-report average success rising from 6.7% to 76.7%, against a baseline the page does not name.</p>
 <p class="excerpt">Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise,…</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -130,7 +130,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.37013" rel="noopener" target="_blank">Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation</a></h3>
 <p class="figure"><strong>11.67%</strong><span class="context">“GR00T N1.5 success from 11.67% to 23.00%”</span></p><p class="chips"><span class="chip">23.00%</span><span class="chip">36.33%</span><span class="chip">40.00%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> How much stage-aware coordination helps a long-horizon VLA depends on the base policy: the authors self-report GR00T N1.5 going from 11.67% to 23.00% but XR-1 only from 36.33% to 40.00%, and the page shows no real-robot result.</p>
 <p class="excerpt">Despite recent progress in VLA models, achieving reliable long-horizon manipulation remains a significant challenge.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.37830" rel="noopener" target="_blank">Metric-VLA: Closing the Loop Between 3D Object Pose and Action</a></h3>
 <p class="figure"><strong>17.4%</strong><span class="context">“raising overall success from 17.4% to 71.3%”</span></p><p class="chips"><span class="chip">71.3%</span><span class="chip">24.0%</span><span class="chip">72.7%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> If your tasks include metric commands such as moving an object 10 cm, do not assume a stock VLA handles them; the authors self-report overall success rising from 17.4% to 71.3%, and from 24.0% to 72.7% against π0.5, pending replication.</p>
 <p class="excerpt">Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as &quot;move the bottle 10 cm to the right&quot;.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/" rel="noopener" target="_blank">Why humanoids need more than position feedback</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> When specifying humanoid joints, weigh direct force and torque sensing alongside position feedback for locomotion, dexterity, safety and real-time control; this is a secondary article with no figures on the page, so check primary sources before choosing parts.</p>
 <p class="excerpt">Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control.</p>
 <ul class="signals"><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/" rel="noopener" target="_blank">From VR Teleoperation to Scalable Physical-AI Data Generation</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> If the cost and time of collecting real robot-interaction data is your bottleneck, this first-party AWS post lays out a path from VR teleoperation to data generation at scale; the page gives no cost or yield figures to judge it by.</p>
 <p class="excerpt">Overview Physical AI (also known as embodied AI) is advancing rapidly, but progress remains constrained by the cost and time required to collect high-quality, diverse robot-interaction data in the real world.</p>
 <footer>
 <span class="source">AWS Physical AI Blog · 2026-11-30</span>
@@ -190,7 +190,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.therobotreport.com/china-imposes-export-controls-on-robotics/" rel="noopener" target="_blank">China imposes export controls on robotics</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch what it changes for certification and deployment approval.</p>
+<p class="why"><span class="draft">AI draft</span> Teams that source robots, components, software or enabling technology from China should map their exposure to the new export controls; this is a secondary report, so confirm which items are covered in the official text before changing procurement.</p>
 <p class="excerpt">China&#x27;s new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
