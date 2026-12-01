@@ -78,13 +78,13 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–07</summary>
 
-1. **MXI-ReTac** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
-2. **COMPASS** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
-3. **Beyond Global Instructions** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
-4. **Metric-VLA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-5. **Why humanoids need more than position feedback** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-7. **China imposes export controls on robotics** — Secondary report, so check the primary source before citing; the text gives no figures. Watch what it changes for certification and deployment approval.
+1. **MXI-ReTac** — `AI draft` Adding touch to an action-chunked VLA policy means deciding when a correction fires mid-chunk; the authors self-report 87.8% mean success on six UniVTAC tasks, but 66.0% across arms and 77.7% across grippers, so test on your own embodiment first.
+2. **COMPASS** — `AI draft` For tasks that combine vague instructions, look-alike distractors and progress tracking with precise manipulation, this approach is worth evaluating; the authors self-report average success rising from 6.7% to 76.7%, against a baseline the page does not name.
+3. **Beyond Global Instructions** — `AI draft` How much stage-aware coordination helps a long-horizon VLA depends on the base policy: the authors self-report GR00T N1.5 going from 11.67% to 23.00% but XR-1 only from 36.33% to 40.00%, and the page shows no real-robot result.
+4. **Metric-VLA** — `AI draft` If your tasks include metric commands such as moving an object 10 cm, do not assume a stock VLA handles them; the authors self-report overall success rising from 17.4% to 71.3%, and from 24.0% to 72.7% against π0.5, pending replication.
+5. **Why humanoids need more than position feedback** — `AI draft` When specifying humanoid joints, weigh direct force and torque sensing alongside position feedback for locomotion, dexterity, safety and real-time control; this is a secondary article with no figures on the page, so check primary sources before choosing parts.
+6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — `AI draft` If the cost and time of collecting real robot-interaction data is your bottleneck, this first-party AWS post lays out a path from VR teleoperation to data generation at scale; the page gives no cost or yield figures to judge it by.
+7. **China imposes export controls on robotics** — `AI draft` Teams that source robots, components, software or enabling technology from China should map their exposure to the new export controls; this is a secondary report, so confirm which items are covered in the official text before changing procurement.
 
 </details>
 

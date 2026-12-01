@@ -1,0 +1,53 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-01",
+  "generated": "2026-12-01 13:37 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2611.37034": {
+      "zh": "给按动作块执行的 VLA 加触觉时，何时在块内介入、如何修正要单独设计；作者自报六个 UniVTAC 任务平均成功率 87.8%，但跨机械臂降到 66.0%、跨夹爪为 77.7%，换本体前应先自测。",
+      "en": "Adding touch to an action-chunked VLA policy means deciding when a correction fires mid-chunk; the authors self-report 87.8% mean success on six UniVTAC tasks, but 66.0% across arms and 77.7% across grippers, so test on your own embodiment first.",
+      "ja": "アクションチャンクで動くVLAに触覚を足すなら、チャンク実行中のどの時点でどう補正するかを別途設計する必要がある。著者報告ではUniVTACの6タスクで平均87.8%だが、アーム間では66.0%、グリッパ間では77.7%に留まり、自機での確認が先だ。"
+    },
+    "https://arxiv.org/abs/2611.37941": {
+      "zh": "如果任务既要理解模糊指令、区分相似干扰物、跟踪进度，又要精细操作，值得评估把推理和灵巧执行接起来的这条路线；作者自报平均成功率从 6.7% 升到 76.7%，页面未写明对比基线是什么。",
+      "en": "For tasks that combine vague instructions, look-alike distractors and progress tracking with precise manipulation, this approach is worth evaluating; the authors self-report average success rising from 6.7% to 76.7%, against a baseline the page does not name.",
+      "ja": "曖昧な指示の解釈、似た妨害物の区別、進捗の追跡と精密な操作を一度に求めるタスクなら検討に値する。著者の自己報告では平均成功率が6.7%から76.7%に上がったが、比較対象が何かはこのページからは読み取れない。"
+    },
+    "https://arxiv.org/abs/2611.37013": {
+      "zh": "长程操作想靠分阶段协调提升 VLA，收益很依赖底座：作者自报 GR00T N1.5 从 11.67% 到 23.00%，XR-1 只从 36.33% 到 40.00%，页面也未给出真机结果，先在自己的策略上验证。",
+      "en": "How much stage-aware coordination helps a long-horizon VLA depends on the base policy: the authors self-report GR00T N1.5 going from 11.67% to 23.00% but XR-1 only from 36.33% to 40.00%, and the page shows no real-robot result.",
+      "ja": "長期タスクでの段階的な協調が効くかはベースのVLA次第だ。著者報告ではGR00T N1.5が11.67%から23.00%に伸びた一方、XR-1は36.33%から40.00%に留まり、ページに実機結果の記載はない。自分の方策での検証が前提になる。"
+    },
+    "https://arxiv.org/abs/2611.37830": {
+      "zh": "如果业务里有“向右移 10 cm”这类带度量的指令，别指望现成 VLA 直接做好；作者自报整体成功率从 17.4% 提到 71.3%，相对 π0.5 从 24.0% 到 72.7%，属预印本自报，需复现。",
+      "en": "If your tasks include metric commands such as moving an object 10 cm, do not assume a stock VLA handles them; the authors self-report overall success rising from 17.4% to 71.3%, and from 24.0% to 72.7% against π0.5, pending replication.",
+      "ja": "「10 cm右へ動かす」のような距離指定の指示を扱うなら、既製のVLAに任せきりにはできない。著者報告では全体の成功率が17.4%から71.3%、π0.5比では24.0%から72.7%に向上したが、再現はこれからだ。"
+    },
+    "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback": {
+      "zh": "定人形机器人关节方案时，应把直接的力/力矩传感与位置反馈一起考虑，它关系到行走、灵巧操作、安全和实时控制；这是二手文章，页面没有给出数据，选型前请核对原始资料。",
+      "en": "When specifying humanoid joints, weigh direct force and torque sensing alongside position feedback for locomotion, dexterity, safety and real-time control; this is a secondary article with no figures on the page, so check primary sources before choosing parts.",
+      "ja": "ヒューマノイドの関節仕様を決める際は、位置フィードバックに加えて力・トルクの直接計測を、歩行、巧緻操作、安全、リアルタイム制御の観点から検討したい。二次記事で数値はなく、部品選定の前に一次資料を確認すること。"
+    },
+    "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation": {
+      "zh": "如果真机交互数据的采集成本和周期是你的瓶颈，这篇 AWS 一手文章给出了从 VR 遥操作走向规模化数据生成的做法，可作参考；页面没有成本或产量数字，效果需自己评估。",
+      "en": "If the cost and time of collecting real robot-interaction data is your bottleneck, this first-party AWS post lays out a path from VR teleoperation to data generation at scale; the page gives no cost or yield figures to judge it by.",
+      "ja": "実環境でのロボット操作データの収集コストと時間が制約になっているなら、VR遠隔操作から大規模なデータ生成へ進むAWSの一次情報は参考になる。ただしコストや生成量の数値はページになく、効果は自分で見積もる必要がある。"
+    },
+    "https://www.therobotreport.com/china-imposes-export-controls-on-robotics": {
+      "zh": "依赖中国产机器人、零部件、软件或相关技术的团队，应盘点供应链受管制影响的范围；这是媒体二手报道，涉及的具体清单请以官方原文为准再做采购决策。",
+      "en": "Teams that source robots, components, software or enabling technology from China should map their exposure to the new export controls; this is a secondary report, so confirm which items are covered in the official text before changing procurement.",
+      "ja": "中国からロボット、部品、ソフトウェアや関連技術を調達しているチームは、新たな輸出管理の影響範囲を洗い出すべきだ。二次報道なので、対象品目は公式文書で確かめてから調達方針を変えたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

@@ -80,13 +80,13 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–07</summary>
 
-1. **MXI-ReTac** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。
-2. **COMPASS** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
-3. **Beyond Global Instructions** — 预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。
-4. **Metric-VLA** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。
-5. **Why humanoids need more than position feedback** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
-6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
-7. **China imposes export controls on robotics** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它对认证和上线审批意味着什么。
+1. **MXI-ReTac** — `AI 起草` 给按动作块执行的 VLA 加触觉时，何时在块内介入、如何修正要单独设计；作者自报六个 UniVTAC 任务平均成功率 87.8%，但跨机械臂降到 66.0%、跨夹爪为 77.7%，换本体前应先自测。
+2. **COMPASS** — `AI 起草` 如果任务既要理解模糊指令、区分相似干扰物、跟踪进度，又要精细操作，值得评估把推理和灵巧执行接起来的这条路线；作者自报平均成功率从 6.7% 升到 76.7%，页面未写明对比基线是什么。
+3. **Beyond Global Instructions** — `AI 起草` 长程操作想靠分阶段协调提升 VLA，收益很依赖底座：作者自报 GR00T N1.5 从 11.67% 到 23.00%，XR-1 只从 36.33% 到 40.00%，页面也未给出真机结果，先在自己的策略上验证。
+4. **Metric-VLA** — `AI 起草` 如果业务里有“向右移 10 cm”这类带度量的指令，别指望现成 VLA 直接做好；作者自报整体成功率从 17.4% 提到 71.3%，相对 π0.5 从 24.0% 到 72.7%，属预印本自报，需复现。
+5. **Why humanoids need more than position feedback** — `AI 起草` 定人形机器人关节方案时，应把直接的力/力矩传感与位置反馈一起考虑，它关系到行走、灵巧操作、安全和实时控制；这是二手文章，页面没有给出数据，选型前请核对原始资料。
+6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — `AI 起草` 如果真机交互数据的采集成本和周期是你的瓶颈，这篇 AWS 一手文章给出了从 VR 遥操作走向规模化数据生成的做法，可作参考；页面没有成本或产量数字，效果需自己评估。
+7. **China imposes export controls on robotics** — `AI 起草` 依赖中国产机器人、零部件、软件或相关技术的团队，应盘点供应链受管制影响的范围；这是媒体二手报道，涉及的具体清单请以官方原文为准再做采购决策。
 
 </details>
 
