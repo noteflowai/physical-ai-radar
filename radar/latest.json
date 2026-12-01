@@ -1,183 +1,199 @@
 {
-  "date": "2026-12-01",
-  "generated": "2026-11-30 23:40 UTC",
-  "window": "papers 2026-11-27 → 2026-12-01 · posts 2026-11-01 → 2026-12-01 (UTC)",
+  "date": "2026-12-02",
+  "generated": "2026-12-01 17:31 UTC",
+  "window": "papers 2026-11-28 → 2026-12-02 · posts 2026-11-02 → 2026-12-02 (UTC)",
   "window_detail": {
-    "day": "2026-12-01",
-    "papers_from": "2026-11-27",
-    "posts_from": "2026-11-01",
+    "day": "2026-12-02",
+    "papers_from": "2026-11-28",
+    "posts_from": "2026-11-02",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2611.37034",
-      "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
-      "url": "https://arxiv.org/abs/2611.37034",
-      "publisher": "arXiv 2611.37034",
+      "id": "arxiv:2611.39103",
+      "title": "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
+      "url": "https://arxiv.org/abs/2611.39103",
+      "publisher": "arXiv 2611.39103",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-11-27",
-      "lane": "data",
-      "score": 2.902,
-      "numbers": [
-        "87.8%",
-        "64.2%",
-        "66.0%",
-        "77.7%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Tactile signals have been widely studied for improving vision-language-action (VLA) policies. However, when and how to apply tactile corrections during action-chunk execution remain underexplored. We first build Tactile Simple Baseline from existing designs as a reference policy with both tactile history and within-chunk residual feedback. To address how to correct, we extract correction targets from disagreements between overlapping successive plans without additional data collection. From these targets, Replanning-Disagreement Distillation (RD) trains a lightweight head for execution-time residual correction. To address when to correct, we integrate this head into ReTac, a reliability-aware visuotactile policy. During planning, its Action Validity Expert (AVE) weights visual and tactile attention by observation reliability. During execution, AVE chooses among keeping the plan, applying residual corrections, and replanning early, while continuously adjusting residual strength. Across nine simulated tasks, ReTac achieves mean success rates of 87.8% on six UniVTAC tasks and 64.2% on three OpenViTac tasks. In zero-shot cross-embodiment transfer without target fine-tuning, it reaches 66.0% across arms and 77.7% across grippers. Finally, it averages 63.8% across four real-world UMI tasks."
-    },
-    {
-      "id": "arxiv:2611.37941",
-      "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-      "url": "https://arxiv.org/abs/2611.37941",
-      "publisher": "arXiv 2611.37941",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-11-27",
+      "published": "2026-11-28",
       "lane": "edge",
-      "score": 2.805,
+      "score": 4.015,
       "numbers": [
-        "6.7%",
-        "76.7%"
+        "39.8%",
+        "16GB"
       ],
       "signals": [
         "numbers",
         "closed_loop",
-        "real_robot",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor policies show the opposite strengths. We present COMPASS (COMpiled Potentials for Action Selection and Steering), which bridges agentic reasoning and dexterous control through compiled task fields. Before execution, the agent reasons about the instruction and the scene, compiling its decisions into a stateful potential field over the policy's action space. At run time, the field evaluates each action chunk proposed by a frozen visuomotor policy. It keeps chunks that make progress, corrects those that deviate from the agent's decisions, and leaves the policy in full control near each target. With no agent queries in the control loop, execution remains smooth while preserving the policy's reactivity and robustness during contact-rich manipulation. On four real-world bimanual tasks, COMPASS improves the average success rate from 6.7% to 76.7%. Further experiments highlight the complementary roles of agent reasoning and policy motor skills. Project page: https://compass-field.github.io"
+      "summary": "Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance. Low-bit quantization reduces model storage, but numerical approximation can alter actions and subsequent trajectories. Low-rank residual compensation can restore model fidelity, yet applying it at every decision incurs persistent computation. We observe that action disagreement between uncompensated and compensated predictions increases with action uncertainty across navigation backbones, motivating selective fidelity recovery at the decision level. Based on this observation, we introduce ReCoNav, a decision-aware fidelity recovery framework for quantized VLN. ReCoNav augments a fixed low-bit backbone with activation-weighted low-rank corrections, allocating ranks across projections under a fixed storage budget. An uncertainty-guided controller recomputes uncertain action candidates with compensation before execution. When compensated predictions remain uncertain, a stateful continuation mechanism starts the next decision with compensation enabled, avoiding redundant uncompensated inference. Across five model configurations spanning diverse action interfaces, ReCoNav retains near-full-precision navigation success on R2R and RxR in closed-loop simulation. On StreamVLN, it approaches always-on compensation performance while compensating only 39.8% of decisions and reducing mean decision latency from 2.89 to 2.59~s on an NVIDIA Jetson Orin NX 16GB. The complete quantized StreamVLN deployment reduces model storage from 14.96 to 5.58~GiB and achieves approximately 20\\times faster inference than its full-precision deployment baseline. ReCoNav also enables on-device inference of SimpleVLN-9B, which exceeds the device's memory at full precision. Code is available at eatsolx.github.io/ReCoNav/."
     },
     {
-      "id": "arxiv:2611.37013",
-      "title": "Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation",
-      "url": "https://arxiv.org/abs/2611.37013",
-      "publisher": "arXiv 2611.37013",
+      "id": "arxiv:2611.41797",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "url": "https://arxiv.org/abs/2611.41797",
+      "publisher": "arXiv 2611.41797",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-11-27",
-      "lane": "foundation",
-      "score": 2.8,
+      "published": "2026-11-30",
+      "lane": "simeval",
+      "score": 3.96,
       "numbers": [
-        "11.67%",
-        "23.00%",
-        "36.33%",
-        "40.00%"
+        "11.07%",
+        "56.07%",
+        "70.8%",
+        "39.3%"
       ],
       "signals": [
         "numbers",
         "closed_loop"
       ],
       "heat": 0.0,
-      "summary": "Despite recent progress in VLA models, achieving reliable long-horizon manipulation remains a significant challenge. Our experiments reveal that model success rates drop sharply as task length increases; we hypothesize that as execution unfolds, both task progress and cross-stage dependencies become obscured, posing challenges that current end-to-end approaches have yet to resolve. Based on this observation, we first identify two interrelated bottlenecks in coordinating the different stages of a task: (1) \"When to switch\": verifying both current-stage completion and next-stage readiness without privileged simulator states or frequent VLM queries; (2) \"How to switch\": conveying stage information without disrupting the pretrained executor's action generation. To address these issues, we introduce a lightweight stage manager that can be integrated into pretrained VLAs. For \"when\", a fast monitor combines execution-status predictions and temporal action discrepancy to invoke VLM-based semantic verification. For \"how\", we employ context-preserving prompting or a lightweight stage residual adapter for prompt-sensitive executors. Experiments show our approach achieves increasingly pronounced gains on longer task compositions. On six RoboCasa365 tasks with at least six subtasks, our stage management improves GR00T N1.5 success from 11.67% to 23.00%, and XR-1 success from 36.33% to 40.00%. On five RoboTwin 2.0 tasks, pi0.5 improves from 58.00% to 67.60%. These findings highlight explicit stage coordination and executor-compatible conditioning as important directions for reliable long-horizon VLA manipulation."
+      "summary": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies."
     },
     {
-      "id": "arxiv:2611.37830",
-      "title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
-      "url": "https://arxiv.org/abs/2611.37830",
-      "publisher": "arXiv 2611.37830",
+      "id": "arxiv:2611.41672",
+      "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+      "url": "https://arxiv.org/abs/2611.41672",
+      "publisher": "arXiv 2611.41672",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-11-27",
+      "published": "2026-11-30",
       "lane": "foundation",
-      "score": 2.7,
+      "score": 3.9,
       "numbers": [
-        "17.4%",
-        "71.3%",
         "24.0%",
-        "72.7%"
+        "69.6%",
+        "38.6%",
+        "3.0 ms"
       ],
       "signals": [
         "numbers",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Vision-language-action (VLA) policies learn diverse manipulation skills from large-scale, task-oriented datasets, yet often struggle with metric instructions such as \"move the bottle 10 cm to the right\". Following these commands requires tracking the object's motion and determining how much remains to reach the target, quantities that current VLAs typically leave implicit. We present Metric-VLA, which closes the loop directly between 3D object pose and action. A goal reasoner combines visual grounding with geometric composition to translate the instruction into a 3D object goal pose. Two continuous pose tokens provide the action expert with the current pose of the commanded object and its remaining residual to the goal. After each action chunk, a CAD-free tracker fuses visual tracks with gripper kinematics to update the object pose and goal residual. The consequence of acting becomes the next condition for planning. We evaluate metric instructions, spatial relations, and their compositions using the achieved object pose. For this, we introduce LIBERO-Pose and ROP to benchmark simulated and real robot actions. On LIBERO-Pose, Metric-VLA outperforms the strongest of seven learned baselines, raising overall success from 17.4% to 71.3%; on ROP, it improves over $π_{0.5}$ from 24.0% to 72.7%. Project page: https://colin-de.github.io/Metric-VLA/"
-    },
-    {
-      "id": "the-robot-report:4579b25c7913",
-      "title": "Why humanoids need more than position feedback",
-      "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
-      "publisher": "The Robot Report",
-      "source_id": "the-robot-report",
-      "evidence": "M",
-      "published": "2026-11-30",
-      "lane": "hardware",
-      "score": 2.048,
-      "numbers": [],
-      "signals": [
+        "closed_loop",
+        "real_robot",
+        "open_release",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control."
+      "summary": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost. Retrieval offers a training-free alternative, yet memory-based methods often reuse recorded actions tied to the original scene geometry, while geometry-aware alternatives typically require heavier 3D perception. We observe that successful trajectories contain two distinct signals: a scene-specific motion path and the relative gripper--object geometry that defines successful interaction. The path may become invalid after scene and position changes, while the relative geometry can remain transferable and serve as a future target even in unseen cases. Based on this insight, we propose RAAG, a training-free framework that augments frozen VLAs with future targets retrieved from successful memories. RAAG retrieves geometrically compatible experience using gripper--object relations, retargets successful relations to the current scene, and gates guidance by policy risk and retrieval reliability. The frozen VLA still determines how to reach these targets, avoiding brittle action reuse. Across five benchmarks, two simulators, and a real robot, RAAG substantially improves frozen VLAs under distribution shifts, raising OpenVLA-OFT's success rate from 24.0% to 69.6% on ManiSkill3 OOD. These gains come with modest inference overhead of 38.6% additional latency on a single GPU and only 3.0 ms on dual GPUs, where retrieval runs in parallel with VLA inference. Code and data are available at https://github.com/JiaqiLi404/RAAG"
     },
     {
-      "id": "aws-physical-ai:66d90b39a592",
-      "title": "From VR Teleoperation to Scalable Physical-AI Data Generation",
-      "url": "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/",
-      "publisher": "AWS Physical AI Blog",
-      "source_id": "aws-physical-ai",
-      "evidence": "O",
+      "id": "arxiv:2611.41455",
+      "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+      "url": "https://arxiv.org/abs/2611.41455",
+      "publisher": "arXiv 2611.41455",
+      "source_id": "arxiv",
+      "evidence": "R",
       "published": "2026-11-30",
-      "lane": "data",
-      "score": 2.018,
+      "lane": "foundation",
+      "score": 3.8,
+      "numbers": [
+        "6 hours",
+        "48 hours"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection. We propose Zetta-RSR, which bootstraps multiple rounds of autonomous data collection and training through Real--Sim--Real from a small set of human demonstrations. In simulation, the agent explicitly explores the VLA's capability boundary and constructs skill interfaces grounded in states observable across domains to guide skill handoff and failure recovery on the real robot. Verified real-world corrective trajectories are used to post-train the VLA, and its updated capability boundary guides exploration in the next round, progressively transforming the agent's external assistance into the policy's autonomous action capabilities. In evaluations on an ARX Lift robot with pi0.5 and GR00T, Zetta-RSR uses 6 hours of additional human effort to collect valid trajectories equivalent to 48 hours of human data collection, and improves OOD success rate by 51.6 percentage points while reducing agent takeover rate by 24.3 percentage points through multiple iterations."
+    },
+    {
+      "id": "github-mujoco:a927cd0f0c37",
+      "title": "MuJoCo 4.1.0",
+      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+      "publisher": "MuJoCo releases (GitHub)",
+      "source_id": "github-mujoco",
+      "evidence": "O",
+      "published": "2026-12-01",
+      "lane": "simeval",
+      "score": 1.86,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.094,
+      "summary": ""
+    },
+    {
+      "id": "nvidia-blog:1dbc30a1f356",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "publisher": "NVIDIA Blog",
+      "source_id": "nvidia-blog",
+      "evidence": "O",
+      "published": "2026-12-01",
+      "lane": "edge",
+      "score": 1.853,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "Overview Physical AI (also known as embodied AI) is advancing rapidly, but progress remains constrained by the cost and time required to collect high-quality, diverse robot-interaction data in the real world. Modern robot-learning systems rely on demonstrations that combine visual observations, robot states, actions, and task information. Collecting these demonstrations using physical hardware can be […]"
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]"
     },
     {
-      "id": "the-robot-report:5242669ea944",
-      "title": "China imposes export controls on robotics",
-      "url": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+      "id": "the-robot-report:05b11dbe1117",
+      "title": "Proception takes hands-first approach with Pro-1 robot",
+      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
       "publisher": "The Robot Report",
       "source_id": "the-robot-report",
       "evidence": "M",
-      "published": "2026-11-30",
-      "lane": "safety",
-      "score": 1.774,
+      "published": "2026-12-01",
+      "lane": "hardware",
+      "score": 1.847,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation."
+    },
+    {
+      "id": "nvidia-blog:0c87a819f543",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "publisher": "NVIDIA Blog",
+      "source_id": "nvidia-blog",
+      "evidence": "O",
+      "published": "2026-12-01",
+      "lane": "data",
+      "score": 1.667,
       "numbers": [],
       "signals": [
-        "industry_event"
+        "open_release",
+        "press_release"
       ],
-      "heat": 0.049,
-      "summary": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations."
+      "heat": 0.0,
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]"
     }
   ],
   "lane_counts": {
     "foundation": 11,
-    "data": 7,
-    "training": 2,
+    "data": 8,
+    "training": 1,
     "simeval": 10,
-    "edge": 3,
+    "edge": 4,
     "safety": 3,
     "systems": 3,
-    "hardware": 6
+    "hardware": 7
   },
   "evidence_mix": {
-    "O": 2,
+    "O": 4,
     "R": 31,
     "M": 12
   },
   "fetch": {
-    "items": 530,
-    "attempted": 25,
-    "answered": 24,
-    "failed": [
-      "deepmind"
-    ],
+    "items": 657,
+    "attempted": 21,
+    "answered": 21,
+    "failed": [],
     "fallback": [],
     "unavailable": [],
-    "robots_skipped": [],
-    "robots_reasons": {},
+    "robots_skipped": [
+      "tri"
+    ],
+    "robots_reasons": {
+      "tri": "forbidden"
+    },
     "robots_detail": {},
     "robots_newly_denied": {},
     "failed_reasons": {},
@@ -199,18 +215,18 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 29,
+      "hn_stories": 28,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 50,
+      "arxiv": 86,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
+      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
-      "tri": 10,
       "leiphone": 20,
       "openai": 21,
       "bair": 7,
@@ -218,29 +234,20 @@
       "nature-machine-intelligence": 2,
       "techcrunch-robotics": 14,
       "robohub": 75,
-      "qbitai": 2,
+      "qbitai": 4,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
-      "github-mujoco": 1,
-      "1x": 1
+      "github-mujoco": 1
     },
     "page_watch": {
       "enabled": true,
-      "attempted": [
-        "figure",
-        "1x",
-        "unitree"
-      ],
-      "checked": [
-        "figure",
-        "1x",
-        "unitree"
-      ],
+      "attempted": [],
+      "checked": [],
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 1
+      "items": 0
     }
   },
   "baseline_count": 29,

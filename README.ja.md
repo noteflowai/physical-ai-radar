@@ -60,35 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-01
+### 本日のレーダー · 2026-12-02
 
-`生成時刻: 2026-11-30 23:40 UTC` ｜ `対象期間: 論文 2026-11-27 → 2026-12-01 · ブログ・報道 2026-11-01 → 2026-12-01 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-01 17:31 UTC` ｜ `対象期間: 論文 2026-11-28 → 2026-12-02 · ブログ・報道 2026-11-02 → 2026-12-02 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034)**<br>`87.8%`&nbsp; `64.2%`&nbsp; `66.0%`<br><sub>データエンジン · arXiv 2611.37034 · 2026‑11‑27</sub> |
-| 02<br>🔵&nbsp;`R` | **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)**<br>`6.7%`&nbsp; `76.7%`<br><sub>エッジとリアルタイム · arXiv 2611.37941 · 2026‑11‑27</sub> |
-| 03<br>🔵&nbsp;`R` | **[Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation](https://arxiv.org/abs/2611.37013)**<br>`11.67%`&nbsp; `23.00%`&nbsp; `36.33%`<br><sub>基盤モデル · arXiv 2611.37013 · 2026‑11‑27</sub> |
-| 04<br>🔵&nbsp;`R` | **[Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830)**<br>`17.4%`&nbsp; `71.3%`&nbsp; `24.0%`<br><sub>基盤モデル · arXiv 2611.37830 · 2026‑11‑27</sub> |
-| 05<br>🟡&nbsp;`M` | **[Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑11‑30</sub> |
-| 06<br>🟢&nbsp;`O` | **[From VR Teleoperation to Scalable Physical-AI Data Generation](https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/)**<br><sub>データエンジン · AWS Physical AI Blog · 2026‑11‑30</sub> |
-| 07<br>🟡&nbsp;`M` | **[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)**<br><sub>安全・権限・コンプライアンス · The Robot Report · 2026‑11‑30</sub> |
+| 01<br>🔵&nbsp;`R` | **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**<br>`39.8%`&nbsp; `16GB`<br><sub>エッジとリアルタイム · arXiv 2611.39103 · 2026‑11‑28</sub> |
+| 02<br>🔵&nbsp;`R` | **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**<br>`11.07%`&nbsp; `56.07%`&nbsp; `70.8%`<br><sub>シミュレーションと評価 · arXiv 2611.41797 · 2026‑11‑30</sub> |
+| 03<br>🔵&nbsp;`R` | **[RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672)**<br>`24.0%`&nbsp; `69.6%`&nbsp; `38.6%`<br><sub>基盤モデル · arXiv 2611.41672 · 2026‑11‑30</sub> |
+| 04<br>🔵&nbsp;`R` | **[Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection](https://arxiv.org/abs/2611.41455)**<br>`6 hours`&nbsp; `48 hours`<br><sub>基盤モデル · arXiv 2611.41455 · 2026‑11‑30</sub> |
+| 05<br>🟢&nbsp;`O` | **[MuJoCo 4.1.0](https://github.com/google-deepmind/mujoco/releases/tag/4.1.0)**<br><sub>シミュレーションと評価 · MuJoCo releases (GitHub) · 2026‑12‑01</sub> |
+| 06<br>🟢&nbsp;`O` | **[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)**<br><sub>エッジとリアルタイム · NVIDIA Blog · 2026‑12‑01</sub> |
+| 07<br>🟡&nbsp;`M` | **[Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑01</sub> |
+| 08<br>🟢&nbsp;`O` | **[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)**<br><sub>データエンジン · NVIDIA Blog · 2026‑12‑01</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–07</summary>
+<details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **MXI-ReTac** — `AI 下書き` アクションチャンクで動くVLAに触覚を足すなら、チャンク実行中のどの時点でどう補正するかを別途設計する必要がある。著者報告ではUniVTACの6タスクで平均87.8%だが、アーム間では66.0%、グリッパ間では77.7%に留まり、自機での確認が先だ。
-2. **COMPASS** — `AI 下書き` 曖昧な指示の解釈、似た妨害物の区別、進捗の追跡と精密な操作を一度に求めるタスクなら検討に値する。著者の自己報告では平均成功率が6.7%から76.7%に上がったが、比較対象が何かはこのページからは読み取れない。
-3. **Beyond Global Instructions** — `AI 下書き` 長期タスクでの段階的な協調が効くかはベースのVLA次第だ。著者報告ではGR00T N1.5が11.67%から23.00%に伸びた一方、XR-1は36.33%から40.00%に留まり、ページに実機結果の記載はない。自分の方策での検証が前提になる。
-4. **Metric-VLA** — `AI 下書き` 「10 cm右へ動かす」のような距離指定の指示を扱うなら、既製のVLAに任せきりにはできない。著者報告では全体の成功率が17.4%から71.3%、π0.5比では24.0%から72.7%に向上したが、再現はこれからだ。
-5. **Why humanoids need more than position feedback** — `AI 下書き` ヒューマノイドの関節仕様を決める際は、位置フィードバックに加えて力・トルクの直接計測を、歩行、巧緻操作、安全、リアルタイム制御の観点から検討したい。二次記事で数値はなく、部品選定の前に一次資料を確認すること。
-6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — `AI 下書き` 実環境でのロボット操作データの収集コストと時間が制約になっているなら、VR遠隔操作から大規模なデータ生成へ進むAWSの一次情報は参考になる。ただしコストや生成量の数値はページになく、効果は自分で見積もる必要がある。
-7. **China imposes export controls on robotics** — `AI 下書き` 中国からロボット、部品、ソフトウェアや関連技術を調達しているチームは、新たな輸出管理の影響範囲を洗い出すべきだ。二次報道なので、対象品目は公式文書で確かめてから調達方針を変えたい。
+1. **ReCoNav** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+2. **RoMA** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **RAAG** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+4. **Zetta-RSR** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+5. **MuJoCo 4.1.0** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — 当事者による一次発表。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+7. **Proception takes hands-first approach with Pro-1 robot** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-01.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-02.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

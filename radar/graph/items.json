@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -9501,6 +9501,154 @@
       ],
       "numbers": [],
       "excerpt": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations."
+    },
+    {
+      "id": "arxiv:2611.39103",
+      "date": "2026-12-02",
+      "published": "2026-11-28",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.39103",
+      "title": "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
+      "url": "https://arxiv.org/abs/2611.39103",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [
+        "39.8%",
+        "16GB"
+      ],
+      "excerpt": "Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance."
+    },
+    {
+      "id": "arxiv:2611.41797",
+      "date": "2026-12-02",
+      "published": "2026-11-30",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.41797",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "url": "https://arxiv.org/abs/2611.41797",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "11.07%",
+        "56.07%",
+        "70.8%",
+        "39.3%"
+      ],
+      "excerpt": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images."
+    },
+    {
+      "id": "arxiv:2611.41672",
+      "date": "2026-12-02",
+      "published": "2026-11-30",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.41672",
+      "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+      "url": "https://arxiv.org/abs/2611.41672",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "24.0%",
+        "69.6%",
+        "38.6%",
+        "3.0 ms"
+      ],
+      "excerpt": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes."
+    },
+    {
+      "id": "arxiv:2611.41455",
+      "date": "2026-12-02",
+      "published": "2026-11-30",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2611.41455",
+      "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+      "url": "https://arxiv.org/abs/2611.41455",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "6 hours",
+        "48 hours"
+      ],
+      "excerpt": "Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection."
+    },
+    {
+      "id": "github-mujoco:a927cd0f0c37",
+      "date": "2026-12-02",
+      "published": "2026-12-01",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "github-mujoco",
+      "publisher": "MuJoCo releases (GitHub)",
+      "title": "MuJoCo 4.1.0",
+      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+      "signals": [],
+      "numbers": [],
+      "excerpt": ""
+    },
+    {
+      "id": "nvidia-blog:1dbc30a1f356",
+      "date": "2026-12-02",
+      "published": "2026-12-01",
+      "lane": "edge",
+      "evidence": "O",
+      "source_id": "nvidia-blog",
+      "publisher": "NVIDIA Blog",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks."
+    },
+    {
+      "id": "the-robot-report:05b11dbe1117",
+      "date": "2026-12-02",
+      "published": "2026-12-01",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "Proception takes hands-first approach with Pro-1 robot",
+      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation."
+    },
+    {
+      "id": "nvidia-blog:0c87a819f543",
+      "date": "2026-12-02",
+      "published": "2026-12-01",
+      "lane": "data",
+      "evidence": "O",
+      "source_id": "nvidia-blog",
+      "publisher": "NVIDIA Blog",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "signals": [
+        "open_release",
+        "press_release"
+      ],
+      "numbers": [],
+      "excerpt": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world."
     }
   ]
 }

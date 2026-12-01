@@ -13,6 +13,314 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.39103",
+      "url": "https://arxiv.org/abs/2611.39103",
+      "title": "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.39103 · 2026-11-28<br><b>Key numbers</b>: 39.8% · 16GB<br><b>Signals</b>: quantitative results · closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2611.39103 · 2026-11-28\nKey numbers: 39.8% · 16GB\nSignals: quantitative results · closed-loop success reported · latency or control-rate numbers\n\nDeploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance.\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance.",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.39103"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "arxiv:2611.39103",
+        "url": "https://arxiv.org/abs/2611.39103",
+        "title": "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
+        "publisher": "arXiv 2611.39103",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-11-28",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [
+          "39.8%",
+          "16GB"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "latency"
+        ],
+        "excerpt": "Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.41797",
+      "url": "https://arxiv.org/abs/2611.41797",
+      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.41797 · 2026-11-30<br><b>Key numbers</b>: 11.07% · 56.07% · 70.8% · 39.3%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.41797 · 2026-11-30\nKey numbers: 11.07% · 56.07% · 70.8% · 39.3%\nSignals: quantitative results · closed-loop success reported\n\nEveryday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images.\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images.",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.41797"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "arxiv:2611.41797",
+        "url": "https://arxiv.org/abs/2611.41797",
+        "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+        "publisher": "arXiv 2611.41797",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-11-30",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [
+          "11.07%",
+          "56.07%",
+          "70.8%",
+          "39.3%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop"
+        ],
+        "excerpt": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.41672",
+      "url": "https://arxiv.org/abs/2611.41672",
+      "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.41672 · 2026-11-30<br><b>Key numbers</b>: 24.0% · 69.6% · 38.6% · 3.0 ms<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights · latency or control-rate numbers</p>\n<blockquote>Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.41672 · 2026-11-30\nKey numbers: 24.0% · 69.6% · 38.6% · 3.0 ms\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights · latency or control-rate numbers\n\nVision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes.\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes.",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.41672"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "arxiv:2611.41672",
+        "url": "https://arxiv.org/abs/2611.41672",
+        "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+        "publisher": "arXiv 2611.41672",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-11-30",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [
+          "24.0%",
+          "69.6%",
+          "38.6%",
+          "3.0 ms"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "open_release",
+          "latency"
+        ],
+        "excerpt": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.41455",
+      "url": "https://arxiv.org/abs/2611.41455",
+      "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.41455 · 2026-11-30<br><b>Key numbers</b>: 6 hours · 48 hours<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.41455 · 2026-11-30\nKey numbers: 6 hours · 48 hours\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nContinual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection.\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection.",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2611.41455"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "arxiv:2611.41455",
+        "url": "https://arxiv.org/abs/2611.41455",
+        "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+        "publisher": "arXiv 2611.41455",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-11-30",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [
+          "6 hours",
+          "48 hours"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:github-mujoco:a927cd0f0c37",
+      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+      "title": "MuJoCo 4.1.0",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [O]<br><b>Source</b>: MuJoCo releases (GitHub) · 2026-12-01</p>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [O]\nSource: MuJoCo releases (GitHub) · 2026-12-01\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "MuJoCo 4.1.0",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "MuJoCo releases (GitHub)"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "github-mujoco:a927cd0f0c37",
+        "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
+        "title": "MuJoCo 4.1.0",
+        "publisher": "MuJoCo releases (GitHub)",
+        "source_id": "github-mujoco",
+        "evidence": "O",
+        "lane": "simeval",
+        "published": "2026-12-01",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": ""
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:nvidia-blog:1dbc30a1f356",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [O]<br><b>Source</b>: NVIDIA Blog · 2026-12-01</p>\n<blockquote>Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [O]\nSource: NVIDIA Blog · 2026-12-01\n\nRobots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "NVIDIA Blog"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "nvidia-blog:1dbc30a1f356",
+        "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+        "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+        "publisher": "NVIDIA Blog",
+        "source_id": "nvidia-blog",
+        "evidence": "O",
+        "lane": "edge",
+        "published": "2026-12-01",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:05b11dbe1117",
+      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "title": "Proception takes hands-first approach with Pro-1 robot",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-12-01</p>\n<blockquote>Proception&#x27;s $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: The Robot Report · 2026-12-01\n\nProception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "The Robot Report"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "the-robot-report:05b11dbe1117",
+        "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+        "title": "Proception takes hands-first approach with Pro-1 robot",
+        "publisher": "The Robot Report",
+        "source_id": "the-robot-report",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-01",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:nvidia-blog:0c87a819f543",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [O]<br><b>Source</b>: NVIDIA Blog · 2026-12-01<br><b>Signals</b>: open code or weights · press release</p>\n<blockquote>Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html\">Full radar for 2026-12-02</a></p>",
+      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [O]\nSource: NVIDIA Blog · 2026-12-01\nSignals: open code or weights · press release\n\nWireless networks are built to connect devices, but the same signals can also help them understand the physical world.\n\nFull radar for 2026-12-02: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.en.html",
+      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.",
+      "date_published": "2026-12-01T17:31:00Z",
+      "authors": [
+        {
+          "name": "NVIDIA Blog"
+        }
+      ],
+      "tags": [
+        "Data engine (collection / curation / scaling)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-02",
+        "id": "nvidia-blog:0c87a819f543",
+        "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+        "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+        "publisher": "NVIDIA Blog",
+        "source_id": "nvidia-blog",
+        "evidence": "O",
+        "lane": "data",
+        "published": "2026-12-01",
+        "radar_published": "2026-12-01T17:31:00Z",
+        "numbers": [],
+        "signals": [
+          "open_release",
+          "press_release"
+        ],
+        "excerpt": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world."
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.37034",
       "url": "https://arxiv.org/abs/2611.37034",
       "title": "MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation",
@@ -3584,302 +3892,6 @@
           "industry_event"
         ],
         "excerpt": "Genesis AI's novel approach to training dexterous robots earned it $500 million in Series A funding."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:robohub:d8c81256a1cb",
-      "url": "https://robohub.org/robot-swarms-trained-by-trial-and-error-in-simulation-keep-working-on-real-robots/",
-      "title": "Robot swarms trained by trial and error in simulation keep working on real robots",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [M]<br><b>Source</b>: Robohub · 2026-11-17<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>Reinforcement learning lets robots learn behaviors on their own, through trial and error, usually inside a computer simulation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-18.en.html\">Full radar for 2026-11-18</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [M]\nSource: Robohub · 2026-11-17\nSignals: real-robot experiments\n\nReinforcement learning lets robots learn behaviors on their own, through trial and error, usually inside a computer simulation.\n\nFull radar for 2026-11-18: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-18.en.html",
-      "summary": "Reinforcement learning lets robots learn behaviors on their own, through trial and error, usually inside a computer simulation.",
-      "date_published": "2026-11-17T23:40:00Z",
-      "authors": [
-        {
-          "name": "Robohub"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-18",
-        "id": "robohub:d8c81256a1cb",
-        "url": "https://robohub.org/robot-swarms-trained-by-trial-and-error-in-simulation-keep-working-on-real-robots/",
-        "title": "Robot swarms trained by trial and error in simulation keep working on real robots",
-        "publisher": "Robohub",
-        "source_id": "robohub",
-        "evidence": "M",
-        "lane": "simeval",
-        "published": "2026-11-17",
-        "radar_published": "2026-11-17T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "real_robot"
-        ],
-        "excerpt": "Reinforcement learning lets robots learn behaviors on their own, through trial and error, usually inside a computer simulation."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:qbitai:deee7f6a93c8",
-      "url": "https://www.qbitai.com/2026/11/510561.html",
-      "title": "物理AI的强化学习仿真环境来了，光轮智能推出RoboFinals RL Envs",
-      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [M]<br><b>Source</b>: 量子位 QbitAI · 2026-11-17</p>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-18.en.html\">Full radar for 2026-11-18</a></p>",
-      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [M]\nSource: 量子位 QbitAI · 2026-11-17\n\nFull radar for 2026-11-18: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-18.en.html",
-      "summary": "物理AI的强化学习仿真环境来了，光轮智能推出RoboFinals RL Envs",
-      "date_published": "2026-11-17T23:40:00Z",
-      "authors": [
-        {
-          "name": "量子位 QbitAI"
-        }
-      ],
-      "tags": [
-        "Training & self-improvement (RL / post-training)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-18",
-        "id": "qbitai:deee7f6a93c8",
-        "url": "https://www.qbitai.com/2026/11/510561.html",
-        "title": "物理AI的强化学习仿真环境来了，光轮智能推出RoboFinals RL Envs",
-        "publisher": "量子位 QbitAI",
-        "source_id": "qbitai",
-        "evidence": "M",
-        "lane": "training",
-        "published": "2026-11-17",
-        "radar_published": "2026-11-17T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": ""
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:471fb334b4f9",
-      "url": "https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/",
-      "title": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store Trial",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-11-13<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>Four of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a working store.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-18.en.html\">Full radar for 2026-11-18</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: The Robot Report · 2026-11-13\nSignals: industry event (funding, M&A, listing, production, policy)\n\nFour of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a working store.\n\nFull radar for 2026-11-18: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-18.en.html",
-      "summary": "Four of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a working store.",
-      "date_published": "2026-11-17T23:40:00Z",
-      "authors": [
-        {
-          "name": "The Robot Report"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-18",
-        "id": "the-robot-report:471fb334b4f9",
-        "url": "https://www.therobotreport.com/six-agibot-g2-robots-complete-1730-tasks-in-24-hour-shanghai-convenience-store-trial/",
-        "title": "Six AGIBOT G2 Robots Complete 1,730 Tasks in 24-Hour Shanghai Convenience Store Trial",
-        "publisher": "The Robot Report",
-        "source_id": "the-robot-report",
-        "evidence": "M",
-        "lane": "hardware",
-        "published": "2026-11-13",
-        "radar_published": "2026-11-17T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "industry_event"
-        ],
-        "excerpt": "Four of the six robots pass a performance assessment as the trial puts customer service, retail operations and embodied AI capabilities to the test in a working store."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.18562",
-      "url": "https://arxiv.org/abs/2611.18562",
-      "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.18562 · 2026-11-13<br><b>Key numbers</b>: 60% · 1.6% · 74.4% · 0.75%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>Robot-use agents (RUAs) have emerged as a promising approach to general-purpose robot control. However, strong performance has so far been achieved only by frontier proprietary models such as GPT-6 Astra and Claude Fable 5.2, whereas…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html\">Full radar for 2026-11-17</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.18562 · 2026-11-13\nKey numbers: 60% · 1.6% · 74.4% · 0.75%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights\n\nRobot-use agents (RUAs) have emerged as a promising approach to general-purpose robot control. However, strong performance has so far been achieved only by frontier proprietary models such as GPT-6 Astra and Claude Fable 5.2, whereas…\n\nFull radar for 2026-11-17: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html",
-      "summary": "Robot-use agents (RUAs) have emerged as a promising approach to general-purpose robot control. However, strong performance has so far been achieved only by frontier proprietary models such as GPT-6 Astra and Claude Fable 5.2, whereas…",
-      "date_published": "2026-11-16T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.18562"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-17",
-        "id": "arxiv:2611.18562",
-        "url": "https://arxiv.org/abs/2611.18562",
-        "title": "Training Reasoning Models in Simulation to Natively Use Real Robots",
-        "publisher": "arXiv 2611.18562",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-13",
-        "radar_published": "2026-11-16T23:40:00Z",
-        "numbers": [
-          "60%",
-          "1.6%",
-          "74.4%",
-          "0.75%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "Robot-use agents (RUAs) have emerged as a promising approach to general-purpose robot control. However, strong performance has so far been achieved only by frontier proprietary models such as GPT-6 Astra and Claude Fable 5.2, whereas…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.18359",
-      "url": "https://arxiv.org/abs/2611.18359",
-      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.18359 · 2026-11-13<br><b>Signals</b>: closed-loop success reported</p>\n<blockquote>The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html\">Full radar for 2026-11-17</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.18359 · 2026-11-13\nSignals: closed-loop success reported\n\nThe release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks.\n\nFull radar for 2026-11-17: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html",
-      "summary": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks.",
-      "date_published": "2026-11-16T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.18359"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-17",
-        "id": "arxiv:2611.18359",
-        "url": "https://arxiv.org/abs/2611.18359",
-        "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-        "publisher": "arXiv 2611.18359",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-13",
-        "radar_published": "2026-11-16T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "closed_loop"
-        ],
-        "excerpt": "The release of GPT-6 Astra marks the emergence of a new paradigm in robotics: agentic robotics. Within weeks, frontier models with agentic harnesses matched or exceeded task-specific policies on many embodied benchmarks."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.18372",
-      "url": "https://arxiv.org/abs/2611.18372",
-      "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.18372 · 2026-11-13<br><b>Key numbers</b>: 10,000 hours · 20,000 hours<br><b>Signals</b>: quantitative results · latency or control-rate numbers</p>\n<blockquote>Vision-language-action (VLA) models adapt web-pretrained vision-language models to output robot actions, so that web knowledge carries over to physical control.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html\">Full radar for 2026-11-17</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.18372 · 2026-11-13\nKey numbers: 10,000 hours · 20,000 hours\nSignals: quantitative results · latency or control-rate numbers\n\nVision-language-action (VLA) models adapt web-pretrained vision-language models to output robot actions, so that web knowledge carries over to physical control.\n\nFull radar for 2026-11-17: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html",
-      "summary": "Vision-language-action (VLA) models adapt web-pretrained vision-language models to output robot actions, so that web knowledge carries over to physical control.",
-      "date_published": "2026-11-16T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.18372"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-17",
-        "id": "arxiv:2611.18372",
-        "url": "https://arxiv.org/abs/2611.18372",
-        "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
-        "publisher": "arXiv 2611.18372",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-11-13",
-        "radar_published": "2026-11-16T23:40:00Z",
-        "numbers": [
-          "10,000 hours",
-          "20,000 hours"
-        ],
-        "signals": [
-          "numbers",
-          "latency"
-        ],
-        "excerpt": "Vision-language-action (VLA) models adapt web-pretrained vision-language models to output robot actions, so that web knowledge carries over to physical control."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:bb77ffe22676",
-      "url": "https://www.leiphone.com/category/ai/zV4No5T5XDHJcupr.html",
-      "title": "李飞飞最新 CoRL2026 演讲实录：从「橱柜模型」到世界模型，机器人需要什么样的 AI ？",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-11-16<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>时隔两年，World Labs 的工作已经完全不同了。2026年11月，CoRL（机器人学习顶会）在奥斯汀开幕。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html\">Full radar for 2026-11-17</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-11-16\nSignals: industry event (funding, M&A, listing, production, policy)\n\n时隔两年，World Labs 的工作已经完全不同了。2026年11月，CoRL（机器人学习顶会）在奥斯汀开幕。\n\nFull radar for 2026-11-17: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html",
-      "summary": "时隔两年，World Labs 的工作已经完全不同了。2026年11月，CoRL（机器人学习顶会）在奥斯汀开幕。",
-      "date_published": "2026-11-16T23:40:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-17",
-        "id": "leiphone:bb77ffe22676",
-        "url": "https://www.leiphone.com/category/ai/zV4No5T5XDHJcupr.html",
-        "title": "李飞飞最新 CoRL2026 演讲实录：从「橱柜模型」到世界模型，机器人需要什么样的 AI ？",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "foundation",
-        "published": "2026-11-16",
-        "radar_published": "2026-11-16T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "industry_event"
-        ],
-        "excerpt": "时隔两年，World Labs 的工作已经完全不同了。2026年11月，CoRL（机器人学习顶会）在奥斯汀开幕。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:nvidia-blog:0ea5fbe79c2f",
-      "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
-      "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [O]<br><b>Source</b>: NVIDIA Blog · 2026-11-16</p>\n<blockquote>Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html\">Full radar for 2026-11-17</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [O]\nSource: NVIDIA Blog · 2026-11-16\n\nOver two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents.\n\nFull radar for 2026-11-17: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-17.en.html",
-      "summary": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents.",
-      "date_published": "2026-11-16T23:40:00Z",
-      "authors": [
-        {
-          "name": "NVIDIA Blog"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-17",
-        "id": "nvidia-blog:0ea5fbe79c2f",
-        "url": "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup/",
-        "title": "AI Day Seoul Brings Together Korea’s Industry Leaders, Startups and Developer Communities",
-        "publisher": "NVIDIA Blog",
-        "source_id": "nvidia-blog",
-        "evidence": "O",
-        "lane": "edge",
-        "published": "2026-11-16",
-        "radar_published": "2026-11-16T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "Over two days at COEX, more than 2,000 attendees converged for AI Day Seoul, bringing together Korea’s industry leaders, startups and developer communities advancing physical AI and AI agents."
       }
     }
   ]

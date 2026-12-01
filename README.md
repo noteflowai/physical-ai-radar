@@ -62,35 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-01
+### 今日雷达 · 2026-12-02
 
-`生成时间: 2026-11-30 23:40 UTC` ｜ `统计窗口: 论文 2026-11-27 → 2026-12-01 · 博客与报道 2026-11-01 → 2026-12-01 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-01 17:31 UTC` ｜ `统计窗口: 论文 2026-11-28 → 2026-12-02 · 博客与报道 2026-11-02 → 2026-12-02 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034)**<br>`87.8%`&nbsp; `64.2%`&nbsp; `66.0%`<br><sub>数据引擎 · arXiv 2611.37034 · 2026‑11‑27</sub> |
-| 02<br>🔵&nbsp;`R` | **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)**<br>`6.7%`&nbsp; `76.7%`<br><sub>边缘与实时性 · arXiv 2611.37941 · 2026‑11‑27</sub> |
-| 03<br>🔵&nbsp;`R` | **[Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation](https://arxiv.org/abs/2611.37013)**<br>`11.67%`&nbsp; `23.00%`&nbsp; `36.33%`<br><sub>基座模型 · arXiv 2611.37013 · 2026‑11‑27</sub> |
-| 04<br>🔵&nbsp;`R` | **[Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830)**<br>`17.4%`&nbsp; `71.3%`&nbsp; `24.0%`<br><sub>基座模型 · arXiv 2611.37830 · 2026‑11‑27</sub> |
-| 05<br>🟡&nbsp;`M` | **[Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)**<br><sub>本体与供应链 · The Robot Report · 2026‑11‑30</sub> |
-| 06<br>🟢&nbsp;`O` | **[From VR Teleoperation to Scalable Physical-AI Data Generation](https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/)**<br><sub>数据引擎 · AWS Physical AI Blog · 2026‑11‑30</sub> |
-| 07<br>🟡&nbsp;`M` | **[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)**<br><sub>安全、权限与合规 · The Robot Report · 2026‑11‑30</sub> |
+| 01<br>🔵&nbsp;`R` | **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**<br>`39.8%`&nbsp; `16GB`<br><sub>边缘与实时性 · arXiv 2611.39103 · 2026‑11‑28</sub> |
+| 02<br>🔵&nbsp;`R` | **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**<br>`11.07%`&nbsp; `56.07%`&nbsp; `70.8%`<br><sub>仿真与评测 · arXiv 2611.41797 · 2026‑11‑30</sub> |
+| 03<br>🔵&nbsp;`R` | **[RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672)**<br>`24.0%`&nbsp; `69.6%`&nbsp; `38.6%`<br><sub>基座模型 · arXiv 2611.41672 · 2026‑11‑30</sub> |
+| 04<br>🔵&nbsp;`R` | **[Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection](https://arxiv.org/abs/2611.41455)**<br>`6 hours`&nbsp; `48 hours`<br><sub>基座模型 · arXiv 2611.41455 · 2026‑11‑30</sub> |
+| 05<br>🟢&nbsp;`O` | **[MuJoCo 4.1.0](https://github.com/google-deepmind/mujoco/releases/tag/4.1.0)**<br><sub>仿真与评测 · MuJoCo releases (GitHub) · 2026‑12‑01</sub> |
+| 06<br>🟢&nbsp;`O` | **[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)**<br><sub>边缘与实时性 · NVIDIA Blog · 2026‑12‑01</sub> |
+| 07<br>🟡&nbsp;`M` | **[Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/)**<br><sub>本体与供应链 · The Robot Report · 2026‑12‑01</sub> |
+| 08<br>🟢&nbsp;`O` | **[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)**<br><sub>数据引擎 · NVIDIA Blog · 2026‑12‑01</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–07</summary>
+<details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **MXI-ReTac** — `AI 起草` 给按动作块执行的 VLA 加触觉时，何时在块内介入、如何修正要单独设计；作者自报六个 UniVTAC 任务平均成功率 87.8%，但跨机械臂降到 66.0%、跨夹爪为 77.7%，换本体前应先自测。
-2. **COMPASS** — `AI 起草` 如果任务既要理解模糊指令、区分相似干扰物、跟踪进度，又要精细操作，值得评估把推理和灵巧执行接起来的这条路线；作者自报平均成功率从 6.7% 升到 76.7%，页面未写明对比基线是什么。
-3. **Beyond Global Instructions** — `AI 起草` 长程操作想靠分阶段协调提升 VLA，收益很依赖底座：作者自报 GR00T N1.5 从 11.67% 到 23.00%，XR-1 只从 36.33% 到 40.00%，页面也未给出真机结果，先在自己的策略上验证。
-4. **Metric-VLA** — `AI 起草` 如果业务里有“向右移 10 cm”这类带度量的指令，别指望现成 VLA 直接做好；作者自报整体成功率从 17.4% 提到 71.3%，相对 π0.5 从 24.0% 到 72.7%，属预印本自报，需复现。
-5. **Why humanoids need more than position feedback** — `AI 起草` 定人形机器人关节方案时，应把直接的力/力矩传感与位置反馈一起考虑，它关系到行走、灵巧操作、安全和实时控制；这是二手文章，页面没有给出数据，选型前请核对原始资料。
-6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — `AI 起草` 如果真机交互数据的采集成本和周期是你的瓶颈，这篇 AWS 一手文章给出了从 VR 遥操作走向规模化数据生成的做法，可作参考；页面没有成本或产量数字，效果需自己评估。
-7. **China imposes export controls on robotics** — `AI 起草` 依赖中国产机器人、零部件、软件或相关技术的团队，应盘点供应链受管制影响的范围；这是媒体二手报道，涉及的具体清单请以官方原文为准再做采购决策。
+1. **ReCoNav** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
+2. **RoMA** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
+3. **RAAG** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+4. **Zetta-RSR** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+5. **MuJoCo 4.1.0** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — 一手官方发布；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+7. **Proception takes hands-first approach with Pro-1 robot** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-01.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-02.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

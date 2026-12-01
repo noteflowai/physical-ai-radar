@@ -60,35 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-01
+### Today's radar · 2026-12-02
 
-`Generated: 2026-11-30 23:40 UTC` ｜ `Window: papers 2026-11-27 → 2026-12-01 · posts 2026-11-01 → 2026-12-01 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-01 17:31 UTC` ｜ `Window: papers 2026-11-28 → 2026-12-02 · posts 2026-11-02 → 2026-12-02 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MXI-ReTac: When to Intervene and How to Correct in Contact-Rich Visuotactile Manipulation](https://arxiv.org/abs/2611.37034)**<br>`87.8%`&nbsp; `64.2%`&nbsp; `66.0%`<br><sub>Data engine · arXiv 2611.37034 · 2026‑11‑27</sub> |
-| 02<br>🔵&nbsp;`R` | **[COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields](https://arxiv.org/abs/2611.37941)**<br>`6.7%`&nbsp; `76.7%`<br><sub>Edge & real-time · arXiv 2611.37941 · 2026‑11‑27</sub> |
-| 03<br>🔵&nbsp;`R` | **[Beyond Global Instructions: Stage-Aware Coordination for Long-Horizon VLA Manipulation](https://arxiv.org/abs/2611.37013)**<br>`11.67%`&nbsp; `23.00%`&nbsp; `36.33%`<br><sub>Foundation models · arXiv 2611.37013 · 2026‑11‑27</sub> |
-| 04<br>🔵&nbsp;`R` | **[Metric-VLA: Closing the Loop Between 3D Object Pose and Action](https://arxiv.org/abs/2611.37830)**<br>`17.4%`&nbsp; `71.3%`&nbsp; `24.0%`<br><sub>Foundation models · arXiv 2611.37830 · 2026‑11‑27</sub> |
-| 05<br>🟡&nbsp;`M` | **[Why humanoids need more than position feedback](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑11‑30</sub> |
-| 06<br>🟢&nbsp;`O` | **[From VR Teleoperation to Scalable Physical-AI Data Generation](https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation/)**<br><sub>Data engine · AWS Physical AI Blog · 2026‑11‑30</sub> |
-| 07<br>🟡&nbsp;`M` | **[China imposes export controls on robotics](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/)**<br><sub>Safety, permissions & compliance · The Robot Report · 2026‑11‑30</sub> |
+| 01<br>🔵&nbsp;`R` | **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**<br>`39.8%`&nbsp; `16GB`<br><sub>Edge & real-time · arXiv 2611.39103 · 2026‑11‑28</sub> |
+| 02<br>🔵&nbsp;`R` | **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**<br>`11.07%`&nbsp; `56.07%`&nbsp; `70.8%`<br><sub>Simulation & evaluation · arXiv 2611.41797 · 2026‑11‑30</sub> |
+| 03<br>🔵&nbsp;`R` | **[RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672)**<br>`24.0%`&nbsp; `69.6%`&nbsp; `38.6%`<br><sub>Foundation models · arXiv 2611.41672 · 2026‑11‑30</sub> |
+| 04<br>🔵&nbsp;`R` | **[Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection](https://arxiv.org/abs/2611.41455)**<br>`6 hours`&nbsp; `48 hours`<br><sub>Foundation models · arXiv 2611.41455 · 2026‑11‑30</sub> |
+| 05<br>🟢&nbsp;`O` | **[MuJoCo 4.1.0](https://github.com/google-deepmind/mujoco/releases/tag/4.1.0)**<br><sub>Simulation & evaluation · MuJoCo releases (GitHub) · 2026‑12‑01</sub> |
+| 06<br>🟢&nbsp;`O` | **[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)**<br><sub>Edge & real-time · NVIDIA Blog · 2026‑12‑01</sub> |
+| 07<br>🟡&nbsp;`M` | **[Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑01</sub> |
+| 08<br>🟢&nbsp;`O` | **[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)**<br><sub>Data engine · NVIDIA Blog · 2026‑12‑01</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–07</summary>
+<details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **MXI-ReTac** — `AI draft` Adding touch to an action-chunked VLA policy means deciding when a correction fires mid-chunk; the authors self-report 87.8% mean success on six UniVTAC tasks, but 66.0% across arms and 77.7% across grippers, so test on your own embodiment first.
-2. **COMPASS** — `AI draft` For tasks that combine vague instructions, look-alike distractors and progress tracking with precise manipulation, this approach is worth evaluating; the authors self-report average success rising from 6.7% to 76.7%, against a baseline the page does not name.
-3. **Beyond Global Instructions** — `AI draft` How much stage-aware coordination helps a long-horizon VLA depends on the base policy: the authors self-report GR00T N1.5 going from 11.67% to 23.00% but XR-1 only from 36.33% to 40.00%, and the page shows no real-robot result.
-4. **Metric-VLA** — `AI draft` If your tasks include metric commands such as moving an object 10 cm, do not assume a stock VLA handles them; the authors self-report overall success rising from 17.4% to 71.3%, and from 24.0% to 72.7% against π0.5, pending replication.
-5. **Why humanoids need more than position feedback** — `AI draft` When specifying humanoid joints, weigh direct force and torque sensing alongside position feedback for locomotion, dexterity, safety and real-time control; this is a secondary article with no figures on the page, so check primary sources before choosing parts.
-6. **From VR Teleoperation to Scalable Physical-AI Data Generation** — `AI draft` If the cost and time of collecting real robot-interaction data is your bottleneck, this first-party AWS post lays out a path from VR teleoperation to data generation at scale; the page gives no cost or yield figures to judge it by.
-7. **China imposes export controls on robotics** — `AI draft` Teams that source robots, components, software or enabling technology from China should map their exposure to the new export controls; this is a secondary report, so confirm which items are covered in the official text before changing procurement.
+1. **ReCoNav** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
+2. **RoMA** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+3. **RAAG** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+4. **Zetta-RSR** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+5. **MuJoCo 4.1.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+7. **Proception takes hands-first approach with Pro-1 robot** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-01.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-02.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
