@@ -76,8 +76,8 @@
 <a href="#p2" class="blip" style="--lane:#fb923c;--delay:0.70s"><circle cx="112.8" cy="94.7" r="11" class="halo"/><circle cx="112.8" cy="94.7" r="5"/><title>RoMA: VLM as Universal Robot Policy via Environment Scaling</title></a>
 <a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="-12.7" cy="-145.3" r="11" class="halo"/><circle cx="-12.7" cy="-145.3" r="5"/><title>RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience</title></a>
 <a href="#p4" class="blip" style="--lane:#8b5cf6;--delay:1.40s"><circle cx="12.5" cy="-143.1" r="11" class="halo"/><circle cx="12.5" cy="-143.1" r="5"/><title>Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection</title></a>
-<a href="#p5" class="blip" style="--lane:#fb923c;--delay:1.75s"><circle cx="64.2" cy="76.5" r="11" class="halo"/><circle cx="64.2" cy="76.5" r="5"/><title>MuJoCo 4.1.0</title></a>
-<a href="#p6" class="blip" style="--lane:#f472b6;--delay:2.10s"><circle cx="-8.7" cy="99.2" r="11" class="halo"/><circle cx="-8.7" cy="99.2" r="5"/><title>From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies</title></a>
+<a href="#p5" class="blip" style="--lane:#fb923c;--delay:1.75s"><circle cx="64.1" cy="76.4" r="11" class="halo"/><circle cx="64.1" cy="76.4" r="5"/><title>MuJoCo 4.1.0</title></a>
+<a href="#p6" class="blip" style="--lane:#f472b6;--delay:2.10s"><circle cx="-8.7" cy="99.3" r="11" class="halo"/><circle cx="-8.7" cy="99.3" r="5"/><title>From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies</title></a>
 <a href="#p7" class="blip" style="--lane:#22d3ee;--delay:2.45s"><circle cx="-70.4" cy="-70.4" r="11" class="halo"/><circle cx="-70.4" cy="-70.4" r="5"/><title>Proception takes hands-first approach with Pro-1 robot</title></a>
 <a href="#p8" class="blip" style="--lane:#38bdf8;--delay:2.80s"><circle cx="67.5" cy="-67.5" r="11" class="halo"/><circle cx="67.5" cy="-67.5" r="5"/><title>NVIDIA Advances Wireless Networks as Platforms for Physical AI</title></a>
 <circle class="core" r="3"/></svg>
@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.39103" rel="noopener" target="_blank">ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation</a></h3>
 <p class="figure"><strong>39.8%</strong><span class="context">“performance while compensating only 39.8% of decisions and”</span></p><p class="chips"><span class="chip">16GB</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 在资源受限的机器人上跑量化后的视觉语言导航模型时，可以考虑只在部分决策上做补偿；作者自报只补偿了 39.8% 的决策，文中提到 Jetson Orin NX 16GB，但页面未展示真机结果，属预印本自报。</p>
 <p class="excerpt">Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.41797" rel="noopener" target="_blank">RoMA: VLM as Universal Robot Policy via Environment Scaling</a></h3>
 <p class="figure"><strong>11.07%</strong><span class="context">“lifts LIBERO-Pro success from 11.07% to 56.07%”</span></p><p class="chips"><span class="chip">56.07%</span><span class="chip">70.8%</span><span class="chip">39.3%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 在专门训练机器人策略之前，可以先评估让 VLM 用代码建模三维场景能否胜任；作者自报 LIBERO-Pro 成功率从 11.07% 升到 56.07%，页面可见的只有基准提升，没有真机结果。</p>
 <p class="excerpt">Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.41672" rel="noopener" target="_blank">RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience</a></h3>
 <p class="figure"><strong>24.0%</strong><span class="context">“OpenVLA-OFT&#x27;s success rate from 24.0% to 69.6% on”</span></p><p class="chips"><span class="chip">69.6%</span><span class="chip">38.6%</span><span class="chip">3.0 ms</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> VLA 在分布偏移下容易失效时，可先试这种不重新训练的检索增强；作者自报 OpenVLA-OFT 在 ManiSkill3 OOD 上从 24.0% 升到 69.6%，代价是 38.6% 的额外延迟，接入前要核算控制周期预算。</p>
 <p class="excerpt">Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>有开放代码或权重</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2611.41455" rel="noopener" target="_blank">Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection</a></h3>
 <p class="figure"><strong>6 hours</strong><span class="context">“Zetta-RSR uses 6 hours of additional human”</span></p><p class="chips"><span class="chip">48 hours</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果人工采集数据的成本卡住了 VLA 的持续后训练，值得评估这种真实-仿真-真实的采集流程；作者自报额外投入 6 小时人工，得到相当于 48 小时人类数据的有效轨迹，这一比例尚待复现。</p>
 <p class="excerpt">Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://github.com/google-deepmind/mujoco/releases/tag/4.1.0" rel="noopener" target="_blank">MuJoCo 4.1.0</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 依赖 MuJoCo 做训练或评测的团队，升级前应先读这一版的发布说明；页面只有版本标签，没有说明内容，可能影响仿真结果的改动需到官方仓库自行确认。</p>
 <footer>
 <span class="source">MuJoCo releases (GitHub) · 2026-12-01</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-02.zh.html" data-text="Physical AI 前沿雷达 2026-12-02：MuJoCo 4.1.0" data-done="链接已复制">分享</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+%E5%89%8D%E6%B2%BF%E9%9B%B7%E8%BE%BE+2026-12-02%EF%BC%9AMuJoCo+4.1.0&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-02.zh.html" rel="noopener" target="_blank">发到 X</a></span>
@@ -175,7 +175,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/" rel="noopener" target="_blank">From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 准备把机器人用到工厂或农田里的繁重、危险作业时，可以把这篇当作 NVIDIA 对“安全贯穿每一层”的定位声明来读；它是一手文章，但页面没有任何数字，不能当成部署结果引用。</p>
 <p class="excerpt">Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks.</p>
 <footer>
 <span class="source">NVIDIA Blog · 2026-12-01</span>
@@ -189,7 +189,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/" rel="noopener" target="_blank">Proception takes hands-first approach with Pro-1 robot</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 正在为双臂灵巧操作研究编列预算的实验室，可以把这台 65,000 美元、集成腱驱动灵巧手、触觉感知和人类示范数据的研究平台列入比选；这是二手报道，下单前请向厂商核实价格和规格。</p>
 <p class="excerpt">Proception&#x27;s $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.</p>
 <footer>
 <span class="source">The Robot Report · 2026-12-01</span>
@@ -203,7 +203,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/wireless-networks-physical-ai/" rel="noopener" target="_blank">NVIDIA Advances Wireless Networks as Platforms for Physical AI</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> NVIDIA 提出无线网络信号也能用来感知物理世界，已部署无线网络的机器人现场可以留意这一方向；但这是带新闻稿色彩的一手文章，页面没有数字，等有实测结果再纳入规划。</p>
 <p class="excerpt">Wireless networks are built to connect devices, but the same signals can also help them understand the physical world.</p>
 <ul class="signals"><li>有开放代码或权重</li><li>新闻稿</li></ul>
 <footer>

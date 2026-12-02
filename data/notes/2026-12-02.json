@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-02",
+  "generated": "2026-12-02 13:47 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2611.39103": {
+      "zh": "在资源受限的机器人上跑量化后的视觉语言导航模型时，可以考虑只在部分决策上做补偿；作者自报只补偿了 39.8% 的决策，文中提到 Jetson Orin NX 16GB，但页面未展示真机结果，属预印本自报。",
+      "en": "If you run a quantized navigation model on a resource-constrained robot, compensating only some decisions is worth testing; the authors self-report compensating 39.8% of decisions and cite a Jetson Orin NX 16GB, but the page shows no real-robot result.",
+      "ja": "リソースの限られたロボットで量子化したVLNモデルを動かすなら、一部の判断だけを補う方式は試す価値がある。著者報告では補償は判断の39.8%に留まり、Jetson Orin NX 16GBにも言及があるが、ページに実機結果は見当たらない。"
+    },
+    "https://arxiv.org/abs/2611.41797": {
+      "zh": "在专门训练机器人策略之前，可以先评估让 VLM 用代码建模三维场景能否胜任；作者自报 LIBERO-Pro 成功率从 11.07% 升到 56.07%，页面可见的只有基准提升，没有真机结果。",
+      "en": "Before training a dedicated robot policy, check whether a VLM that models 3D scenes in code can do the job; the authors self-report LIBERO-Pro success rising from 11.07% to 56.07%, and the page shows benchmark gains only, no real-robot result.",
+      "ja": "専用のロボット方策を学習させる前に、3Dシーンをコードで表現するVLMで足りるかを確かめる価値がある。著者報告ではLIBERO-Proの成功率が11.07%から56.07%に上がったが、ページで見えるのはベンチマーク上の改善だけで、実機結果はない。"
+    },
+    "https://arxiv.org/abs/2611.41672": {
+      "zh": "VLA 在分布偏移下容易失效时，可先试这种不重新训练的检索增强；作者自报 OpenVLA-OFT 在 ManiSkill3 OOD 上从 24.0% 升到 69.6%，代价是 38.6% 的额外延迟，接入前要核算控制周期预算。",
+      "en": "When a VLA policy breaks under distribution shift, try this retrieval add-on before retraining; the authors self-report OpenVLA-OFT rising from 24.0% to 69.6% on ManiSkill3 OOD at 38.6% extra latency, so check it against your control-loop budget.",
+      "ja": "分布シフトでVLAが崩れるなら、再学習の前にこの検索拡張を試す手がある。著者報告ではManiSkill3 OODでOpenVLA-OFTが24.0%から69.6%に向上した一方、遅延は38.6%増える。制御周期の予算に収まるかを先に見積もりたい。"
+    },
+    "https://arxiv.org/abs/2611.41455": {
+      "zh": "如果人工采集数据的成本卡住了 VLA 的持续后训练，值得评估这种真实-仿真-真实的采集流程；作者自报额外投入 6 小时人工，得到相当于 48 小时人类数据的有效轨迹，这一比例尚待复现。",
+      "en": "If the cost of human data collection is what limits continual VLA post-training, this real-sim-real pipeline deserves evaluation; the authors self-report 6 additional human hours producing valid trajectories equivalent to 48 hours of human data, a ratio still to be replicated.",
+      "ja": "人手によるデータ収集のコストがVLAの継続的な事後学習を縛っているなら、この実機・シミュレーション・実機の収集手順は検討に値する。著者報告では追加6時間の人手で48時間分の人間データに相当する有効軌跡を得たというが、この比率は再現待ちだ。"
+    },
+    "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0": {
+      "zh": "依赖 MuJoCo 做训练或评测的团队，升级前应先读这一版的发布说明；页面只有版本标签，没有说明内容，可能影响仿真结果的改动需到官方仓库自行确认。",
+      "en": "Teams that train or evaluate in MuJoCo should read this release's notes before upgrading; the page carries only the release tag, so any change that could shift simulated results has to be checked in the official repository.",
+      "ja": "MuJoCoで学習や評価を回しているチームは、更新前にこのリリースのノートを読んでおきたい。ページにはリリースタグしかなく、シミュレーション結果を左右しうる変更は公式リポジトリで確かめる必要がある。"
+    },
+    "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": {
+      "zh": "准备把机器人用到工厂或农田里的繁重、危险作业时，可以把这篇当作 NVIDIA 对“安全贯穿每一层”的定位声明来读；它是一手文章，但页面没有任何数字，不能当成部署结果引用。",
+      "en": "For teams taking robots into heavy or dangerous factory and farm work, read this as NVIDIA's positioning on safety engineered into every layer; it is a first-party post with no figures on the page, so do not cite it as a deployment result.",
+      "ja": "工場や農場の重作業・危険作業にロボットを入れるなら、これは安全を各層に組み込むというNVIDIAの立場表明として読むのがよい。一次情報ではあるがページに数値はなく、導入実績として引用するのは避けたい。"
+    },
+    "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot": {
+      "zh": "正在为双臂灵巧操作研究编列预算的实验室，可以把这台 65,000 美元、集成腱驱动灵巧手、触觉感知和人类示范数据的研究平台列入比选；这是二手报道，下单前请向厂商核实价格和规格。",
+      "en": "Labs budgeting for bimanual dexterity research can add this $65,000 platform, which bundles tendon-driven hands, tactile sensing and human demonstration data, to their shortlist; this is a secondary report, so confirm price and specs with Proception before ordering.",
+      "ja": "両腕の巧緻操作を研究する予算を組むラボなら、腱駆動ハンド、触覚センシング、人間のデモデータをまとめた65,000ドルの研究用プラットフォームは比較候補になる。二次報道なので、発注前に価格と仕様をProceptionに確認したい。"
+    },
+    "https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
+      "zh": "NVIDIA 提出无线网络信号也能用来感知物理世界，已部署无线网络的机器人现场可以留意这一方向；但这是带新闻稿色彩的一手文章，页面没有数字，等有实测结果再纳入规划。",
+      "en": "NVIDIA argues that wireless signals can also be used to sense the physical world, which sites already running wireless networks for robots may want to track; it reads as press-release copy with no figures on the page, so wait for measured results before planning around it.",
+      "ja": "無線ネットワークの信号を物理世界の把握にも使えるというNVIDIAの主張は、すでに無線網でロボットを運用する現場にとって追う価値がある。ただしプレスリリース色の強い一次情報で数値はなく、計画に組み込むのは実測結果を待ってからにしたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
