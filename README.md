@@ -81,14 +81,14 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **ReCoNav** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
-2. **RoMA** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
-3. **RAAG** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
-4. **Zetta-RSR** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
-5. **MuJoCo 4.1.0** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
-6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — 一手官方发布；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
-7. **Proception takes hands-first approach with Pro-1 robot** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
-8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+1. **ReCoNav** — `AI 起草` 在资源受限的机器人上跑量化后的视觉语言导航模型时，可以考虑只在部分决策上做补偿；作者自报只补偿了 39.8% 的决策，文中提到 Jetson Orin NX 16GB，但页面未展示真机结果，属预印本自报。
+2. **RoMA** — `AI 起草` 在专门训练机器人策略之前，可以先评估让 VLM 用代码建模三维场景能否胜任；作者自报 LIBERO-Pro 成功率从 11.07% 升到 56.07%，页面可见的只有基准提升，没有真机结果。
+3. **RAAG** — `AI 起草` VLA 在分布偏移下容易失效时，可先试这种不重新训练的检索增强；作者自报 OpenVLA-OFT 在 ManiSkill3 OOD 上从 24.0% 升到 69.6%，代价是 38.6% 的额外延迟，接入前要核算控制周期预算。
+4. **Zetta-RSR** — `AI 起草` 如果人工采集数据的成本卡住了 VLA 的持续后训练，值得评估这种真实-仿真-真实的采集流程；作者自报额外投入 6 小时人工，得到相当于 48 小时人类数据的有效轨迹，这一比例尚待复现。
+5. **MuJoCo 4.1.0** — `AI 起草` 依赖 MuJoCo 做训练或评测的团队，升级前应先读这一版的发布说明；页面只有版本标签，没有说明内容，可能影响仿真结果的改动需到官方仓库自行确认。
+6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — `AI 起草` 准备把机器人用到工厂或农田里的繁重、危险作业时，可以把这篇当作 NVIDIA 对“安全贯穿每一层”的定位声明来读；它是一手文章，但页面没有任何数字，不能当成部署结果引用。
+7. **Proception takes hands-first approach with Pro-1 robot** — `AI 起草` 正在为双臂灵巧操作研究编列预算的实验室，可以把这台 65,000 美元、集成腱驱动灵巧手、触觉感知和人类示范数据的研究平台列入比选；这是二手报道，下单前请向厂商核实价格和规格。
+8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — `AI 起草` NVIDIA 提出无线网络信号也能用来感知物理世界，已部署无线网络的机器人现场可以留意这一方向；但这是带新闻稿色彩的一手文章，页面没有数字，等有实测结果再纳入规划。
 
 </details>
 

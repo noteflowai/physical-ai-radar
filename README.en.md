@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **ReCoNav** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-2. **RoMA** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-3. **RAAG** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-4. **Zetta-RSR** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-5. **MuJoCo 4.1.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-7. **Proception takes hands-first approach with Pro-1 robot** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+1. **ReCoNav** — `AI draft` If you run a quantized navigation model on a resource-constrained robot, compensating only some decisions is worth testing; the authors self-report compensating 39.8% of decisions and cite a Jetson Orin NX 16GB, but the page shows no real-robot result.
+2. **RoMA** — `AI draft` Before training a dedicated robot policy, check whether a VLM that models 3D scenes in code can do the job; the authors self-report LIBERO-Pro success rising from 11.07% to 56.07%, and the page shows benchmark gains only, no real-robot result.
+3. **RAAG** — `AI draft` When a VLA policy breaks under distribution shift, try this retrieval add-on before retraining; the authors self-report OpenVLA-OFT rising from 24.0% to 69.6% on ManiSkill3 OOD at 38.6% extra latency, so check it against your control-loop budget.
+4. **Zetta-RSR** — `AI draft` If the cost of human data collection is what limits continual VLA post-training, this real-sim-real pipeline deserves evaluation; the authors self-report 6 additional human hours producing valid trajectories equivalent to 48 hours of human data, a ratio still to be replicated.
+5. **MuJoCo 4.1.0** — `AI draft` Teams that train or evaluate in MuJoCo should read this release's notes before upgrading; the page carries only the release tag, so any change that could shift simulated results has to be checked in the official repository.
+6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — `AI draft` For teams taking robots into heavy or dangerous factory and farm work, read this as NVIDIA's positioning on safety engineered into every layer; it is a first-party post with no figures on the page, so do not cite it as a deployment result.
+7. **Proception takes hands-first approach with Pro-1 robot** — `AI draft` Labs budgeting for bimanual dexterity research can add this $65,000 platform, which bundles tendon-driven hands, tactile sensing and human demonstration data, to their shortlist; this is a secondary report, so confirm price and specs with Proception before ordering.
+8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — `AI draft` NVIDIA argues that wireless signals can also be used to sense the physical world, which sites already running wireless networks for robots may want to track; it reads as press-release copy with no figures on the page, so wait for measured results before planning around it.
 
 </details>
 
