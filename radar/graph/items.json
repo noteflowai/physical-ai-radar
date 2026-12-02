@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -9649,6 +9649,157 @@
       ],
       "numbers": [],
       "excerpt": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world."
+    },
+    {
+      "id": "arxiv:2612.02290",
+      "date": "2026-12-03",
+      "published": "2026-12-01",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.02290",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "url": "https://arxiv.org/abs/2612.02290",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "98.36%",
+        "99.63%"
+      ],
+      "excerpt": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities."
+    },
+    {
+      "id": "arxiv:2612.01298",
+      "date": "2026-12-03",
+      "published": "2026-12-01",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.01298",
+      "title": "Consecutive Action Chunks Generation for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.01298",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "97.2%",
+        "98.4%",
+        "60%",
+        "78%"
+      ],
+      "excerpt": "Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences."
+    },
+    {
+      "id": "arxiv:2612.01281",
+      "date": "2026-12-03",
+      "published": "2026-12-01",
+      "lane": "systems",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.01281",
+      "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.01281",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "34.1%",
+        "22.73%",
+        "13.1%",
+        "12.57%"
+      ],
+      "excerpt": "Interactive navigation requires agents to jointly perform perception, navigation, and interaction in partially observable and state-changing environments."
+    },
+    {
+      "id": "arxiv:2612.01719",
+      "date": "2026-12-03",
+      "published": "2026-12-01",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.01719",
+      "title": "DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.01719",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "3.2x",
+        "11.1x",
+        "4.9x",
+        "98.85%"
+      ],
+      "excerpt": "World Action Models (WAMs) have demonstrated strong generalization in robotic manipulation by imagining how scenes will evolve and using these imagined futures to guide their actions."
+    },
+    {
+      "id": "qbitai:a949aabcd434",
+      "date": "2026-12-03",
+      "published": "2026-12-02",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "qbitai",
+      "publisher": "量子位 QbitAI",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+    },
+    {
+      "id": "leiphone:dd2f5706f442",
+      "date": "2026-12-03",
+      "published": "2026-12-02",
+      "lane": "safety",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才",
+      "url": "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "要闻提示 1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片 2.宗馥莉接手娃哈哈后再起风波！核心基地停工17天，有员工称月薪到手只剩400元 3.梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才 4.宇树科技称正在评估“部分腿式机器人实施出口管制”影响，优必选称无直接影响 5.曝智元完成数十亿元新融资，估值超600亿元 6.vivo撤销GTM部，分设子系列GTM部门…"
+    },
+    {
+      "id": "nvidia-blog:2e82fccf90ea",
+      "date": "2026-12-03",
+      "published": "2026-12-01",
+      "lane": "systems",
+      "evidence": "O",
+      "source_id": "nvidia-blog",
+      "publisher": "NVIDIA Blog",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference…"
+    },
+    {
+      "id": "nvidia-blog:ff35a7aa8d8a",
+      "date": "2026-12-03",
+      "published": "2026-12-01",
+      "lane": "hardware",
+      "evidence": "O",
+      "source_id": "nvidia-blog",
+      "publisher": "NVIDIA Blog",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients."
     }
   ]
 }

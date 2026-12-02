@@ -1,98 +1,27 @@
 {
-  "date": "2026-12-02",
-  "generated": "2026-12-01 17:31 UTC",
-  "window": "papers 2026-11-28 → 2026-12-02 · posts 2026-11-02 → 2026-12-02 (UTC)",
+  "date": "2026-12-03",
+  "generated": "2026-12-02 22:51 UTC",
+  "window": "papers 2026-11-29 → 2026-12-03 · posts 2026-11-03 → 2026-12-03 (UTC)",
   "window_detail": {
-    "day": "2026-12-02",
-    "papers_from": "2026-11-28",
-    "posts_from": "2026-11-02",
+    "day": "2026-12-03",
+    "papers_from": "2026-11-29",
+    "posts_from": "2026-11-03",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2611.39103",
-      "title": "ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation",
-      "url": "https://arxiv.org/abs/2611.39103",
-      "publisher": "arXiv 2611.39103",
+      "id": "arxiv:2612.02290",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "url": "https://arxiv.org/abs/2612.02290",
+      "publisher": "arXiv 2612.02290",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-11-28",
-      "lane": "edge",
-      "score": 4.015,
-      "numbers": [
-        "39.8%",
-        "16GB"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "Deploying vision-and-language navigation (VLN) models on resource-constrained robots requires balancing inference cost with navigation performance. Low-bit quantization reduces model storage, but numerical approximation can alter actions and subsequent trajectories. Low-rank residual compensation can restore model fidelity, yet applying it at every decision incurs persistent computation. We observe that action disagreement between uncompensated and compensated predictions increases with action uncertainty across navigation backbones, motivating selective fidelity recovery at the decision level. Based on this observation, we introduce ReCoNav, a decision-aware fidelity recovery framework for quantized VLN. ReCoNav augments a fixed low-bit backbone with activation-weighted low-rank corrections, allocating ranks across projections under a fixed storage budget. An uncertainty-guided controller recomputes uncertain action candidates with compensation before execution. When compensated predictions remain uncertain, a stateful continuation mechanism starts the next decision with compensation enabled, avoiding redundant uncompensated inference. Across five model configurations spanning diverse action interfaces, ReCoNav retains near-full-precision navigation success on R2R and RxR in closed-loop simulation. On StreamVLN, it approaches always-on compensation performance while compensating only 39.8% of decisions and reducing mean decision latency from 2.89 to 2.59~s on an NVIDIA Jetson Orin NX 16GB. The complete quantized StreamVLN deployment reduces model storage from 14.96 to 5.58~GiB and achieves approximately 20\\times faster inference than its full-precision deployment baseline. ReCoNav also enables on-device inference of SimpleVLN-9B, which exceeds the device's memory at full precision. Code is available at eatsolx.github.io/ReCoNav/."
-    },
-    {
-      "id": "arxiv:2611.41797",
-      "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-      "url": "https://arxiv.org/abs/2611.41797",
-      "publisher": "arXiv 2611.41797",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-11-30",
+      "published": "2026-12-01",
       "lane": "simeval",
-      "score": 3.96,
+      "score": 3.975,
       "numbers": [
-        "11.07%",
-        "56.07%",
-        "70.8%",
-        "39.3%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop"
-      ],
-      "heat": 0.0,
-      "summary": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies."
-    },
-    {
-      "id": "arxiv:2611.41672",
-      "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
-      "url": "https://arxiv.org/abs/2611.41672",
-      "publisher": "arXiv 2611.41672",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-11-30",
-      "lane": "foundation",
-      "score": 3.9,
-      "numbers": [
-        "24.0%",
-        "69.6%",
-        "38.6%",
-        "3.0 ms"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot",
-        "open_release",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "Vision-language-action (VLA) policies generate actions from current observations, which can be brittle under distribution shift due to the lack of reliable guidance about future interaction outcomes. World models provide such foresight by predicting future states, but add training or test-time cost. Retrieval offers a training-free alternative, yet memory-based methods often reuse recorded actions tied to the original scene geometry, while geometry-aware alternatives typically require heavier 3D perception. We observe that successful trajectories contain two distinct signals: a scene-specific motion path and the relative gripper--object geometry that defines successful interaction. The path may become invalid after scene and position changes, while the relative geometry can remain transferable and serve as a future target even in unseen cases. Based on this insight, we propose RAAG, a training-free framework that augments frozen VLAs with future targets retrieved from successful memories. RAAG retrieves geometrically compatible experience using gripper--object relations, retargets successful relations to the current scene, and gates guidance by policy risk and retrieval reliability. The frozen VLA still determines how to reach these targets, avoiding brittle action reuse. Across five benchmarks, two simulators, and a real robot, RAAG substantially improves frozen VLAs under distribution shifts, raising OpenVLA-OFT's success rate from 24.0% to 69.6% on ManiSkill3 OOD. These gains come with modest inference overhead of 38.6% additional latency on a single GPU and only 3.0 ms on dual GPUs, where retrieval runs in parallel with VLA inference. Code and data are available at https://github.com/JiaqiLi404/RAAG"
-    },
-    {
-      "id": "arxiv:2611.41455",
-      "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
-      "url": "https://arxiv.org/abs/2611.41455",
-      "publisher": "arXiv 2611.41455",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-11-30",
-      "lane": "foundation",
-      "score": 3.8,
-      "numbers": [
-        "6 hours",
-        "48 hours"
+        "98.36%",
+        "99.63%"
       ],
       "signals": [
         "numbers",
@@ -100,89 +29,163 @@
         "real_robot"
       ],
       "heat": 0.0,
-      "summary": "Continual post-training of vision-language-action (VLA) models is constrained by the cost of human data collection. We propose Zetta-RSR, which bootstraps multiple rounds of autonomous data collection and training through Real--Sim--Real from a small set of human demonstrations. In simulation, the agent explicitly explores the VLA's capability boundary and constructs skill interfaces grounded in states observable across domains to guide skill handoff and failure recovery on the real robot. Verified real-world corrective trajectories are used to post-train the VLA, and its updated capability boundary guides exploration in the next round, progressively transforming the agent's external assistance into the policy's autonomous action capabilities. In evaluations on an ARX Lift robot with pi0.5 and GR00T, Zetta-RSR uses 6 hours of additional human effort to collect valid trajectories equivalent to 48 hours of human data collection, and improves OOD success rate by 51.6 percentage points while reducing agent takeover rate by 24.3 percentage points through multiple iterations."
+      "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions. We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation. We also evaluate real-to-sim-to-real transfer across different robot embodiments and test the controllers on memory-intensive tabletop tasks, where they achieve 98.36% success across 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original. Project website: https://gigaevo-robotics.github.io"
     },
     {
-      "id": "github-mujoco:a927cd0f0c37",
-      "title": "MuJoCo 4.1.0",
-      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.1.0",
-      "publisher": "MuJoCo releases (GitHub)",
-      "source_id": "github-mujoco",
-      "evidence": "O",
+      "id": "arxiv:2612.01298",
+      "title": "Consecutive Action Chunks Generation for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.01298",
+      "publisher": "arXiv 2612.01298",
+      "source_id": "arxiv",
+      "evidence": "R",
       "published": "2026-12-01",
-      "lane": "simeval",
-      "score": 1.86,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.094,
-      "summary": ""
-    },
-    {
-      "id": "nvidia-blog:1dbc30a1f356",
-      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
-      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
-      "publisher": "NVIDIA Blog",
-      "source_id": "nvidia-blog",
-      "evidence": "O",
-      "published": "2026-12-01",
-      "lane": "edge",
-      "score": 1.853,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]"
-    },
-    {
-      "id": "the-robot-report:05b11dbe1117",
-      "title": "Proception takes hands-first approach with Pro-1 robot",
-      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-      "publisher": "The Robot Report",
-      "source_id": "the-robot-report",
-      "evidence": "M",
-      "published": "2026-12-01",
-      "lane": "hardware",
-      "score": 1.847,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation."
-    },
-    {
-      "id": "nvidia-blog:0c87a819f543",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "publisher": "NVIDIA Blog",
-      "source_id": "nvidia-blog",
-      "evidence": "O",
-      "published": "2026-12-01",
-      "lane": "data",
-      "score": 1.667,
-      "numbers": [],
+      "lane": "foundation",
+      "score": 3.45,
+      "numbers": [
+        "97.2%",
+        "98.4%",
+        "60%",
+        "78%"
+      ],
       "signals": [
-        "open_release",
-        "press_release"
+        "numbers",
+        "closed_loop",
+        "real_robot"
       ],
       "heat": 0.0,
-      "summary": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]"
+      "summary": "Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences. However, continuity within individual action chunks does not guarantee continuity between successive chunks. Conditioned on the same multimodal context, the action expert can generate different action chunks. At successive replanning steps, resampling may produce action chunks that are incompatible with the ongoing motion, introducing abrupt transitions at chunk boundaries and potentially leading to task failure. To address this issue, we introduce an Attention-based Dispersion Predictor (ADP) and a History-conditioned Reference Predictor (HRP) for selective history guidance. We find that attention patterns in selected heads of the action expert can predict the dispersion of action chunks sampled under the same multimodal context. ADP estimates this dispersion from a single ordinary inference. When predicted dispersion is high, HRP predicts a reference chunk conditioned on the current context and execution history. We select the closest match from multiple VLA-generated action chunks to improve cross-chunk continuity. Our method improves the average success rate of the $π_{0.5}$ baseline from 97.2% to 98.4% across the four LIBERO suites. On two real-world manipulation tasks, it increases the average success rate from 60% to 78%."
+    },
+    {
+      "id": "arxiv:2612.01281",
+      "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.01281",
+      "publisher": "arXiv 2612.01281",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-01",
+      "lane": "systems",
+      "score": 3.45,
+      "numbers": [
+        "34.1%",
+        "22.73%",
+        "13.1%",
+        "12.57%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "Interactive navigation requires agents to jointly perform perception, navigation, and interaction in partially observable and state-changing environments. However, existing navigation approaches generally assume static environments or support only limited forms of interaction, restricting their applicability to complex long-horizon tasks. This paper presents HarnessNav-0, a generalizable interactive navigation agent based on a hierarchical Agent-Skill-Robot architecture. The agent layer interprets instructions and observations, maintains a semantic topological graph, and performs progress-aware task decomposition and online replanning. The skill layer dynamically composes reusable skills, while the robot layer translates high-level skill invocations into platform-specific controls. We present extensive results, including comparisons, ablation studies, and real-world experiments. The obtained results establish HarnessNav-0 as an effective framework for long-horizon interactive navigation across diverse scenes and tasks, while achieving success rates of 34.1% and 22.73% on navigation-only and interactive navigation tasks in the interactive navigation benchmark, outperforming the compared models by 13.1% and 12.57%, respectively."
+    },
+    {
+      "id": "arxiv:2612.01719",
+      "title": "DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.01719",
+      "publisher": "arXiv 2612.01719",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-01",
+      "lane": "foundation",
+      "score": 3.3,
+      "numbers": [
+        "3.2x",
+        "11.1x",
+        "4.9x",
+        "98.85%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "World Action Models (WAMs) have demonstrated strong generalization in robotic manipulation by imagining how scenes will evolve and using these imagined futures to guide their actions. However, their limited inference efficiency has been a barrier to real-world applications. To address this limitation, we systematically analyze WAM inference at three levels, the denoising steps, the world and action branches, and the world tokens, and find that they contribute unevenly to accurate action generation. This reveals substantial imagination redundancy, computation that the action does not need, in the static inference paradigm used by standard WAMs. Existing accelerators each reduce the redundancy at only one of these levels, with a hand-crafted rule. However, redundancy spans all three levels and varies with the scene. We therefore propose the Dynamic World Action Model (DyWAM), which replaces static inference with dynamic computation at all three levels, decided hierarchically from the whole step down to single tokens. These decisions are learned by lightweight routers trained jointly with the model under a shared objective that balances action error and computation cost. Experiments across diverse WAMs and benchmarks demonstrate that DyWAM reduces per-episode FLOPs by 3.2x to 11.1x and is cheaper than all five compared accelerators at comparable success. Notably, with OpenWAM on LIBERO, DyWAM uses 11.1x fewer FLOPs per episode and has 4.9x lower latency per action chunk than its base model, while maintaining a competitive success rate of 98.85%."
+    },
+    {
+      "id": "qbitai:a949aabcd434",
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "publisher": "量子位 QbitAI",
+      "source_id": "qbitai",
+      "evidence": "M",
+      "published": "2026-12-02",
+      "lane": "edge",
+      "score": 1.652,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+    },
+    {
+      "id": "leiphone:dd2f5706f442",
+      "title": "娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才",
+      "url": "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-02",
+      "lane": "safety",
+      "score": 1.635,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "要闻提示 1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片 2.宗馥莉接手娃哈哈后再起风波！核心基地停工17天，有员工称月薪到手只剩400元 3.梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才 4.宇树科技称正在评估“部分腿式机器人实施出口管制”影响，优必选称无直接影响 5.曝智元完成数十亿元新融资，估值超600亿元 6.vivo撤销GTM部，分设子系列GTM部门 7.传魏牌CEO赵永坡内部系统已无法搜到，微博已停更多日 8.OpenAI 新一轮融资遇阻，已调整为以 1.25 万亿美元估值筹集 200 亿美元 今日头条 英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片 当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。 …"
+    },
+    {
+      "id": "nvidia-blog:2e82fccf90ea",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "publisher": "NVIDIA Blog",
+      "source_id": "nvidia-blog",
+      "evidence": "O",
+      "published": "2026-12-01",
+      "lane": "systems",
+      "score": 1.539,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.049,
+      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]"
+    },
+    {
+      "id": "nvidia-blog:ff35a7aa8d8a",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "publisher": "NVIDIA Blog",
+      "source_id": "nvidia-blog",
+      "evidence": "O",
+      "published": "2026-12-01",
+      "lane": "hardware",
+      "score": 1.482,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]"
     }
   ],
   "lane_counts": {
-    "foundation": 11,
-    "data": 8,
+    "foundation": 12,
+    "data": 6,
     "training": 1,
-    "simeval": 10,
-    "edge": 4,
+    "simeval": 9,
+    "edge": 5,
     "safety": 3,
-    "systems": 3,
-    "hardware": 7
+    "systems": 5,
+    "hardware": 8
   },
   "evidence_mix": {
-    "O": 4,
+    "O": 6,
     "R": 31,
     "M": 12
   },
   "fetch": {
-    "items": 657,
+    "items": 666,
     "attempted": 21,
     "answered": 21,
     "failed": [],
@@ -215,11 +218,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 28,
+      "hn_stories": 33,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 86,
+      "arxiv": 96,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -231,10 +234,10 @@
       "openai": 21,
       "bair": 7,
       "mit-news-robotics": 50,
-      "nature-machine-intelligence": 2,
-      "techcrunch-robotics": 14,
+      "nature-machine-intelligence": 1,
+      "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 4,
+      "qbitai": 3,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,

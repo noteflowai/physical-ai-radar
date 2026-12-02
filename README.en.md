@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-02
+### Today's radar · 2026-12-03
 
-`Generated: 2026-12-01 17:31 UTC` ｜ `Window: papers 2026-11-28 → 2026-12-02 · posts 2026-11-02 → 2026-12-02 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-02 22:51 UTC` ｜ `Window: papers 2026-11-29 → 2026-12-03 · posts 2026-11-03 → 2026-12-03 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**<br>`39.8%`&nbsp; `16GB`<br><sub>Edge & real-time · arXiv 2611.39103 · 2026‑11‑28</sub> |
-| 02<br>🔵&nbsp;`R` | **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**<br>`11.07%`&nbsp; `56.07%`&nbsp; `70.8%`<br><sub>Simulation & evaluation · arXiv 2611.41797 · 2026‑11‑30</sub> |
-| 03<br>🔵&nbsp;`R` | **[RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672)**<br>`24.0%`&nbsp; `69.6%`&nbsp; `38.6%`<br><sub>Foundation models · arXiv 2611.41672 · 2026‑11‑30</sub> |
-| 04<br>🔵&nbsp;`R` | **[Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection](https://arxiv.org/abs/2611.41455)**<br>`6 hours`&nbsp; `48 hours`<br><sub>Foundation models · arXiv 2611.41455 · 2026‑11‑30</sub> |
-| 05<br>🟢&nbsp;`O` | **[MuJoCo 4.1.0](https://github.com/google-deepmind/mujoco/releases/tag/4.1.0)**<br><sub>Simulation & evaluation · MuJoCo releases (GitHub) · 2026‑12‑01</sub> |
-| 06<br>🟢&nbsp;`O` | **[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)**<br><sub>Edge & real-time · NVIDIA Blog · 2026‑12‑01</sub> |
-| 07<br>🟡&nbsp;`M` | **[Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑01</sub> |
-| 08<br>🟢&nbsp;`O` | **[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)**<br><sub>Data engine · NVIDIA Blog · 2026‑12‑01</sub> |
+| 01<br>🔵&nbsp;`R` | **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**<br>`98.36%`&nbsp; `99.63%`<br><sub>Simulation & evaluation · arXiv 2612.02290 · 2026‑12‑01</sub> |
+| 02<br>🔵&nbsp;`R` | **[Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)**<br>`97.2%`&nbsp; `98.4%`&nbsp; `60%`<br><sub>Foundation models · arXiv 2612.01298 · 2026‑12‑01</sub> |
+| 03<br>🔵&nbsp;`R` | **[HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation](https://arxiv.org/abs/2612.01281)**<br>`34.1%`&nbsp; `22.73%`&nbsp; `13.1%`<br><sub>Systems & orchestration · arXiv 2612.01281 · 2026‑12‑01</sub> |
+| 04<br>🔵&nbsp;`R` | **[DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation](https://arxiv.org/abs/2612.01719)**<br>`3.2x`&nbsp; `11.1x`&nbsp; `4.9x`<br><sub>Foundation models · arXiv 2612.01719 · 2026‑12‑01</sub> |
+| 05<br>🟡&nbsp;`M` | **[OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)**<br><sub>Edge & real-time · 量子位 QbitAI · 2026‑12‑02</sub> |
+| 06<br>🟡&nbsp;`M` | **[娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才](https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html)**<br><sub>Safety, permissions & compliance · 雷峰网 Leiphone · 2026‑12‑02</sub> |
+| 07<br>🟢&nbsp;`O` | **[NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)**<br><sub>Systems & orchestration · NVIDIA Blog · 2026‑12‑01</sub> |
+| 08<br>🟢&nbsp;`O` | **[Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)**<br><sub>Embodiment & supply chain · NVIDIA Blog · 2026‑12‑01</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **ReCoNav** — `AI draft` If you run a quantized navigation model on a resource-constrained robot, compensating only some decisions is worth testing; the authors self-report compensating 39.8% of decisions and cite a Jetson Orin NX 16GB, but the page shows no real-robot result.
-2. **RoMA** — `AI draft` Before training a dedicated robot policy, check whether a VLM that models 3D scenes in code can do the job; the authors self-report LIBERO-Pro success rising from 11.07% to 56.07%, and the page shows benchmark gains only, no real-robot result.
-3. **RAAG** — `AI draft` When a VLA policy breaks under distribution shift, try this retrieval add-on before retraining; the authors self-report OpenVLA-OFT rising from 24.0% to 69.6% on ManiSkill3 OOD at 38.6% extra latency, so check it against your control-loop budget.
-4. **Zetta-RSR** — `AI draft` If the cost of human data collection is what limits continual VLA post-training, this real-sim-real pipeline deserves evaluation; the authors self-report 6 additional human hours producing valid trajectories equivalent to 48 hours of human data, a ratio still to be replicated.
-5. **MuJoCo 4.1.0** — `AI draft` Teams that train or evaluate in MuJoCo should read this release's notes before upgrading; the page carries only the release tag, so any change that could shift simulated results has to be checked in the official repository.
-6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — `AI draft` For teams taking robots into heavy or dangerous factory and farm work, read this as NVIDIA's positioning on safety engineered into every layer; it is a first-party post with no figures on the page, so do not cite it as a deployment result.
-7. **Proception takes hands-first approach with Pro-1 robot** — `AI draft` Labs budgeting for bimanual dexterity research can add this $65,000 platform, which bundles tendon-driven hands, tactile sensing and human demonstration data, to their shortlist; this is a secondary report, so confirm price and specs with Proception before ordering.
-8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — `AI draft` NVIDIA argues that wireless signals can also be used to sense the physical world, which sites already running wireless networks for robots may want to track; it reads as press-release copy with no figures on the page, so wait for measured results before planning around it.
+1. **GigaEvo-Robotics** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+3. **HarnessNav-0** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it holds up over long tasks without human resets.
+4. **DyWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch what it changes for certification and deployment approval.
+7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — First-party release; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-02.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-03.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

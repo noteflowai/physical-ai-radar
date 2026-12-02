@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-02
+### 本日のレーダー · 2026-12-03
 
-`生成時刻: 2026-12-01 17:31 UTC` ｜ `対象期間: 論文 2026-11-28 → 2026-12-02 · ブログ・報道 2026-11-02 → 2026-12-02 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-02 22:51 UTC` ｜ `対象期間: 論文 2026-11-29 → 2026-12-03 · ブログ・報道 2026-11-03 → 2026-12-03 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**<br>`39.8%`&nbsp; `16GB`<br><sub>エッジとリアルタイム · arXiv 2611.39103 · 2026‑11‑28</sub> |
-| 02<br>🔵&nbsp;`R` | **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**<br>`11.07%`&nbsp; `56.07%`&nbsp; `70.8%`<br><sub>シミュレーションと評価 · arXiv 2611.41797 · 2026‑11‑30</sub> |
-| 03<br>🔵&nbsp;`R` | **[RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672)**<br>`24.0%`&nbsp; `69.6%`&nbsp; `38.6%`<br><sub>基盤モデル · arXiv 2611.41672 · 2026‑11‑30</sub> |
-| 04<br>🔵&nbsp;`R` | **[Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection](https://arxiv.org/abs/2611.41455)**<br>`6 hours`&nbsp; `48 hours`<br><sub>基盤モデル · arXiv 2611.41455 · 2026‑11‑30</sub> |
-| 05<br>🟢&nbsp;`O` | **[MuJoCo 4.1.0](https://github.com/google-deepmind/mujoco/releases/tag/4.1.0)**<br><sub>シミュレーションと評価 · MuJoCo releases (GitHub) · 2026‑12‑01</sub> |
-| 06<br>🟢&nbsp;`O` | **[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)**<br><sub>エッジとリアルタイム · NVIDIA Blog · 2026‑12‑01</sub> |
-| 07<br>🟡&nbsp;`M` | **[Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑01</sub> |
-| 08<br>🟢&nbsp;`O` | **[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)**<br><sub>データエンジン · NVIDIA Blog · 2026‑12‑01</sub> |
+| 01<br>🔵&nbsp;`R` | **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**<br>`98.36%`&nbsp; `99.63%`<br><sub>シミュレーションと評価 · arXiv 2612.02290 · 2026‑12‑01</sub> |
+| 02<br>🔵&nbsp;`R` | **[Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)**<br>`97.2%`&nbsp; `98.4%`&nbsp; `60%`<br><sub>基盤モデル · arXiv 2612.01298 · 2026‑12‑01</sub> |
+| 03<br>🔵&nbsp;`R` | **[HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation](https://arxiv.org/abs/2612.01281)**<br>`34.1%`&nbsp; `22.73%`&nbsp; `13.1%`<br><sub>システムとオーケストレーション · arXiv 2612.01281 · 2026‑12‑01</sub> |
+| 04<br>🔵&nbsp;`R` | **[DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation](https://arxiv.org/abs/2612.01719)**<br>`3.2x`&nbsp; `11.1x`&nbsp; `4.9x`<br><sub>基盤モデル · arXiv 2612.01719 · 2026‑12‑01</sub> |
+| 05<br>🟡&nbsp;`M` | **[OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)**<br><sub>エッジとリアルタイム · 量子位 QbitAI · 2026‑12‑02</sub> |
+| 06<br>🟡&nbsp;`M` | **[娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才](https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html)**<br><sub>安全・権限・コンプライアンス · 雷峰网 Leiphone · 2026‑12‑02</sub> |
+| 07<br>🟢&nbsp;`O` | **[NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)**<br><sub>システムとオーケストレーション · NVIDIA Blog · 2026‑12‑01</sub> |
+| 08<br>🟢&nbsp;`O` | **[Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)**<br><sub>ハードウェアとサプライチェーン · NVIDIA Blog · 2026‑12‑01</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **ReCoNav** — `AI 下書き` リソースの限られたロボットで量子化したVLNモデルを動かすなら、一部の判断だけを補う方式は試す価値がある。著者報告では補償は判断の39.8%に留まり、Jetson Orin NX 16GBにも言及があるが、ページに実機結果は見当たらない。
-2. **RoMA** — `AI 下書き` 専用のロボット方策を学習させる前に、3Dシーンをコードで表現するVLMで足りるかを確かめる価値がある。著者報告ではLIBERO-Proの成功率が11.07%から56.07%に上がったが、ページで見えるのはベンチマーク上の改善だけで、実機結果はない。
-3. **RAAG** — `AI 下書き` 分布シフトでVLAが崩れるなら、再学習の前にこの検索拡張を試す手がある。著者報告ではManiSkill3 OODでOpenVLA-OFTが24.0%から69.6%に向上した一方、遅延は38.6%増える。制御周期の予算に収まるかを先に見積もりたい。
-4. **Zetta-RSR** — `AI 下書き` 人手によるデータ収集のコストがVLAの継続的な事後学習を縛っているなら、この実機・シミュレーション・実機の収集手順は検討に値する。著者報告では追加6時間の人手で48時間分の人間データに相当する有効軌跡を得たというが、この比率は再現待ちだ。
-5. **MuJoCo 4.1.0** — `AI 下書き` MuJoCoで学習や評価を回しているチームは、更新前にこのリリースのノートを読んでおきたい。ページにはリリースタグしかなく、シミュレーション結果を左右しうる変更は公式リポジトリで確かめる必要がある。
-6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — `AI 下書き` 工場や農場の重作業・危険作業にロボットを入れるなら、これは安全を各層に組み込むというNVIDIAの立場表明として読むのがよい。一次情報ではあるがページに数値はなく、導入実績として引用するのは避けたい。
-7. **Proception takes hands-first approach with Pro-1 robot** — `AI 下書き` 両腕の巧緻操作を研究する予算を組むラボなら、腱駆動ハンド、触覚センシング、人間のデモデータをまとめた65,000ドルの研究用プラットフォームは比較候補になる。二次報道なので、発注前に価格と仕様をProceptionに確認したい。
-8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — `AI 下書き` 無線ネットワークの信号を物理世界の把握にも使えるというNVIDIAの主張は、すでに無線網でロボットを運用する現場にとって追う価値がある。ただしプレスリリース色の強い一次情報で数値はなく、計画に組み込むのは実測結果を待ってからにしたい。
+1. **GigaEvo-Robotics** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+3. **HarnessNav-0** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。人手のリセットなしで長時間タスクを維持できるかに注目。
+4. **DyWAM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。認証や導入承認に何が変わるかに注目。
+7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — 当事者による一次発表。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
+8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — 当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-02.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-03.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

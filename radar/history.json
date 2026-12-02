@@ -515,13 +515,6 @@
       "date": "2026-11-02",
       "count": 5,
       "lanes": 3,
-      "urls": [
-        "https://arxiv.org/abs/2610.39327",
-        "https://arxiv.org/abs/2610.40430",
-        "https://arxiv.org/abs/2610.40016",
-        "https://arxiv.org/abs/2610.39319",
-        "https://www.qbitai.com/2026/11/507076.html"
-      ],
       "failed": [],
       "fallback": [],
       "unavailable": [
@@ -2136,6 +2129,74 @@
           "edge": 2,
           "safety": 0,
           "systems": 0,
+          "hardware": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "count": 8,
+      "lanes": 6,
+      "urls": [
+        "https://arxiv.org/abs/2612.02290",
+        "https://arxiv.org/abs/2612.01298",
+        "https://arxiv.org/abs/2612.01281",
+        "https://arxiv.org/abs/2612.01719",
+        "https://www.qbitai.com/2026/12/514400.html",
+        "https://www.leiphone.com/category/zaobao/5nbyarpzso5sqzoo.html",
+        "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai",
+        "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research"
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [
+        "tri"
+      ],
+      "robots_reasons": {
+        "tri": "forbidden"
+      },
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": "nvidia-blog:2e82fccf90ea",
+          "hot": null,
+          "event": "qbitai:a949aabcd434",
+          "event#2": "leiphone:dd2f5706f442"
+        },
+        "unmet": [
+          "hot"
+        ]
+      },
+      "pool": {
+        "live": 245,
+        "eligible": 95,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 20,
+          "data": 6,
+          "training": 4,
+          "simeval": 31,
+          "edge": 8,
+          "safety": 6,
+          "systems": 13,
+          "hardware": 7
+        },
+        "picked_by_lane": {
+          "foundation": 2,
+          "data": 0,
+          "training": 0,
+          "simeval": 1,
+          "edge": 1,
+          "safety": 1,
+          "systems": 2,
           "hardware": 1
         }
       }

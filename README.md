@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-02
+### 今日雷达 · 2026-12-03
 
-`生成时间: 2026-12-01 17:31 UTC` ｜ `统计窗口: 论文 2026-11-28 → 2026-12-02 · 博客与报道 2026-11-02 → 2026-12-02 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-02 22:51 UTC` ｜ `统计窗口: 论文 2026-11-29 → 2026-12-03 · 博客与报道 2026-11-03 → 2026-12-03 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[ReCoNav: On-Demand Compensation for Quantized Vision-and-Language Navigation](https://arxiv.org/abs/2611.39103)**<br>`39.8%`&nbsp; `16GB`<br><sub>边缘与实时性 · arXiv 2611.39103 · 2026‑11‑28</sub> |
-| 02<br>🔵&nbsp;`R` | **[RoMA: VLM as Universal Robot Policy via Environment Scaling](https://arxiv.org/abs/2611.41797)**<br>`11.07%`&nbsp; `56.07%`&nbsp; `70.8%`<br><sub>仿真与评测 · arXiv 2611.41797 · 2026‑11‑30</sub> |
-| 03<br>🔵&nbsp;`R` | **[RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience](https://arxiv.org/abs/2611.41672)**<br>`24.0%`&nbsp; `69.6%`&nbsp; `38.6%`<br><sub>基座模型 · arXiv 2611.41672 · 2026‑11‑30</sub> |
-| 04<br>🔵&nbsp;`R` | **[Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection](https://arxiv.org/abs/2611.41455)**<br>`6 hours`&nbsp; `48 hours`<br><sub>基座模型 · arXiv 2611.41455 · 2026‑11‑30</sub> |
-| 05<br>🟢&nbsp;`O` | **[MuJoCo 4.1.0](https://github.com/google-deepmind/mujoco/releases/tag/4.1.0)**<br><sub>仿真与评测 · MuJoCo releases (GitHub) · 2026‑12‑01</sub> |
-| 06<br>🟢&nbsp;`O` | **[From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/)**<br><sub>边缘与实时性 · NVIDIA Blog · 2026‑12‑01</sub> |
-| 07<br>🟡&nbsp;`M` | **[Proception takes hands-first approach with Pro-1 robot](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/)**<br><sub>本体与供应链 · The Robot Report · 2026‑12‑01</sub> |
-| 08<br>🟢&nbsp;`O` | **[NVIDIA Advances Wireless Networks as Platforms for Physical AI](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/)**<br><sub>数据引擎 · NVIDIA Blog · 2026‑12‑01</sub> |
+| 01<br>🔵&nbsp;`R` | **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**<br>`98.36%`&nbsp; `99.63%`<br><sub>仿真与评测 · arXiv 2612.02290 · 2026‑12‑01</sub> |
+| 02<br>🔵&nbsp;`R` | **[Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)**<br>`97.2%`&nbsp; `98.4%`&nbsp; `60%`<br><sub>基座模型 · arXiv 2612.01298 · 2026‑12‑01</sub> |
+| 03<br>🔵&nbsp;`R` | **[HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation](https://arxiv.org/abs/2612.01281)**<br>`34.1%`&nbsp; `22.73%`&nbsp; `13.1%`<br><sub>系统与编排 · arXiv 2612.01281 · 2026‑12‑01</sub> |
+| 04<br>🔵&nbsp;`R` | **[DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation](https://arxiv.org/abs/2612.01719)**<br>`3.2x`&nbsp; `11.1x`&nbsp; `4.9x`<br><sub>基座模型 · arXiv 2612.01719 · 2026‑12‑01</sub> |
+| 05<br>🟡&nbsp;`M` | **[OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)**<br><sub>边缘与实时性 · 量子位 QbitAI · 2026‑12‑02</sub> |
+| 06<br>🟡&nbsp;`M` | **[娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才](https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html)**<br><sub>安全、权限与合规 · 雷峰网 Leiphone · 2026‑12‑02</sub> |
+| 07<br>🟢&nbsp;`O` | **[NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)**<br><sub>系统与编排 · NVIDIA Blog · 2026‑12‑01</sub> |
+| 08<br>🟢&nbsp;`O` | **[Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)**<br><sub>本体与供应链 · NVIDIA Blog · 2026‑12‑01</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **ReCoNav** — `AI 起草` 在资源受限的机器人上跑量化后的视觉语言导航模型时，可以考虑只在部分决策上做补偿；作者自报只补偿了 39.8% 的决策，文中提到 Jetson Orin NX 16GB，但页面未展示真机结果，属预印本自报。
-2. **RoMA** — `AI 起草` 在专门训练机器人策略之前，可以先评估让 VLM 用代码建模三维场景能否胜任；作者自报 LIBERO-Pro 成功率从 11.07% 升到 56.07%，页面可见的只有基准提升，没有真机结果。
-3. **RAAG** — `AI 起草` VLA 在分布偏移下容易失效时，可先试这种不重新训练的检索增强；作者自报 OpenVLA-OFT 在 ManiSkill3 OOD 上从 24.0% 升到 69.6%，代价是 38.6% 的额外延迟，接入前要核算控制周期预算。
-4. **Zetta-RSR** — `AI 起草` 如果人工采集数据的成本卡住了 VLA 的持续后训练，值得评估这种真实-仿真-真实的采集流程；作者自报额外投入 6 小时人工，得到相当于 48 小时人类数据的有效轨迹，这一比例尚待复现。
-5. **MuJoCo 4.1.0** — `AI 起草` 依赖 MuJoCo 做训练或评测的团队，升级前应先读这一版的发布说明；页面只有版本标签，没有说明内容，可能影响仿真结果的改动需到官方仓库自行确认。
-6. **From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With N…** — `AI 起草` 准备把机器人用到工厂或农田里的繁重、危险作业时，可以把这篇当作 NVIDIA 对“安全贯穿每一层”的定位声明来读；它是一手文章，但页面没有任何数字，不能当成部署结果引用。
-7. **Proception takes hands-first approach with Pro-1 robot** — `AI 起草` 正在为双臂灵巧操作研究编列预算的实验室，可以把这台 65,000 美元、集成腱驱动灵巧手、触觉感知和人类示范数据的研究平台列入比选；这是二手报道，下单前请向厂商核实价格和规格。
-8. **NVIDIA Advances Wireless Networks as Platforms for Physical AI** — `AI 起草` NVIDIA 提出无线网络信号也能用来感知物理世界，已部署无线网络的机器人现场可以留意这一方向；但这是带新闻稿色彩的一手文章，页面没有数字，等有实测结果再纳入规划。
+1. **GigaEvo-Robotics** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+3. **HarnessNav-0** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在没有人工重置的长程任务中是否可靠。
+4. **DyWAM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它对认证和上线审批意味着什么。
+7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — 一手官方发布；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
+8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-02.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-03.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
