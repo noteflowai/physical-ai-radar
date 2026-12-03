@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-03
+### 今日雷达 · 2026-12-04
 
-`生成时间: 2026-12-02 22:51 UTC` ｜ `统计窗口: 论文 2026-11-29 → 2026-12-03 · 博客与报道 2026-11-03 → 2026-12-03 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-03 23:40 UTC` ｜ `统计窗口: 论文 2026-11-30 → 2026-12-04 · 博客与报道 2026-11-04 → 2026-12-04 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**<br>`98.36%`&nbsp; `99.63%`<br><sub>仿真与评测 · arXiv 2612.02290 · 2026‑12‑01</sub> |
-| 02<br>🔵&nbsp;`R` | **[Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)**<br>`97.2%`&nbsp; `98.4%`&nbsp; `60%`<br><sub>基座模型 · arXiv 2612.01298 · 2026‑12‑01</sub> |
-| 03<br>🔵&nbsp;`R` | **[HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation](https://arxiv.org/abs/2612.01281)**<br>`34.1%`&nbsp; `22.73%`&nbsp; `13.1%`<br><sub>系统与编排 · arXiv 2612.01281 · 2026‑12‑01</sub> |
-| 04<br>🔵&nbsp;`R` | **[DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation](https://arxiv.org/abs/2612.01719)**<br>`3.2x`&nbsp; `11.1x`&nbsp; `4.9x`<br><sub>基座模型 · arXiv 2612.01719 · 2026‑12‑01</sub> |
-| 05<br>🟡&nbsp;`M` | **[OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)**<br><sub>边缘与实时性 · 量子位 QbitAI · 2026‑12‑02</sub> |
-| 06<br>🟡&nbsp;`M` | **[娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才](https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html)**<br><sub>安全、权限与合规 · 雷峰网 Leiphone · 2026‑12‑02</sub> |
-| 07<br>🟢&nbsp;`O` | **[NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)**<br><sub>系统与编排 · NVIDIA Blog · 2026‑12‑01</sub> |
-| 08<br>🟢&nbsp;`O` | **[Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)**<br><sub>本体与供应链 · NVIDIA Blog · 2026‑12‑01</sub> |
+| 01<br>🔵&nbsp;`R` | **[AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment](https://arxiv.org/abs/2612.03001)**<br>`1.17 Hz`<br><sub>边缘与实时性 · arXiv 2612.03001 · 2026‑12‑02</sub> |
+| 02<br>🔵&nbsp;`R` | **[MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)**<br>`0.4%`&nbsp; `77.8%`&nbsp; `75.9%`<br><sub>仿真与评测 · arXiv 2612.03290 · 2026‑12‑02</sub> |
+| 03<br>🔵&nbsp;`R` | **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>`0.2%`&nbsp; `70.6%`&nbsp; `71.6%`<br><sub>训练与自我改进 · arXiv 2612.02557 · 2026‑12‑01</sub> |
+| 04<br>🔵&nbsp;`R` | **[LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534)**<br>`74.4%`&nbsp; `44.4%`&nbsp; `381 ms`<br><sub>边缘与实时性 · arXiv 2612.03534 · 2026‑12‑02</sub> |
+| 05<br>🟡&nbsp;`M` | **[75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)**<br>`75.7%`<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑02</sub> |
+| 06<br>🟡&nbsp;`M` | **[车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速](https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑03</sub> |
+| 07<br>🟡&nbsp;`M` | **[U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/)**<br><sub>本体与供应链 · The Robot Report · 2026‑12‑03</sub> |
+| 08<br>🟢&nbsp;`O` | **[NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)**<br><sub>仿真与评测 · NVIDIA Blog · 2026‑12‑02</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **GigaEvo-Robotics** — `AI 起草` 如果团队还在逐个任务调试长程操作控制器，值得看看这套复用已有能力的做法；作者自报在 90 个 MIKASA-Robo-VLA 任务上达到 98.36%、RoboMME Original 上 99.63%，页面标注有真机实验，但引用的数字都来自这两个基准。
-2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — `AI 起草` 已在用 π0.5 这类动作分块 VLA 的团队可以评估这种生成方式：作者自报 π0.5 基线从 97.2% 提到 98.4%，另有平均成功率从 60% 升到 78%；页面未说明哪组数字来自真机。
-3. **HarnessNav-0** — `AI 起草` 需要在部分可观测、状态会变化的环境里边导航边交互的机器人，可以把智能体式框架列入候选；但作者自报成功率只有 34.1% 和 22.73%，虽领先对比模型 13.1% 和 12.57%，离可部署的可靠性仍远。
-4. **DyWAM** — `AI 起草` 如果世界动作模型的“想象”算力是上线的主要障碍，这篇值得细读：作者自报每回合 FLOPs 降低 3.2x 到 11.1x、延迟低 4.9x，成功率 98.85% 只被称为“有竞争力”，卖点在算力开销。
-5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — `AI 起草` 在挑选端侧原生多模态基础模型供应商时，可以把 OmAI 联汇放进观察名单；但这是二手报道，页面没有任何性能或部署数字，只能说明资本在押注这条路线，不能证明能力。
-6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — `AI 起草` 跨境采购或出口腿式机器人的团队应开始核查出口管制风险：据这份二手早报，宇树称正在评估“部分腿式机器人实施出口管制”的影响，优必选称无直接影响，具体范围仍需以官方文件为准。
-7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — `AI 起草` 在 AWS 上训练或部署大型机器人模型的团队，现在可以把基于 Vera Rubin 的 EC2 P7 实例（含 NVL72 系统）纳入算力规划；但这份官方发布没有给出价格或性能数字，是否值得迁移还要自己测。
-8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — `AI 起草` 对做机器人系统的人来说，这条暂时不改变任何决策：官方摘录只讲 AI 用于生物医学研究和专科医疗，没有提到机器人、硬件或部署，要等原文给出具体物理系统再评估。
+1. **AeroVLA+** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+2. **MetricBridge** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。
+3. **Neso** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
+4. **LongContextVLA** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
+5. **75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注它能否减少新任务或新本体所需的数据。
+6. **车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+7. **U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+8. **NVIDIA’s Rev Lebaredian** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-03.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-04.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

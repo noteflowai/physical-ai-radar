@@ -1,99 +1,26 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-02 22:51 UTC",
-  "window": "papers 2026-11-29 → 2026-12-03 · posts 2026-11-03 → 2026-12-03 (UTC)",
+  "date": "2026-12-04",
+  "generated": "2026-12-03 23:40 UTC",
+  "window": "papers 2026-11-30 → 2026-12-04 · posts 2026-11-04 → 2026-12-04 (UTC)",
   "window_detail": {
-    "day": "2026-12-03",
-    "papers_from": "2026-11-29",
-    "posts_from": "2026-11-03",
+    "day": "2026-12-04",
+    "papers_from": "2026-11-30",
+    "posts_from": "2026-11-04",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.02290",
-      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
-      "url": "https://arxiv.org/abs/2612.02290",
-      "publisher": "arXiv 2612.02290",
+      "id": "arxiv:2612.03001",
+      "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+      "url": "https://arxiv.org/abs/2612.03001",
+      "publisher": "arXiv 2612.03001",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-01",
-      "lane": "simeval",
-      "score": 3.975,
+      "published": "2026-12-02",
+      "lane": "edge",
+      "score": 3.86,
       "numbers": [
-        "98.36%",
-        "99.63%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yields paired rollouts that reveal improvements and regressions and guide evolutionary selection. Experience accumulated during search is distilled into a persistent library of executable skills, textual insights, and complete planners, allowing subsequent searches to build upon previously developed solutions. We conduct an extensive evaluation of GigaEvo-Robotics on long-horizon mobile manipulation, with evolved planners achieving a mean task-level Q-score of 0.689 across the 14 reported BEHAVIOR-1K tasks and perform manipulation tasks in previously unseen RoboCasa365 kitchens without further adaptation. We also evaluate real-to-sim-to-real transfer across different robot embodiments and test the controllers on memory-intensive tabletop tasks, where they achieve 98.36% success across 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original. Project website: https://gigaevo-robotics.github.io"
-    },
-    {
-      "id": "arxiv:2612.01298",
-      "title": "Consecutive Action Chunks Generation for Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.01298",
-      "publisher": "arXiv 2612.01298",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-01",
-      "lane": "foundation",
-      "score": 3.45,
-      "numbers": [
-        "97.2%",
-        "98.4%",
-        "60%",
-        "78%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences. However, continuity within individual action chunks does not guarantee continuity between successive chunks. Conditioned on the same multimodal context, the action expert can generate different action chunks. At successive replanning steps, resampling may produce action chunks that are incompatible with the ongoing motion, introducing abrupt transitions at chunk boundaries and potentially leading to task failure. To address this issue, we introduce an Attention-based Dispersion Predictor (ADP) and a History-conditioned Reference Predictor (HRP) for selective history guidance. We find that attention patterns in selected heads of the action expert can predict the dispersion of action chunks sampled under the same multimodal context. ADP estimates this dispersion from a single ordinary inference. When predicted dispersion is high, HRP predicts a reference chunk conditioned on the current context and execution history. We select the closest match from multiple VLA-generated action chunks to improve cross-chunk continuity. Our method improves the average success rate of the $π_{0.5}$ baseline from 97.2% to 98.4% across the four LIBERO suites. On two real-world manipulation tasks, it increases the average success rate from 60% to 78%."
-    },
-    {
-      "id": "arxiv:2612.01281",
-      "title": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
-      "url": "https://arxiv.org/abs/2612.01281",
-      "publisher": "arXiv 2612.01281",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-01",
-      "lane": "systems",
-      "score": 3.45,
-      "numbers": [
-        "34.1%",
-        "22.73%",
-        "13.1%",
-        "12.57%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Interactive navigation requires agents to jointly perform perception, navigation, and interaction in partially observable and state-changing environments. However, existing navigation approaches generally assume static environments or support only limited forms of interaction, restricting their applicability to complex long-horizon tasks. This paper presents HarnessNav-0, a generalizable interactive navigation agent based on a hierarchical Agent-Skill-Robot architecture. The agent layer interprets instructions and observations, maintains a semantic topological graph, and performs progress-aware task decomposition and online replanning. The skill layer dynamically composes reusable skills, while the robot layer translates high-level skill invocations into platform-specific controls. We present extensive results, including comparisons, ablation studies, and real-world experiments. The obtained results establish HarnessNav-0 as an effective framework for long-horizon interactive navigation across diverse scenes and tasks, while achieving success rates of 34.1% and 22.73% on navigation-only and interactive navigation tasks in the interactive navigation benchmark, outperforming the compared models by 13.1% and 12.57%, respectively."
-    },
-    {
-      "id": "arxiv:2612.01719",
-      "title": "DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2612.01719",
-      "publisher": "arXiv 2612.01719",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-01",
-      "lane": "foundation",
-      "score": 3.3,
-      "numbers": [
-        "3.2x",
-        "11.1x",
-        "4.9x",
-        "98.85%"
+        "1.17 Hz"
       ],
       "signals": [
         "numbers",
@@ -102,101 +29,174 @@
         "latency"
       ],
       "heat": 0.0,
-      "summary": "World Action Models (WAMs) have demonstrated strong generalization in robotic manipulation by imagining how scenes will evolve and using these imagined futures to guide their actions. However, their limited inference efficiency has been a barrier to real-world applications. To address this limitation, we systematically analyze WAM inference at three levels, the denoising steps, the world and action branches, and the world tokens, and find that they contribute unevenly to accurate action generation. This reveals substantial imagination redundancy, computation that the action does not need, in the static inference paradigm used by standard WAMs. Existing accelerators each reduce the redundancy at only one of these levels, with a hand-crafted rule. However, redundancy spans all three levels and varies with the scene. We therefore propose the Dynamic World Action Model (DyWAM), which replaces static inference with dynamic computation at all three levels, decided hierarchically from the whole step down to single tokens. These decisions are learned by lightweight routers trained jointly with the model under a shared objective that balances action error and computation cost. Experiments across diverse WAMs and benchmarks demonstrate that DyWAM reduces per-episode FLOPs by 3.2x to 11.1x and is cheaper than all five compared accelerators at comparable success. Notably, with OpenWAM on LIBERO, DyWAM uses 11.1x fewer FLOPs per episode and has 4.9x lower latency per action chunk than its base model, while maintaining a competitive success rate of 98.85%."
+      "summary": "Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments. Existing hierarchical approaches often rely on dense oracle guidance or auxiliary object detectors, limiting navigation autonomy and potentially creating semantic gaps between multimodal perception and action. To address these limitations, we propose AeroVLA, a minimalist end-to-end vision-language-action framework. First, we introduce a dual-view perception strategy that reduces visual redundancy while preserving cues for forward navigation and precise grounding. Second, to improve navigation autonomy, we replace step-by-step oracle guidance with fuzzy hints that convey the approximate relative direction of the target. Finally, we unify continuous 3-degree-of-freedom kinematic commands and an intrinsic landing signal in a single control space, allowing the policy to decide when to stop without an external object detector. On TravelUAV, AeroVLA performs well in seen environments and shows strong generalization to unseen maps. We further examine the empirical basis of directional hint design, compare hint granularities and representations in closed loop, and probe policy attention and responses to textual edits. A Q8-quantized policy deployed on a Jetson Orin NX achieves an inference rate of 1.17 Hz, with real-world trials providing preliminary evidence of sim-to-real transfer without real-world fine-tuning."
     },
     {
-      "id": "qbitai:a949aabcd434",
-      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "publisher": "量子位 QbitAI",
-      "source_id": "qbitai",
-      "evidence": "M",
+      "id": "arxiv:2612.03290",
+      "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+      "url": "https://arxiv.org/abs/2612.03290",
+      "publisher": "arXiv 2612.03290",
+      "source_id": "arxiv",
+      "evidence": "R",
       "published": "2026-12-02",
-      "lane": "edge",
-      "score": 1.652,
-      "numbers": [],
+      "lane": "simeval",
+      "score": 3.725,
+      "numbers": [
+        "0.4%",
+        "77.8%",
+        "75.9%",
+        "55.2%"
+      ],
       "signals": [
-        "industry_event"
+        "numbers",
+        "real_robot",
+        "open_release"
       ],
       "heat": 0.0,
-      "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地"
+      "summary": "Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units. Vision-language-action models encode this information in latent features, making state errors difficult to measure or link to failures. We present MetricBridge, the first metric state interface between a frozen embodied vision-language model and a shared multi-embodiment policy. A lightweight readout head estimates state from the frozen model's features. A dynamics prediction module, learned autonomously from positions, provides controller states unavailable from images. A shared policy converts these states into short action sequences (action chunks) for three robot types. With only 17M trainable parameters (0.4% of the frozen 4B backbone), checkpoints trained with the same setup cover four benchmark suites under official protocols. Replacing state estimates with ground truth one component at a time links the WidowX performance loss to the grasped object's pose. MetricBridge achieves state-of-the-art success on WidowX (77.8%) and Google Robot Variant Aggregation (75.9%) among simulator-trained methods that use no reinforcement learning or test-time search, matching or exceeding several recent systems fine-tuned on real-robot data. Without training on perturbed data, it reaches 55.2% on the LIBERO-Plus robot-initial-state tests, well above the highest official leaderboard score. On a real robot arm, initializing from simulation-trained weights raises success from 57.6% to 78.8% compared with training from scratch across five tasks, bridging the sim-to-real gap and generalizing to a task absent from simulation."
     },
     {
-      "id": "leiphone:dd2f5706f442",
-      "title": "娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才",
-      "url": "https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html",
+      "id": "arxiv:2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.02557",
+      "publisher": "arXiv 2612.02557",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-01",
+      "lane": "training",
+      "score": 3.7,
+      "numbers": [
+        "0.2%",
+        "70.6%",
+        "71.6%",
+        "67.8%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release"
+      ],
+      "heat": 0.0,
+      "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks"
+    },
+    {
+      "id": "arxiv:2612.03534",
+      "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+      "url": "https://arxiv.org/abs/2612.03534",
+      "publisher": "arXiv 2612.03534",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-02",
+      "lane": "edge",
+      "score": 3.46,
+      "numbers": [
+        "74.4%",
+        "44.4%",
+        "381 ms",
+        "824 ms"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames. We present LongContextVLA, a VLA model that reasons over hundreds of past images while maintaining real-time inference speed. Built on Qwen3.5-4B, LongContextVLA combines dense visual history with reasoning supervision that explicitly teaches the policy to interpret past events before generating actions. To reduce inference latency, we reuse cached visual features and model states, decode reasoning in parallel, and predict action tokens in groups. In real-robot shell-game and drawer put-away tasks, LongContextVLA generalizes to unseen shuffle sequences and drawer configurations, achieving an average success rate of 74.4%, compared with 44.4% for the strongest competing baseline. Ablation experiments show a 23.3-percentage-point improvement over training with subtask supervision alone. Separate latency evaluations measure inference times of 381 ms at 258k visual tokens (3.6k images) and 824 ms at one million tokens (13.9k images) on a single H100 GPU. Finally, we show that the memory context can support visual prompting, allowing the robot to infer sorting rules directly from human demonstration videos. Together, our results show that VLAs can reason over long, dense visual histories while maintaining real-time inference speed. Our project website is here: https://jwbkim.github.io/longcontextvla/"
+    },
+    {
+      "id": "leiphone:3a1a4d0318b1",
+      "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+      "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
       "published": "2026-12-02",
-      "lane": "safety",
-      "score": 1.635,
+      "lane": "foundation",
+      "score": 2.15,
+      "numbers": [
+        "75.7%"
+      ],
+      "signals": [
+        "numbers"
+      ],
+      "heat": 0.0,
+      "summary": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。 同一场会上，伯克利和英伟达展示了 GaP 框架，用多个智能体把独立技能组装成可执行的机器人程序；英伟达新发布的 GR00T 2 也开放了 API，专门供上层推理模型调度技能。 图：CoRL 2026 官方博客头图 “大模型编排＋技能库调用”，已经是巨头们的共同动作。 榜单那边的变化更直接。 GPT-6 Astra 在具身领域小试牛刀，零训练冲上 RoboDojo，得分超过榜上全部 40 个专为机器人训练的策略。官方只好改规则，把 Agent 单独列成一个榜。 开源社区也有动静。一份 84 页的 Agentic Robotics 综述冲上 Hugging Face 热度榜第一。 此前声量很高的 VLA 和世界模型公司，这段时间反倒安静了不少。 顶会、benchmark、开源社区，都在往同一个架构上靠：System 0/1/2 。 S2 负责语义理解与任务规划，S1 提供 VLA、WAM 等技能，S0 负责本体的实时控制。 这背后的逻辑是：大语言模型在文字世界中无所不能，但物理世界没有撤回键。过去大家比谁能完成一个单点动作，现在比谁能把一件繁琐的事，连续稳定地从头做到尾。 最近，这条赛道上有了一个新成绩。 清华系具身大脑公司千诀科技， 其研发 的机器人操作智能体 …"
+    },
+    {
+      "id": "leiphone:97d58df72f2c",
+      "title": "车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速",
+      "url": "https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-03",
+      "lane": "hardware",
+      "score": 1.915,
       "numbers": [],
       "signals": [
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "要闻提示 1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片 2.宗馥莉接手娃哈哈后再起风波！核心基地停工17天，有员工称月薪到手只剩400元 3.梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才 4.宇树科技称正在评估“部分腿式机器人实施出口管制”影响，优必选称无直接影响 5.曝智元完成数十亿元新融资，估值超600亿元 6.vivo撤销GTM部，分设子系列GTM部门 7.传魏牌CEO赵永坡内部系统已无法搜到，微博已停更多日 8.OpenAI 新一轮融资遇阻，已调整为以 1.25 万亿美元估值筹集 200 亿美元 今日头条 英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片 当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。据他所知，Megaspeed 也没有将英伟达芯片转运至中国。 他强调，英伟达遵守所有适用的出口管制和国家安全法律，也没有向任何其认为存在或将会存在向中国转移芯片行为的客户出售受限芯片。同样，Megaspeed 也已否认存在向中国转运芯片的行为。 …"
+      "summary": "秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑。 天舆架构智慧运力平台，为未来运力而生 依托天舆架构的架构底蕴与造车积累，上汽通用五菱面向未来运力正向开发专属智慧运力平台。平台以高冗余、模块化、可拓展、可生长为设计理念，全周期可迭代、赋能千行百业，围绕安全控车、百变装备、柔性运营形成三大核心能力： 全域智控，安全高效： 新一代全线控智能底盘搭配AI车云协同电子电气架构，实现动力、制动、转向、通信多重冗余；灵眸智驾升级到面向L4级的解决方案，支持无图部署、配备物理AI模型，全场景覆盖。 运力随心，装备百变： 标准化硬件接口快速对接货柜、仓栅、冷藏等上装，电气与运营接口全面开放，可与无人机、具身智能、智能场站无缝打通。 柔性部署，轻松运营： 依托原生云端CaaS（Capacity as a Service，运力即服务）系统，以AI数据驱动、智能调度、远程监控打通研发、交付、运营、服务全链路，过去一人守一台车，现在一人管一支车队。 以四大能力定义标准，智慧运力装备赋能终端物流 作为国内首批将车规级标准用于智慧运力装备的整车企业，上汽通用五菱以规模化量产体系入局终端物流赛道，装备具备四大能力： 规格高、品质好 ，全车规级正向研发、稳定耐造； 规模大、回报快 …"
     },
     {
-      "id": "nvidia-blog:2e82fccf90ea",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "publisher": "NVIDIA Blog",
-      "source_id": "nvidia-blog",
-      "evidence": "O",
-      "published": "2026-12-01",
-      "lane": "systems",
-      "score": 1.539,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.049,
-      "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]"
-    },
-    {
-      "id": "nvidia-blog:ff35a7aa8d8a",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "publisher": "NVIDIA Blog",
-      "source_id": "nvidia-blog",
-      "evidence": "O",
-      "published": "2026-12-01",
+      "id": "the-robot-report:31990290bf16",
+      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+      "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+      "publisher": "The Robot Report",
+      "source_id": "the-robot-report",
+      "evidence": "M",
+      "published": "2026-12-03",
       "lane": "hardware",
-      "score": 1.482,
+      "score": 1.182,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]"
+      "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms."
+    },
+    {
+      "id": "nvidia-blog:bf6d309d265a",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "publisher": "NVIDIA Blog",
+      "source_id": "nvidia-blog",
+      "evidence": "O",
+      "published": "2026-12-02",
+      "lane": "simeval",
+      "score": 1.135,
+      "numbers": [],
+      "signals": [
+        "press_release"
+      ],
+      "heat": 0.0,
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]"
     }
   ],
   "lane_counts": {
     "foundation": 12,
-    "data": 6,
-    "training": 1,
+    "data": 5,
+    "training": 2,
     "simeval": 9,
-    "edge": 5,
+    "edge": 7,
     "safety": 3,
-    "systems": 5,
+    "systems": 4,
     "hardware": 8
   },
   "evidence_mix": {
-    "O": 6,
-    "R": 31,
-    "M": 12
+    "O": 7,
+    "R": 30,
+    "M": 13
   },
   "fetch": {
-    "items": 666,
-    "attempted": 21,
-    "answered": 21,
+    "items": 685,
+    "attempted": 25,
+    "answered": 25,
     "failed": [],
     "fallback": [],
     "unavailable": [],
-    "robots_skipped": [
-      "tri"
-    ],
-    "robots_reasons": {
-      "tri": "forbidden"
-    },
+    "robots_skipped": [],
+    "robots_reasons": {},
     "robots_detail": {},
     "robots_newly_denied": {},
     "failed_reasons": {},
@@ -218,11 +218,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 33,
+      "hn_stories": 30,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 96,
+      "arxiv": 104,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -230,6 +230,7 @@
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
+      "tri": 10,
       "leiphone": 20,
       "openai": 21,
       "bair": 7,
@@ -241,16 +242,25 @@
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
-      "github-mujoco": 1
+      "github-mujoco": 1,
+      "1x": 1
     },
     "page_watch": {
       "enabled": true,
-      "attempted": [],
-      "checked": [],
+      "attempted": [
+        "figure",
+        "1x",
+        "unitree"
+      ],
+      "checked": [
+        "figure",
+        "1x",
+        "unitree"
+      ],
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 0
+      "items": 1
     }
   },
   "baseline_count": 29,

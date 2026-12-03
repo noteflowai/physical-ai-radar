@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-03
+### Today's radar · 2026-12-04
 
-`Generated: 2026-12-02 22:51 UTC` ｜ `Window: papers 2026-11-29 → 2026-12-03 · posts 2026-11-03 → 2026-12-03 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-03 23:40 UTC` ｜ `Window: papers 2026-11-30 → 2026-12-04 · posts 2026-11-04 → 2026-12-04 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)**<br>`98.36%`&nbsp; `99.63%`<br><sub>Simulation & evaluation · arXiv 2612.02290 · 2026‑12‑01</sub> |
-| 02<br>🔵&nbsp;`R` | **[Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)**<br>`97.2%`&nbsp; `98.4%`&nbsp; `60%`<br><sub>Foundation models · arXiv 2612.01298 · 2026‑12‑01</sub> |
-| 03<br>🔵&nbsp;`R` | **[HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation](https://arxiv.org/abs/2612.01281)**<br>`34.1%`&nbsp; `22.73%`&nbsp; `13.1%`<br><sub>Systems & orchestration · arXiv 2612.01281 · 2026‑12‑01</sub> |
-| 04<br>🔵&nbsp;`R` | **[DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation](https://arxiv.org/abs/2612.01719)**<br>`3.2x`&nbsp; `11.1x`&nbsp; `4.9x`<br><sub>Foundation models · arXiv 2612.01719 · 2026‑12‑01</sub> |
-| 05<br>🟡&nbsp;`M` | **[OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型](https://www.qbitai.com/2026/12/514400.html)**<br><sub>Edge & real-time · 量子位 QbitAI · 2026‑12‑02</sub> |
-| 06<br>🟡&nbsp;`M` | **[娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才](https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html)**<br><sub>Safety, permissions & compliance · 雷峰网 Leiphone · 2026‑12‑02</sub> |
-| 07<br>🟢&nbsp;`O` | **[NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/)**<br><sub>Systems & orchestration · NVIDIA Blog · 2026‑12‑01</sub> |
-| 08<br>🟢&nbsp;`O` | **[Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research](https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/)**<br><sub>Embodiment & supply chain · NVIDIA Blog · 2026‑12‑01</sub> |
+| 01<br>🔵&nbsp;`R` | **[AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment](https://arxiv.org/abs/2612.03001)**<br>`1.17 Hz`<br><sub>Edge & real-time · arXiv 2612.03001 · 2026‑12‑02</sub> |
+| 02<br>🔵&nbsp;`R` | **[MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)**<br>`0.4%`&nbsp; `77.8%`&nbsp; `75.9%`<br><sub>Simulation & evaluation · arXiv 2612.03290 · 2026‑12‑02</sub> |
+| 03<br>🔵&nbsp;`R` | **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>`0.2%`&nbsp; `70.6%`&nbsp; `71.6%`<br><sub>Training & self-improvement · arXiv 2612.02557 · 2026‑12‑01</sub> |
+| 04<br>🔵&nbsp;`R` | **[LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534)**<br>`74.4%`&nbsp; `44.4%`&nbsp; `381 ms`<br><sub>Edge & real-time · arXiv 2612.03534 · 2026‑12‑02</sub> |
+| 05<br>🟡&nbsp;`M` | **[75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)**<br>`75.7%`<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑02</sub> |
+| 06<br>🟡&nbsp;`M` | **[车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速](https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑03</sub> |
+| 07<br>🟡&nbsp;`M` | **[U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑03</sub> |
+| 08<br>🟢&nbsp;`O` | **[NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)**<br><sub>Simulation & evaluation · NVIDIA Blog · 2026‑12‑02</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **GigaEvo-Robotics** — `AI draft` Teams still debugging long-horizon manipulation controllers one task at a time should look at this capability-reuse approach; the authors self-report 98.36% across 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original, and while real-robot experiments are flagged, the quoted figures are those two benchmarks.
-2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — `AI draft` If you already ship an action-chunking VLA such as π0.5, this generation scheme is worth a trial: the authors self-report lifting the π0.5 baseline from 97.2% to 98.4% and an average success rate from 60% to 78%, without the page saying which figure is real-robot.
-3. **HarnessNav-0** — `AI draft` For robots that must navigate and interact in partially observable, changing spaces, an agentic framework belongs on the shortlist, but the self-reported success rates of 34.1% and 22.73%, despite 13.1% and 12.57% margins over compared models, are far from deployable reliability.
-4. **DyWAM** — `AI draft` Where the compute cost of imagining futures keeps a world action model off the robot, this preprint is worth reading: the authors self-report 3.2x to 11.1x fewer per-episode FLOPs and 4.9x lower latency, while describing the 98.85% success rate as competitive, so the selling point is compute cost.
-5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — `AI draft` Anyone shortlisting suppliers of on-device multimodal foundation models can add OmAI to the watch list, but this is a secondary funding report with no performance or deployment figures, so it shows investor interest in the approach rather than proven capability.
-6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — `AI draft` Teams buying or exporting legged robots across borders should start checking export-control exposure: this secondary digest reports Unitree assessing the impact of export controls on some legged robots while UBTech says it sees no direct effect; confirm scope against official texts.
-7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — `AI draft` Teams training or serving large robot models on AWS can now plan around generally available EC2 P7 instances on Vera Rubin, including NVL72 systems, but this first-party post gives no price or performance figures, so the case for moving still needs your own benchmarks.
-8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — `AI draft` For robot builders this changes no decision yet: the first-party excerpt covers AI for biomedical research and specialized care and names no robot, hardware or deployment, so wait for a concrete physical system in the source before acting on it.
+1. **AeroVLA+** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
+2. **MetricBridge** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
+3. **Neso** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
+4. **LongContextVLA** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
+5. **75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩** — Secondary report, so check the primary source before citing; the text gives figures. Watch whether it cuts the data a new task or embodiment needs.
+6. **车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+7. **U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+8. **NVIDIA’s Rev Lebaredian** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-03.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-04.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

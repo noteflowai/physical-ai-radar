@@ -13,6 +13,321 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.03001",
+      "url": "https://arxiv.org/abs/2612.03001",
+      "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.03001 · 2026-12-02<br><b>Key numbers</b>: 1.17 Hz<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.03001 · 2026-12-02\nKey numbers: 1.17 Hz\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nVision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments.\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments.",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.03001"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "arxiv:2612.03001",
+        "url": "https://arxiv.org/abs/2612.03001",
+        "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+        "publisher": "arXiv 2612.03001",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-12-02",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [
+          "1.17 Hz"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.03290",
+      "url": "https://arxiv.org/abs/2612.03290",
+      "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.03290 · 2026-12-02<br><b>Key numbers</b>: 0.4% · 77.8% · 75.9% · 55.2%<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights</p>\n<blockquote>Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.03290 · 2026-12-02\nKey numbers: 0.4% · 77.8% · 75.9% · 55.2%\nSignals: quantitative results · real-robot experiments · open code or weights\n\nRobot manipulation depends on metric state: object and end-effector positions and orientations in physical units.\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units.",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.03290"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "arxiv:2612.03290",
+        "url": "https://arxiv.org/abs/2612.03290",
+        "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+        "publisher": "arXiv 2612.03290",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-02",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [
+          "0.4%",
+          "77.8%",
+          "75.9%",
+          "55.2%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot",
+          "open_release"
+        ],
+        "excerpt": "Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.02557",
+      "url": "https://arxiv.org/abs/2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.02557 · 2026-12-01<br><b>Key numbers</b>: 0.2% · 70.6% · 71.6% · 67.8%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2612.02557 · 2026-12-01\nKey numbers: 0.2% · 70.6% · 71.6% · 67.8%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights\n\nWe introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation.\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation.",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.02557"
+        }
+      ],
+      "tags": [
+        "Training & self-improvement (RL / post-training)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "arxiv:2612.02557",
+        "url": "https://arxiv.org/abs/2612.02557",
+        "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+        "publisher": "arXiv 2612.02557",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "training",
+        "published": "2026-12-01",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [
+          "0.2%",
+          "70.6%",
+          "71.6%",
+          "67.8%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "open_release"
+        ],
+        "excerpt": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.03534",
+      "url": "https://arxiv.org/abs/2612.03534",
+      "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.03534 · 2026-12-02<br><b>Key numbers</b>: 74.4% · 44.4% · 381 ms · 824 ms<br><b>Signals</b>: quantitative results · closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.03534 · 2026-12-02\nKey numbers: 74.4% · 44.4% · 381 ms · 824 ms\nSignals: quantitative results · closed-loop success reported · latency or control-rate numbers\n\nMany robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames.\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames.",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.03534"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "arxiv:2612.03534",
+        "url": "https://arxiv.org/abs/2612.03534",
+        "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+        "publisher": "arXiv 2612.03534",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-12-02",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [
+          "74.4%",
+          "44.4%",
+          "381 ms",
+          "824 ms"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "latency"
+        ],
+        "excerpt": "Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:3a1a4d0318b1",
+      "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+      "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-02<br><b>Key numbers</b>: 75.7%<br><b>Signals</b>: quantitative results</p>\n<blockquote>robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-02\nKey numbers: 75.7%\nSignals: quantitative results\n\nrobot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "leiphone:3a1a4d0318b1",
+        "url": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+        "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "foundation",
+        "published": "2026-12-02",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [
+          "75.7%"
+        ],
+        "signals": [
+          "numbers"
+        ],
+        "excerpt": "robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:97d58df72f2c",
+      "url": "https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html",
+      "title": "车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-03<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-03\nSignals: industry event (funding, M&A, listing, production, policy)\n\n秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑。\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑。",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "leiphone:97d58df72f2c",
+        "url": "https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html",
+        "title": "车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-03",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "industry_event"
+        ],
+        "excerpt": "秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:31990290bf16",
+      "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+      "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-12-03</p>\n<blockquote>Agility&#x27;s Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: The Robot Report · 2026-12-03\n\nAgility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "The Robot Report"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "the-robot-report:31990290bf16",
+        "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+        "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+        "publisher": "The Robot Report",
+        "source_id": "the-robot-report",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-03",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:nvidia-blog:bf6d309d265a",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [O]<br><b>Source</b>: NVIDIA Blog · 2026-12-02<br><b>Signals</b>: press release</p>\n<blockquote>The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html\">Full radar for 2026-12-04</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [O]\nSource: NVIDIA Blog · 2026-12-02\nSignals: press release\n\nThe last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and…\n\nFull radar for 2026-12-04: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-04.en.html",
+      "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and…",
+      "date_published": "2026-12-03T23:40:00Z",
+      "authors": [
+        {
+          "name": "NVIDIA Blog"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-04",
+        "id": "nvidia-blog:bf6d309d265a",
+        "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+        "publisher": "NVIDIA Blog",
+        "source_id": "nvidia-blog",
+        "evidence": "O",
+        "lane": "simeval",
+        "published": "2026-12-02",
+        "radar_published": "2026-12-03T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "press_release"
+        ],
+        "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and…"
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.02290",
       "url": "https://arxiv.org/abs/2612.02290",
       "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
@@ -3597,309 +3912,6 @@
           "closed_loop"
         ],
         "excerpt": "Underwater navigation requires translating visual spatial cues into motion, yet marine vision-language datasets rarely include paired robot trajectories."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:7b38022a69e8",
-      "url": "https://aws.amazon.com/blogs/physical-ai/train-vla-models-with-hugging-face-lerobot-on-amazon-sagemaker-ai/",
-      "title": "Train VLA models with Hugging Face LeRobot on Amazon SageMaker AI",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [O]<br><b>Source</b>: AWS Physical AI Blog · 2026-11-19</p>\n<blockquote>Introduction Physical AI is AI that acts in the physical world. Where a chatbot generates text and an agent calls APIs, a Physical AI system perceives its surroundings through sensors, reasons about objects and spatial relationships, acts…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-20.en.html\">Full radar for 2026-11-20</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [O]\nSource: AWS Physical AI Blog · 2026-11-19\n\nIntroduction Physical AI is AI that acts in the physical world. Where a chatbot generates text and an agent calls APIs, a Physical AI system perceives its surroundings through sensors, reasons about objects and spatial relationships, acts…\n\nFull radar for 2026-11-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-20.en.html",
-      "summary": "Introduction Physical AI is AI that acts in the physical world. Where a chatbot generates text and an agent calls APIs, a Physical AI system perceives its surroundings through sensors, reasons about objects and spatial relationships, acts…",
-      "date_published": "2026-11-19T23:40:00Z",
-      "authors": [
-        {
-          "name": "AWS Physical AI Blog"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-20",
-        "id": "aws-physical-ai:7b38022a69e8",
-        "url": "https://aws.amazon.com/blogs/physical-ai/train-vla-models-with-hugging-face-lerobot-on-amazon-sagemaker-ai/",
-        "title": "Train VLA models with Hugging Face LeRobot on Amazon SageMaker AI",
-        "publisher": "AWS Physical AI Blog",
-        "source_id": "aws-physical-ai",
-        "evidence": "O",
-        "lane": "foundation",
-        "published": "2026-11-19",
-        "radar_published": "2026-11-19T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "Introduction Physical AI is AI that acts in the physical world. Where a chatbot generates text and an agent calls APIs, a Physical AI system perceives its surroundings through sensors, reasons about objects and spatial relationships, acts…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:1x:8c065761a6aa",
-      "url": "https://www.1x.tech/discover/vikram-vp-operations",
-      "title": "Welcoming Vikram Kothari as VP of OperationsVikram joins 1X after over eight years at SpaceX leading Dragon, Starship, Raptor, and Launch Avionics supply chain orgs.AUG 07 '251X",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [O]<br><b>Source</b>: 1X Discover · 2026-11-19</p>\n<blockquote>View More # ExperienceNEO</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-20.en.html\">Full radar for 2026-11-20</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [O]\nSource: 1X Discover · 2026-11-19\n\nView More # ExperienceNEO\n\nFull radar for 2026-11-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-20.en.html",
-      "summary": "View More # ExperienceNEO",
-      "date_published": "2026-11-19T23:40:00Z",
-      "authors": [
-        {
-          "name": "1X Discover"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-20",
-        "id": "1x:8c065761a6aa",
-        "url": "https://www.1x.tech/discover/vikram-vp-operations",
-        "title": "Welcoming Vikram Kothari as VP of OperationsVikram joins 1X after over eight years at SpaceX leading Dragon, Starship, Raptor, and Launch Avionics supply chain orgs.AUG 07 '251X",
-        "publisher": "1X Discover",
-        "source_id": "1x",
-        "evidence": "O",
-        "lane": "hardware",
-        "published": "2026-11-19",
-        "radar_published": "2026-11-19T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "View More # ExperienceNEO"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:mit-news-robotics:62626f8cbcfd",
-      "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-      "title": "This featherweight, flying robot carries its own sensors and computers",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [O]<br><b>Source</b>: MIT News (Robotics) · 2026-11-18</p>\n<blockquote>The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-20.en.html\">Full radar for 2026-11-20</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [O]\nSource: MIT News (Robotics) · 2026-11-18\n\nThe speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.\n\nFull radar for 2026-11-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-20.en.html",
-      "summary": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance.",
-      "date_published": "2026-11-19T23:40:00Z",
-      "authors": [
-        {
-          "name": "MIT News (Robotics)"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-20",
-        "id": "mit-news-robotics:62626f8cbcfd",
-        "url": "https://news.mit.edu/2026/featherweight-flying-robot-carries-its-own-sensors-and-computers-1118",
-        "title": "This featherweight, flying robot carries its own sensors and computers",
-        "publisher": "MIT News (Robotics)",
-        "source_id": "mit-news-robotics",
-        "evidence": "O",
-        "lane": "hardware",
-        "published": "2026-11-18",
-        "radar_published": "2026-11-19T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "The speedy microrobot flies without an attached motion-capture system, moving it closer to applications like agriculture or industrial surveillance."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.21143",
-      "url": "https://arxiv.org/abs/2611.21143",
-      "title": "WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.21143 · 2026-11-16<br><b>Key numbers</b>: 1,000 hours · 43.61 FPS · 171 FPS<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Human manipulation data are widely used to train robots for human-like dexterity. However, low-cost, large-scale collection in the wild remains challenging.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html\">Full radar for 2026-11-19</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.21143 · 2026-11-16\nKey numbers: 1,000 hours · 43.61 FPS · 171 FPS\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nHuman manipulation data are widely used to train robots for human-like dexterity. However, low-cost, large-scale collection in the wild remains challenging.\n\nFull radar for 2026-11-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html",
-      "summary": "Human manipulation data are widely used to train robots for human-like dexterity. However, low-cost, large-scale collection in the wild remains challenging.",
-      "date_published": "2026-11-18T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.21143"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-19",
-        "id": "arxiv:2611.21143",
-        "url": "https://arxiv.org/abs/2611.21143",
-        "title": "WinDEX: Metric 3D Hand Motion Reconstruction in the Wild for Dexterous Teleoperation and Policy Learning",
-        "publisher": "arXiv 2611.21143",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-11-16",
-        "radar_published": "2026-11-18T23:40:00Z",
-        "numbers": [
-          "1,000 hours",
-          "43.61 FPS",
-          "171 FPS"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "latency"
-        ],
-        "excerpt": "Human manipulation data are widely used to train robots for human-like dexterity. However, low-cost, large-scale collection in the wild remains challenging."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.22691",
-      "url": "https://arxiv.org/abs/2611.22691",
-      "title": "Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.22691 · 2026-11-17<br><b>Key numbers</b>: 85%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>World models (WMs) generate driving scenarios beyond recorded logs, enabling the training and evaluation of autonomous driving systems in unseen interactions.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html\">Full radar for 2026-11-19</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.22691 · 2026-11-17\nKey numbers: 85%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nWorld models (WMs) generate driving scenarios beyond recorded logs, enabling the training and evaluation of autonomous driving systems in unseen interactions.\n\nFull radar for 2026-11-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html",
-      "summary": "World models (WMs) generate driving scenarios beyond recorded logs, enabling the training and evaluation of autonomous driving systems in unseen interactions.",
-      "date_published": "2026-11-18T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.22691"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-19",
-        "id": "arxiv:2611.22691",
-        "url": "https://arxiv.org/abs/2611.22691",
-        "title": "Making the World React Realistically: A Closed-Loop Interactive World Model for Autonomous Driving",
-        "publisher": "arXiv 2611.22691",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-17",
-        "radar_published": "2026-11-18T23:40:00Z",
-        "numbers": [
-          "85%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "World models (WMs) generate driving scenarios beyond recorded logs, enabling the training and evaluation of autonomous driving systems in unseen interactions."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.21607",
-      "url": "https://arxiv.org/abs/2611.21607",
-      "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.21607 · 2026-11-16<br><b>Key numbers</b>: 10 demonstrations · 87.8% · 85.6% · 45.1%<br><b>Signals</b>: quantitative results · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Frontier Vision-Language Models (VLMs) such as GPT-6 Astra have demonstrated remarkable capabilities in robot control, suggesting that broad pretraining provides knowledge valuable for physical action.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html\">Full radar for 2026-11-19</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.21607 · 2026-11-16\nKey numbers: 10 demonstrations · 87.8% · 85.6% · 45.1%\nSignals: quantitative results · real-robot experiments · latency or control-rate numbers\n\nFrontier Vision-Language Models (VLMs) such as GPT-6 Astra have demonstrated remarkable capabilities in robot control, suggesting that broad pretraining provides knowledge valuable for physical action.\n\nFull radar for 2026-11-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html",
-      "summary": "Frontier Vision-Language Models (VLMs) such as GPT-6 Astra have demonstrated remarkable capabilities in robot control, suggesting that broad pretraining provides knowledge valuable for physical action.",
-      "date_published": "2026-11-18T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.21607"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-19",
-        "id": "arxiv:2611.21607",
-        "url": "https://arxiv.org/abs/2611.21607",
-        "title": "ScaleVLA: Scaling Vision-Language-Action Models to 552 Billion Parameters",
-        "publisher": "arXiv 2611.21607",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-11-16",
-        "radar_published": "2026-11-18T23:40:00Z",
-        "numbers": [
-          "10 demonstrations",
-          "87.8%",
-          "85.6%",
-          "45.1%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "latency"
-        ],
-        "excerpt": "Frontier Vision-Language Models (VLMs) such as GPT-6 Astra have demonstrated remarkable capabilities in robot control, suggesting that broad pretraining provides knowledge valuable for physical action."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.22998",
-      "url": "https://arxiv.org/abs/2611.22998",
-      "title": "Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model",
-      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.22998 · 2026-11-17<br><b>Key numbers</b>: 16,106 parameters · 3.99% · 0.83%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>In automated driving, world models provide future scene predictions for evaluating candidate trajectories, but fixed selection rules may not capture scene-dependent trade-offs.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html\">Full radar for 2026-11-19</a></p>",
-      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2611.22998 · 2026-11-17\nKey numbers: 16,106 parameters · 3.99% · 0.83%\nSignals: quantitative results · real-robot experiments\n\nIn automated driving, world models provide future scene predictions for evaluating candidate trajectories, but fixed selection rules may not capture scene-dependent trade-offs.\n\nFull radar for 2026-11-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html",
-      "summary": "In automated driving, world models provide future scene predictions for evaluating candidate trajectories, but fixed selection rules may not capture scene-dependent trade-offs.",
-      "date_published": "2026-11-18T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.22998"
-        }
-      ],
-      "tags": [
-        "Training & self-improvement (RL / post-training)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-19",
-        "id": "arxiv:2611.22998",
-        "url": "https://arxiv.org/abs/2611.22998",
-        "title": "Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model",
-        "publisher": "arXiv 2611.22998",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "training",
-        "published": "2026-11-17",
-        "radar_published": "2026-11-18T23:40:00Z",
-        "numbers": [
-          "16,106 parameters",
-          "3.99%",
-          "0.83%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot"
-        ],
-        "excerpt": "In automated driving, world models provide future scene predictions for evaluating candidate trajectories, but fixed selection rules may not capture scene-dependent trade-offs."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:8f53a737368e",
-      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-for-autonomous-fleet-operations-multi-robot-task-planning-on-aws/",
-      "title": "Physical AI for autonomous fleet operations: multi-robot task planning on AWS",
-      "content_html": "<p><b>Lane</b>: Systems &amp; orchestration (long-horizon / multi-policy)<br><b>Evidence</b>: [O]<br><b>Source</b>: AWS Physical AI Blog · 2026-11-18</p>\n<blockquote>The International Federation of Robotics counts more than five million industrial robots at work worldwide, and nearly half of the almost 250,000 professional service robots shipped in 2025 were for transport and logistics.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html\">Full radar for 2026-11-19</a></p>",
-      "content_text": "Lane: Systems & orchestration (long-horizon / multi-policy)\nEvidence: [O]\nSource: AWS Physical AI Blog · 2026-11-18\n\nThe International Federation of Robotics counts more than five million industrial robots at work worldwide, and nearly half of the almost 250,000 professional service robots shipped in 2025 were for transport and logistics.\n\nFull radar for 2026-11-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-19.en.html",
-      "summary": "The International Federation of Robotics counts more than five million industrial robots at work worldwide, and nearly half of the almost 250,000 professional service robots shipped in 2025 were for transport and logistics.",
-      "date_published": "2026-11-18T23:40:00Z",
-      "authors": [
-        {
-          "name": "AWS Physical AI Blog"
-        }
-      ],
-      "tags": [
-        "Systems & orchestration (long-horizon / multi-policy)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-19",
-        "id": "aws-physical-ai:8f53a737368e",
-        "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-for-autonomous-fleet-operations-multi-robot-task-planning-on-aws/",
-        "title": "Physical AI for autonomous fleet operations: multi-robot task planning on AWS",
-        "publisher": "AWS Physical AI Blog",
-        "source_id": "aws-physical-ai",
-        "evidence": "O",
-        "lane": "systems",
-        "published": "2026-11-18",
-        "radar_published": "2026-11-18T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "The International Federation of Robotics counts more than five million industrial robots at work worldwide, and nearly half of the almost 250,000 professional service robots shipped in 2025 were for transport and logistics."
       }
     }
   ]
