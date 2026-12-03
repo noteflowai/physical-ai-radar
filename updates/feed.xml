@@ -5,6 +5,15 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when a promptfoo gradingResult.componentResults entry or its assertion is not an object</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.7/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.7/</guid>
+      <description>The promptfoo loader behind evalarc diff (_promptfoo in src/evalarc/results_diff.py) now checks gradingResult.componentResults in its per-row pre-pass. The check covers every row whose gradingResult is a truthy object, including provider-error rows (failureReason 2). Loading stops with a ValueError before any case is built when the container is truthy but not an array, when an entry is not an object, or when an entry's truthy assertion is not an object. The message names the JSON field path, the JSON type found and the row's test label, and tells the user to re-export with promptfoo eval --output. Missing or falsy containers and null entry assertions load as before.
+
+The controller ran the checks. The author ran nothing. In the pre-fix acceptance run, 11 of the 15 new tests in tests/test_feature_9dfc92afdc7e.py failed. Ten raised AttributeError or TypeError from _promptfoo_graders or the scoring path. One provider-error case loaded instead of raising ValueError (DID NOT RAISE). The 4 tests that passed cover inputs that should still load. On candidate commit 573c01c, the controller ran the new tests, the full pytest suite, ruff check, ruff format --check, scripts/build_site.py and scripts/check_site.cjs, and all exited 0.</description>
+      <pubDate>Thu, 03 Dec 2026 18:30:18 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when a promptfoo result row, its testCase or its gradingResult is not a JSON object</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.6/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.6/</guid>
