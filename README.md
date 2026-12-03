@@ -81,14 +81,14 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **GigaEvo-Robotics** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
-2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
-3. **HarnessNav-0** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在没有人工重置的长程任务中是否可靠。
-4. **DyWAM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
-5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
-6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它对认证和上线审批意味着什么。
-7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — 一手官方发布；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
-8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+1. **GigaEvo-Robotics** — `AI 起草` 如果团队还在逐个任务调试长程操作控制器，值得看看这套复用已有能力的做法；作者自报在 90 个 MIKASA-Robo-VLA 任务上达到 98.36%、RoboMME Original 上 99.63%，页面标注有真机实验，但引用的数字都来自这两个基准。
+2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — `AI 起草` 已在用 π0.5 这类动作分块 VLA 的团队可以评估这种生成方式：作者自报 π0.5 基线从 97.2% 提到 98.4%，另有平均成功率从 60% 升到 78%；页面未说明哪组数字来自真机。
+3. **HarnessNav-0** — `AI 起草` 需要在部分可观测、状态会变化的环境里边导航边交互的机器人，可以把智能体式框架列入候选；但作者自报成功率只有 34.1% 和 22.73%，虽领先对比模型 13.1% 和 12.57%，离可部署的可靠性仍远。
+4. **DyWAM** — `AI 起草` 如果世界动作模型的“想象”算力是上线的主要障碍，这篇值得细读：作者自报每回合 FLOPs 降低 3.2x 到 11.1x、延迟低 4.9x，成功率 98.85% 只被称为“有竞争力”，卖点在算力开销。
+5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — `AI 起草` 在挑选端侧原生多模态基础模型供应商时，可以把 OmAI 联汇放进观察名单；但这是二手报道，页面没有任何性能或部署数字，只能说明资本在押注这条路线，不能证明能力。
+6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — `AI 起草` 跨境采购或出口腿式机器人的团队应开始核查出口管制风险：据这份二手早报，宇树称正在评估“部分腿式机器人实施出口管制”的影响，优必选称无直接影响，具体范围仍需以官方文件为准。
+7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — `AI 起草` 在 AWS 上训练或部署大型机器人模型的团队，现在可以把基于 Vera Rubin 的 EC2 P7 实例（含 NVL72 系统）纳入算力规划；但这份官方发布没有给出价格或性能数字，是否值得迁移还要自己测。
+8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — `AI 起草` 对做机器人系统的人来说，这条暂时不改变任何决策：官方摘录只讲 AI 用于生物医学研究和专科医疗，没有提到机器人、硬件或部署，要等原文给出具体物理系统再评估。
 
 </details>
 

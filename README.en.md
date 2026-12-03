@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **GigaEvo-Robotics** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-3. **HarnessNav-0** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it holds up over long tasks without human resets.
-4. **DyWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch what it changes for certification and deployment approval.
-7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — First-party release; the text gives no figures. Watch whether it holds up over long tasks without human resets.
-8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.
+1. **GigaEvo-Robotics** — `AI draft` Teams still debugging long-horizon manipulation controllers one task at a time should look at this capability-reuse approach; the authors self-report 98.36% across 90 MIKASA-Robo-VLA tasks and 99.63% on RoboMME Original, and while real-robot experiments are flagged, the quoted figures are those two benchmarks.
+2. **Consecutive Action Chunks Generation for Vision-Language-Action Models** — `AI draft` If you already ship an action-chunking VLA such as π0.5, this generation scheme is worth a trial: the authors self-report lifting the π0.5 baseline from 97.2% to 98.4% and an average success rate from 60% to 78%, without the page saying which figure is real-robot.
+3. **HarnessNav-0** — `AI draft` For robots that must navigate and interact in partially observable, changing spaces, an agentic framework belongs on the shortlist, but the self-reported success rates of 34.1% and 22.73%, despite 13.1% and 12.57% margins over compared models, are far from deployable reliability.
+4. **DyWAM** — `AI draft` Where the compute cost of imagining futures keeps a world action model off the robot, this preprint is worth reading: the authors self-report 3.2x to 11.1x fewer per-episode FLOPs and 4.9x lower latency, while describing the 98.85% success rate as competitive, so the selling point is compute cost.
+5. **OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型** — `AI draft` Anyone shortlisting suppliers of on-device multimodal foundation models can add OmAI to the watch list, but this is a secondary funding report with no performance or deployment figures, so it shows investor interest in the approach rather than proven capability.
+6. **娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调…** — `AI draft` Teams buying or exporting legged robots across borders should start checking export-control exposure: this secondary digest reports Unitree assessing the impact of export controls on some legged robots while UBTech says it sees no direct effect; confirm scope against official texts.
+7. **NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Adva…** — `AI draft` Teams training or serving large robot models on AWS can now plan around generally available EC2 P7 instances on Vera Rubin, including NVL72 systems, but this first-party post gives no price or performance figures, so the case for moving still needs your own benchmarks.
+8. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders…** — `AI draft` For robot builders this changes no decision yet: the first-party excerpt covers AI for biomedical research and specialized care and names no robot, hardware or deployment, so wait for a concrete physical system in the source before acting on it.
 
 </details>
 

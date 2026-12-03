@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.02290" rel="noopener" target="_blank">GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots</a></h3>
 <p class="figure"><strong>98.36%</strong><span class="context">“where they achieve 98.36% success across 90”</span></p><p class="chips"><span class="chip">99.63%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 長期マニピュレーションの制御器をタスクごとに調整し直している現場には、既存能力を再利用するこの手法が参考になる。著者報告はMIKASA-Robo-VLAの90タスクで98.36%、RoboMME Originalで99.63%。実機実験の記載はあるが、引用された数値はこの2つのベンチマークのもの。</p>
 <p class="excerpt">Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.01298" rel="noopener" target="_blank">Consecutive Action Chunks Generation for Vision-Language-Action Models</a></h3>
 <p class="figure"><strong>97.2%</strong><span class="context">“the $π_{0.5}$ baseline from 97.2% to 98.4% across”</span></p><p class="chips"><span class="chip">98.4%</span><span class="chip">60%</span><span class="chip">78%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> π0.5のようなアクションチャンク型VLAを使っているなら、この生成方式は試す候補になる。著者報告ではπ0.5ベースラインが97.2%から98.4%へ、別に平均成功率が60%から78%へ向上。ただしどちらが実機の数値かはページから読み取れない。</p>
 <p class="excerpt">Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.01281" rel="noopener" target="_blank">HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation</a></h3>
 <p class="figure"><strong>34.1%</strong><span class="context">“achieving success rates of 34.1% and 22.73% on”</span></p><p class="chips"><span class="chip">22.73%</span><span class="chip">13.1%</span><span class="chip">12.57%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 部分観測で状態が変わる環境を移動しながら操作するロボットなら、エージェント型の枠組みは検討対象になる。ただ著者報告の成功率は34.1%と22.73%で、比較モデルを13.1%、12.57%上回るとはいえ、実運用の信頼性にはまだ遠い。</p>
 <p class="excerpt">Interactive navigation requires agents to jointly perform perception, navigation, and interaction in partially observable and state-changing environments.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.01719" rel="noopener" target="_blank">DyWAM: World Action Models with Imagination Dynamics for Efficient Robotic Manipulation</a></h3>
 <p class="figure"><strong>3.2x</strong><span class="context">“reduces per-episode FLOPs by 3.2x to 11.1x and”</span></p><p class="chips"><span class="chip">11.1x</span><span class="chip">4.9x</span><span class="chip">98.85%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 未来を想像する計算コストが世界行動モデルの実機搭載を妨げているなら読む価値がある。著者報告ではエピソードあたりFLOPsが3.2x〜11.1x減り、遅延は4.9x低い。成功率98.85%は「競争力がある」という表現に留まり、売りは計算コストの削減だ。</p>
 <p class="excerpt">World Action Models (WAMs) have demonstrated strong generalization in robotic manipulation by imagining how scenes will evolve and using these imagined futures to guide their actions.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.qbitai.com/2026/12/514400.html" rel="noopener" target="_blank">OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> オンデバイスのマルチモーダル基盤モデルの調達先を探しているなら、OmAIを注視対象に加えてよい。ただし二次報道の資金調達記事で、性能や導入の数値はなく、示しているのは投資家の関心であって実力の裏付けではない。</p>
 <p class="excerpt">OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html" rel="noopener" target="_blank">娃哈哈再起风波！核心基地停工17天，有员工称月薪只剩400元；黄仁勋回应和黄乐等一系列调查指控；曝DeepSeek招聘具身智能人才</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。認証や導入承認に何が変わるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 脚式ロボットを国境を越えて調達・輸出するチームは、輸出管理の影響を確認し始めるべきだ。この二次報道のまとめによれば、Unitreeは一部脚式ロボットへの輸出管理の影響を評価中、UBTechは直接の影響なしとしている。対象範囲は公式文書で確認を。</p>
 <p class="excerpt">要闻提示 1.英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片 2.宗馥莉接手娃哈哈后再起风波！核心基地停工17天，有员工称月薪到手只剩400元 3.梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才 4.宇树科技称正在评估“部分腿式机器人实施出口管制”影响，优必选称无直接影响 5.曝智元完成数十亿元新融资，估值超600亿元 6.vivo撤销GTM部，分设子系列GTM部门…</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/" rel="noopener" target="_blank">NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> AWSで大規模なロボットモデルを学習・推論しているチームは、Vera Rubin搭載のEC2 P7（NVL72システムを含む）を計算資源の計画に入れられる。ただ公式発表に価格や性能の数値はなく、移行の判断には自前の計測が要る。</p>
 <p class="excerpt">Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference…</p>
 <footer>
 <span class="source">NVIDIA Blog · 2026-12-01</span>
@@ -206,7 +206,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/" rel="noopener" target="_blank">Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ロボット開発者にとって、現時点で判断を変える材料はない。公式の抜粋はAIによる生物医学研究と専門医療に触れるだけで、ロボットやハードウェア、導入の話は出てこない。具体的な物理システムが示されてから評価すれば足りる。</p>
 <p class="excerpt">NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.</p>
 <footer>
 <span class="source">NVIDIA Blog · 2026-12-01</span>
