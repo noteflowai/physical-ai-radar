@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-04
+### 本日のレーダー · 2026-12-05
 
-`生成時刻: 2026-12-03 23:40 UTC` ｜ `対象期間: 論文 2026-11-30 → 2026-12-04 · ブログ・報道 2026-11-04 → 2026-12-04 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-04 23:40 UTC` ｜ `対象期間: 論文 2026-12-01 → 2026-12-05 · ブログ・報道 2026-11-05 → 2026-12-05 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment](https://arxiv.org/abs/2612.03001)**<br>`1.17 Hz`<br><sub>エッジとリアルタイム · arXiv 2612.03001 · 2026‑12‑02</sub> |
-| 02<br>🔵&nbsp;`R` | **[MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)**<br>`0.4%`&nbsp; `77.8%`&nbsp; `75.9%`<br><sub>シミュレーションと評価 · arXiv 2612.03290 · 2026‑12‑02</sub> |
-| 03<br>🔵&nbsp;`R` | **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>`0.2%`&nbsp; `70.6%`&nbsp; `71.6%`<br><sub>学習と自己改善 · arXiv 2612.02557 · 2026‑12‑01</sub> |
-| 04<br>🔵&nbsp;`R` | **[LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534)**<br>`74.4%`&nbsp; `44.4%`&nbsp; `381 ms`<br><sub>エッジとリアルタイム · arXiv 2612.03534 · 2026‑12‑02</sub> |
-| 05<br>🟡&nbsp;`M` | **[75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)**<br>`75.7%`<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑02</sub> |
-| 06<br>🟡&nbsp;`M` | **[车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速](https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑03</sub> |
-| 07<br>🟡&nbsp;`M` | **[U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑03</sub> |
-| 08<br>🟢&nbsp;`O` | **[NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)**<br><sub>シミュレーションと評価 · NVIDIA Blog · 2026‑12‑02</sub> |
+| 01<br>🔵&nbsp;`R` | **[PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision](https://arxiv.org/abs/2612.05027)**<br>`100 Hz`&nbsp; `86.9%`&nbsp; `15.0%`<br><sub>基盤モデル · arXiv 2612.05027 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317)**<br>`59.0%`&nbsp; `61.1%`<br><sub>シミュレーションと評価 · arXiv 2612.05317 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation](https://arxiv.org/abs/2612.05221)**<br>`40%`&nbsp; `39%`<br><sub>学習と自己改善 · arXiv 2612.05221 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)**<br>`10 hours`<br><sub>学習と自己改善 · arXiv 2612.06021 · 2026‑12‑03</sub> |
+| 05<br>🟡&nbsp;`M` | **[Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**<br><sub>ハードウェアとサプライチェーン · IEEE Spectrum Robotics · 2026‑12‑04</sub> |
+| 06<br>🟡&nbsp;`M` | **[e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)**<br><sub>エッジとリアルタイム · The Robot Report · 2026‑12‑03</sub> |
+| 07<br>🟡&nbsp;`M` | **[IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长](https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑04</sub> |
+| 08<br>🟡&nbsp;`M` | **[认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布](https://www.qbitai.com/2026/12/514888.html)**<br><sub>システムとオーケストレーション · 量子位 QbitAI · 2026‑12‑04</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **AeroVLA+** — `AI 下書き` 端から端までのVLAをドローン航法に載せる前に、著者報告の推論レート1.17 Hzを自機の飛行制御周期と照らし合わせ、推論の合間の連続制御をどこまで下位制御で補うかを見極めたい。
-2. **MetricBridge** — `AI 下書き` 凍結した身体性モデルから物理単位の位置姿勢を得たいなら、全体の微調整より先に、パラメータの約0.4%だけを学習する読み出しを試す価値がある。WidowXでの77.8%は著者報告で、どれが実機の数値かはページから分からない。
-3. **Neso** — `AI 下書き` 閉ループ操作エージェントの基盤モデルを選ぶ際、オープンウェイトの4B版が71.6%と、強化学習後の27B版の70.6%に並ぶという著者報告は小型化の根拠になりうる。ただし、どのタスク群での率かはページに書かれていない。
-4. **LongContextVLA** — `AI 下書き` 長い記憶には遅延の代償がある。著者計測で視覚トークン258kで381 ms、百万トークンで824 msのため、こうしたモデルは高速な制御ループの外に置く設計が前提になる。実機結果も計測ハードウェアもページには記載がない。
-5. **75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩** — `AI 下書き` このランキング成績は報道経由の情報。千诀のPoliActを長期タスク用エージェントの候補に入れる前に、75.7%をLADDER-Lite側の評価条件で確認したい。抜粋からは実機が関わるかどうか分からない。
-6. **车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速** — `AI 下書き` 自動車メーカーが車載グレード基準で輸送装備を開発しており、自動車のサプライチェーンを持つ新たな供給元として調達側の検討対象になる。ただし二次報道で、抜粋には装備の形態も受注の詳細もないため、五菱の一次情報を確認したい。
-7. **U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections** — `AI 下書き` Digitは試験段階で、Asylon Roboticsの既存プラットフォームを補う形で細かな手作業を担う。点検システムを組む側にはこの分担が参考になるが、二次報道が伝えるのは試験であり、配備と見なすのは結果を待ってからにしたい。
-8. **NVIDIA’s Rev Lebaredian** — `AI 下書き` NVIDIAのスタックで人型ロボットを開発するチームは、GTCワシントンで発表された新しいオープンモデルを追っておきたい。ただし抜粋はモデル名の手前で切れており数値もないため、計画に反映する前に原文で中身を確かめる必要がある。
+1. **PEACH** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+2. **Pass-Critic** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **StriPE** — 査読前のプレプリント。本文に実機での結果の記載なし。学習タスクの外でも改善が保たれるかに注目。
+4. **Fast-RUA** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。
+5. **Video Friday** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+6. **e-con Systems launches the Darsi Ultra edge AI compute platform** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+7. **IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+8. **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-04.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-05.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

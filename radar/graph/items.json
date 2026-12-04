@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -9955,6 +9955,152 @@
       ],
       "numbers": [],
       "excerpt": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and…"
+    },
+    {
+      "id": "arxiv:2612.05027",
+      "date": "2026-12-05",
+      "published": "2026-12-03",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05027",
+      "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision",
+      "url": "https://arxiv.org/abs/2612.05027",
+      "signals": [
+        "numbers",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "100 Hz",
+        "86.9%",
+        "15.0%",
+        "11.7%"
+      ],
+      "excerpt": "Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…"
+    },
+    {
+      "id": "arxiv:2612.05317",
+      "date": "2026-12-05",
+      "published": "2026-12-03",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05317",
+      "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2612.05317",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release"
+      ],
+      "numbers": [
+        "59.0%",
+        "61.1%"
+      ],
+      "excerpt": "Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode."
+    },
+    {
+      "id": "arxiv:2612.05221",
+      "date": "2026-12-05",
+      "published": "2026-12-03",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05221",
+      "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.05221",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "40%",
+        "39%"
+      ],
+      "excerpt": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step."
+    },
+    {
+      "id": "arxiv:2612.06021",
+      "date": "2026-12-05",
+      "published": "2026-12-03",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.06021",
+      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+      "url": "https://arxiv.org/abs/2612.06021",
+      "signals": [
+        "numbers",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "10 hours"
+      ],
+      "excerpt": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…"
+    },
+    {
+      "id": "ieee-spectrum-robotics:80433656c00d",
+      "date": "2026-12-05",
+      "published": "2026-12-04",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "ieee-spectrum-robotics",
+      "publisher": "IEEE Spectrum Robotics",
+      "title": "Video Friday: The Robot You’ll Want to Hug",
+      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+      "signals": [
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots."
+    },
+    {
+      "id": "the-robot-report:cfb06eb4f701",
+      "date": "2026-12-05",
+      "published": "2026-12-03",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
+      "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+      "signals": [
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications."
+    },
+    {
+      "id": "leiphone:12a08c458b1b",
+      "date": "2026-12-05",
+      "published": "2026-12-04",
+      "lane": "data",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
+      "url": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。"
+    },
+    {
+      "id": "qbitai:490cd42427d1",
+      "date": "2026-12-05",
+      "published": "2026-12-04",
+      "lane": "systems",
+      "evidence": "M",
+      "source_id": "qbitai",
+      "publisher": "量子位 QbitAI",
+      "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+      "url": "https://www.qbitai.com/2026/12/514888.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "让认知与“感知行动”高效协作"
     }
   ]
 }

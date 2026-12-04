@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-04
+### 今日雷达 · 2026-12-05
 
-`生成时间: 2026-12-03 23:40 UTC` ｜ `统计窗口: 论文 2026-11-30 → 2026-12-04 · 博客与报道 2026-11-04 → 2026-12-04 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-04 23:40 UTC` ｜ `统计窗口: 论文 2026-12-01 → 2026-12-05 · 博客与报道 2026-11-05 → 2026-12-05 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment](https://arxiv.org/abs/2612.03001)**<br>`1.17 Hz`<br><sub>边缘与实时性 · arXiv 2612.03001 · 2026‑12‑02</sub> |
-| 02<br>🔵&nbsp;`R` | **[MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)**<br>`0.4%`&nbsp; `77.8%`&nbsp; `75.9%`<br><sub>仿真与评测 · arXiv 2612.03290 · 2026‑12‑02</sub> |
-| 03<br>🔵&nbsp;`R` | **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>`0.2%`&nbsp; `70.6%`&nbsp; `71.6%`<br><sub>训练与自我改进 · arXiv 2612.02557 · 2026‑12‑01</sub> |
-| 04<br>🔵&nbsp;`R` | **[LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534)**<br>`74.4%`&nbsp; `44.4%`&nbsp; `381 ms`<br><sub>边缘与实时性 · arXiv 2612.03534 · 2026‑12‑02</sub> |
-| 05<br>🟡&nbsp;`M` | **[75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)**<br>`75.7%`<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑02</sub> |
-| 06<br>🟡&nbsp;`M` | **[车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速](https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑03</sub> |
-| 07<br>🟡&nbsp;`M` | **[U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/)**<br><sub>本体与供应链 · The Robot Report · 2026‑12‑03</sub> |
-| 08<br>🟢&nbsp;`O` | **[NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)**<br><sub>仿真与评测 · NVIDIA Blog · 2026‑12‑02</sub> |
+| 01<br>🔵&nbsp;`R` | **[PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision](https://arxiv.org/abs/2612.05027)**<br>`100 Hz`&nbsp; `86.9%`&nbsp; `15.0%`<br><sub>基座模型 · arXiv 2612.05027 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317)**<br>`59.0%`&nbsp; `61.1%`<br><sub>仿真与评测 · arXiv 2612.05317 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation](https://arxiv.org/abs/2612.05221)**<br>`40%`&nbsp; `39%`<br><sub>训练与自我改进 · arXiv 2612.05221 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)**<br>`10 hours`<br><sub>训练与自我改进 · arXiv 2612.06021 · 2026‑12‑03</sub> |
+| 05<br>🟡&nbsp;`M` | **[Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**<br><sub>本体与供应链 · IEEE Spectrum Robotics · 2026‑12‑04</sub> |
+| 06<br>🟡&nbsp;`M` | **[e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)**<br><sub>边缘与实时性 · The Robot Report · 2026‑12‑03</sub> |
+| 07<br>🟡&nbsp;`M` | **[IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长](https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑04</sub> |
+| 08<br>🟡&nbsp;`M` | **[认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布](https://www.qbitai.com/2026/12/514888.html)**<br><sub>系统与编排 · 量子位 QbitAI · 2026‑12‑04</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **AeroVLA+** — `AI 起草` 想把端到端 VLA 直接放上无人机做导航的团队，先拿作者自报的 1.17 Hz 推理频率对照自己的飞控节奏，判断还需要多少底层控制来兜住两次推理之间的连续控制。
-2. **MetricBridge** — `AI 起草` 已有冻结具身模型、又需要物理单位位姿的团队，可以先试只训练约 0.4% 参数的读出头而不是整体微调；WidowX 上 77.8% 等成功率为作者自报，页面未说明哪些来自真机。
-3. **Neso** — `AI 起草` 选闭环操作 agent 的基座时，作者自报 4B 开放权重版本达到 71.6%，不低于 27B 经强化学习后的 70.6%，说明部署未必要上大模型；但页面没写明是哪个任务集上的成功率。
-4. **LongContextVLA** — `AI 起草` 长程记忆有延迟代价：作者自报 258k 视觉 token 时推理 381 ms、一百万 token 时 824 ms，这类模型应放在快速控制回路之外规划；页面既未提真机结果，也未写测时用的硬件。
-5. **75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩** — `AI 起草` 这是媒体转述的榜单成绩，把千诀 PoliAct 列入长程任务 agent 选型前，应先到 LADDER-Lite 榜单原页核对 75.7% 的评测设置，页面摘录看不出它是否涉及真机。
-6. **车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速** — `AI 起草` 整车厂按车规级标准正向开发智慧运力装备，采购方可以把它当作带汽车供应链背景的新供应商来考察；但这是二手报道，摘录没说明装备形态和订单细节，先找五菱一手信息。
-7. **U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections** — `AI 起草` Digit 在这里是测试阶段，负责细致的动手作业，与 Asylon Robotics 现有平台互补；做巡检方案的团队可参考这种人形与既有平台分工的组合，但要等试验结果再谈部署。
-8. **NVIDIA’s Rev Lebaredian** — `AI 起草` 基于 NVIDIA 栈做人形机器人的团队应留意 GTC 华盛顿发布的新开放模型，但摘录在模型名称前就被截断，也没有任何数字，规划前需读原文确认具体发布内容。
+1. **PEACH** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。
+2. **Pass-Critic** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+3. **StriPE** — 预印本，尚未经过同行评审；原文未提及真机结果。关注提升在训练任务之外是否依然成立。
+4. **Fast-RUA** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注提升在训练任务之外是否依然成立。
+5. **Video Friday** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+6. **e-con Systems launches the Darsi Ultra edge AI compute platform** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+7. **IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+8. **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-04.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-05.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

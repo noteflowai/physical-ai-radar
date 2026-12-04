@@ -569,16 +569,6 @@
       "date": "2026-11-04",
       "count": 8,
       "lanes": 5,
-      "urls": [
-        "https://arxiv.org/abs/2611.01390",
-        "https://arxiv.org/abs/2611.01729",
-        "https://arxiv.org/abs/2611.00524",
-        "https://arxiv.org/abs/2611.02600",
-        "https://aws.amazon.com/blogs/physical-ai/streaming-physical-ai-digital-twins-and-immersive-experiences-to-xr-headsets-with-nvidia-cloudxr-6-on-aws",
-        "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-        "https://www.therobotreport.com/agility-robotics-shareholders-approve-25b-humanoid-spac",
-        "https://www.leiphone.com/category/industrynews/vvyx6dk55x5rilq4.html"
-      ],
       "failed": [
         "deepmind"
       ],
@@ -2253,6 +2243,75 @@
           "safety": 0,
           "systems": 0,
           "hardware": 2
+        }
+      }
+    },
+    {
+      "date": "2026-12-05",
+      "count": 8,
+      "lanes": 7,
+      "urls": [
+        "https://arxiv.org/abs/2612.05027",
+        "https://arxiv.org/abs/2612.05317",
+        "https://arxiv.org/abs/2612.05221",
+        "https://arxiv.org/abs/2612.06021",
+        "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+        "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform",
+        "https://www.leiphone.com/category/industrynews/td38xnj1fq2ktmom.html",
+        "https://www.qbitai.com/2026/12/514888.html"
+      ],
+      "failed": [
+        "deepmind"
+      ],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [],
+      "robots_reasons": {},
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": null,
+          "hot": null,
+          "event": null,
+          "event#2": null
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "hot",
+          "official"
+        ]
+      },
+      "pool": {
+        "live": 237,
+        "eligible": 89,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 17,
+          "data": 9,
+          "training": 8,
+          "simeval": 33,
+          "edge": 5,
+          "safety": 6,
+          "systems": 3,
+          "hardware": 8
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 1,
+          "training": 2,
+          "simeval": 1,
+          "edge": 1,
+          "safety": 0,
+          "systems": 1,
+          "hardware": 1
         }
       }
     }

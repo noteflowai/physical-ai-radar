@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-04
+### Today's radar · 2026-12-05
 
-`Generated: 2026-12-03 23:40 UTC` ｜ `Window: papers 2026-11-30 → 2026-12-04 · posts 2026-11-04 → 2026-12-04 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-04 23:40 UTC` ｜ `Window: papers 2026-12-01 → 2026-12-05 · posts 2026-11-05 → 2026-12-05 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment](https://arxiv.org/abs/2612.03001)**<br>`1.17 Hz`<br><sub>Edge & real-time · arXiv 2612.03001 · 2026‑12‑02</sub> |
-| 02<br>🔵&nbsp;`R` | **[MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation](https://arxiv.org/abs/2612.03290)**<br>`0.4%`&nbsp; `77.8%`&nbsp; `75.9%`<br><sub>Simulation & evaluation · arXiv 2612.03290 · 2026‑12‑02</sub> |
-| 03<br>🔵&nbsp;`R` | **[Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning](https://arxiv.org/abs/2612.02557)**<br>`0.2%`&nbsp; `70.6%`&nbsp; `71.6%`<br><sub>Training & self-improvement · arXiv 2612.02557 · 2026‑12‑01</sub> |
-| 04<br>🔵&nbsp;`R` | **[LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning](https://arxiv.org/abs/2612.03534)**<br>`74.4%`&nbsp; `44.4%`&nbsp; `381 ms`<br><sub>Edge & real-time · arXiv 2612.03534 · 2026‑12‑02</sub> |
-| 05<br>🟡&nbsp;`M` | **[75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩](https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html)**<br>`75.7%`<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑02</sub> |
-| 06<br>🟡&nbsp;`M` | **[车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速](https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑03</sub> |
-| 07<br>🟡&nbsp;`M` | **[U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑03</sub> |
-| 08<br>🟢&nbsp;`O` | **[NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/)**<br><sub>Simulation & evaluation · NVIDIA Blog · 2026‑12‑02</sub> |
+| 01<br>🔵&nbsp;`R` | **[PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision](https://arxiv.org/abs/2612.05027)**<br>`100 Hz`&nbsp; `86.9%`&nbsp; `15.0%`<br><sub>Foundation models · arXiv 2612.05027 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317)**<br>`59.0%`&nbsp; `61.1%`<br><sub>Simulation & evaluation · arXiv 2612.05317 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation](https://arxiv.org/abs/2612.05221)**<br>`40%`&nbsp; `39%`<br><sub>Training & self-improvement · arXiv 2612.05221 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)**<br>`10 hours`<br><sub>Training & self-improvement · arXiv 2612.06021 · 2026‑12‑03</sub> |
+| 05<br>🟡&nbsp;`M` | **[Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑04</sub> |
+| 06<br>🟡&nbsp;`M` | **[e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)**<br><sub>Edge & real-time · The Robot Report · 2026‑12‑03</sub> |
+| 07<br>🟡&nbsp;`M` | **[IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长](https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑04</sub> |
+| 08<br>🟡&nbsp;`M` | **[认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布](https://www.qbitai.com/2026/12/514888.html)**<br><sub>Systems & orchestration · 量子位 QbitAI · 2026‑12‑04</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **AeroVLA+** — `AI draft` Before putting an end-to-end VLA on a drone for navigation, compare the self-reported 1.17 Hz inference rate with your flight-control loop and decide how much lower-level control must cover the gap between inferences.
-2. **MetricBridge** — `AI draft` If you run a frozen embodied model and need poses in physical units, try training a readout of about 0.4% of its parameters before full fine-tuning; the 77.8% WidowX success is self-reported, and the page does not say which figures are real-robot.
-3. **Neso** — `AI draft` When sizing an LLM for a closed-loop manipulation agent, note that the authors self-report their open-weight 4B variant at 71.6%, on par with 70.6% for the RL-trained 27B; the page does not name the task set behind these rates.
-4. **LongContextVLA** — `AI draft` Long memory has a latency price: the authors measure 381 ms at 258k visual tokens and 824 ms at one million, so plan such a model outside the fast control loop; the page gives neither real-robot results nor the timing hardware.
-5. **75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩** — `AI draft` This leaderboard result reaches us through a trade report; before shortlisting PoliAct as a long-horizon agent, check the 75.7% against the LADDER-Lite leaderboard's own setup, since the excerpt does not show whether real robots were involved.
-6. **车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速** — `AI draft` A commercial-vehicle maker developing smart transport equipment to automotive-grade standards is a supplier worth vetting for its supply chain, but this is a secondary report and the excerpt does not describe the equipment or the orders, so seek Wuling's own release.
-7. **U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections** — `AI draft` Digit is entering a test, taking the hands-on detailed work alongside Asylon Robotics' existing platforms; inspection integrators can note that division of labour, but this secondary report describes a trial, so wait for results before treating it as deployment.
-8. **NVIDIA’s Rev Lebaredian** — `AI draft` Humanoid teams on NVIDIA's stack should track the new open models announced at GTC Washington, D.C., but the excerpt cuts off before naming them and gives no figures, so read the post before changing any plan.
+1. **PEACH** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+2. **Pass-Critic** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+3. **StriPE** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the gain holds outside the training tasks.
+4. **Fast-RUA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.
+5. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+6. **e-con Systems launches the Darsi Ultra edge AI compute platform** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+7. **IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+8. **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-04.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-05.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
