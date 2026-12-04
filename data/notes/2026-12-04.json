@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-04",
+  "generated": "2026-12-04 13:40 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.03001": {
+      "zh": "想把端到端 VLA 直接放上无人机做导航的团队，先拿作者自报的 1.17 Hz 推理频率对照自己的飞控节奏，判断还需要多少底层控制来兜住两次推理之间的连续控制。",
+      "en": "Before putting an end-to-end VLA on a drone for navigation, compare the self-reported 1.17 Hz inference rate with your flight-control loop and decide how much lower-level control must cover the gap between inferences.",
+      "ja": "端から端までのVLAをドローン航法に載せる前に、著者報告の推論レート1.17 Hzを自機の飛行制御周期と照らし合わせ、推論の合間の連続制御をどこまで下位制御で補うかを見極めたい。"
+    },
+    "https://arxiv.org/abs/2612.03290": {
+      "zh": "已有冻结具身模型、又需要物理单位位姿的团队，可以先试只训练约 0.4% 参数的读出头而不是整体微调；WidowX 上 77.8% 等成功率为作者自报，页面未说明哪些来自真机。",
+      "en": "If you run a frozen embodied model and need poses in physical units, try training a readout of about 0.4% of its parameters before full fine-tuning; the 77.8% WidowX success is self-reported, and the page does not say which figures are real-robot.",
+      "ja": "凍結した身体性モデルから物理単位の位置姿勢を得たいなら、全体の微調整より先に、パラメータの約0.4%だけを学習する読み出しを試す価値がある。WidowXでの77.8%は著者報告で、どれが実機の数値かはページから分からない。"
+    },
+    "https://arxiv.org/abs/2612.02557": {
+      "zh": "选闭环操作 agent 的基座时，作者自报 4B 开放权重版本达到 71.6%，不低于 27B 经强化学习后的 70.6%，说明部署未必要上大模型；但页面没写明是哪个任务集上的成功率。",
+      "en": "When sizing an LLM for a closed-loop manipulation agent, note that the authors self-report their open-weight 4B variant at 71.6%, on par with 70.6% for the RL-trained 27B; the page does not name the task set behind these rates.",
+      "ja": "閉ループ操作エージェントの基盤モデルを選ぶ際、オープンウェイトの4B版が71.6%と、強化学習後の27B版の70.6%に並ぶという著者報告は小型化の根拠になりうる。ただし、どのタスク群での率かはページに書かれていない。"
+    },
+    "https://arxiv.org/abs/2612.03534": {
+      "zh": "长程记忆有延迟代价：作者自报 258k 视觉 token 时推理 381 ms、一百万 token 时 824 ms，这类模型应放在快速控制回路之外规划；页面既未提真机结果，也未写测时用的硬件。",
+      "en": "Long memory has a latency price: the authors measure 381 ms at 258k visual tokens and 824 ms at one million, so plan such a model outside the fast control loop; the page gives neither real-robot results nor the timing hardware.",
+      "ja": "長い記憶には遅延の代償がある。著者計測で視覚トークン258kで381 ms、百万トークンで824 msのため、こうしたモデルは高速な制御ループの外に置く設計が前提になる。実機結果も計測ハードウェアもページには記載がない。"
+    },
+    "https://www.leiphone.com/category/ai/ms9o3cnhf8d5m5tb.html": {
+      "zh": "这是媒体转述的榜单成绩，把千诀 PoliAct 列入长程任务 agent 选型前，应先到 LADDER-Lite 榜单原页核对 75.7% 的评测设置，页面摘录看不出它是否涉及真机。",
+      "en": "This leaderboard result reaches us through a trade report; before shortlisting PoliAct as a long-horizon agent, check the 75.7% against the LADDER-Lite leaderboard's own setup, since the excerpt does not show whether real robots were involved.",
+      "ja": "このランキング成績は報道経由の情報。千诀のPoliActを長期タスク用エージェントの候補に入れる前に、75.7%をLADDER-Lite側の評価条件で確認したい。抜粋からは実機が関わるかどうか分からない。"
+    },
+    "https://www.leiphone.com/category/industrynews/7pfo9jeudvfkdh0h.html": {
+      "zh": "整车厂按车规级标准正向开发智慧运力装备，采购方可以把它当作带汽车供应链背景的新供应商来考察；但这是二手报道，摘录没说明装备形态和订单细节，先找五菱一手信息。",
+      "en": "A commercial-vehicle maker developing smart transport equipment to automotive-grade standards is a supplier worth vetting for its supply chain, but this is a secondary report and the excerpt does not describe the equipment or the orders, so seek Wuling's own release.",
+      "ja": "自動車メーカーが車載グレード基準で輸送装備を開発しており、自動車のサプライチェーンを持つ新たな供給元として調達側の検討対象になる。ただし二次報道で、抜粋には装備の形態も受注の詳細もないため、五菱の一次情報を確認したい。"
+    },
+    "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections": {
+      "zh": "Digit 在这里是测试阶段，负责细致的动手作业，与 Asylon Robotics 现有平台互补；做巡检方案的团队可参考这种人形与既有平台分工的组合，但要等试验结果再谈部署。",
+      "en": "Digit is entering a test, taking the hands-on detailed work alongside Asylon Robotics' existing platforms; inspection integrators can note that division of labour, but this secondary report describes a trial, so wait for results before treating it as deployment.",
+      "ja": "Digitは試験段階で、Asylon Roboticsの既存プラットフォームを補う形で細かな手作業を担う。点検システムを組む側にはこの分担が参考になるが、二次報道が伝えるのは試験であり、配備と見なすのは結果を待ってからにしたい。"
+    },
+    "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
+      "zh": "基于 NVIDIA 栈做人形机器人的团队应留意 GTC 华盛顿发布的新开放模型，但摘录在模型名称前就被截断，也没有任何数字，规划前需读原文确认具体发布内容。",
+      "en": "Humanoid teams on NVIDIA's stack should track the new open models announced at GTC Washington, D.C., but the excerpt cuts off before naming them and gives no figures, so read the post before changing any plan.",
+      "ja": "NVIDIAのスタックで人型ロボットを開発するチームは、GTCワシントンで発表された新しいオープンモデルを追っておきたい。ただし抜粋はモデル名の手前で切れており数値もないため、計画に反映する前に原文で中身を確かめる必要がある。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
