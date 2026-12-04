@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.03001" rel="noopener" target="_blank">AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment</a></h3>
 <p class="figure"><strong>1.17 Hz</strong><span class="context">“an inference rate of 1.17 Hz”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 端から端までのVLAをドローン航法に載せる前に、著者報告の推論レート1.17 Hzを自機の飛行制御周期と照らし合わせ、推論の合間の連続制御をどこまで下位制御で補うかを見極めたい。</p>
 <p class="excerpt">Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.03290" rel="noopener" target="_blank">MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation</a></h3>
 <p class="figure"><strong>0.4%</strong><span class="context">“17M trainable parameters ( 0.4% of the frozen”</span></p><p class="chips"><span class="chip">77.8%</span><span class="chip">75.9%</span><span class="chip">55.2%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 凍結した身体性モデルから物理単位の位置姿勢を得たいなら、全体の微調整より先に、パラメータの約0.4%だけを学習する読み出しを試す価値がある。WidowXでの77.8%は著者報告で、どれが実機の数値かはページから分からない。</p>
 <p class="excerpt">Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>コードまたは重み公開</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.02557" rel="noopener" target="_blank">Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</a></h3>
 <p class="figure"><strong>0.2%</strong><span class="context">“rate of Neso-27B from 0.2% to 70.6%”</span></p><p class="chips"><span class="chip">70.6%</span><span class="chip">71.6%</span><span class="chip">67.8%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 閉ループ操作エージェントの基盤モデルを選ぶ際、オープンウェイトの4B版が71.6%と、強化学習後の27B版の70.6%に並ぶという著者報告は小型化の根拠になりうる。ただし、どのタスク群での率かはページに書かれていない。</p>
 <p class="excerpt">We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>コードまたは重み公開</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.03534" rel="noopener" target="_blank">LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</a></h3>
 <p class="figure"><strong>74.4%</strong><span class="context">“average success rate of 74.4%”</span></p><p class="chips"><span class="chip">44.4%</span><span class="chip">381 ms</span><span class="chip">824 ms</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 長い記憶には遅延の代償がある。著者計測で視覚トークン258kで381 ms、百万トークンで824 msのため、こうしたモデルは高速な制御ループの外に置く設計が前提になる。実機結果も計測ハードウェアもページには記載がない。</p>
 <p class="excerpt">Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -163,7 +163,7 @@
 </header>
 <h3><a href="https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html" rel="noopener" target="_blank">75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩</a></h3>
 <p class="figure"><strong>75.7%</strong><span class="context">“75.7% ！”</span></p>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> このランキング成績は報道経由の情報。千诀のPoliActを長期タスク用エージェントの候補に入れる前に、75.7%をLADDER-Lite側の評価条件で確認したい。抜粋からは実機が関わるかどうか分からない。</p>
 <p class="excerpt">robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。</p>
 <ul class="signals"><li>定量結果あり</li></ul>
 <footer>
@@ -178,7 +178,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html" rel="noopener" target="_blank">车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 自動車メーカーが車載グレード基準で輸送装備を開発しており、自動車のサプライチェーンを持つ新たな供給元として調達側の検討対象になる。ただし二次報道で、抜粋には装備の形態も受注の詳細もないため、五菱の一次情報を確認したい。</p>
 <p class="excerpt">秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -193,7 +193,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/" rel="noopener" target="_blank">U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> Digitは試験段階で、Asylon Roboticsの既存プラットフォームを補う形で細かな手作業を担う。点検システムを組む側にはこの分担が参考になるが、二次報道が伝えるのは試験であり、配備と見なすのは結果を待ってからにしたい。</p>
 <p class="excerpt">Agility&#x27;s Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.</p>
 <footer>
 <span class="source">The Robot Report · 2026-12-03</span>
@@ -207,7 +207,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/" rel="noopener" target="_blank">NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> NVIDIAのスタックで人型ロボットを開発するチームは、GTCワシントンで発表された新しいオープンモデルを追っておきたい。ただし抜粋はモデル名の手前で切れており数値もないため、計画に反映する前に原文で中身を確かめる必要がある。</p>
 <p class="excerpt">The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and…</p>
 <ul class="signals"><li>プレスリリース</li></ul>
 <footer>

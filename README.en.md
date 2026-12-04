@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **AeroVLA+** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
-2. **MetricBridge** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
-3. **Neso** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
-4. **LongContextVLA** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-5. **75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩** — Secondary report, so check the primary source before citing; the text gives figures. Watch whether it cuts the data a new task or embodiment needs.
-6. **车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-7. **U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-8. **NVIDIA’s Rev Lebaredian** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+1. **AeroVLA+** — `AI draft` Before putting an end-to-end VLA on a drone for navigation, compare the self-reported 1.17 Hz inference rate with your flight-control loop and decide how much lower-level control must cover the gap between inferences.
+2. **MetricBridge** — `AI draft` If you run a frozen embodied model and need poses in physical units, try training a readout of about 0.4% of its parameters before full fine-tuning; the 77.8% WidowX success is self-reported, and the page does not say which figures are real-robot.
+3. **Neso** — `AI draft` When sizing an LLM for a closed-loop manipulation agent, note that the authors self-report their open-weight 4B variant at 71.6%, on par with 70.6% for the RL-trained 27B; the page does not name the task set behind these rates.
+4. **LongContextVLA** — `AI draft` Long memory has a latency price: the authors measure 381 ms at 258k visual tokens and 824 ms at one million, so plan such a model outside the fast control loop; the page gives neither real-robot results nor the timing hardware.
+5. **75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩** — `AI draft` This leaderboard result reaches us through a trade report; before shortlisting PoliAct as a long-horizon agent, check the 75.7% against the LADDER-Lite leaderboard's own setup, since the excerpt does not show whether real robots were involved.
+6. **车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速** — `AI draft` A commercial-vehicle maker developing smart transport equipment to automotive-grade standards is a supplier worth vetting for its supply chain, but this is a secondary report and the excerpt does not describe the equipment or the orders, so seek Wuling's own release.
+7. **U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections** — `AI draft` Digit is entering a test, taking the hands-on detailed work alongside Asylon Robotics' existing platforms; inspection integrators can note that division of labour, but this secondary report describes a trial, so wait for results before treating it as deployment.
+8. **NVIDIA’s Rev Lebaredian** — `AI draft` Humanoid teams on NVIDIA's stack should track the new open models announced at GTC Washington, D.C., but the excerpt cuts off before naming them and gives no figures, so read the post before changing any plan.
 
 </details>
 

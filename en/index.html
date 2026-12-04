@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.03001" rel="noopener" target="_blank">AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment</a></h3>
 <p class="figure"><strong>1.17 Hz</strong><span class="context">“an inference rate of 1.17 Hz”</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Before putting an end-to-end VLA on a drone for navigation, compare the self-reported 1.17 Hz inference rate with your flight-control loop and decide how much lower-level control must cover the gap between inferences.</p>
 <p class="excerpt">Vision-language navigation for unmanned aerial vehicles requires visual interpretation and continuous control in three-dimensional environments.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.03290" rel="noopener" target="_blank">MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation</a></h3>
 <p class="figure"><strong>0.4%</strong><span class="context">“17M trainable parameters ( 0.4% of the frozen”</span></p><p class="chips"><span class="chip">77.8%</span><span class="chip">75.9%</span><span class="chip">55.2%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If you run a frozen embodied model and need poses in physical units, try training a readout of about 0.4% of its parameters before full fine-tuning; the 77.8% WidowX success is self-reported, and the page does not say which figures are real-robot.</p>
 <p class="excerpt">Robot manipulation depends on metric state: object and end-effector positions and orientations in physical units.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li><li>open code or weights</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.02557" rel="noopener" target="_blank">Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</a></h3>
 <p class="figure"><strong>0.2%</strong><span class="context">“rate of Neso-27B from 0.2% to 70.6%”</span></p><p class="chips"><span class="chip">70.6%</span><span class="chip">71.6%</span><span class="chip">67.8%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.</p>
+<p class="why"><span class="draft">AI draft</span> When sizing an LLM for a closed-loop manipulation agent, note that the authors self-report their open-weight 4B variant at 71.6%, on par with 70.6% for the RL-trained 27B; the page does not name the task set behind these rates.</p>
 <p class="excerpt">We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>open code or weights</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.03534" rel="noopener" target="_blank">LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning</a></h3>
 <p class="figure"><strong>74.4%</strong><span class="context">“average success rate of 74.4%”</span></p><p class="chips"><span class="chip">44.4%</span><span class="chip">381 ms</span><span class="chip">824 ms</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Long memory has a latency price: the authors measure 381 ms at 258k visual tokens and 824 ms at one million, so plan such a model outside the fast control loop; the page gives neither real-robot results nor the timing hardware.</p>
 <p class="excerpt">Many robot tasks require long-horizon memory, yet most vision-language-action (VLA) models condition only on current observations or a small set of past frames.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -163,7 +163,7 @@
 </header>
 <h3><a href="https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html" rel="noopener" target="_blank">75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩</a></h3>
 <p class="figure"><strong>75.7%</strong><span class="context">“75.7% ！”</span></p>
-<p class="why">Secondary report, so check the primary source before citing; the text gives figures. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> This leaderboard result reaches us through a trade report; before shortlisting PoliAct as a long-horizon agent, check the 75.7% against the LADDER-Lite leaderboard&#x27;s own setup, since the excerpt does not show whether real robots were involved.</p>
 <p class="excerpt">robot use agent的又一力作：千诀 PoliAct 登顶长程任务榜单，跑通具身第三条路。半个月前，美国奥斯汀的 CoRL 现场，Agentic Robotics 被单独列为一个展示单元。</p>
 <ul class="signals"><li>quantitative results</li></ul>
 <footer>
@@ -178,7 +178,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/7PFo9jeudvfkDh0H.html" rel="noopener" target="_blank">车规级标准＋万台订单，上汽通用五菱智慧运力装备规模化提速</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> A commercial-vehicle maker developing smart transport equipment to automotive-grade standards is a supplier worth vetting for its supply chain, but this is a secondary report and the excerpt does not describe the equipment or the orders, so seek Wuling&#x27;s own release.</p>
 <p class="excerpt">秉持 “人民需要什么，五菱就造什么” 的初心，上汽通用五菱四十余年深耕商用车，沉淀下超过2200万的用户基盘、技术底蕴与供应链优势。面对未来运力的新需求，企业并未止步，而是在天舆架构的技术积累之上， 以车规级标准正向开发智慧运力平台与装备 ，为新时代奋斗者创富提供更可靠的运力支撑。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -193,7 +193,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/" rel="noopener" target="_blank">U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Digit is entering a test, taking the hands-on detailed work alongside Asylon Robotics&#x27; existing platforms; inspection integrators can note that division of labour, but this secondary report describes a trial, so wait for results before treating it as deployment.</p>
 <p class="excerpt">Agility&#x27;s Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.</p>
 <footer>
 <span class="source">The Robot Report · 2026-12-03</span>
@@ -207,7 +207,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/" rel="noopener" target="_blank">NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Humanoid teams on NVIDIA&#x27;s stack should track the new open models announced at GTC Washington, D.C., but the excerpt cuts off before naming them and gives no figures, so read the post before changing any plan.</p>
 <p class="excerpt">The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and…</p>
 <ul class="signals"><li>press release</li></ul>
 <footer>
