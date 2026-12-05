@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05027" rel="noopener" target="_blank">PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision</a></h3>
 <p class="figure"><strong>100 Hz</strong><span class="context">“action chunks at about 100 Hz”</span></p><p class="chips"><span class="chip">86.9%</span><span class="chip">15.0%</span><span class="chip">11.7%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> If your VLA must grasp objects moving faster than about 1 m/s, look at its action chunks at about 100 Hz; the 86.9% versus 15.0% for the strongest comparison at constant speed is self-reported, and the page names neither the speed nor that comparison.</p>
 <p class="excerpt">Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05317" rel="noopener" target="_blank">Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies</a></h3>
 <p class="figure"><strong>59.0%</strong><span class="context">“a strong controller from 59.0% to 61.1%”</span></p><p class="chips"><span class="chip">61.1%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Since one out-of-phase action chunk can sink a long-horizon episode, adding a phase-aware critic instead of executing a single decode is worth testing, but the self-reported gain on a strong controller is only 59.0% to 61.1%.</p>
 <p class="excerpt">Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>open code or weights</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05221" rel="noopener" target="_blank">StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation</a></h3>
 <p class="figure"><strong>40%</strong><span class="context">“SFT with up to 40% fewer control steps”</span></p><p class="chips"><span class="chip">39%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the gain holds outside the training tasks.</p>
+<p class="why"><span class="draft">AI draft</span> When backbone calls and control steps dominate your VLA&#x27;s cost, this two-stage training is worth a trial: the authors report up to 40% fewer control steps and 39% fewer policy calls than SFT, but the page shows no real-robot result.</p>
 <p class="excerpt">Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.06021" rel="noopener" target="_blank">Fast-RUA: Post-Training a Real-Time Robot-Use Agent</a></h3>
 <p class="figure"><strong>10 hours</strong><span class="context">“RL updates in about 10 hours”</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.</p>
+<p class="why"><span class="draft">AI draft</span> If your robot-use agent leans on a proprietary frontier model and its latency, weigh post-training your own instead; the page offers only a self-reported RL update time of about 10 hours and no success rate to compare against.</p>
 <p class="excerpt">Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li><li>open code or weights</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-general-purpose-robot" rel="noopener" target="_blank">Video Friday: The Robot You’ll Want to Hug</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Anyone scoping automation for an ordinary business can put Verne Robotics&#x27; Ardan on a watch list, but this is a secondary video roundup with no price or specifications on the page, so get those from Verne before planning around it.</p>
 <p class="excerpt">Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots.</p>
 <ul class="signals"><li>real-robot experiments</li></ul>
 <footer>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/" rel="noopener" target="_blank">e-con Systems launches the Darsi Ultra edge AI compute platform</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Robots running real-time AI vision across several cameras can consider Darsi Ultra as an edge platform, but this report quotes no compute or latency figures on the page, so benchmark it under your own camera load before committing.</p>
 <p class="excerpt">The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.</p>
 <ul class="signals"><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html" rel="noopener" target="_blank">IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> This is trade-show and consumer-market background with no robot dataset or deployment detail on the page, so use it as demand context, not as input to data-collection planning.</p>
 <p class="excerpt">中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-04</span>
@@ -206,7 +206,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.qbitai.com/2026/12/514888.html" rel="noopener" target="_blank">认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.</p>
+<p class="why"><span class="draft">AI draft</span> Tencent&#x27;s case for coordinating a cognition layer with perception-action arrives through a secondary report with no task setup on the page; until a primary source gives test conditions, do not benchmark your own orchestrator against the headline figures.</p>
 <p class="excerpt">让认知与“感知行动”高效协作</p>
 <footer>
 <span class="source">量子位 QbitAI · 2026-12-04</span>
