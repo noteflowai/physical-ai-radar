@@ -60,37 +60,33 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-05
+### Today's radar · 2026-12-06
 
-`Generated: 2026-12-04 23:40 UTC` ｜ `Window: papers 2026-12-01 → 2026-12-05 · posts 2026-11-05 → 2026-12-05 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-05 23:40 UTC` ｜ `Window: papers 2026-12-02 → 2026-12-06 · posts 2026-11-06 → 2026-12-06 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision](https://arxiv.org/abs/2612.05027)**<br>`100 Hz`&nbsp; `86.9%`&nbsp; `15.0%`<br><sub>Foundation models · arXiv 2612.05027 · 2026‑12‑03</sub> |
-| 02<br>🔵&nbsp;`R` | **[Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317)**<br>`59.0%`&nbsp; `61.1%`<br><sub>Simulation & evaluation · arXiv 2612.05317 · 2026‑12‑03</sub> |
-| 03<br>🔵&nbsp;`R` | **[StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation](https://arxiv.org/abs/2612.05221)**<br>`40%`&nbsp; `39%`<br><sub>Training & self-improvement · arXiv 2612.05221 · 2026‑12‑03</sub> |
-| 04<br>🔵&nbsp;`R` | **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)**<br>`10 hours`<br><sub>Training & self-improvement · arXiv 2612.06021 · 2026‑12‑03</sub> |
-| 05<br>🟡&nbsp;`M` | **[Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑04</sub> |
-| 06<br>🟡&nbsp;`M` | **[e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)**<br><sub>Edge & real-time · The Robot Report · 2026‑12‑03</sub> |
-| 07<br>🟡&nbsp;`M` | **[IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长](https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑04</sub> |
-| 08<br>🟡&nbsp;`M` | **[认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布](https://www.qbitai.com/2026/12/514888.html)**<br><sub>Systems & orchestration · 量子位 QbitAI · 2026‑12‑04</sub> |
+| 01<br>🔵&nbsp;`R` | **[When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT](https://arxiv.org/abs/2612.05650)**<br>`450M parameters`&nbsp; `42%`&nbsp; `10%`<br><sub>Foundation models · arXiv 2612.05650 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)**<br>`85.3%`<br><sub>Embodiment & supply chain · arXiv 2612.05666 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043)**<br>`40%`<br><sub>Simulation & evaluation · arXiv 2612.06043 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971)**<br><sub>Foundation models · arXiv 2612.05971 · 2026‑12‑03</sub> |
+| 05<br>🔵&nbsp;`R` | **[How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)**<br>`90%`<br><sub>Data engine · Berkeley AI Research (BAIR) Blog · 2026‑12‑02</sub> |
+| 06<br>🔵&nbsp;`R` | **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)**<br>`58%`<br><sub>Simulation & evaluation · Berkeley AI Research (BAIR) Blog · 2026‑12‑03</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–08</summary>
+<details><summary><b>Why it matters</b> · 01–06</summary>
 
-1. **PEACH** — `AI draft` If your VLA must grasp objects moving faster than about 1 m/s, look at its action chunks at about 100 Hz; the 86.9% versus 15.0% for the strongest comparison at constant speed is self-reported, and the page names neither the speed nor that comparison.
-2. **Pass-Critic** — `AI draft` Since one out-of-phase action chunk can sink a long-horizon episode, adding a phase-aware critic instead of executing a single decode is worth testing, but the self-reported gain on a strong controller is only 59.0% to 61.1%.
-3. **StriPE** — `AI draft` When backbone calls and control steps dominate your VLA's cost, this two-stage training is worth a trial: the authors report up to 40% fewer control steps and 39% fewer policy calls than SFT, but the page shows no real-robot result.
-4. **Fast-RUA** — `AI draft` If your robot-use agent leans on a proprietary frontier model and its latency, weigh post-training your own instead; the page offers only a self-reported RL update time of about 10 hours and no success rate to compare against.
-5. **Video Friday** — `AI draft` Anyone scoping automation for an ordinary business can put Verne Robotics' Ardan on a watch list, but this is a secondary video roundup with no price or specifications on the page, so get those from Verne before planning around it.
-6. **e-con Systems launches the Darsi Ultra edge AI compute platform** — `AI draft` Robots running real-time AI vision across several cameras can consider Darsi Ultra as an edge platform, but this report quotes no compute or latency figures on the page, so benchmark it under your own camera load before committing.
-7. **IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长** — `AI draft` This is trade-show and consumer-market background with no robot dataset or deployment detail on the page, so use it as demand context, not as input to data-collection planning.
-8. **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布** — `AI draft` Tencent's case for coordinating a cognition layer with perception-action arrives through a secondary report with no task setup on the page; until a primary source gives test conditions, do not benchmark your own orchestrator against the headline figures.
+1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+2. **Thor2** — Preprint, not yet peer-reviewed; the text gives real-robot results and figures. Watch price, availability and who is shipping it in volume.
+3. **DemoPrior** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+4. **Next-WAM** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether it cuts the data a new task or embodiment needs.
+5. **How to Peel with a Knife** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the data is reusable beyond the authors' own robot.
+6. **Delete the Paper, Beat the Authors** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch how well the simulated result predicts real-robot performance.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-05.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-06.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

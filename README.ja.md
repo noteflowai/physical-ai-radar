@@ -60,37 +60,33 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-05
+### 本日のレーダー · 2026-12-06
 
-`生成時刻: 2026-12-04 23:40 UTC` ｜ `対象期間: 論文 2026-12-01 → 2026-12-05 · ブログ・報道 2026-11-05 → 2026-12-05 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-05 23:40 UTC` ｜ `対象期間: 論文 2026-12-02 → 2026-12-06 · ブログ・報道 2026-11-06 → 2026-12-06 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision](https://arxiv.org/abs/2612.05027)**<br>`100 Hz`&nbsp; `86.9%`&nbsp; `15.0%`<br><sub>基盤モデル · arXiv 2612.05027 · 2026‑12‑03</sub> |
-| 02<br>🔵&nbsp;`R` | **[Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies](https://arxiv.org/abs/2612.05317)**<br>`59.0%`&nbsp; `61.1%`<br><sub>シミュレーションと評価 · arXiv 2612.05317 · 2026‑12‑03</sub> |
-| 03<br>🔵&nbsp;`R` | **[StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation](https://arxiv.org/abs/2612.05221)**<br>`40%`&nbsp; `39%`<br><sub>学習と自己改善 · arXiv 2612.05221 · 2026‑12‑03</sub> |
-| 04<br>🔵&nbsp;`R` | **[Fast-RUA: Post-Training a Real-Time Robot-Use Agent](https://arxiv.org/abs/2612.06021)**<br>`10 hours`<br><sub>学習と自己改善 · arXiv 2612.06021 · 2026‑12‑03</sub> |
-| 05<br>🟡&nbsp;`M` | **[Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot)**<br><sub>ハードウェアとサプライチェーン · IEEE Spectrum Robotics · 2026‑12‑04</sub> |
-| 06<br>🟡&nbsp;`M` | **[e-con Systems launches the Darsi Ultra edge AI compute platform](https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/)**<br><sub>エッジとリアルタイム · The Robot Report · 2026‑12‑03</sub> |
-| 07<br>🟡&nbsp;`M` | **[IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长](https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑04</sub> |
-| 08<br>🟡&nbsp;`M` | **[认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布](https://www.qbitai.com/2026/12/514888.html)**<br><sub>システムとオーケストレーション · 量子位 QbitAI · 2026‑12‑04</sub> |
+| 01<br>🔵&nbsp;`R` | **[When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT](https://arxiv.org/abs/2612.05650)**<br>`450M parameters`&nbsp; `42%`&nbsp; `10%`<br><sub>基盤モデル · arXiv 2612.05650 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)**<br>`85.3%`<br><sub>ハードウェアとサプライチェーン · arXiv 2612.05666 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043)**<br>`40%`<br><sub>シミュレーションと評価 · arXiv 2612.06043 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971)**<br><sub>基盤モデル · arXiv 2612.05971 · 2026‑12‑03</sub> |
+| 05<br>🔵&nbsp;`R` | **[How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)**<br>`90%`<br><sub>データエンジン · Berkeley AI Research (BAIR) Blog · 2026‑12‑02</sub> |
+| 06<br>🔵&nbsp;`R` | **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)**<br>`58%`<br><sub>シミュレーションと評価 · Berkeley AI Research (BAIR) Blog · 2026‑12‑03</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–08</summary>
+<details><summary><b>重要な理由</b> · 01–06</summary>
 
-1. **PEACH** — `AI 下書き` 約1 m/sを超えて動く物体をVLAで把持したいなら、約100 Hzでアクションチャンクを出す設計が参考になる。等速時86.9%対最強の比較手法15.0%は著者報告で、速度条件も比較手法の名前もページに書かれていない。
-2. **Pass-Critic** — `AI 下書き` 位相のずれた動作チャンク一つで長期エピソードが崩れうる以上、単一デコードをそのまま実行せず位相を見るクリティックを挟む案は試す価値がある。ただし強い制御器での改善は著者報告で59.0%から61.1%にとどまる。
-3. **StriPE** — `AI 下書き` VLAのコストが基盤モデル呼び出しと制御ステップ数に偏っているなら、この二段階学習を試す余地がある。SFT比で制御ステップ最大40%減、方策呼び出し39%減は著者報告で、ページには実機結果が見当たらない。
-4. **Fast-RUA** — `AI 下書き` ロボット操作エージェントを最先端のクローズドモデルに頼り、推論遅延にも悩んでいるなら、自前で事後学習する道を検討したい。ページにあるのは約10時間でRL更新という著者報告だけで、比較できる成功率はない。
-5. **Video Friday** — `AI 下書き` 一般企業向けの自動化を検討しているなら、Verne RoboticsのArdanを候補リストに入れておける。ただし二次的な動画まとめで価格も仕様も載っていないため、計画に組み込む前にメーカーへ確認したい。
-6. **e-con Systems launches the Darsi Ultra edge AI compute platform** — `AI 下書き` 複数カメラでリアルタイムのAIビジョンを回すロボットなら、Darsi Ultraはエッジ基盤の候補になる。ただしこの報道には演算性能や遅延の数値がなく、選定前に自社のカメラ負荷で実測すべきだ。
-7. **IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长** — `AI 下書き` 展示会と消費市場規模に関する背景記事で、ロボットのデータセットや導入の詳細はページにない。需要側の参考にとどめ、データ収集計画の判断材料にはしないほうがよい。
-8. **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布** — `AI 下書き` 認知と知覚・行動の協調で長期タスクを改善するという腾讯の主張は二次報道経由で、タスク設定はページにない。一次情報が試験条件を示すまでは、見出しの数値を自社オーケストレーターの基準にしないこと。
+1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+2. **Thor2** — 査読前のプレプリント。本文に実機での結果、定量データあり。価格、供給状況、量産出荷の主体に注目。
+3. **DemoPrior** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+4. **Next-WAM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+5. **How to Peel with a Knife** — 査読前のプレプリント。本文に実機での結果の記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+6. **Delete the Paper, Beat the Authors** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-05.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-06.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

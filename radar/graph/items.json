@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -10101,6 +10101,124 @@
       "signals": [],
       "numbers": [],
       "excerpt": "让认知与“感知行动”高效协作"
+    },
+    {
+      "id": "arxiv:2612.05650",
+      "date": "2026-12-06",
+      "published": "2026-12-03",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05650",
+      "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+      "url": "https://arxiv.org/abs/2612.05650",
+      "signals": [
+        "numbers",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "450M parameters",
+        "42%",
+        "10%",
+        "68%"
+      ],
+      "excerpt": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks."
+    },
+    {
+      "id": "arxiv:2612.05666",
+      "date": "2026-12-06",
+      "published": "2026-12-03",
+      "lane": "hardware",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05666",
+      "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+      "url": "https://arxiv.org/abs/2612.05666",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release"
+      ],
+      "numbers": [
+        "85.3%"
+      ],
+      "excerpt": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads."
+    },
+    {
+      "id": "arxiv:2612.06043",
+      "date": "2026-12-06",
+      "published": "2026-12-03",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.06043",
+      "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
+      "url": "https://arxiv.org/abs/2612.06043",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "40%"
+      ],
+      "excerpt": "We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video."
+    },
+    {
+      "id": "arxiv:2612.05971",
+      "date": "2026-12-06",
+      "published": "2026-12-03",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05971",
+      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.05971",
+      "signals": [
+        "open_release"
+      ],
+      "numbers": [],
+      "excerpt": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively."
+    },
+    {
+      "id": "bair:f60278455815",
+      "date": "2026-12-06",
+      "published": "2026-12-02",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "bair",
+      "publisher": "Berkeley AI Research (BAIR) Blog",
+      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "industry_event"
+      ],
+      "numbers": [
+        "90%"
+      ],
+      "excerpt": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems."
+    },
+    {
+      "id": "bair:77160041c2df",
+      "date": "2026-12-06",
+      "published": "2026-12-03",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "bair",
+      "publisher": "Berkeley AI Research (BAIR) Blog",
+      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+      "signals": [
+        "numbers"
+      ],
+      "numbers": [
+        "58%"
+      ],
+      "excerpt": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics."
     }
   ]
 }
