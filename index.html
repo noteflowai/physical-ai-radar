@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05027" rel="noopener" target="_blank">PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision</a></h3>
 <p class="figure"><strong>100 Hz</strong><span class="context">“action chunks at about 100 Hz”</span></p><p class="chips"><span class="chip">86.9%</span><span class="chip">15.0%</span><span class="chip">11.7%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 要让 VLA 抓取速度超过约 1 m/s 的物体，可参考其约 100 Hz 输出动作块的做法；匀速下 86.9% 对最强对照方法 15.0% 为作者自报，页面未写明物体速度和对照方法是什么。</p>
 <p class="excerpt">Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05317" rel="noopener" target="_blank">Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies</a></h3>
 <p class="figure"><strong>59.0%</strong><span class="context">“a strong controller from 59.0% to 61.1%”</span></p><p class="chips"><span class="chip">61.1%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 长程任务里一个错相动作块就可能毁掉整轮，所以部署 VLA 时值得试试在单次解码之外加一个按阶段判断的评判器；不过作者自报对强控制器只从 59.0% 提到 61.1%，收益有限。</p>
 <p class="excerpt">Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>有开放代码或权重</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05221" rel="noopener" target="_blank">StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation</a></h3>
 <p class="figure"><strong>40%</strong><span class="context">“SFT with up to 40% fewer control steps”</span></p><p class="chips"><span class="chip">39%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注提升在训练任务之外是否依然成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 若 VLA 的成本主要花在骨干调用和控制步数上，可以试试这种两阶段训练：作者自报比 SFT 最多少 40% 控制步、少 39% 策略调用；页面未见真机结果，上真机前需自行验证。</p>
 <p class="excerpt">Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.06021" rel="noopener" target="_blank">Fast-RUA: Post-Training a Real-Time Robot-Use Agent</a></h3>
 <p class="figure"><strong>10 hours</strong><span class="context">“RL updates in about 10 hours”</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注提升在训练任务之外是否依然成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 依赖前沿闭源模型、又受推理延迟所困的机器人操作 agent 团队，可评估自行后训练的路线；页面只给出约 10 小时完成 RL 更新这一自报数字，没有成功率可供对比。</p>
 <p class="excerpt">Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li><li>有开放代码或权重</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-general-purpose-robot" rel="noopener" target="_blank">Video Friday: The Robot You’ll Want to Hug</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 想给中小企业引入自动化的人，可以把 Verne Robotics 的 Ardan 列入观察名单；这是二手视频汇总，页面没有价格或规格，做计划前应向厂商索取。</p>
 <p class="excerpt">Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots.</p>
 <ul class="signals"><li>含真机实验</li></ul>
 <footer>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/" rel="noopener" target="_blank">e-con Systems launches the Darsi Ultra edge AI compute platform</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 多路相机、实时视觉推理的机器人可以把 Darsi Ultra 列为边缘算力候选；这篇报道页面没有算力或延迟数字，选型前要用自己的相机负载实测。</p>
 <p class="excerpt">The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.</p>
 <ul class="signals"><li>含延迟或控制频率</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html" rel="noopener" target="_blank">IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 这是展会与消费市场规模的背景报道，页面未涉及机器人数据集或部署细节，只适合作需求面的参考，不宜用来指导数据采集计划。</p>
 <p class="excerpt">中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-04</span>
@@ -206,7 +206,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.qbitai.com/2026/12/514888.html" rel="noopener" target="_blank">认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。</p>
+<p class="why"><span class="draft">AI 起草</span> 腾讯称让认知层与感知行动层高效协作可改善长程任务，但这是二手报道，页面没有任务设置；在一手来源说明测试条件之前，别拿标题里的数字给自己的编排器定基准。</p>
 <p class="excerpt">让认知与“感知行动”高效协作</p>
 <footer>
 <span class="source">量子位 QbitAI · 2026-12-04</span>

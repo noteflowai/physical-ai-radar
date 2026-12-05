@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05027" rel="noopener" target="_blank">PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision</a></h3>
 <p class="figure"><strong>100 Hz</strong><span class="context">“action chunks at about 100 Hz”</span></p><p class="chips"><span class="chip">86.9%</span><span class="chip">15.0%</span><span class="chip">11.7%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 約1 m/sを超えて動く物体をVLAで把持したいなら、約100 Hzでアクションチャンクを出す設計が参考になる。等速時86.9%対最強の比較手法15.0%は著者報告で、速度条件も比較手法の名前もページに書かれていない。</p>
 <p class="excerpt">Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05317" rel="noopener" target="_blank">Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies</a></h3>
 <p class="figure"><strong>59.0%</strong><span class="context">“a strong controller from 59.0% to 61.1%”</span></p><p class="chips"><span class="chip">61.1%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 位相のずれた動作チャンク一つで長期エピソードが崩れうる以上、単一デコードをそのまま実行せず位相を見るクリティックを挟む案は試す価値がある。ただし強い制御器での改善は著者報告で59.0%から61.1%にとどまる。</p>
 <p class="excerpt">Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>コードまたは重み公開</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05221" rel="noopener" target="_blank">StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation</a></h3>
 <p class="figure"><strong>40%</strong><span class="context">“SFT with up to 40% fewer control steps”</span></p><p class="chips"><span class="chip">39%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> VLAのコストが基盤モデル呼び出しと制御ステップ数に偏っているなら、この二段階学習を試す余地がある。SFT比で制御ステップ最大40%減、方策呼び出し39%減は著者報告で、ページには実機結果が見当たらない。</p>
 <p class="excerpt">Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.06021" rel="noopener" target="_blank">Fast-RUA: Post-Training a Real-Time Robot-Use Agent</a></h3>
 <p class="figure"><strong>10 hours</strong><span class="context">“RL updates in about 10 hours”</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ロボット操作エージェントを最先端のクローズドモデルに頼り、推論遅延にも悩んでいるなら、自前で事後学習する道を検討したい。ページにあるのは約10時間でRL更新という著者報告だけで、比較できる成功率はない。</p>
 <p class="excerpt">Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-general-purpose-robot" rel="noopener" target="_blank">Video Friday: The Robot You’ll Want to Hug</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 一般企業向けの自動化を検討しているなら、Verne RoboticsのArdanを候補リストに入れておける。ただし二次的な動画まとめで価格も仕様も載っていないため、計画に組み込む前にメーカーへ確認したい。</p>
 <p class="excerpt">Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots.</p>
 <ul class="signals"><li>実機実験あり</li></ul>
 <footer>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/" rel="noopener" target="_blank">e-con Systems launches the Darsi Ultra edge AI compute platform</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 複数カメラでリアルタイムのAIビジョンを回すロボットなら、Darsi Ultraはエッジ基盤の候補になる。ただしこの報道には演算性能や遅延の数値がなく、選定前に自社のカメラ負荷で実測すべきだ。</p>
 <p class="excerpt">The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.</p>
 <ul class="signals"><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html" rel="noopener" target="_blank">IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 展示会と消費市場規模に関する背景記事で、ロボットのデータセットや導入の詳細はページにない。需要側の参考にとどめ、データ収集計画の判断材料にはしないほうがよい。</p>
 <p class="excerpt">中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-04</span>
@@ -206,7 +206,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.qbitai.com/2026/12/514888.html" rel="noopener" target="_blank">认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 認知と知覚・行動の協調で長期タスクを改善するという腾讯の主張は二次報道経由で、タスク設定はページにない。一次情報が試験条件を示すまでは、見出しの数値を自社オーケストレーターの基準にしないこと。</p>
 <p class="excerpt">让认知与“感知行动”高效协作</p>
 <footer>
 <span class="source">量子位 QbitAI · 2026-12-04</span>

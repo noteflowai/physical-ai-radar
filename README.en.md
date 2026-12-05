@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **PEACH** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-2. **Pass-Critic** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-3. **StriPE** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the gain holds outside the training tasks.
-4. **Fast-RUA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.
-5. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-6. **e-con Systems launches the Darsi Ultra edge AI compute platform** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-7. **IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-8. **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+1. **PEACH** — `AI draft` If your VLA must grasp objects moving faster than about 1 m/s, look at its action chunks at about 100 Hz; the 86.9% versus 15.0% for the strongest comparison at constant speed is self-reported, and the page names neither the speed nor that comparison.
+2. **Pass-Critic** — `AI draft` Since one out-of-phase action chunk can sink a long-horizon episode, adding a phase-aware critic instead of executing a single decode is worth testing, but the self-reported gain on a strong controller is only 59.0% to 61.1%.
+3. **StriPE** — `AI draft` When backbone calls and control steps dominate your VLA's cost, this two-stage training is worth a trial: the authors report up to 40% fewer control steps and 39% fewer policy calls than SFT, but the page shows no real-robot result.
+4. **Fast-RUA** — `AI draft` If your robot-use agent leans on a proprietary frontier model and its latency, weigh post-training your own instead; the page offers only a self-reported RL update time of about 10 hours and no success rate to compare against.
+5. **Video Friday** — `AI draft` Anyone scoping automation for an ordinary business can put Verne Robotics' Ardan on a watch list, but this is a secondary video roundup with no price or specifications on the page, so get those from Verne before planning around it.
+6. **e-con Systems launches the Darsi Ultra edge AI compute platform** — `AI draft` Robots running real-time AI vision across several cameras can consider Darsi Ultra as an edge platform, but this report quotes no compute or latency figures on the page, so benchmark it under your own camera load before committing.
+7. **IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长** — `AI draft` This is trade-show and consumer-market background with no robot dataset or deployment detail on the page, so use it as demand context, not as input to data-collection planning.
+8. **认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布** — `AI draft` Tencent's case for coordinating a cognition layer with perception-action arrives through a secondary report with no task setup on the page; until a primary source gives test conditions, do not benchmark your own orchestrator against the headline figures.
 
 </details>
 

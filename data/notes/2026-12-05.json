@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-05",
+  "generated": "2026-12-05 13:53 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.05027": {
+      "zh": "要让 VLA 抓取速度超过约 1 m/s 的物体，可参考其约 100 Hz 输出动作块的做法；匀速下 86.9% 对最强对照方法 15.0% 为作者自报，页面未写明物体速度和对照方法是什么。",
+      "en": "If your VLA must grasp objects moving faster than about 1 m/s, look at its action chunks at about 100 Hz; the 86.9% versus 15.0% for the strongest comparison at constant speed is self-reported, and the page names neither the speed nor that comparison.",
+      "ja": "約1 m/sを超えて動く物体をVLAで把持したいなら、約100 Hzでアクションチャンクを出す設計が参考になる。等速時86.9%対最強の比較手法15.0%は著者報告で、速度条件も比較手法の名前もページに書かれていない。"
+    },
+    "https://arxiv.org/abs/2612.05317": {
+      "zh": "长程任务里一个错相动作块就可能毁掉整轮，所以部署 VLA 时值得试试在单次解码之外加一个按阶段判断的评判器；不过作者自报对强控制器只从 59.0% 提到 61.1%，收益有限。",
+      "en": "Since one out-of-phase action chunk can sink a long-horizon episode, adding a phase-aware critic instead of executing a single decode is worth testing, but the self-reported gain on a strong controller is only 59.0% to 61.1%.",
+      "ja": "位相のずれた動作チャンク一つで長期エピソードが崩れうる以上、単一デコードをそのまま実行せず位相を見るクリティックを挟む案は試す価値がある。ただし強い制御器での改善は著者報告で59.0%から61.1%にとどまる。"
+    },
+    "https://arxiv.org/abs/2612.05221": {
+      "zh": "若 VLA 的成本主要花在骨干调用和控制步数上，可以试试这种两阶段训练：作者自报比 SFT 最多少 40% 控制步、少 39% 策略调用；页面未见真机结果，上真机前需自行验证。",
+      "en": "When backbone calls and control steps dominate your VLA's cost, this two-stage training is worth a trial: the authors report up to 40% fewer control steps and 39% fewer policy calls than SFT, but the page shows no real-robot result.",
+      "ja": "VLAのコストが基盤モデル呼び出しと制御ステップ数に偏っているなら、この二段階学習を試す余地がある。SFT比で制御ステップ最大40%減、方策呼び出し39%減は著者報告で、ページには実機結果が見当たらない。"
+    },
+    "https://arxiv.org/abs/2612.06021": {
+      "zh": "依赖前沿闭源模型、又受推理延迟所困的机器人操作 agent 团队，可评估自行后训练的路线；页面只给出约 10 小时完成 RL 更新这一自报数字，没有成功率可供对比。",
+      "en": "If your robot-use agent leans on a proprietary frontier model and its latency, weigh post-training your own instead; the page offers only a self-reported RL update time of about 10 hours and no success rate to compare against.",
+      "ja": "ロボット操作エージェントを最先端のクローズドモデルに頼り、推論遅延にも悩んでいるなら、自前で事後学習する道を検討したい。ページにあるのは約10時間でRL更新という著者報告だけで、比較できる成功率はない。"
+    },
+    "https://spectrum.ieee.org/video-friday-general-purpose-robot": {
+      "zh": "想给中小企业引入自动化的人，可以把 Verne Robotics 的 Ardan 列入观察名单；这是二手视频汇总，页面没有价格或规格，做计划前应向厂商索取。",
+      "en": "Anyone scoping automation for an ordinary business can put Verne Robotics' Ardan on a watch list, but this is a secondary video roundup with no price or specifications on the page, so get those from Verne before planning around it.",
+      "ja": "一般企業向けの自動化を検討しているなら、Verne RoboticsのArdanを候補リストに入れておける。ただし二次的な動画まとめで価格も仕様も載っていないため、計画に組み込む前にメーカーへ確認したい。"
+    },
+    "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform": {
+      "zh": "多路相机、实时视觉推理的机器人可以把 Darsi Ultra 列为边缘算力候选；这篇报道页面没有算力或延迟数字，选型前要用自己的相机负载实测。",
+      "en": "Robots running real-time AI vision across several cameras can consider Darsi Ultra as an edge platform, but this report quotes no compute or latency figures on the page, so benchmark it under your own camera load before committing.",
+      "ja": "複数カメラでリアルタイムのAIビジョンを回すロボットなら、Darsi Ultraはエッジ基盤の候補になる。ただしこの報道には演算性能や遅延の数値がなく、選定前に自社のカメラ負荷で実測すべきだ。"
+    },
+    "https://www.leiphone.com/category/industrynews/td38xnj1fq2ktmom.html": {
+      "zh": "这是展会与消费市场规模的背景报道，页面未涉及机器人数据集或部署细节，只适合作需求面的参考，不宜用来指导数据采集计划。",
+      "en": "This is trade-show and consumer-market background with no robot dataset or deployment detail on the page, so use it as demand context, not as input to data-collection planning.",
+      "ja": "展示会と消費市場規模に関する背景記事で、ロボットのデータセットや導入の詳細はページにない。需要側の参考にとどめ、データ収集計画の判断材料にはしないほうがよい。"
+    },
+    "https://www.qbitai.com/2026/12/514888.html": {
+      "zh": "腾讯称让认知层与感知行动层高效协作可改善长程任务，但这是二手报道，页面没有任务设置；在一手来源说明测试条件之前，别拿标题里的数字给自己的编排器定基准。",
+      "en": "Tencent's case for coordinating a cognition layer with perception-action arrives through a secondary report with no task setup on the page; until a primary source gives test conditions, do not benchmark your own orchestrator against the headline figures.",
+      "ja": "認知と知覚・行動の協調で長期タスクを改善するという腾讯の主張は二次報道経由で、タスク設定はページにない。一次情報が試験条件を示すまでは、見出しの数値を自社オーケストレーターの基準にしないこと。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
