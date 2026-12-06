@@ -79,12 +79,12 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–06</summary>
 
-1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果。关注它能否减少新任务或新本体所需的数据。
-2. **Thor2** — 预印本，尚未经过同行评审；原文给出了真机结果、量化数据。关注价格、供货以及谁在批量交付。
-3. **DemoPrior** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
-4. **Next-WAM** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
-5. **How to Peel with a Knife** — 预印本，尚未经过同行评审；原文未提及真机结果。关注这些数据能否在作者自己的机器人之外复用。
-6. **Delete the Paper, Beat the Authors** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果。关注仿真结果对真机表现的预测有多准。
+1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — `AI 起草` 在单一窄任务上考虑用小型 VLA 替代 Diffusion Policy 时可参考这项对照研究：作者自报 450M 参数的 SmolVLA 在 PushT 上以 42% 成功率明显胜出，但页面没有写明这是哪种设定下的结果。
+2. **Thor2** — `AI 起草` 人形机器人若要在外部负载下同时保住跟踪精度和全身平衡，可关注 Thor2：作者自报带载跟踪成功率达到 85.3%，并给出 7.2 个百分点的差值，但页面没有写明对比的基线。
+3. **DemoPrior** — `AI 起草` 如果每个新操作任务都要录大量示教是你的瓶颈，DemoPrior 只用一段演示视频模仿未见任务的思路值得一试；但作者自报的平均成功率是至少 40%，页面也没写是哪些任务，离上线要求还远。
+4. **Next-WAM** — `AI 起草` 页面只有背景介绍和开放发布标记，没有给出任何结果，因此 Next-WAM 目前只是值得去看发布内容的项目，还不足以作为替换现有 VLA 或 WAM 的依据。
+5. **How to Peel with a Knife** — `AI 起草` 看点在于用人类偏好来对齐刀具类精细操作：作者称在多种果蔬上成功率超过 90%，但页面没有给出所用机器人和试验次数，目前只能当作实验室自报结果。
+6. **Delete the Paper, Beat the Authors** — `AI 起草` 这主要是计算机科学基准，48 个开放式任务分布在 13 个领域，机器人只是其中之一；页面没说明 48 个中的 28 个（58%）统计的是什么，对机器人系统选型暂无直接参考价值。
 
 </details>
 

@@ -97,7 +97,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05650" rel="noopener" target="_blank">When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT</a></h3>
 <p class="figure"><strong>450M parameters</strong><span class="context">“We compare SmolVLA ( 450M parameters ) with Diffusion”</span></p><p class="chips"><span class="chip">42%</span><span class="chip">10%</span><span class="chip">68%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 単一の狭いタスクで小型VLAとDiffusion Policyのどちらを選ぶか迷うなら参考になる対照実験で、450MパラメータのSmolVLAが成功率42%で明確に上回ったと著者は報告するが、どの条件での結果かはページから読み取れない。</p>
 <p class="excerpt">Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks.</p>
 <ul class="signals"><li>定量結果あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05666" rel="noopener" target="_blank">Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors</a></h3>
 <p class="figure"><strong>85.3%</strong><span class="context">“loaded tracking success to 85.3% (7.2 percentage points”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、定量データあり。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 外部荷重下でも追従精度と全身バランスを保つ必要があるヒューマノイドなら検討対象になる。荷重時の追従成功率85.3%と7.2ポイントの差を著者が報告しているが、比較対象のベースラインはページに書かれていない。</p>
 <p class="excerpt">Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>コードまたは重み公開</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.06043" rel="noopener" target="_blank">DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks</a></h3>
 <p class="figure"><strong>40%</strong><span class="context">“DemoPrior achieves at least 40% average success on”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 新しい操作タスクごとに多数のデモを集めるのがボトルネックなら、1本のデモ動画から未知タスクを模倣するDemoPriorは試す価値がある。ただし著者報告の平均成功率は少なくとも40%で、対象タスクもページに書かれておらず、実運用水準とは言いにくい。</p>
 <p class="excerpt">We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.05971" rel="noopener" target="_blank">Next-WAM: Any-to-any World Action Model for Robotic Manipulation</a></h3>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ページには背景説明と公開のシグナルしかなく結果は示されていないため、Next-WAMは手元のVLAやWAMを置き換える根拠ではなく、公開物を確認する対象にとどまる。</p>
 <p class="excerpt">Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively.</p>
 <ul class="signals"><li>コードまたは重み公開</li></ul>
 <footer>
@@ -160,7 +160,7 @@
 </header>
 <h3><a href="https://bair.berkeley.edu/blog/2026/12/02/peel/" rel="noopener" target="_blank">How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference</a></h3>
 <p class="figure"><strong>90%</strong><span class="context">“various produce with over 90% success rates and”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 刃物を使う精細操作を人間の選好で整合させる点が注目どころで、多様な青果で90%超の成功率と著者は述べるが、使用ロボットも試行回数もページになく、研究室の自己報告として扱うべきだ。</p>
 <p class="excerpt">Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 </header>
 <h3><a href="https://bair.berkeley.edu/blog/2026/12/03/fcs2/" rel="noopener" target="_blank">Delete the Paper, Beat the Authors: Introducing FrontierCS 2</a></h3>
 <p class="figure"><strong>58%</strong><span class="context">“28 of 48 ( 58% )”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 主にコンピュータサイエンス全般のベンチマークで、13分野・48の自由回答型タスクのうちロボティクスは一分野にすぎない。48件中28件（58%）が何を数えたものかもページになく、ロボットシステムの選定への示唆はまだ乏しい。</p>
 <p class="excerpt">FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.</p>
 <ul class="signals"><li>定量結果あり</li></ul>
 <footer>

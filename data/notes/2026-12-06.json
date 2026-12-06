@@ -1,0 +1,48 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-06",
+  "generated": "2026-12-06 13:35 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.05650": {
+      "zh": "在单一窄任务上考虑用小型 VLA 替代 Diffusion Policy 时可参考这项对照研究：作者自报 450M 参数的 SmolVLA 在 PushT 上以 42% 成功率明显胜出，但页面没有写明这是哪种设定下的结果。",
+      "en": "Before reaching for a small VLA on one narrow task, read this controlled PushT comparison: the authors report SmolVLA (450M parameters) clearly beating Diffusion Policy at 42% success, in a setting the page does not specify.",
+      "ja": "単一の狭いタスクで小型VLAとDiffusion Policyのどちらを選ぶか迷うなら参考になる対照実験で、450MパラメータのSmolVLAが成功率42%で明確に上回ったと著者は報告するが、どの条件での結果かはページから読み取れない。"
+    },
+    "https://arxiv.org/abs/2612.05666": {
+      "zh": "人形机器人若要在外部负载下同时保住跟踪精度和全身平衡，可关注 Thor2：作者自报带载跟踪成功率达到 85.3%，并给出 7.2 个百分点的差值，但页面没有写明对比的基线。",
+      "en": "If your humanoid must keep tracking accuracy and balance under external loads, Thor2 is worth a look: the authors report loaded tracking success reaching 85.3%, 7.2 percentage points against a baseline the page does not name.",
+      "ja": "外部荷重下でも追従精度と全身バランスを保つ必要があるヒューマノイドなら検討対象になる。荷重時の追従成功率85.3%と7.2ポイントの差を著者が報告しているが、比較対象のベースラインはページに書かれていない。"
+    },
+    "https://arxiv.org/abs/2612.06043": {
+      "zh": "如果每个新操作任务都要录大量示教是你的瓶颈，DemoPrior 只用一段演示视频模仿未见任务的思路值得一试；但作者自报的平均成功率是至少 40%，页面也没写是哪些任务，离上线要求还远。",
+      "en": "If recording many demonstrations per new manipulation task is your bottleneck, DemoPrior's single-video imitation is worth a trial, but its self-reported floor of at least 40% average success, on tasks the page does not name, is a research baseline, not deployment-grade.",
+      "ja": "新しい操作タスクごとに多数のデモを集めるのがボトルネックなら、1本のデモ動画から未知タスクを模倣するDemoPriorは試す価値がある。ただし著者報告の平均成功率は少なくとも40%で、対象タスクもページに書かれておらず、実運用水準とは言いにくい。"
+    },
+    "https://arxiv.org/abs/2612.05971": {
+      "zh": "页面只有背景介绍和开放发布标记，没有给出任何结果，因此 Next-WAM 目前只是值得去看发布内容的项目，还不足以作为替换现有 VLA 或 WAM 的依据。",
+      "en": "The page carries only background framing and an open-release flag, with no results, so treat Next-WAM as a release to inspect rather than evidence for swapping out the VLA or WAM in your manipulation stack.",
+      "ja": "ページには背景説明と公開のシグナルしかなく結果は示されていないため、Next-WAMは手元のVLAやWAMを置き換える根拠ではなく、公開物を確認する対象にとどまる。"
+    },
+    "https://bair.berkeley.edu/blog/2026/12/02/peel": {
+      "zh": "看点在于用人类偏好来对齐刀具类精细操作：作者称在多种果蔬上成功率超过 90%，但页面没有给出所用机器人和试验次数，目前只能当作实验室自报结果。",
+      "en": "The angle is human preference as the alignment signal for fine-grained knife work: the authors report over 90% success across various produce, but the page shows neither the robot nor the trial count, so treat it as a lab claim.",
+      "ja": "刃物を使う精細操作を人間の選好で整合させる点が注目どころで、多様な青果で90%超の成功率と著者は述べるが、使用ロボットも試行回数もページになく、研究室の自己報告として扱うべきだ。"
+    },
+    "https://bair.berkeley.edu/blog/2026/12/03/fcs2": {
+      "zh": "这主要是计算机科学基准，48 个开放式任务分布在 13 个领域，机器人只是其中之一；页面没说明 48 个中的 28 个（58%）统计的是什么，对机器人系统选型暂无直接参考价值。",
+      "en": "This is mainly a computer-science benchmark, with robotics one of 13 areas across 48 open-ended tasks; the page does not say what the 28 of 48 (58%) counts, so it changes little yet for anyone choosing robot software.",
+      "ja": "主にコンピュータサイエンス全般のベンチマークで、13分野・48の自由回答型タスクのうちロボティクスは一分野にすぎない。48件中28件（58%）が何を数えたものかもページになく、ロボットシステムの選定への示唆はまだ乏しい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

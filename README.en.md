@@ -77,12 +77,12 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–06</summary>
 
-1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-2. **Thor2** — Preprint, not yet peer-reviewed; the text gives real-robot results and figures. Watch price, availability and who is shipping it in volume.
-3. **DemoPrior** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-4. **Next-WAM** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether it cuts the data a new task or embodiment needs.
-5. **How to Peel with a Knife** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the data is reusable beyond the authors' own robot.
-6. **Delete the Paper, Beat the Authors** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch how well the simulated result predicts real-robot performance.
+1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — `AI draft` Before reaching for a small VLA on one narrow task, read this controlled PushT comparison: the authors report SmolVLA (450M parameters) clearly beating Diffusion Policy at 42% success, in a setting the page does not specify.
+2. **Thor2** — `AI draft` If your humanoid must keep tracking accuracy and balance under external loads, Thor2 is worth a look: the authors report loaded tracking success reaching 85.3%, 7.2 percentage points against a baseline the page does not name.
+3. **DemoPrior** — `AI draft` If recording many demonstrations per new manipulation task is your bottleneck, DemoPrior's single-video imitation is worth a trial, but its self-reported floor of at least 40% average success, on tasks the page does not name, is a research baseline, not deployment-grade.
+4. **Next-WAM** — `AI draft` The page carries only background framing and an open-release flag, with no results, so treat Next-WAM as a release to inspect rather than evidence for swapping out the VLA or WAM in your manipulation stack.
+5. **How to Peel with a Knife** — `AI draft` The angle is human preference as the alignment signal for fine-grained knife work: the authors report over 90% success across various produce, but the page shows neither the robot nor the trial count, so treat it as a lab claim.
+6. **Delete the Paper, Beat the Authors** — `AI draft` This is mainly a computer-science benchmark, with robotics one of 13 areas across 48 open-ended tasks; the page does not say what the 28 of 48 (58%) counts, so it changes little yet for anyone choosing robot software.
 
 </details>
 
