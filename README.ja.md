@@ -60,33 +60,29 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-06
+### 本日のレーダー · 2026-12-07
 
-`生成時刻: 2026-12-05 23:40 UTC` ｜ `対象期間: 論文 2026-12-02 → 2026-12-06 · ブログ・報道 2026-11-06 → 2026-12-06 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-06 23:40 UTC` ｜ `対象期間: 論文 2026-12-03 → 2026-12-07 · ブログ・報道 2026-11-07 → 2026-12-07 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT](https://arxiv.org/abs/2612.05650)**<br>`450M parameters`&nbsp; `42%`&nbsp; `10%`<br><sub>基盤モデル · arXiv 2612.05650 · 2026‑12‑03</sub> |
-| 02<br>🔵&nbsp;`R` | **[Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)**<br>`85.3%`<br><sub>ハードウェアとサプライチェーン · arXiv 2612.05666 · 2026‑12‑03</sub> |
-| 03<br>🔵&nbsp;`R` | **[DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043)**<br>`40%`<br><sub>シミュレーションと評価 · arXiv 2612.06043 · 2026‑12‑03</sub> |
-| 04<br>🔵&nbsp;`R` | **[Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971)**<br><sub>基盤モデル · arXiv 2612.05971 · 2026‑12‑03</sub> |
-| 05<br>🔵&nbsp;`R` | **[How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)**<br>`90%`<br><sub>データエンジン · Berkeley AI Research (BAIR) Blog · 2026‑12‑02</sub> |
-| 06<br>🔵&nbsp;`R` | **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)**<br>`58%`<br><sub>シミュレーションと評価 · Berkeley AI Research (BAIR) Blog · 2026‑12‑03</sub> |
+| 01<br>🔵&nbsp;`R` | **[UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning](https://arxiv.org/abs/2612.05265)**<br><sub>シミュレーションと評価 · arXiv 2612.05265 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)**<br><sub>基盤モデル · arXiv 2612.06153 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)**<br>`30%`&nbsp; `40.85%`&nbsp; `88%`<br><sub>エッジとリアルタイム · arXiv 2612.05733 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)**<br><sub>シミュレーションと評価 · arXiv 2612.05163 · 2026‑12‑03</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–06</summary>
+<details><summary><b>重要な理由</b> · 01–04</summary>
 
-1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — `AI 下書き` 単一の狭いタスクで小型VLAとDiffusion Policyのどちらを選ぶか迷うなら参考になる対照実験で、450MパラメータのSmolVLAが成功率42%で明確に上回ったと著者は報告するが、どの条件での結果かはページから読み取れない。
-2. **Thor2** — `AI 下書き` 外部荷重下でも追従精度と全身バランスを保つ必要があるヒューマノイドなら検討対象になる。荷重時の追従成功率85.3%と7.2ポイントの差を著者が報告しているが、比較対象のベースラインはページに書かれていない。
-3. **DemoPrior** — `AI 下書き` 新しい操作タスクごとに多数のデモを集めるのがボトルネックなら、1本のデモ動画から未知タスクを模倣するDemoPriorは試す価値がある。ただし著者報告の平均成功率は少なくとも40%で、対象タスクもページに書かれておらず、実運用水準とは言いにくい。
-4. **Next-WAM** — `AI 下書き` ページには背景説明と公開のシグナルしかなく結果は示されていないため、Next-WAMは手元のVLAやWAMを置き換える根拠ではなく、公開物を確認する対象にとどまる。
-5. **How to Peel with a Knife** — `AI 下書き` 刃物を使う精細操作を人間の選好で整合させる点が注目どころで、多様な青果で90%超の成功率と著者は述べるが、使用ロボットも試行回数もページになく、研究室の自己報告として扱うべきだ。
-6. **Delete the Paper, Beat the Authors** — `AI 下書き` 主にコンピュータサイエンス全般のベンチマークで、13分野・48の自由回答型タスクのうちロボティクスは一分野にすぎない。48件中28件（58%）が何を数えたものかもページになく、ロボットシステムの選定への示唆はまだ乏しい。
+1. **UniKey** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **Aligning Imagination to Action** — 査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+3. **Think Less, Act Better** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+4. **From Visual Questions to Execution** — 査読前のプレプリント。本文に実機での結果、定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-06.ja.md)** · [週間まとめ ›](radar/weekly/2026-W49.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-07.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

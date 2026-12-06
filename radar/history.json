@@ -624,16 +624,6 @@
       "date": "2026-11-06",
       "count": 8,
       "lanes": 6,
-      "urls": [
-        "https://arxiv.org/abs/2611.05155",
-        "https://arxiv.org/abs/2611.06710",
-        "https://arxiv.org/abs/2611.05667",
-        "https://arxiv.org/abs/2611.04957",
-        "https://github.com/huggingface/lerobot/releases/tag/v0.7.0",
-        "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-        "https://www.therobotreport.com/how-did-agility-robotics-perform-on-its-first-day-on-the-stock-market",
-        "https://www.therobotreport.com/agility-robotics-begins-trading-on-nasdaq"
-      ],
       "failed": [
         "deepmind"
       ],
@@ -2367,6 +2357,69 @@
           "safety": 0,
           "systems": 0,
           "hardware": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "count": 4,
+      "lanes": 3,
+      "urls": [
+        "https://arxiv.org/abs/2612.05265",
+        "https://arxiv.org/abs/2612.06153",
+        "https://arxiv.org/abs/2612.05733",
+        "https://arxiv.org/abs/2612.05163"
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [],
+      "robots_reasons": {},
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": null,
+          "hot": null,
+          "event": null,
+          "event#2": null
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "hot",
+          "official"
+        ]
+      },
+      "pool": {
+        "live": 207,
+        "eligible": 41,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 7,
+          "data": 3,
+          "training": 5,
+          "simeval": 18,
+          "edge": 2,
+          "safety": 1,
+          "systems": 1,
+          "hardware": 4
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 0,
+          "training": 0,
+          "simeval": 2,
+          "edge": 1,
+          "safety": 0,
+          "systems": 0,
+          "hardware": 0
         }
       }
     }

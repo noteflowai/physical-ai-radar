@@ -60,33 +60,29 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-06
+### Today's radar · 2026-12-07
 
-`Generated: 2026-12-05 23:40 UTC` ｜ `Window: papers 2026-12-02 → 2026-12-06 · posts 2026-11-06 → 2026-12-06 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-06 23:40 UTC` ｜ `Window: papers 2026-12-03 → 2026-12-07 · posts 2026-11-07 → 2026-12-07 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT](https://arxiv.org/abs/2612.05650)**<br>`450M parameters`&nbsp; `42%`&nbsp; `10%`<br><sub>Foundation models · arXiv 2612.05650 · 2026‑12‑03</sub> |
-| 02<br>🔵&nbsp;`R` | **[Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)**<br>`85.3%`<br><sub>Embodiment & supply chain · arXiv 2612.05666 · 2026‑12‑03</sub> |
-| 03<br>🔵&nbsp;`R` | **[DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043)**<br>`40%`<br><sub>Simulation & evaluation · arXiv 2612.06043 · 2026‑12‑03</sub> |
-| 04<br>🔵&nbsp;`R` | **[Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971)**<br><sub>Foundation models · arXiv 2612.05971 · 2026‑12‑03</sub> |
-| 05<br>🔵&nbsp;`R` | **[How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)**<br>`90%`<br><sub>Data engine · Berkeley AI Research (BAIR) Blog · 2026‑12‑02</sub> |
-| 06<br>🔵&nbsp;`R` | **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)**<br>`58%`<br><sub>Simulation & evaluation · Berkeley AI Research (BAIR) Blog · 2026‑12‑03</sub> |
+| 01<br>🔵&nbsp;`R` | **[UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning](https://arxiv.org/abs/2612.05265)**<br><sub>Simulation & evaluation · arXiv 2612.05265 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)**<br><sub>Foundation models · arXiv 2612.06153 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)**<br>`30%`&nbsp; `40.85%`&nbsp; `88%`<br><sub>Edge & real-time · arXiv 2612.05733 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)**<br><sub>Simulation & evaluation · arXiv 2612.05163 · 2026‑12‑03</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–06</summary>
+<details><summary><b>Why it matters</b> · 01–04</summary>
 
-1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — `AI draft` Before reaching for a small VLA on one narrow task, read this controlled PushT comparison: the authors report SmolVLA (450M parameters) clearly beating Diffusion Policy at 42% success, in a setting the page does not specify.
-2. **Thor2** — `AI draft` If your humanoid must keep tracking accuracy and balance under external loads, Thor2 is worth a look: the authors report loaded tracking success reaching 85.3%, 7.2 percentage points against a baseline the page does not name.
-3. **DemoPrior** — `AI draft` If recording many demonstrations per new manipulation task is your bottleneck, DemoPrior's single-video imitation is worth a trial, but its self-reported floor of at least 40% average success, on tasks the page does not name, is a research baseline, not deployment-grade.
-4. **Next-WAM** — `AI draft` The page carries only background framing and an open-release flag, with no results, so treat Next-WAM as a release to inspect rather than evidence for swapping out the VLA or WAM in your manipulation stack.
-5. **How to Peel with a Knife** — `AI draft` The angle is human preference as the alignment signal for fine-grained knife work: the authors report over 90% success across various produce, but the page shows neither the robot nor the trial count, so treat it as a lab claim.
-6. **Delete the Paper, Beat the Authors** — `AI draft` This is mainly a computer-science benchmark, with robotics one of 13 areas across 48 open-ended tasks; the page does not say what the 28 of 48 (58%) counts, so it changes little yet for anyone choosing robot software.
+1. **UniKey** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch how well the simulated result predicts real-robot performance.
+2. **Aligning Imagination to Action** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+3. **Think Less, Act Better** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
+4. **From Visual Questions to Execution** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch how well the simulated result predicts real-robot performance.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-06.en.md)** · [Weekly roundup ›](radar/weekly/2026-W49.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-07.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

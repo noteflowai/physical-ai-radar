@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -10219,6 +10219,77 @@
         "58%"
       ],
       "excerpt": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics."
+    },
+    {
+      "id": "arxiv:2612.05265",
+      "date": "2026-12-07",
+      "published": "2026-12-03",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05265",
+      "title": "UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning",
+      "url": "https://arxiv.org/abs/2612.05265",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Imitation learning policies are prone to compounding errors during rollout. Improving robustness typically requires multiple iterations of policy evaluation and human corrective demonstrations around failure regions, which is costly and…"
+    },
+    {
+      "id": "arxiv:2612.06153",
+      "date": "2026-12-07",
+      "published": "2026-12-03",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.06153",
+      "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+      "url": "https://arxiv.org/abs/2612.06153",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions."
+    },
+    {
+      "id": "arxiv:2612.05733",
+      "date": "2026-12-07",
+      "published": "2026-12-03",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05733",
+      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.05733",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "30%",
+        "40.85%",
+        "88%",
+        "46%"
+      ],
+      "excerpt": "Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions."
+    },
+    {
+      "id": "arxiv:2612.05163",
+      "date": "2026-12-07",
+      "published": "2026-12-03",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.05163",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://arxiv.org/abs/2612.05163",
+      "signals": [
+        "closed_loop"
+      ],
+      "numbers": [],
+      "excerpt": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their…"
     }
   ]
 }

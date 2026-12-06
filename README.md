@@ -62,33 +62,29 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-06
+### 今日雷达 · 2026-12-07
 
-`生成时间: 2026-12-05 23:40 UTC` ｜ `统计窗口: 论文 2026-12-02 → 2026-12-06 · 博客与报道 2026-11-06 → 2026-12-06 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-06 23:40 UTC` ｜ `统计窗口: 论文 2026-12-03 → 2026-12-07 · 博客与报道 2026-11-07 → 2026-12-07 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT](https://arxiv.org/abs/2612.05650)**<br>`450M parameters`&nbsp; `42%`&nbsp; `10%`<br><sub>基座模型 · arXiv 2612.05650 · 2026‑12‑03</sub> |
-| 02<br>🔵&nbsp;`R` | **[Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors](https://arxiv.org/abs/2612.05666)**<br>`85.3%`<br><sub>本体与供应链 · arXiv 2612.05666 · 2026‑12‑03</sub> |
-| 03<br>🔵&nbsp;`R` | **[DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks](https://arxiv.org/abs/2612.06043)**<br>`40%`<br><sub>仿真与评测 · arXiv 2612.06043 · 2026‑12‑03</sub> |
-| 04<br>🔵&nbsp;`R` | **[Next-WAM: Any-to-any World Action Model for Robotic Manipulation](https://arxiv.org/abs/2612.05971)**<br><sub>基座模型 · arXiv 2612.05971 · 2026‑12‑03</sub> |
-| 05<br>🔵&nbsp;`R` | **[How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference](https://bair.berkeley.edu/blog/2026/12/02/peel/)**<br>`90%`<br><sub>数据引擎 · Berkeley AI Research (BAIR) Blog · 2026‑12‑02</sub> |
-| 06<br>🔵&nbsp;`R` | **[Delete the Paper, Beat the Authors: Introducing FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)**<br>`58%`<br><sub>仿真与评测 · Berkeley AI Research (BAIR) Blog · 2026‑12‑03</sub> |
+| 01<br>🔵&nbsp;`R` | **[UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning](https://arxiv.org/abs/2612.05265)**<br><sub>仿真与评测 · arXiv 2612.05265 · 2026‑12‑03</sub> |
+| 02<br>🔵&nbsp;`R` | **[Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)**<br><sub>基座模型 · arXiv 2612.06153 · 2026‑12‑03</sub> |
+| 03<br>🔵&nbsp;`R` | **[Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)**<br>`30%`&nbsp; `40.85%`&nbsp; `88%`<br><sub>边缘与实时性 · arXiv 2612.05733 · 2026‑12‑03</sub> |
+| 04<br>🔵&nbsp;`R` | **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)**<br><sub>仿真与评测 · arXiv 2612.05163 · 2026‑12‑03</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–06</summary>
+<details><summary><b>为什么重要</b> · 01–04</summary>
 
-1. **When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion…** — `AI 起草` 在单一窄任务上考虑用小型 VLA 替代 Diffusion Policy 时可参考这项对照研究：作者自报 450M 参数的 SmolVLA 在 PushT 上以 42% 成功率明显胜出，但页面没有写明这是哪种设定下的结果。
-2. **Thor2** — `AI 起草` 人形机器人若要在外部负载下同时保住跟踪精度和全身平衡，可关注 Thor2：作者自报带载跟踪成功率达到 85.3%，并给出 7.2 个百分点的差值，但页面没有写明对比的基线。
-3. **DemoPrior** — `AI 起草` 如果每个新操作任务都要录大量示教是你的瓶颈，DemoPrior 只用一段演示视频模仿未见任务的思路值得一试；但作者自报的平均成功率是至少 40%，页面也没写是哪些任务，离上线要求还远。
-4. **Next-WAM** — `AI 起草` 页面只有背景介绍和开放发布标记，没有给出任何结果，因此 Next-WAM 目前只是值得去看发布内容的项目，还不足以作为替换现有 VLA 或 WAM 的依据。
-5. **How to Peel with a Knife** — `AI 起草` 看点在于用人类偏好来对齐刀具类精细操作：作者称在多种果蔬上成功率超过 90%，但页面没有给出所用机器人和试验次数，目前只能当作实验室自报结果。
-6. **Delete the Paper, Beat the Authors** — `AI 起草` 这主要是计算机科学基准，48 个开放式任务分布在 13 个领域，机器人只是其中之一；页面没说明 48 个中的 28 个（58%）统计的是什么，对机器人系统选型暂无直接参考价值。
+1. **UniKey** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+2. **Aligning Imagination to Action** — 预印本，尚未经过同行评审；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+3. **Think Less, Act Better** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+4. **From Visual Questions to Execution** — 预印本，尚未经过同行评审；原文未提及真机结果、量化数据。关注仿真结果对真机表现的预测有多准。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-06.zh.md)** · [每周汇总 ›](radar/weekly/2026-W49.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-07.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
