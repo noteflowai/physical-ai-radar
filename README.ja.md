@@ -60,29 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-07
+### 本日のレーダー · 2026-12-08
 
-`生成時刻: 2026-12-06 23:40 UTC` ｜ `対象期間: 論文 2026-12-03 → 2026-12-07 · ブログ・報道 2026-11-07 → 2026-12-07 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-07 23:40 UTC` ｜ `対象期間: 論文 2026-12-04 → 2026-12-08 · ブログ・報道 2026-11-08 → 2026-12-08 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning](https://arxiv.org/abs/2612.05265)**<br><sub>シミュレーションと評価 · arXiv 2612.05265 · 2026‑12‑03</sub> |
-| 02<br>🔵&nbsp;`R` | **[Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)**<br><sub>基盤モデル · arXiv 2612.06153 · 2026‑12‑03</sub> |
-| 03<br>🔵&nbsp;`R` | **[Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)**<br>`30%`&nbsp; `40.85%`&nbsp; `88%`<br><sub>エッジとリアルタイム · arXiv 2612.05733 · 2026‑12‑03</sub> |
-| 04<br>🔵&nbsp;`R` | **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)**<br><sub>シミュレーションと評価 · arXiv 2612.05163 · 2026‑12‑03</sub> |
+| 01<br>🔵&nbsp;`R` | **[LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](https://arxiv.org/abs/2612.07734)**<br>`78.5%`&nbsp; `30.3%`&nbsp; `14.2 ms`<br><sub>エッジとリアルタイム · arXiv 2612.07734 · 2026‑12‑04</sub> |
+| 02<br>🔵&nbsp;`R` | **[CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204)**<br>`89.8%`&nbsp; `90.5%`&nbsp; `42.5%`<br><sub>安全・権限・コンプライアンス · arXiv 2612.07204 · 2026‑12‑04</sub> |
+| 03<br>🔵&nbsp;`R` | **[TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](https://arxiv.org/abs/2612.06941)**<br><sub>基盤モデル · arXiv 2612.06941 · 2026‑12‑04</sub> |
+| 04<br>🔵&nbsp;`R` | **[EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016)**<br>`1.0%`&nbsp; `0.8%`&nbsp; `91.7%`<br><sub>基盤モデル · arXiv 2612.07016 · 2026‑12‑04</sub> |
+| 05<br>🟡&nbsp;`M` | **[AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/)**<br><sub>シミュレーションと評価 · The Robot Report · 2026‑12‑07</sub> |
+| 06<br>🟢&nbsp;`O` | **[American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)**<br><sub>シミュレーションと評価 · NVIDIA Blog · 2026‑12‑07</sub> |
+| 07<br>🟡&nbsp;`M` | **[具身数采的风向变了：模型公司正在成为主角](https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑07</sub> |
+| 08<br>🟡&nbsp;`M` | **[Inside Motional’s road to driverless robotaxis with Uber](https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/)**<br><sub>安全・権限・コンプライアンス · The Robot Report · 2026‑12‑07</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–04</summary>
+<details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **UniKey** — `AI 下書き` 失敗領域での人手による修正デモと方策評価を何度も回して頑健性を上げている現場が狙いのコストだが、ページの抜粋は課題設定のみで、結果はまだ確認できないプレプリントだ。
-2. **Aligning Imagination to Action** — `AI 下書き` 動画で学んだ世界モデルの予測を逆動力学の行動エキスパートが動作に変えるWAM構成なら注視したい事後学習の論文で、実機・閉ループ実験ありと自己申告するが、ページに数値がなく効果の大きさは判断できない。
-3. **Think Less, Act Better** — `AI 下書き` 行動ごとに思考連鎖を生成するVLAでは推論コストの見直し材料になる。適応的推論でシミュレーション最大30%、実環境40.85%の改善を著者は報告し、成功率が88%から46%に落ちる例も示すが、指標と低下の原因はページにない。
-4. **From Visual Questions to Execution** — `AI 下書き` 知覚や空間ツールを呼び出す身体性エージェントでは、いつ呼び出しどう組み合わせるかを学習させる点が参考になる。閉ループ成功率ありと自己申告するが、ページに数値も実機結果もない。
+1. **LiteVA** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+2. **CS-WAM** — 査読前のプレプリント。本文に実機での結果、定量データあり。認証や導入承認に何が変わるかに注目。
+3. **TRACE** — 査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **EleNav** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+5. **AMD acquires robotics simulation developer Robotec.ai** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+6. **American Manufacturing Needs You, NVIDIA’s Suppliers Say** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+7. **具身数采的风向变了：模型公司正在成为主角** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+8. **Inside Motional’s road to driverless robotaxis with Uber** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。認証や導入承認に何が変わるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-07.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-08.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

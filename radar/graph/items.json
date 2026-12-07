@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -10290,6 +10290,154 @@
       ],
       "numbers": [],
       "excerpt": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their…"
+    },
+    {
+      "id": "arxiv:2612.07734",
+      "date": "2026-12-08",
+      "published": "2026-12-04",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.07734",
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "url": "https://arxiv.org/abs/2612.07734",
+      "signals": [
+        "numbers",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "78.5%",
+        "30.3%",
+        "14.2 ms",
+        "113.9 ms"
+      ],
+      "excerpt": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer."
+    },
+    {
+      "id": "arxiv:2612.07204",
+      "date": "2026-12-08",
+      "published": "2026-12-04",
+      "lane": "safety",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.07204",
+      "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.07204",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "89.8%",
+        "90.5%",
+        "42.5%",
+        "51.4%"
+      ],
+      "excerpt": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor…"
+    },
+    {
+      "id": "arxiv:2612.06941",
+      "date": "2026-12-08",
+      "published": "2026-12-04",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.06941",
+      "title": "TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection",
+      "url": "https://arxiv.org/abs/2612.06941",
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "Vision-language-action (VLA) policies enable language-conditioned robotic manipulation, yet may still fail silently during closed-loop execution, where mis-grasps, stagnation, or collisions lead to unpredictable consequences and call for…"
+    },
+    {
+      "id": "arxiv:2612.07016",
+      "date": "2026-12-08",
+      "published": "2026-12-04",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.07016",
+      "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
+      "url": "https://arxiv.org/abs/2612.07016",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "1.0%",
+        "0.8%",
+        "91.7%",
+        "85.4%"
+      ],
+      "excerpt": "Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence."
+    },
+    {
+      "id": "the-robot-report:bbf824fd256b",
+      "date": "2026-12-08",
+      "published": "2026-12-07",
+      "lane": "simeval",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion."
+    },
+    {
+      "id": "nvidia-blog:9dc88386aad0",
+      "date": "2026-12-08",
+      "published": "2026-12-07",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "nvidia-blog",
+      "publisher": "NVIDIA Blog",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt."
+    },
+    {
+      "id": "leiphone:cb3d24e255a7",
+      "date": "2026-12-08",
+      "published": "2026-12-07",
+      "lane": "data",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "具身数采的风向变了：模型公司正在成为主角",
+      "url": "https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "用数据的人，才最懂数据。又是一年高交会到来。"
+    },
+    {
+      "id": "the-robot-report:4dc5c2d5dd6a",
+      "date": "2026-12-08",
+      "published": "2026-12-07",
+      "lane": "safety",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "Inside Motional’s road to driverless robotaxis with Uber",
+      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers."
     }
   ]
 }

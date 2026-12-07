@@ -60,29 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-07
+### Today's radar · 2026-12-08
 
-`Generated: 2026-12-06 23:40 UTC` ｜ `Window: papers 2026-12-03 → 2026-12-07 · posts 2026-11-07 → 2026-12-07 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-07 23:40 UTC` ｜ `Window: papers 2026-12-04 → 2026-12-08 · posts 2026-11-08 → 2026-12-08 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning](https://arxiv.org/abs/2612.05265)**<br><sub>Simulation & evaluation · arXiv 2612.05265 · 2026‑12‑03</sub> |
-| 02<br>🔵&nbsp;`R` | **[Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)**<br><sub>Foundation models · arXiv 2612.06153 · 2026‑12‑03</sub> |
-| 03<br>🔵&nbsp;`R` | **[Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models](https://arxiv.org/abs/2612.05733)**<br>`30%`&nbsp; `40.85%`&nbsp; `88%`<br><sub>Edge & real-time · arXiv 2612.05733 · 2026‑12‑03</sub> |
-| 04<br>🔵&nbsp;`R` | **[From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training](https://arxiv.org/abs/2612.05163)**<br><sub>Simulation & evaluation · arXiv 2612.05163 · 2026‑12‑03</sub> |
+| 01<br>🔵&nbsp;`R` | **[LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](https://arxiv.org/abs/2612.07734)**<br>`78.5%`&nbsp; `30.3%`&nbsp; `14.2 ms`<br><sub>Edge & real-time · arXiv 2612.07734 · 2026‑12‑04</sub> |
+| 02<br>🔵&nbsp;`R` | **[CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204)**<br>`89.8%`&nbsp; `90.5%`&nbsp; `42.5%`<br><sub>Safety, permissions & compliance · arXiv 2612.07204 · 2026‑12‑04</sub> |
+| 03<br>🔵&nbsp;`R` | **[TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](https://arxiv.org/abs/2612.06941)**<br><sub>Foundation models · arXiv 2612.06941 · 2026‑12‑04</sub> |
+| 04<br>🔵&nbsp;`R` | **[EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016)**<br>`1.0%`&nbsp; `0.8%`&nbsp; `91.7%`<br><sub>Foundation models · arXiv 2612.07016 · 2026‑12‑04</sub> |
+| 05<br>🟡&nbsp;`M` | **[AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/)**<br><sub>Simulation & evaluation · The Robot Report · 2026‑12‑07</sub> |
+| 06<br>🟢&nbsp;`O` | **[American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)**<br><sub>Simulation & evaluation · NVIDIA Blog · 2026‑12‑07</sub> |
+| 07<br>🟡&nbsp;`M` | **[具身数采的风向变了：模型公司正在成为主角](https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑07</sub> |
+| 08<br>🟡&nbsp;`M` | **[Inside Motional’s road to driverless robotaxis with Uber](https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/)**<br><sub>Safety, permissions & compliance · The Robot Report · 2026‑12‑07</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–04</summary>
+<details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **UniKey** — `AI draft` Teams paying for repeated policy evaluation and human corrective demonstrations around failure regions should track this preprint, which targets that cost; the visible excerpt states only the problem, with no results yet.
-2. **Aligning Imagination to Action** — `AI draft` If your stack is a WAM whose inverse-dynamics action expert executes a video-trained world model's imagined future, this post-training preprint is relevant; it reports real-robot and closed-loop experiments, but the page gives no figures to size the gain.
-3. **Think Less, Act Better** — `AI draft` For VLAs that generate chain-of-thought before every action, the authors report up to 30% gains in simulation and 40.85% on a real-world setup from reasoning adaptively, plus a case where success falls from 88% to 46%; the page names neither metric nor cause.
-4. **From Visual Questions to Execution** — `AI draft` If your embodied agent calls perception or spatial tools, this preprint tackles learning when to invoke them and how to combine their output; it reports closed-loop success, but the page shows no figures or real-robot results.
+1. **LiteVA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
+2. **CS-WAM** — Preprint, not yet peer-reviewed; the text gives real-robot results and figures. Watch what it changes for certification and deployment approval.
+3. **TRACE** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+4. **EleNav** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+5. **AMD acquires robotics simulation developer Robotec.ai** — Secondary report, so check the primary source before citing; the text gives figures. Watch how well the simulated result predicts real-robot performance.
+6. **American Manufacturing Needs You, NVIDIA’s Suppliers Say** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+7. **具身数采的风向变了：模型公司正在成为主角** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+8. **Inside Motional’s road to driverless robotaxis with Uber** — Secondary report, so check the primary source before citing; the text gives no figures. Watch what it changes for certification and deployment approval.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-07.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-08.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

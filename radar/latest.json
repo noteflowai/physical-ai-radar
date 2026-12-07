@@ -1,62 +1,54 @@
 {
-  "date": "2026-12-07",
-  "generated": "2026-12-06 23:40 UTC",
-  "window": "papers 2026-12-03 → 2026-12-07 · posts 2026-11-07 → 2026-12-07 (UTC)",
+  "date": "2026-12-08",
+  "generated": "2026-12-07 23:40 UTC",
+  "window": "papers 2026-12-04 → 2026-12-08 · posts 2026-11-08 → 2026-12-08 (UTC)",
   "window_detail": {
-    "day": "2026-12-07",
-    "papers_from": "2026-12-03",
-    "posts_from": "2026-11-07",
+    "day": "2026-12-08",
+    "papers_from": "2026-12-04",
+    "posts_from": "2026-11-08",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.05265",
-      "title": "UniKey: Keypoints as a Unified Interface for Scalable Data Generation and Policy Learning",
-      "url": "https://arxiv.org/abs/2612.05265",
-      "publisher": "arXiv 2612.05265",
+      "id": "arxiv:2612.07734",
+      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
+      "url": "https://arxiv.org/abs/2612.07734",
+      "publisher": "arXiv 2612.07734",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-03",
-      "lane": "simeval",
-      "score": 2.91,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "Imitation learning policies are prone to compounding errors during rollout. Improving robustness typically requires multiple iterations of policy evaluation and human corrective demonstrations around failure regions, which is costly and difficult to scale. In this work, we introduce UniKey that uses keypoints as a unified interface for policy monitoring and motion planning, which automates corrective data collection, enabling robust policy performance. We formulate manipulation tasks as an optimization problem over relational keypoints. Additionally, we reuse the same set of keypoints to monitor task progress and detect policy deviations during rollout. Once a failure is detected, the motion planner takes over from the deviated state and generates corrective demonstrations, which are aggregated into the training dataset for policy finetuning. We evaluate our framework on three sim-to-real tasks and ten tasks from the RoboTwin benchmark. Compared with dense sampling, our approach achieves 2.65$\\times$ higher data efficiency and near-perfect policy performance in both simulation and real world. Website: https://yfang777.github.io/UniKey_Blog"
-    },
-    {
-      "id": "arxiv:2612.06153",
-      "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
-      "url": "https://arxiv.org/abs/2612.06153",
-      "publisher": "arXiv 2612.06153",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-03",
-      "lane": "foundation",
-      "score": 2.9,
-      "numbers": [],
+      "published": "2026-12-04",
+      "lane": "edge",
+      "score": 3.36,
+      "numbers": [
+        "78.5%",
+        "30.3%",
+        "14.2 ms",
+        "113.9 ms"
+      ],
       "signals": [
-        "closed_loop",
-        "real_robot"
+        "numbers",
+        "real_robot",
+        "open_release",
+        "latency"
       ],
       "heat": 0.0,
-      "summary": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observation but does not tell the world model whether the action expert can execute this future. To address this supervision mismatch, we propose Self-Imagination Post-Training (SIP), which aligns imagination to action by supervising the world model with the futures it imagined in successful rollouts. The action expert has already decoded these futures into actions that completed the task, so they give the world model direct feedback on its own imagination. SIP selects them with one binary success label per rollout, fits the world model to them with its native flow-matching objective, and keeps the action expert frozen. We evaluate SIP on both simulation benchmarks and real-world scenarios, where it achieves high task success, generalizes across diverse perturbations, and supports reliable deployment on real robots."
+      "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer. In industrial workcells, however, an upstream scheduler already specifies the task, so this grounding is redundant and the controller only needs to map visual and proprioceptive observations to actions. We present LiteVA, a 9.54M-parameter task-conditioned vision-action policy that replaces free-form language with a canonical task ID and spends its capacity on perception and control. It couples a pretrained ConvNeXt V2 Atto encoder with prefix mixture-of-transformers fusion, flow-matching action chunks, and a learned proprioceptive source prior. On a frozen 500-case RoboTwin 2.0 suite, LiteVA reaches 78.5% success, 48.2 percentage points above SmolVLA's 30.3%, with 47$\\times$ fewer parameters. The advantage carries over to a physical workcell: on four real-world manipulation tasks, LiteVA succeeds in 67 of 100 trials, against 50 for SmolVLA. The policy also fits an embedded budget: on a Jetson AGX Orin, a TensorRT build of the simulated-task checkpoint generates a 50-action chunk in 14.2 ms end to end, 8$\\times$ faster than SmolVLA's 113.9 ms and within the 33.3 ms period of a 30 Hz controller. These results position compact, task-conditioned policies as a practical route to industrial manipulation."
     },
     {
-      "id": "arxiv:2612.05733",
-      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.05733",
-      "publisher": "arXiv 2612.05733",
+      "id": "arxiv:2612.07204",
+      "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.07204",
+      "publisher": "arXiv 2612.07204",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-03",
-      "lane": "edge",
-      "score": 2.805,
+      "published": "2026-12-04",
+      "lane": "safety",
+      "score": 3.155,
       "numbers": [
-        "30%",
-        "40.85%",
-        "88%",
-        "46%"
+        "89.8%",
+        "90.5%",
+        "42.5%",
+        "51.4%"
       ],
       "signals": [
         "numbers",
@@ -65,46 +57,137 @@
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions. However, embodied CoT policies typically produce long, structured reasoning traces at every control step, substantially increasing inference latency even when many reasoning primitives are not relevant to the current state. To this end, we propose a novel offline approach for adaptive embodied reasoning that teaches a VLA when to reason, what to reason about and how much reasoning to generate at each control step. Starting from a full-reasoning policy, we use its own action predictions to identify compact, action-predictive reasoning traces and learn them through self-distillation while preserving action behavior. Extensive experiments across simulated benchmarks and real-world manipulation show that AWARE reduces generated reasoning primitives by up to 30% in simulation and by 40.85% on a real-world WidowX robot, while maintaining task success comparable to Full-Reasoning. We further find that its reasoning changes systematically across manipulation phases, adapting both how much it reasons and what it reasons about to the current control state. Finally, causal interventions demonstrate that this reasoning directly affects control: using otherwise correct reasoning at the wrong manipulation phase drops task success from 88% to 46%."
+      "summary": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor blindspots, and actuator degradation. A real-world audit on paired 3D semantic occupancy reveals a primary failure mode: learned clearance predictors exhibit overconfident hallucination when perception degrades, while iterative quadratic-programming (QP) safety filters incur high tail latency and fail under unmodeled OOD dynamics. We propose CS-WAM, a Conformal Safety-Shielded Latent World-Action Model equipping compact latent WAMs with distribution-free online safety envelopes and millisecond-level longitudinal shielding. CS-WAM couples unclipped Online Adaptive Conformal Inference (ACI) over max-over-horizon optimistic residuals with an exact closed-form box-constrained longitudinal KKT shield via batched gradient-free rollouts. We prove a delayed-feedback O(H/(T gamma)) miscoverage bound under arbitrary non-stationary OOD shifts, zero intervention during nominal safe cruise, and O(H) complexity without a QP solver. Across five seeds on Occ3D-nuScenes and OccStress-nuScenes, CS-WAM maintains 89.8%-90.5% coverage where static conformal prediction collapses to 42.5%-51.4%; across 2,400 closed-loop MetaDrive episodes, CS-WAM eliminates collisions across all four ID/OOD suites (49.0% to 0.0% in OOD traffic, cutting total violations from 59.0% to 31.0%) at 1.59 ms median latency (618 Hz, 3.56x lower P99 than CBF-QP). By uniting distribution-free online uncertainty quantification with exact closed-form control projection, CS-WAM establishes a verifiable, real-time blueprint for deploying learned WAMs on safety-critical vehicles."
     },
     {
-      "id": "arxiv:2612.05163",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "url": "https://arxiv.org/abs/2612.05163",
-      "publisher": "arXiv 2612.05163",
+      "id": "arxiv:2612.06941",
+      "title": "TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection",
+      "url": "https://arxiv.org/abs/2612.06941",
+      "publisher": "arXiv 2612.06941",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-03",
-      "lane": "simeval",
-      "score": 2.803,
+      "published": "2026-12-04",
+      "lane": "foundation",
+      "score": 3.1,
       "numbers": [],
       "signals": [
-        "closed_loop"
+        "closed_loop",
+        "real_robot",
+        "latency"
       ],
-      "heat": 0.204,
-      "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution."
+      "heat": 0.0,
+      "summary": "Vision-language-action (VLA) policies enable language-conditioned robotic manipulation, yet may still fail silently during closed-loop execution, where mis-grasps, stagnation, or collisions lead to unpredictable consequences and call for reliable online failure detection. Existing detectors commonly rely on external vision-language models, repeated action sampling, or compact policy-internal representations; the former two incur substantial overhead, while the latter discard the dependencies among future actions within each chunk. We show that these dependencies are directly exposed by action-to-action attention in the VLA action expert, and that their evolution provides a signal of execution health: successful rollouts exhibit regular, progress-tracking dynamics, whereas failures are often preceded by stalled, oscillatory, or dispersed patterns. Based on this observation, we propose TRACE (Tracking Intra- and Inter-Chunk Evolution), a lightweight online detector that extracts relational information within each action chunk and causally models its temporal evolution across successive replanning steps. TRACE reuses attention maps from a single policy forward pass, requiring neither external VLMs nor repeated sampling. Across $π_0$, $π_{0.5}$, and RhinoVLA on LIBERO and real-world tasks, TRACE achieves the strongest overall accuracy and timeliness among all compared detectors and generalizes to unseen tasks, with negligible inference-latency overhead."
+    },
+    {
+      "id": "arxiv:2612.07016",
+      "title": "EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model",
+      "url": "https://arxiv.org/abs/2612.07016",
+      "publisher": "arXiv 2612.07016",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-04",
+      "lane": "foundation",
+      "score": 2.85,
+      "numbers": [
+        "1.0%",
+        "0.8%",
+        "91.7%",
+        "85.4%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence. Elevators, which robots must share with people to serve multi-floor buildings, pose this requirement at its most demanding: within a narrow doorway and a fleeting time window, a robot must resolve right-of-way conflicts with exiting, entering, and crossing pedestrians. We present EleNav, which learns such courtesy entirely in simulation and transfers it zero-shot to a real robot. A code world model generates the worlds in which an interaction-aware action-chunk policy learns to reason jointly about pedestrians, doors, and scene geometry from camera and LiDAR, and at deployment predicts pedestrian motion to correct unsafe actions before execution. Across 480 simulated test worlds, EleNav achieves a 94.6 +/- 1.0% success rate and a 94.7 +/- 0.8% social compliance rate, outperforming ACT, Diffusion Policy, and Flow Matching; in 480 real-trajectory replays, its success rate is 91.7% versus 77.1-85.4%. On a wheeled-legged Unitree A2-W among people in a real elevator lobby, it succeeds in 56 of 60 trials (93.3%)."
+    },
+    {
+      "id": "the-robot-report:bbf824fd256b",
+      "title": "AMD acquires robotics simulation developer Robotec.ai",
+      "url": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+      "publisher": "The Robot Report",
+      "source_id": "the-robot-report",
+      "evidence": "M",
+      "published": "2026-12-07",
+      "lane": "simeval",
+      "score": 2.035,
+      "numbers": [],
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion."
+    },
+    {
+      "id": "nvidia-blog:9dc88386aad0",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "publisher": "NVIDIA Blog",
+      "source_id": "nvidia-blog",
+      "evidence": "O",
+      "published": "2026-12-07",
+      "lane": "simeval",
+      "score": 1.835,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making everything from cars to supercomputers as safely and efficiently as possible. But […]"
+    },
+    {
+      "id": "leiphone:cb3d24e255a7",
+      "title": "具身数采的风向变了：模型公司正在成为主角",
+      "url": "https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-07",
+      "lane": "data",
+      "score": 1.485,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "用数据的人，才最懂数据。又是一年高交会到来。 距离上次国内的大型机器人展会（WRC）已过去三个月有余，以具身智能的迭代速度之快，三个月足以发生让人眼前一亮的新变化。 那么当下具身行业出现了哪些有意思的新趋势？雷峰网·AI科技评论来到了高交会现场，试图一看究竟。 其中最令我们印象深刻的是，数据采集这件事越来越普及了。无论是模型公司，还是灵巧手公司，都开始推出自研的数采设备。 但同时，每家的数采设备又形态各异，在外观设计、功能取舍、参数高低上都没有达成共识。这就带来了一个问题： 究竟什么样的设备才能满足具身数采需要？ 如果把这个问题进一步展开，又会得到一个更关键的问题：数采这件事只要有设备就行了吗？ 在设备之外究竟还有哪些不为人知的壁垒？ 我们在 墨奇智能 的展台找到了答案。虽然他们是一家具身模型公司，但对数采这件事十分上心，展示了包含Ego+UMI设备、管理平台、数据处理平台的“全家桶”MORPHI Sense Kit。观众甚至可以戴上它们的设备，体验数采的整个流程。 不得不说，只有亲身尝试过，才能明白数采这行里面的水有多深。 01 数采设备的壁垒，藏在细节里 很多人对无本体数采设备的印象是“低门槛”，毕竟UMI有开源方案，硬件清单网上都能找到；Ego方案更简单，一个第一视角相机加上定位模块就够了。于是行业内出现了一批“攒设备”的团队，用现成模组拼一拼，demo看起来像模像样。 …"
+    },
+    {
+      "id": "the-robot-report:4dc5c2d5dd6a",
+      "title": "Inside Motional’s road to driverless robotaxis with Uber",
+      "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+      "publisher": "The Robot Report",
+      "source_id": "the-robot-report",
+      "evidence": "M",
+      "published": "2026-12-07",
+      "lane": "safety",
+      "score": 1.235,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers."
     }
   ],
   "lane_counts": {
     "foundation": 11,
-    "data": 5,
+    "data": 4,
     "training": 3,
-    "simeval": 10,
+    "simeval": 12,
     "edge": 8,
-    "safety": 2,
+    "safety": 3,
     "systems": 3,
-    "hardware": 7
+    "hardware": 6
   },
   "evidence_mix": {
     "O": 7,
     "R": 30,
-    "M": 12
+    "M": 13
   },
   "fetch": {
-    "items": 641,
+    "items": 526,
     "attempted": 25,
-    "answered": 25,
-    "failed": [],
+    "answered": 24,
+    "failed": [
+      "deepmind"
+    ],
     "fallback": [],
     "unavailable": [],
     "robots_skipped": [],
@@ -130,15 +213,14 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 31,
+      "hn_stories": 29,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 61,
+      "arxiv": 48,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
-      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
@@ -147,10 +229,8 @@
       "openai": 21,
       "bair": 8,
       "mit-news-robotics": 50,
-      "nature-machine-intelligence": 1,
       "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
