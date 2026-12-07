@@ -1,0 +1,38 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-07",
+  "generated": "2026-12-07 13:36 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.05265": {
+      "zh": "如果你的模仿学习策略靠多轮评测加失败区域的人工纠正示教来提升鲁棒性，这篇预印本瞄准的正是这笔成本；不过页面摘录只陈述了问题，还看不到任何结果。",
+      "en": "Teams paying for repeated policy evaluation and human corrective demonstrations around failure regions should track this preprint, which targets that cost; the visible excerpt states only the problem, with no results yet.",
+      "ja": "失敗領域での人手による修正デモと方策評価を何度も回して頑健性を上げている現場が狙いのコストだが、ページの抜粋は課題設定のみで、結果はまだ確認できないプレプリントだ。"
+    },
+    "https://arxiv.org/abs/2612.06153": {
+      "zh": "采用“视频世界模型预测未来、逆动力学动作专家执行”这种 WAM 结构的团队，可关注这篇后训练工作；作者自报含真机与闭环实验，但页面上没有任何数字，暂时无法判断收益大小。",
+      "en": "If your stack is a WAM whose inverse-dynamics action expert executes a video-trained world model's imagined future, this post-training preprint is relevant; it reports real-robot and closed-loop experiments, but the page gives no figures to size the gain.",
+      "ja": "動画で学んだ世界モデルの予測を逆動力学の行動エキスパートが動作に変えるWAM構成なら注視したい事後学習の論文で、実機・閉ループ実験ありと自己申告するが、ページに数値がなく効果の大きさは判断できない。"
+    },
+    "https://arxiv.org/abs/2612.05733": {
+      "zh": "每步动作前都跑思维链的 VLA 可以重新权衡推理开销：作者自报自适应推理在仿真中提升最多 30%、真机提升 40.85%，另有成功率从 88% 跌到 46% 的情形，但页面未说明指标和下跌原因。",
+      "en": "For VLAs that generate chain-of-thought before every action, the authors report up to 30% gains in simulation and 40.85% on a real-world setup from reasoning adaptively, plus a case where success falls from 88% to 46%; the page names neither metric nor cause.",
+      "ja": "行動ごとに思考連鎖を生成するVLAでは推論コストの見直し材料になる。適応的推論でシミュレーション最大30%、実環境40.85%の改善を著者は報告し、成功率が88%から46%に落ちる例も示すが、指標と低下の原因はページにない。"
+    },
+    "https://arxiv.org/abs/2612.05163": {
+      "zh": "让具身智能体调用感知或空间工具的团队，可关注它如何学习何时调用、如何组合这些工具；作者自报有闭环成功率，但页面没有数字，也没有真机结果。",
+      "en": "If your embodied agent calls perception or spatial tools, this preprint tackles learning when to invoke them and how to combine their output; it reports closed-loop success, but the page shows no figures or real-robot results.",
+      "ja": "知覚や空間ツールを呼び出す身体性エージェントでは、いつ呼び出しどう組み合わせるかを学習させる点が参考になる。閉ループ成功率ありと自己申告するが、ページに数値も実機結果もない。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

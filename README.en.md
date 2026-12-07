@@ -75,10 +75,10 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–04</summary>
 
-1. **UniKey** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch how well the simulated result predicts real-robot performance.
-2. **Aligning Imagination to Action** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-3. **Think Less, Act Better** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
-4. **From Visual Questions to Execution** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch how well the simulated result predicts real-robot performance.
+1. **UniKey** — `AI draft` Teams paying for repeated policy evaluation and human corrective demonstrations around failure regions should track this preprint, which targets that cost; the visible excerpt states only the problem, with no results yet.
+2. **Aligning Imagination to Action** — `AI draft` If your stack is a WAM whose inverse-dynamics action expert executes a video-trained world model's imagined future, this post-training preprint is relevant; it reports real-robot and closed-loop experiments, but the page gives no figures to size the gain.
+3. **Think Less, Act Better** — `AI draft` For VLAs that generate chain-of-thought before every action, the authors report up to 30% gains in simulation and 40.85% on a real-world setup from reasoning adaptively, plus a case where success falls from 88% to 46%; the page names neither metric nor cause.
+4. **From Visual Questions to Execution** — `AI draft` If your embodied agent calls perception or spatial tools, this preprint tackles learning when to invoke them and how to combine their output; it reports closed-loop success, but the page shows no figures or real-robot results.
 
 </details>
 
