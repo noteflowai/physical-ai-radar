@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-08",
+  "generated": "2026-12-08 13:35 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.07734": {
+      "zh": "工业操作场景若觉得数十亿参数的通用 VLA 太重，可关注这条紧凑路线：作者自报成功率 78.5%，对比 SmolVLA 的 30.3%，50 步动作块端到端 14.2 ms，SmolVLA 为 113.9 ms；均为预印本自报。",
+      "en": "If a billions-of-parameters generalist VLA is more than your industrial cell needs, this preprint's authors report 78.5% success against SmolVLA's 30.3% and a 50-action chunk in 14.2 ms end to end versus 113.9 ms, all self-reported.",
+      "ja": "数十億パラメータ級の汎用VLAが産業用途には過剰だと感じるなら検討に値する。著者の自己申告では成功率78.5%（SmolVLAは30.3%）、50アクションのチャンクを端から端まで14.2 msで出力し、SmolVLAの113.9 msを下回る。"
+    },
+    "https://arxiv.org/abs/2612.07204": {
+      "zh": "用静态共形预测给驾驶规划或世界动作模型兜底的团队需要留意：作者自报静态共形预测的覆盖率会跌到 42.5%–51.4%，而 CS-WAM 维持在 89.8%–90.5%；名义交通下的开环精度不能当作安全证据。",
+      "en": "Teams that bound a driving planner or world-action model with static conformal prediction should note the authors' claim that its coverage collapses to 42.5–51.4% while CS-WAM holds 89.8–90.5%; open-loop accuracy in nominal traffic is not safety evidence.",
+      "ja": "静的なコンフォーマル予測で運転プランナーや世界行動モデルの安全域を担保しているなら要確認だ。著者によれば静的手法のカバレッジは42.5〜51.4%まで崩れ、CS-WAMは89.8〜90.5%を保つが、査読前の自己申告にとどまる。"
+    },
+    "https://arxiv.org/abs/2612.06941": {
+      "zh": "部署 VLA 却没有运行时机制捕捉抓空、停滞、碰撞这类“静默失败”的团队，可关注这篇失败检测预印本；页面标注有真机与闭环实验，但没有给出数字，检出率和额外延迟都还无法判断。",
+      "en": "If your VLA deployment has no runtime check for silent failures such as mis-grasps, stagnation or collisions, this preprint targets that gap; it flags real-robot and closed-loop experiments, but the page gives no figures to judge detection rate or added latency.",
+      "ja": "把持ミスや停滞、衝突といった「黙った失敗」を実行時に検知する仕組みがないVLA運用には関係する論文だ。実機・閉ループ実験ありと示されるが、ページに数値はなく、検知率や追加遅延は判断できない。"
+    },
+    "https://arxiv.org/abs/2612.07016": {
+      "zh": "要让机器人与人同乘电梯的团队可参考：作者自报成功率 94.6 ± 1.0%、社交合规率 94.7 ± 0.8%，另一组对比为 91.7% 对 77.1%–85.4%；页面没有说明各数字分别来自仿真还是真机。",
+      "en": "For robots that must share elevators with people, the authors report 94.6 ± 1.0% success with 94.7 ± 0.8% social compliance, and 91.7% versus 77.1–85.4% in another comparison; the page does not say which setting each figure comes from.",
+      "ja": "人とエレベーターを共有するロボットを作るなら参考になる。著者は成功率94.6 ± 1.0%、社会的規範の遵守率94.7 ± 0.8%、別の比較で91.7%対77.1〜85.4%を報告するが、各数値がシミュレーションか実機かはページから分からない。"
+    },
+    "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai": {
+      "zh": "据这篇二手报道，AMD 在以约 $8.2 billion 收购 World Labs 三周后又买下这家机器人仿真公司，选仿真工具链的团队应留意 AMD 后续的产品安排；页面未给出本次交易金额。",
+      "en": "Per this secondary report, AMD bought this robotics simulation developer three weeks after paying about $8.2 billion for World Labs, so teams choosing a simulation toolchain should watch AMD's product plans; the page gives no price for this deal.",
+      "ja": "二次報道によれば、AMDはWorld Labsを約 $8.2 billion で買収した3週間後にこのロボットシミュレーション企業を取得した。シミュレーション基盤を選ぶ側はAMDの今後の製品方針を追いたいが、今回の金額はページにない。"
+    },
+    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": {
+      "zh": "规划新产线的人可以把它看作 NVIDIA 的立场表态：在动工前用精细仿真来设计和运营工厂；这是厂商自述，页面没有任何数字，不能当作仿真准确度的证据。",
+      "en": "For anyone planning a new plant, this is NVIDIA's own pitch for detailed simulation to design and operate a factory before construction starts; it is a vendor statement with no figures on the page, so read it as positioning rather than accuracy evidence.",
+      "ja": "新工場を計画する立場から見ると、着工前に詳細なシミュレーションで工場の設計と運用を検討せよというNVIDIA自身の主張だ。ページに数値はなく、シミュレーション精度の根拠ではなく立ち位置の表明として読むべきだ。"
+    },
+    "https://www.leiphone.com/category/robot/vjolldfacnzim8i2.html": {
+      "zh": "采购或外包具身数据的团队可以留意这一判断：“用数据的人，才最懂数据”，文章以今年高交会为背景展开；这是二手报道，页面没有数字，也没有点名具体公司。",
+      "en": "Teams buying or outsourcing robot data collection can weigh this secondary report's argument that those who use the data understand it best, framed around this year's China Hi-Tech Fair; the page shows no figures or named companies.",
+      "ja": "ロボットデータの収集を外注・購入する側にとっては、「データを使う者こそデータを最もよく分かる」という主張が判断材料になる。今年の高交会を背景にした二次報道で、ページには数値も具体的な企業名もない。"
+    },
+    "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber": {
+      "zh": "计划撤掉安全员的运营方可参考这条路径：据二手报道，Motional 先暂停商业部署、重写自动驾驶软件，再在 Strip 上无安全员运营；页面没有安全或里程数据。",
+      "en": "Operators planning to remove safety drivers get one secondhand account of the sequence: Motional paused commercial deployments and reworked its driving software before returning to the Strip without safety drivers; the page gives no safety or mileage figures.",
+      "ja": "セーフティドライバーを外す計画がある事業者には一つの手順例になる。二次報道によると、Motionalは商用展開を止めて自動運転ソフトを作り直し、その後セーフティドライバーなしでStripに戻った。安全性や走行距離の数値はページにない。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.07734" rel="noopener" target="_blank">LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation</a></h3>
 <p class="figure"><strong>78.5%</strong><span class="context">“LiteVA reaches 78.5% success”</span></p><p class="chips"><span class="chip">30.3%</span><span class="chip">14.2 ms</span><span class="chip">113.9 ms</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 数十億パラメータ級の汎用VLAが産業用途には過剰だと感じるなら検討に値する。著者の自己申告では成功率78.5%（SmolVLAは30.3%）、50アクションのチャンクを端から端まで14.2 msで出力し、SmolVLAの113.9 msを下回る。</p>
 <p class="excerpt">Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.07204" rel="noopener" target="_blank">CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving</a></h3>
 <p class="figure"><strong>89.8%</strong><span class="context">“CS-WAM maintains 89.8% -90.5% coverage where”</span></p><p class="chips"><span class="chip">90.5%</span><span class="chip">42.5%</span><span class="chip">51.4%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、定量データあり。認証や導入承認に何が変わるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 静的なコンフォーマル予測で運転プランナーや世界行動モデルの安全域を担保しているなら要確認だ。著者によれば静的手法のカバレッジは42.5〜51.4%まで崩れ、CS-WAMは89.8〜90.5%を保つが、査読前の自己申告にとどまる。</p>
 <p class="excerpt">End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -130,7 +130,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.06941" rel="noopener" target="_blank">TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection</a></h3>
-<p class="why">査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 把持ミスや停滞、衝突といった「黙った失敗」を実行時に検知する仕組みがないVLA運用には関係する論文だ。実機・閉ループ実験ありと示されるが、ページに数値はなく、検知率や追加遅延は判断できない。</p>
 <p class="excerpt">Vision-language-action (VLA) policies enable language-conditioned robotic manipulation, yet may still fail silently during closed-loop execution, where mis-grasps, stagnation, or collisions lead to unpredictable consequences and call for…</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.07016" rel="noopener" target="_blank">EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model</a></h3>
 <p class="figure"><strong>1.0%</strong><span class="context">“achieves a 94.6 +/- 1.0% success rate and”</span></p><p class="chips"><span class="chip">0.8%</span><span class="chip">91.7%</span><span class="chip">85.4%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 人とエレベーターを共有するロボットを作るなら参考になる。著者は成功率94.6 ± 1.0%、社会的規範の遵守率94.7 ± 0.8%、別の比較で91.7%対77.1〜85.4%を報告するが、各数値がシミュレーションか実機かはページから分からない。</p>
 <p class="excerpt">Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/" rel="noopener" target="_blank">AMD acquires robotics simulation developer Robotec.ai</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 二次報道によれば、AMDはWorld Labsを約 $8.2 billion で買収した3週間後にこのロボットシミュレーション企業を取得した。シミュレーション基盤を選ぶ側はAMDの今後の製品方針を追いたいが、今回の金額はページにない。</p>
 <p class="excerpt">The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion.</p>
 <ul class="signals"><li>定量結果あり</li><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/" rel="noopener" target="_blank">American Manufacturing Needs You, NVIDIA’s Suppliers Say</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 新工場を計画する立場から見ると、着工前に詳細なシミュレーションで工場の設計と運用を検討せよというNVIDIA自身の主張だ。ページに数値はなく、シミュレーション精度の根拠ではなく立ち位置の表明として読むべきだ。</p>
 <p class="excerpt">In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.</p>
 <footer>
 <span class="source">NVIDIA Blog · 2026-12-07</span>
@@ -190,7 +190,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html" rel="noopener" target="_blank">具身数采的风向变了：模型公司正在成为主角</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ロボットデータの収集を外注・購入する側にとっては、「データを使う者こそデータを最もよく分かる」という主張が判断材料になる。今年の高交会を背景にした二次報道で、ページには数値も具体的な企業名もない。</p>
 <p class="excerpt">用数据的人，才最懂数据。又是一年高交会到来。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-07</span>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/" rel="noopener" target="_blank">Inside Motional’s road to driverless robotaxis with Uber</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。認証や導入承認に何が変わるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> セーフティドライバーを外す計画がある事業者には一つの手順例になる。二次報道によると、Motionalは商用展開を止めて自動運転ソフトを作り直し、その後セーフティドライバーなしでStripに戻った。安全性や走行距離の数値はページにない。</p>
 <p class="excerpt">Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.</p>
 <footer>
 <span class="source">The Robot Report · 2026-12-07</span>

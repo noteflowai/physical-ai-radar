@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.07734" rel="noopener" target="_blank">LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation</a></h3>
 <p class="figure"><strong>78.5%</strong><span class="context">“LiteVA reaches 78.5% success”</span></p><p class="chips"><span class="chip">30.3%</span><span class="chip">14.2 ms</span><span class="chip">113.9 ms</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 工业操作场景若觉得数十亿参数的通用 VLA 太重，可关注这条紧凑路线：作者自报成功率 78.5%，对比 SmolVLA 的 30.3%，50 步动作块端到端 14.2 ms，SmolVLA 为 113.9 ms；均为预印本自报。</p>
 <p class="excerpt">Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li><li>有开放代码或权重</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.07204" rel="noopener" target="_blank">CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving</a></h3>
 <p class="figure"><strong>89.8%</strong><span class="context">“CS-WAM maintains 89.8% -90.5% coverage where”</span></p><p class="chips"><span class="chip">90.5%</span><span class="chip">42.5%</span><span class="chip">51.4%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、量化数据。关注它对认证和上线审批意味着什么。</p>
+<p class="why"><span class="draft">AI 起草</span> 用静态共形预测给驾驶规划或世界动作模型兜底的团队需要留意：作者自报静态共形预测的覆盖率会跌到 42.5%–51.4%，而 CS-WAM 维持在 89.8%–90.5%；名义交通下的开环精度不能当作安全证据。</p>
 <p class="excerpt">End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor…</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -130,7 +130,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.06941" rel="noopener" target="_blank">TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 部署 VLA 却没有运行时机制捕捉抓空、停滞、碰撞这类“静默失败”的团队，可关注这篇失败检测预印本；页面标注有真机与闭环实验，但没有给出数字，检出率和额外延迟都还无法判断。</p>
 <p class="excerpt">Vision-language-action (VLA) policies enable language-conditioned robotic manipulation, yet may still fail silently during closed-loop execution, where mis-grasps, stagnation, or collisions lead to unpredictable consequences and call for…</p>
 <ul class="signals"><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.07016" rel="noopener" target="_blank">EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model</a></h3>
 <p class="figure"><strong>1.0%</strong><span class="context">“achieves a 94.6 +/- 1.0% success rate and”</span></p><p class="chips"><span class="chip">0.8%</span><span class="chip">91.7%</span><span class="chip">85.4%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 要让机器人与人同乘电梯的团队可参考：作者自报成功率 94.6 ± 1.0%、社交合规率 94.7 ± 0.8%，另一组对比为 91.7% 对 77.1%–85.4%；页面没有说明各数字分别来自仿真还是真机。</p>
 <p class="excerpt">Embodied agents are moving from the laboratory into the open human world, making courteous navigation among people a defining requirement for human-robot coexistence.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/" rel="noopener" target="_blank">AMD acquires robotics simulation developer Robotec.ai</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文给出了量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 据这篇二手报道，AMD 在以约 $8.2 billion 收购 World Labs 三周后又买下这家机器人仿真公司，选仿真工具链的团队应留意 AMD 后续的产品安排；页面未给出本次交易金额。</p>
 <p class="excerpt">The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion.</p>
 <ul class="signals"><li>含量化指标</li><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/" rel="noopener" target="_blank">American Manufacturing Needs You, NVIDIA’s Suppliers Say</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 规划新产线的人可以把它看作 NVIDIA 的立场表态：在动工前用精细仿真来设计和运营工厂；这是厂商自述，页面没有任何数字，不能当作仿真准确度的证据。</p>
 <p class="excerpt">In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.</p>
 <footer>
 <span class="source">NVIDIA Blog · 2026-12-07</span>
@@ -190,7 +190,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html" rel="noopener" target="_blank">具身数采的风向变了：模型公司正在成为主角</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 采购或外包具身数据的团队可以留意这一判断：“用数据的人，才最懂数据”，文章以今年高交会为背景展开；这是二手报道，页面没有数字，也没有点名具体公司。</p>
 <p class="excerpt">用数据的人，才最懂数据。又是一年高交会到来。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-07</span>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/" rel="noopener" target="_blank">Inside Motional’s road to driverless robotaxis with Uber</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注它对认证和上线审批意味着什么。</p>
+<p class="why"><span class="draft">AI 起草</span> 计划撤掉安全员的运营方可参考这条路径：据二手报道，Motional 先暂停商业部署、重写自动驾驶软件，再在 Strip 上无安全员运营；页面没有安全或里程数据。</p>
 <p class="excerpt">Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.</p>
 <footer>
 <span class="source">The Robot Report · 2026-12-07</span>

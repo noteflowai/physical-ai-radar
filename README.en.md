@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **LiteVA** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
-2. **CS-WAM** — Preprint, not yet peer-reviewed; the text gives real-robot results and figures. Watch what it changes for certification and deployment approval.
-3. **TRACE** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-4. **EleNav** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-5. **AMD acquires robotics simulation developer Robotec.ai** — Secondary report, so check the primary source before citing; the text gives figures. Watch how well the simulated result predicts real-robot performance.
-6. **American Manufacturing Needs You, NVIDIA’s Suppliers Say** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-7. **具身数采的风向变了：模型公司正在成为主角** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-8. **Inside Motional’s road to driverless robotaxis with Uber** — Secondary report, so check the primary source before citing; the text gives no figures. Watch what it changes for certification and deployment approval.
+1. **LiteVA** — `AI draft` If a billions-of-parameters generalist VLA is more than your industrial cell needs, this preprint's authors report 78.5% success against SmolVLA's 30.3% and a 50-action chunk in 14.2 ms end to end versus 113.9 ms, all self-reported.
+2. **CS-WAM** — `AI draft` Teams that bound a driving planner or world-action model with static conformal prediction should note the authors' claim that its coverage collapses to 42.5–51.4% while CS-WAM holds 89.8–90.5%; open-loop accuracy in nominal traffic is not safety evidence.
+3. **TRACE** — `AI draft` If your VLA deployment has no runtime check for silent failures such as mis-grasps, stagnation or collisions, this preprint targets that gap; it flags real-robot and closed-loop experiments, but the page gives no figures to judge detection rate or added latency.
+4. **EleNav** — `AI draft` For robots that must share elevators with people, the authors report 94.6 ± 1.0% success with 94.7 ± 0.8% social compliance, and 91.7% versus 77.1–85.4% in another comparison; the page does not say which setting each figure comes from.
+5. **AMD acquires robotics simulation developer Robotec.ai** — `AI draft` Per this secondary report, AMD bought this robotics simulation developer three weeks after paying about $8.2 billion for World Labs, so teams choosing a simulation toolchain should watch AMD's product plans; the page gives no price for this deal.
+6. **American Manufacturing Needs You, NVIDIA’s Suppliers Say** — `AI draft` For anyone planning a new plant, this is NVIDIA's own pitch for detailed simulation to design and operate a factory before construction starts; it is a vendor statement with no figures on the page, so read it as positioning rather than accuracy evidence.
+7. **具身数采的风向变了：模型公司正在成为主角** — `AI draft` Teams buying or outsourcing robot data collection can weigh this secondary report's argument that those who use the data understand it best, framed around this year's China Hi-Tech Fair; the page shows no figures or named companies.
+8. **Inside Motional’s road to driverless robotaxis with Uber** — `AI draft` Operators planning to remove safety drivers get one secondhand account of the sequence: Motional paused commercial deployments and reworked its driving software before returning to the Strip without safety drivers; the page gives no safety or mileage figures.
 
 </details>
 
