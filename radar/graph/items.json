@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -10438,6 +10438,154 @@
       "signals": [],
       "numbers": [],
       "excerpt": "Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers."
+    },
+    {
+      "id": "arxiv:2612.10940",
+      "date": "2026-12-09",
+      "published": "2026-12-07",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.10940",
+      "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+      "url": "https://arxiv.org/abs/2612.10940",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "industry_event"
+      ],
+      "numbers": [
+        "3,200 demonstrations",
+        "17.5%"
+      ],
+      "excerpt": "Achieving generalizable humanoid loco-manipulation across diverse workspaces remains constrained by the scarcity of high-quality robot interaction data and limited onboard observations."
+    },
+    {
+      "id": "arxiv:2612.09980",
+      "date": "2026-12-09",
+      "published": "2026-12-06",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.09980",
+      "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
+      "url": "https://arxiv.org/abs/2612.09980",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "12.6%",
+        "50 demonstrations",
+        "1.2%",
+        "47.1%"
+      ],
+      "excerpt": "Generalist manipulation policies -- vision-language-action models (VLAs), world action models (WAMs) and, increasingly, vision-language models (VLMs) acting as policies -- are now ranked on purely simulated benchmarks."
+    },
+    {
+      "id": "arxiv:2612.09895",
+      "date": "2026-12-09",
+      "published": "2026-12-06",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.09895",
+      "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.09895",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release"
+      ],
+      "numbers": [
+        "76.6%",
+        "8.1%",
+        "76.7%",
+        "70.8%"
+      ],
+      "excerpt": "Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity."
+    },
+    {
+      "id": "leiphone:8b982d5c8890",
+      "date": "2026-12-09",
+      "published": "2026-12-08",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
+      "url": "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html",
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "numbers": [
+        "40%",
+        "60%"
+      ],
+      "excerpt": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。"
+    },
+    {
+      "id": "leiphone:8310804d165d",
+      "date": "2026-12-09",
+      "published": "2026-12-08",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
+      "url": "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。"
+    },
+    {
+      "id": "aws-physical-ai:d51a89cb3688",
+      "date": "2026-12-09",
+      "published": "2026-12-08",
+      "lane": "safety",
+      "evidence": "O",
+      "source_id": "aws-physical-ai",
+      "publisher": "AWS Physical AI Blog",
+      "title": "Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring",
+      "url": "https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "In today’s competitive industrial landscape, providers of industrial machines, such as construction and mining equipment, or robots and factory machinery, look for new ways to maximize the service quality for their customers while…"
+    },
+    {
+      "id": "aws-physical-ai:32fe396b7239",
+      "date": "2026-12-09",
+      "published": "2026-12-08",
+      "lane": "foundation",
+      "evidence": "O",
+      "source_id": "aws-physical-ai",
+      "publisher": "AWS Physical AI Blog",
+      "title": "Physical AI at AWS re:Invent 2026: the recap",
+      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "AWS re:Invent 2026 ran from November 30 to December 4 in Las Vegas, and Physical AI was on the keynote stage. Odyssey showed a world model trained on AWS Trainium3 that adapts to robot arms, humanoids and cars."
+    },
+    {
+      "id": "qbitai:e0a193af4ecb",
+      "date": "2026-12-09",
+      "published": "2026-12-08",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "qbitai",
+      "publisher": "量子位 QbitAI",
+      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+      "url": "https://www.qbitai.com/2026/12/515914.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
     }
   ]
 }

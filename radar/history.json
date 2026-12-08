@@ -676,14 +676,6 @@
       "date": "2026-11-08",
       "count": 6,
       "lanes": 4,
-      "urls": [
-        "https://arxiv.org/abs/2611.07411",
-        "https://arxiv.org/abs/2611.08372",
-        "https://arxiv.org/abs/2611.08100",
-        "https://arxiv.org/abs/2611.07513",
-        "https://huggingface.co/blog/allenai/toyblocks",
-        "https://www.leiphone.com/category/academic/trs6uqs5ty2mauu4.html"
-      ],
       "failed": [
         "deepmind"
       ],
@@ -2478,6 +2470,70 @@
           "safety": 2,
           "systems": 0,
           "hardware": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "count": 8,
+      "lanes": 6,
+      "urls": [
+        "https://arxiv.org/abs/2612.10940",
+        "https://arxiv.org/abs/2612.09980",
+        "https://arxiv.org/abs/2612.09895",
+        "https://www.leiphone.com/category/industrynews/ikcj5marr0i1ytw0.html",
+        "https://www.leiphone.com/category/industrynews/itx8o0hu5bt0w9ep.html",
+        "https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets",
+        "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap",
+        "https://www.qbitai.com/2026/12/515914.html"
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [],
+      "robots_reasons": {},
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 3,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": "aws-physical-ai:d51a89cb3688",
+          "hot": null,
+          "event": "leiphone:8b982d5c8890",
+          "event#2": "leiphone:8310804d165d"
+        },
+        "unmet": [
+          "hot"
+        ]
+      },
+      "pool": {
+        "live": 234,
+        "eligible": 74,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 13,
+          "data": 9,
+          "training": 2,
+          "simeval": 25,
+          "edge": 9,
+          "safety": 4,
+          "systems": 6,
+          "hardware": 6
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 1,
+          "training": 0,
+          "simeval": 2,
+          "edge": 1,
+          "safety": 1,
+          "systems": 0,
+          "hardware": 2
         }
       }
     }

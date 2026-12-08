@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-08
+### Today's radar · 2026-12-09
 
-`Generated: 2026-12-07 23:40 UTC` ｜ `Window: papers 2026-12-04 → 2026-12-08 · posts 2026-11-08 → 2026-12-08 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-08 23:40 UTC` ｜ `Window: papers 2026-12-05 → 2026-12-09 · posts 2026-11-09 → 2026-12-09 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](https://arxiv.org/abs/2612.07734)**<br>`78.5%`&nbsp; `30.3%`&nbsp; `14.2 ms`<br><sub>Edge & real-time · arXiv 2612.07734 · 2026‑12‑04</sub> |
-| 02<br>🔵&nbsp;`R` | **[CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204)**<br>`89.8%`&nbsp; `90.5%`&nbsp; `42.5%`<br><sub>Safety, permissions & compliance · arXiv 2612.07204 · 2026‑12‑04</sub> |
-| 03<br>🔵&nbsp;`R` | **[TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](https://arxiv.org/abs/2612.06941)**<br><sub>Foundation models · arXiv 2612.06941 · 2026‑12‑04</sub> |
-| 04<br>🔵&nbsp;`R` | **[EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016)**<br>`1.0%`&nbsp; `0.8%`&nbsp; `91.7%`<br><sub>Foundation models · arXiv 2612.07016 · 2026‑12‑04</sub> |
-| 05<br>🟡&nbsp;`M` | **[AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/)**<br><sub>Simulation & evaluation · The Robot Report · 2026‑12‑07</sub> |
-| 06<br>🟢&nbsp;`O` | **[American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)**<br><sub>Simulation & evaluation · NVIDIA Blog · 2026‑12‑07</sub> |
-| 07<br>🟡&nbsp;`M` | **[具身数采的风向变了：模型公司正在成为主角](https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑07</sub> |
-| 08<br>🟡&nbsp;`M` | **[Inside Motional’s road to driverless robotaxis with Uber](https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/)**<br><sub>Safety, permissions & compliance · The Robot Report · 2026‑12‑07</sub> |
+| 01<br>🔵&nbsp;`R` | **[OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)**<br>`3,200 demonstrations`&nbsp; `17.5%`<br><sub>Simulation & evaluation · arXiv 2612.10940 · 2026‑12‑07</sub> |
+| 02<br>🔵&nbsp;`R` | **[RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench](https://arxiv.org/abs/2612.09980)**<br>`12.6%`&nbsp; `50 demonstrations`&nbsp; `1.2%`<br><sub>Simulation & evaluation · arXiv 2612.09980 · 2026‑12‑06</sub> |
+| 03<br>🔵&nbsp;`R` | **[Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)**<br>`76.6%`&nbsp; `8.1%`&nbsp; `76.7%`<br><sub>Data engine · arXiv 2612.09895 · 2026‑12‑06</sub> |
+| 04<br>🟡&nbsp;`M` | **[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始](https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html)**<br>`40%`&nbsp; `60%`<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑08</sub> |
+| 05<br>🟡&nbsp;`M` | **[马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付](https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑08</sub> |
+| 06<br>🟢&nbsp;`O` | **[Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring](https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/)**<br><sub>Safety, permissions & compliance · AWS Physical AI Blog · 2026‑12‑08</sub> |
+| 07<br>🟢&nbsp;`O` | **[Physical AI at AWS re:Invent 2026: the recap](https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/)**<br><sub>Foundation models · AWS Physical AI Blog · 2026‑12‑08</sub> |
+| 08<br>🟡&nbsp;`M` | **[OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www.qbitai.com/2026/12/515914.html)**<br><sub>Edge & real-time · 量子位 QbitAI · 2026‑12‑08</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **LiteVA** — `AI draft` If a billions-of-parameters generalist VLA is more than your industrial cell needs, this preprint's authors report 78.5% success against SmolVLA's 30.3% and a 50-action chunk in 14.2 ms end to end versus 113.9 ms, all self-reported.
-2. **CS-WAM** — `AI draft` Teams that bound a driving planner or world-action model with static conformal prediction should note the authors' claim that its coverage collapses to 42.5–51.4% while CS-WAM holds 89.8–90.5%; open-loop accuracy in nominal traffic is not safety evidence.
-3. **TRACE** — `AI draft` If your VLA deployment has no runtime check for silent failures such as mis-grasps, stagnation or collisions, this preprint targets that gap; it flags real-robot and closed-loop experiments, but the page gives no figures to judge detection rate or added latency.
-4. **EleNav** — `AI draft` For robots that must share elevators with people, the authors report 94.6 ± 1.0% success with 94.7 ± 0.8% social compliance, and 91.7% versus 77.1–85.4% in another comparison; the page does not say which setting each figure comes from.
-5. **AMD acquires robotics simulation developer Robotec.ai** — `AI draft` Per this secondary report, AMD bought this robotics simulation developer three weeks after paying about $8.2 billion for World Labs, so teams choosing a simulation toolchain should watch AMD's product plans; the page gives no price for this deal.
-6. **American Manufacturing Needs You, NVIDIA’s Suppliers Say** — `AI draft` For anyone planning a new plant, this is NVIDIA's own pitch for detailed simulation to design and operate a factory before construction starts; it is a vendor statement with no figures on the page, so read it as positioning rather than accuracy evidence.
-7. **具身数采的风向变了：模型公司正在成为主角** — `AI draft` Teams buying or outsourcing robot data collection can weigh this secondary report's argument that those who use the data understand it best, framed around this year's China Hi-Tech Fair; the page shows no figures or named companies.
-8. **Inside Motional’s road to driverless robotaxis with Uber** — `AI draft` Operators planning to remove safety drivers get one secondhand account of the sequence: Motional paused commercial deployments and reworked its driving software before returning to the Strip without safety drivers; the page gives no safety or mileage figures.
+1. **OneExo** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+2. **RoboShadow** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+3. **Ego2Multi** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
+4. **钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
+5. **马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+6. **Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnos…** — First-party release; the text gives no figures. Watch what it changes for certification and deployment approval.
+7. **Physical AI at AWS re:Invent 2026** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+8. **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-08.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-09.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

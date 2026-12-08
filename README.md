@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-08
+### 今日雷达 · 2026-12-09
 
-`生成时间: 2026-12-07 23:40 UTC` ｜ `统计窗口: 论文 2026-12-04 → 2026-12-08 · 博客与报道 2026-11-08 → 2026-12-08 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-08 23:40 UTC` ｜ `统计窗口: 论文 2026-12-05 → 2026-12-09 · 博客与报道 2026-11-09 → 2026-12-09 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation](https://arxiv.org/abs/2612.07734)**<br>`78.5%`&nbsp; `30.3%`&nbsp; `14.2 ms`<br><sub>边缘与实时性 · arXiv 2612.07734 · 2026‑12‑04</sub> |
-| 02<br>🔵&nbsp;`R` | **[CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving](https://arxiv.org/abs/2612.07204)**<br>`89.8%`&nbsp; `90.5%`&nbsp; `42.5%`<br><sub>安全、权限与合规 · arXiv 2612.07204 · 2026‑12‑04</sub> |
-| 03<br>🔵&nbsp;`R` | **[TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection](https://arxiv.org/abs/2612.06941)**<br><sub>基座模型 · arXiv 2612.06941 · 2026‑12‑04</sub> |
-| 04<br>🔵&nbsp;`R` | **[EleNav: Sim-to-Real Social Navigation in Dynamic Elevator Scenes with a Code World Model](https://arxiv.org/abs/2612.07016)**<br>`1.0%`&nbsp; `0.8%`&nbsp; `91.7%`<br><sub>基座模型 · arXiv 2612.07016 · 2026‑12‑04</sub> |
-| 05<br>🟡&nbsp;`M` | **[AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/)**<br><sub>仿真与评测 · The Robot Report · 2026‑12‑07</sub> |
-| 06<br>🟢&nbsp;`O` | **[American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/)**<br><sub>仿真与评测 · NVIDIA Blog · 2026‑12‑07</sub> |
-| 07<br>🟡&nbsp;`M` | **[具身数采的风向变了：模型公司正在成为主角](https://www.leiphone.com/category/robot/vJOlLDfAcNzIM8i2.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑07</sub> |
-| 08<br>🟡&nbsp;`M` | **[Inside Motional’s road to driverless robotaxis with Uber](https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/)**<br><sub>安全、权限与合规 · The Robot Report · 2026‑12‑07</sub> |
+| 01<br>🔵&nbsp;`R` | **[OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)**<br>`3,200 demonstrations`&nbsp; `17.5%`<br><sub>仿真与评测 · arXiv 2612.10940 · 2026‑12‑07</sub> |
+| 02<br>🔵&nbsp;`R` | **[RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench](https://arxiv.org/abs/2612.09980)**<br>`12.6%`&nbsp; `50 demonstrations`&nbsp; `1.2%`<br><sub>仿真与评测 · arXiv 2612.09980 · 2026‑12‑06</sub> |
+| 03<br>🔵&nbsp;`R` | **[Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)**<br>`76.6%`&nbsp; `8.1%`&nbsp; `76.7%`<br><sub>数据引擎 · arXiv 2612.09895 · 2026‑12‑06</sub> |
+| 04<br>🟡&nbsp;`M` | **[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始](https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html)**<br>`40%`&nbsp; `60%`<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑08</sub> |
+| 05<br>🟡&nbsp;`M` | **[马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付](https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑08</sub> |
+| 06<br>🟢&nbsp;`O` | **[Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring](https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/)**<br><sub>安全、权限与合规 · AWS Physical AI Blog · 2026‑12‑08</sub> |
+| 07<br>🟢&nbsp;`O` | **[Physical AI at AWS re:Invent 2026: the recap](https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/)**<br><sub>基座模型 · AWS Physical AI Blog · 2026‑12‑08</sub> |
+| 08<br>🟡&nbsp;`M` | **[OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www.qbitai.com/2026/12/515914.html)**<br><sub>边缘与实时性 · 量子位 QbitAI · 2026‑12‑08</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **LiteVA** — `AI 起草` 工业操作场景若觉得数十亿参数的通用 VLA 太重，可关注这条紧凑路线：作者自报成功率 78.5%，对比 SmolVLA 的 30.3%，50 步动作块端到端 14.2 ms，SmolVLA 为 113.9 ms；均为预印本自报。
-2. **CS-WAM** — `AI 起草` 用静态共形预测给驾驶规划或世界动作模型兜底的团队需要留意：作者自报静态共形预测的覆盖率会跌到 42.5%–51.4%，而 CS-WAM 维持在 89.8%–90.5%；名义交通下的开环精度不能当作安全证据。
-3. **TRACE** — `AI 起草` 部署 VLA 却没有运行时机制捕捉抓空、停滞、碰撞这类“静默失败”的团队，可关注这篇失败检测预印本；页面标注有真机与闭环实验，但没有给出数字，检出率和额外延迟都还无法判断。
-4. **EleNav** — `AI 起草` 要让机器人与人同乘电梯的团队可参考：作者自报成功率 94.6 ± 1.0%、社交合规率 94.7 ± 0.8%，另一组对比为 91.7% 对 77.1%–85.4%；页面没有说明各数字分别来自仿真还是真机。
-5. **AMD acquires robotics simulation developer Robotec.ai** — `AI 起草` 据这篇二手报道，AMD 在以约 $8.2 billion 收购 World Labs 三周后又买下这家机器人仿真公司，选仿真工具链的团队应留意 AMD 后续的产品安排；页面未给出本次交易金额。
-6. **American Manufacturing Needs You, NVIDIA’s Suppliers Say** — `AI 起草` 规划新产线的人可以把它看作 NVIDIA 的立场表态：在动工前用精细仿真来设计和运营工厂；这是厂商自述，页面没有任何数字，不能当作仿真准确度的证据。
-7. **具身数采的风向变了：模型公司正在成为主角** — `AI 起草` 采购或外包具身数据的团队可以留意这一判断：“用数据的人，才最懂数据”，文章以今年高交会为背景展开；这是二手报道，页面没有数字，也没有点名具体公司。
-8. **Inside Motional’s road to driverless robotaxis with Uber** — `AI 起草` 计划撤掉安全员的运营方可参考这条路径：据二手报道，Motional 先暂停商业部署、重写自动驾驶软件，再在 Strip 上无安全员运营；页面没有安全或里程数据。
+1. **OneExo** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+2. **RoboShadow** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+3. **Ego2Multi** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。
+4. **钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。
+5. **马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+6. **Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnos…** — 一手官方发布；原文未提及量化数据。关注它对认证和上线审批意味着什么。
+7. **Physical AI at AWS re:Invent 2026** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+8. **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-08.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-09.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
