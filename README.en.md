@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-09
+### Today's radar · 2026-12-10
 
-`Generated: 2026-12-08 23:40 UTC` ｜ `Window: papers 2026-12-05 → 2026-12-09 · posts 2026-11-09 → 2026-12-09 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-09 23:40 UTC` ｜ `Window: papers 2026-12-06 → 2026-12-10 · posts 2026-11-10 → 2026-12-10 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)**<br>`3,200 demonstrations`&nbsp; `17.5%`<br><sub>Simulation & evaluation · arXiv 2612.10940 · 2026‑12‑07</sub> |
-| 02<br>🔵&nbsp;`R` | **[RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench](https://arxiv.org/abs/2612.09980)**<br>`12.6%`&nbsp; `50 demonstrations`&nbsp; `1.2%`<br><sub>Simulation & evaluation · arXiv 2612.09980 · 2026‑12‑06</sub> |
-| 03<br>🔵&nbsp;`R` | **[Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)**<br>`76.6%`&nbsp; `8.1%`&nbsp; `76.7%`<br><sub>Data engine · arXiv 2612.09895 · 2026‑12‑06</sub> |
-| 04<br>🟡&nbsp;`M` | **[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始](https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html)**<br>`40%`&nbsp; `60%`<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑08</sub> |
-| 05<br>🟡&nbsp;`M` | **[马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付](https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑08</sub> |
-| 06<br>🟢&nbsp;`O` | **[Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring](https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/)**<br><sub>Safety, permissions & compliance · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 07<br>🟢&nbsp;`O` | **[Physical AI at AWS re:Invent 2026: the recap](https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/)**<br><sub>Foundation models · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 08<br>🟡&nbsp;`M` | **[OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www.qbitai.com/2026/12/515914.html)**<br><sub>Edge & real-time · 量子位 QbitAI · 2026‑12‑08</sub> |
+| 01<br>🔵&nbsp;`R` | **[vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120)**<br>`65 ms`&nbsp; `123 ms`&nbsp; `5 Hz`<br><sub>Foundation models · arXiv 2612.13120 · 2026‑12‑08</sub> |
+| 02<br>🔵&nbsp;`R` | **[Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066)**<br>`261 ms`&nbsp; `398 ms`&nbsp; `962 ms`<br><sub>Edge & real-time · arXiv 2612.12066 · 2026‑12‑07</sub> |
+| 03<br>🔵&nbsp;`R` | **[RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.12589)**<br>`84%`&nbsp; `90%`&nbsp; `2%`<br><sub>Simulation & evaluation · arXiv 2612.12589 · 2026‑12‑08</sub> |
+| 04<br>🔵&nbsp;`R` | **[AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)**<br>`1.3 Hz`<br><sub>Edge & real-time · arXiv 2612.12981 · 2026‑12‑08</sub> |
+| 05<br>🟡&nbsp;`M` | **[四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代](https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html)**<br><sub>Simulation & evaluation · 雷峰网 Leiphone · 2026‑12‑09</sub> |
+| 06<br>🟢&nbsp;`O` | **[Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage](https://www.unitree.com/news/50)**<br><sub>Embodiment & supply chain · Unitree Robotics News · 2026‑12‑10</sub> |
+| 07<br>🟡&nbsp;`M` | **[Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/)**<br><sub>Data engine · The Robot Report · 2026‑12‑09</sub> |
+| 08<br>🟡&nbsp;`M` | **[外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了](https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑09</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **OneExo** — `AI draft` For humanoid loco-manipulation teams starved of robot interaction data, the authors report synthesizing over 3,200 demonstrations and a 17.5% margin relative to limited real-world data; the excerpt does not say what that 17.5% measures, and it is self-reported.
-2. **RoboShadow** — `AI draft` If you pick manipulation policies from purely simulated leaderboards, note this preprint's report that the best succeeds in only 12.6% of episodes with 50 demonstrations per task and 1.2% with 5, while a zero-shot VLM policy reaches 47.1%.
-3. **Ego2Multi** — `AI draft` Teams training on single-camera egocentric human video and deploying on one static camera should weigh arm self-occlusion and depth ambiguity: the authors report 76.6% mean success over three tasks against 8.1% for the single-view baseline, and 70.8% under occlusion.
-4. **钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始** — `AI draft` If you own a humanoid BOM, this secondary report cites a supply-chain analysis putting joint modules at 40% to 60% of core-hardware cost, which makes joints the first place to look; confirm Core-1's actual specs and pricing with the vendor.
-5. **马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付** — `AI draft` Per this secondary account, Musk expects Optimus scale production only in Q4 2027 and calls manufacturing at least 10 times harder than design, so a humanoid sourcing plan should not count on Tesla volume before then.
-6. **Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnos…** — `AI draft` Service providers for construction, mining or factory machines get AWS's first-party pitch for fleet diagnosis, but the excerpt shows no mechanism or figures for the safety monitoring, so read the post before letting it into a safety case.
-7. **Physical AI at AWS re:Invent 2026** — `AI draft` For teams already training on AWS, Odyssey showed a world model trained on Trainium3 that adapts to robot arms, humanoids and cars; the page gives no figures, so the cross-embodiment claim is a keynote demo for now.
-8. **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座** — `AI draft` Edge deployment teams cannot size VLX-Decide from this yet: the secondary report only calls it an on-device native multimodal model and shows no target hardware, latency or control rate.
+1. **vla-hip** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+2. **Fully On-Board** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
+3. **RoboRAS** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+4. **AeroWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
+5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.
+7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-09.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-10.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

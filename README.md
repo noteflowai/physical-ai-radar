@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-09
+### 今日雷达 · 2026-12-10
 
-`生成时间: 2026-12-08 23:40 UTC` ｜ `统计窗口: 论文 2026-12-05 → 2026-12-09 · 博客与报道 2026-11-09 → 2026-12-09 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-09 23:40 UTC` ｜ `统计窗口: 论文 2026-12-06 → 2026-12-10 · 博客与报道 2026-11-10 → 2026-12-10 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)**<br>`3,200 demonstrations`&nbsp; `17.5%`<br><sub>仿真与评测 · arXiv 2612.10940 · 2026‑12‑07</sub> |
-| 02<br>🔵&nbsp;`R` | **[RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench](https://arxiv.org/abs/2612.09980)**<br>`12.6%`&nbsp; `50 demonstrations`&nbsp; `1.2%`<br><sub>仿真与评测 · arXiv 2612.09980 · 2026‑12‑06</sub> |
-| 03<br>🔵&nbsp;`R` | **[Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)**<br>`76.6%`&nbsp; `8.1%`&nbsp; `76.7%`<br><sub>数据引擎 · arXiv 2612.09895 · 2026‑12‑06</sub> |
-| 04<br>🟡&nbsp;`M` | **[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始](https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html)**<br>`40%`&nbsp; `60%`<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑08</sub> |
-| 05<br>🟡&nbsp;`M` | **[马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付](https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑08</sub> |
-| 06<br>🟢&nbsp;`O` | **[Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring](https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/)**<br><sub>安全、权限与合规 · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 07<br>🟢&nbsp;`O` | **[Physical AI at AWS re:Invent 2026: the recap](https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/)**<br><sub>基座模型 · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 08<br>🟡&nbsp;`M` | **[OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www.qbitai.com/2026/12/515914.html)**<br><sub>边缘与实时性 · 量子位 QbitAI · 2026‑12‑08</sub> |
+| 01<br>🔵&nbsp;`R` | **[vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120)**<br>`65 ms`&nbsp; `123 ms`&nbsp; `5 Hz`<br><sub>基座模型 · arXiv 2612.13120 · 2026‑12‑08</sub> |
+| 02<br>🔵&nbsp;`R` | **[Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066)**<br>`261 ms`&nbsp; `398 ms`&nbsp; `962 ms`<br><sub>边缘与实时性 · arXiv 2612.12066 · 2026‑12‑07</sub> |
+| 03<br>🔵&nbsp;`R` | **[RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.12589)**<br>`84%`&nbsp; `90%`&nbsp; `2%`<br><sub>仿真与评测 · arXiv 2612.12589 · 2026‑12‑08</sub> |
+| 04<br>🔵&nbsp;`R` | **[AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)**<br>`1.3 Hz`<br><sub>边缘与实时性 · arXiv 2612.12981 · 2026‑12‑08</sub> |
+| 05<br>🟡&nbsp;`M` | **[四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代](https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html)**<br><sub>仿真与评测 · 雷峰网 Leiphone · 2026‑12‑09</sub> |
+| 06<br>🟢&nbsp;`O` | **[Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage](https://www.unitree.com/news/50)**<br><sub>本体与供应链 · Unitree Robotics News · 2026‑12‑10</sub> |
+| 07<br>🟡&nbsp;`M` | **[Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/)**<br><sub>数据引擎 · The Robot Report · 2026‑12‑09</sub> |
+| 08<br>🟡&nbsp;`M` | **[外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了](https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑09</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **OneExo** — `AI 起草` 人形移动操作团队若卡在真机交互数据稀缺，可留意这种合成路线：作者自报合成了 3,200 多条演示，并比有限真机数据高出 17.5%，但摘录未说明该指标测的是什么，属预印本自报。
-2. **RoboShadow** — `AI 起草` 若选型只看纯仿真榜单，这篇预印本值得先读：作者自报最好的策略在每任务 50 条演示下仅 12.6% 回合成功、5 条时 1.2%，零样本 VLM 策略却达 47.1%，排名可能因此改写。
-3. **Ego2Multi** — `AI 起草` 用单目第一人称人类视频训练、再部署到单个固定相机的团队，要考虑手臂自遮挡和深度歧义：作者自报多视角方案三项任务平均成功率 76.6%，单视角基线为 8.1%，物理遮挡下仍有 70.8%。
-4. **钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始** — `AI 起草` 做人形整机 BOM 的人可以把降本重点先放在关节：报道转引的供应链分析称关节模组占核心硬件 BOM 的 40% 至 60%；但这是二手报道，Core-1 的实际参数和价格要向厂商核实。
-5. **马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付** — `AI 起草` 按报道转述，马斯克预计 Optimus 要到 2027 年第四季度才能规模化生产，并称量产难度至少是设计的 10 倍；规划人形机器人采购或供货时，不宜把特斯拉的产能算进 2027 年底前。
-6. **Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnos…** — `AI 起草` 面向工程、矿山机械和工厂机器人的服务商可以关注 AWS 在车队诊断上的官方思路，但页面摘录没有给出任何安全监测的机制或数据，纳入安全论证之前先读原文确认它到底做什么。
-7. **Physical AI at AWS re:Invent 2026** — `AI 起草` 已在 AWS 上训练的团队可留意：Odyssey 展示了在 Trainium3 上训练、可适配机械臂、人形和汽车的世界模型；但页面没有给出任何数据，跨本体能力目前只是主题演讲里的演示。
-8. **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座** — `AI 起草` 端侧部署团队暂时还无法据此选型：二手报道只说明 VLX-Decide 是端侧原生多模态模型，页面没有给出目标硬件、延迟或控制频率，需等厂商公布实测数据。
+1. **vla-hip** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+2. **Fully On-Board** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注在目标硬件和实际控制频率下加速是否成立。
+3. **RoboRAS** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+4. **AeroWAM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-09.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-10.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

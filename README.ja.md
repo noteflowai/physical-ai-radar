@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-09
+### 本日のレーダー · 2026-12-10
 
-`生成時刻: 2026-12-08 23:40 UTC` ｜ `対象期間: 論文 2026-12-05 → 2026-12-09 · ブログ・報道 2026-11-09 → 2026-12-09 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-09 23:40 UTC` ｜ `対象期間: 論文 2026-12-06 → 2026-12-10 · ブログ・報道 2026-11-10 → 2026-12-10 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination](https://arxiv.org/abs/2612.10940)**<br>`3,200 demonstrations`&nbsp; `17.5%`<br><sub>シミュレーションと評価 · arXiv 2612.10940 · 2026‑12‑07</sub> |
-| 02<br>🔵&nbsp;`R` | **[RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench](https://arxiv.org/abs/2612.09980)**<br>`12.6%`&nbsp; `50 demonstrations`&nbsp; `1.2%`<br><sub>シミュレーションと評価 · arXiv 2612.09980 · 2026‑12‑06</sub> |
-| 03<br>🔵&nbsp;`R` | **[Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)**<br>`76.6%`&nbsp; `8.1%`&nbsp; `76.7%`<br><sub>データエンジン · arXiv 2612.09895 · 2026‑12‑06</sub> |
-| 04<br>🟡&nbsp;`M` | **[钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始](https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html)**<br>`40%`&nbsp; `60%`<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑08</sub> |
-| 05<br>🟡&nbsp;`M` | **[马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付](https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑08</sub> |
-| 06<br>🟢&nbsp;`O` | **[Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring](https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/)**<br><sub>安全・権限・コンプライアンス · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 07<br>🟢&nbsp;`O` | **[Physical AI at AWS re:Invent 2026: the recap](https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/)**<br><sub>基盤モデル · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 08<br>🟡&nbsp;`M` | **[OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座](https://www.qbitai.com/2026/12/515914.html)**<br><sub>エッジとリアルタイム · 量子位 QbitAI · 2026‑12‑08</sub> |
+| 01<br>🔵&nbsp;`R` | **[vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120)**<br>`65 ms`&nbsp; `123 ms`&nbsp; `5 Hz`<br><sub>基盤モデル · arXiv 2612.13120 · 2026‑12‑08</sub> |
+| 02<br>🔵&nbsp;`R` | **[Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066)**<br>`261 ms`&nbsp; `398 ms`&nbsp; `962 ms`<br><sub>エッジとリアルタイム · arXiv 2612.12066 · 2026‑12‑07</sub> |
+| 03<br>🔵&nbsp;`R` | **[RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.12589)**<br>`84%`&nbsp; `90%`&nbsp; `2%`<br><sub>シミュレーションと評価 · arXiv 2612.12589 · 2026‑12‑08</sub> |
+| 04<br>🔵&nbsp;`R` | **[AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)**<br>`1.3 Hz`<br><sub>エッジとリアルタイム · arXiv 2612.12981 · 2026‑12‑08</sub> |
+| 05<br>🟡&nbsp;`M` | **[四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代](https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html)**<br><sub>シミュレーションと評価 · 雷峰网 Leiphone · 2026‑12‑09</sub> |
+| 06<br>🟢&nbsp;`O` | **[Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage](https://www.unitree.com/news/50)**<br><sub>ハードウェアとサプライチェーン · Unitree Robotics News · 2026‑12‑10</sub> |
+| 07<br>🟡&nbsp;`M` | **[Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/)**<br><sub>データエンジン · The Robot Report · 2026‑12‑09</sub> |
+| 08<br>🟡&nbsp;`M` | **[外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了](https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑09</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **OneExo** — `AI 下書き` 人形ロボットの移動マニピュレーションで実機データ不足に悩むチームには、合成で補う選択肢になりうる。著者は3,200件超のデモを合成し、限られた実機データに対し17.5%の差をつけたと主張するが、その指標は抜粋から読み取れない。
-2. **RoboShadow** — `AI 下書き` 純粋なシミュレーションのランキングで方策を選んでいるなら、順位の前提を見直す材料になる。著者の自己申告では、最良の方策でもタスクあたり50デモで12.6%、5デモで1.2%の成功にとどまり、ゼロショットのVLM方策は47.1%に達した。
-3. **Ego2Multi** — `AI 下書き` 一人称視点の単眼人間動画で学習し、固定カメラ1台で運用する構成なら、腕の自己遮蔽と奥行きの曖昧さが壁になる。著者は3タスク平均76.6%（単視点ベースラインは8.1%）、物理的遮蔽下でも70.8%と報告している。
-4. **钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始** — `AI 下書き` 人形ロボットのBOMを詰めるなら関節から見直すのが筋だ。記事が引くサプライチェーン分析では関節モジュールが中核ハードウェアの40〜60%を占めるという。二次報道なので、Core-1の仕様と価格はメーカーに確認したい。
-5. **马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付** — `AI 下書き` 報道によれば、マスク氏はOptimusの量産を2027年第4四半期と見込み、量産は設計の少なくとも10倍難しいと述べた。人形ロボットの調達計画では、それ以前のテスラの供給量を当てにしないほうがよい。
-6. **Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnos…** — `AI 下書き` 建設・鉱山機械や工場ロボットの保守を担う事業者にはAWS自身の提案として参考になる。ただ抜粋には安全監視の仕組みも数値も示されておらず、安全論証に組み込む前に本文で中身を確かめる必要がある。
-7. **Physical AI at AWS re:Invent 2026** — `AI 下書き` AWSで学習を回しているチームには、OdysseyがTrainium3で学習しロボットアーム、人形ロボット、自動車に適応する世界モデルを示した点が目を引く。ただし数値はなく、機体横断の能力は現時点では基調講演のデモにすぎない。
-8. **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座** — `AI 下書き` エッジ実装を検討する側にとって、まだ選定の材料にはならない。二次報道はVLX-Decideをオンデバイス・ネイティブのマルチモーダルモデルと紹介するのみで、対象ハードウェア、遅延、制御周期は示されていない。
+1. **vla-hip** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+2. **Fully On-Board** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+3. **RoboRAS** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+4. **AeroWAM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — 当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-09.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-10.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

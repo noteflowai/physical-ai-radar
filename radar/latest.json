@@ -1,77 +1,80 @@
 {
-  "date": "2026-12-09",
-  "generated": "2026-12-08 23:40 UTC",
-  "window": "papers 2026-12-05 → 2026-12-09 · posts 2026-11-09 → 2026-12-09 (UTC)",
+  "date": "2026-12-10",
+  "generated": "2026-12-09 23:40 UTC",
+  "window": "papers 2026-12-06 → 2026-12-10 · posts 2026-11-10 → 2026-12-10 (UTC)",
   "window_detail": {
-    "day": "2026-12-09",
-    "papers_from": "2026-12-05",
-    "posts_from": "2026-11-09",
+    "day": "2026-12-10",
+    "papers_from": "2026-12-06",
+    "posts_from": "2026-11-10",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.10940",
-      "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
-      "url": "https://arxiv.org/abs/2612.10940",
-      "publisher": "arXiv 2612.10940",
+      "id": "arxiv:2612.13120",
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+      "url": "https://arxiv.org/abs/2612.13120",
+      "publisher": "arXiv 2612.13120",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-07",
-      "lane": "simeval",
-      "score": 4.36,
+      "published": "2026-12-08",
+      "lane": "foundation",
+      "score": 4.6,
       "numbers": [
-        "3,200 demonstrations",
-        "17.5%"
+        "65 ms",
+        "123 ms",
+        "5 Hz",
+        "50 Hz"
       ],
       "signals": [
         "numbers",
         "closed_loop",
         "real_robot",
-        "industry_event"
-      ],
-      "heat": 0.0,
-      "summary": "Achieving generalizable humanoid loco-manipulation across diverse workspaces remains constrained by the scarcity of high-quality robot interaction data and limited onboard observations. Existing methods, often relying on costly real-world data collection and predominantly egocentric observations, struggle to acquire data efficiently and fail to handle body-aware spatial reasoning. This paper proposes OneExo, a real-to-sim-to-real framework that enables scalable humanoid whole-body trajectory synthesis and body-anchored exocentric representation learning through a shared digital twin, using only a single real-world manipulation-only demonstration per task. By integrating 3D Gaussian Splatting with physics simulation, OneExo allows Coarse-Fine Loco-Manipulation Synthesis to efficiently generate global locomotion trajectories while densely augmenting object-centric interactions, with closed-loop whole-body tracking and visual constraints preserving execution fidelity and task observability. To enhance egocentric perception with whole-body spatial context, we introduce Body-Anchored Cross-View Alignment that embeds rendered whole-body poses as visual queries to aggregate body-relevant scene features. Guided by privileged exocentric supervision from the digital twin, the model learns to imagine exocentric robot-scene representations while relying solely on onboard observations and proprioception at deployment. Across four tasks, OneExo synthesizes over 3,200 demonstrations. Fine-tuned solely on this synthetic dataset, GR00T-N1.7 transfers zero-shot to physical Unitree G1 humanoids, outperforming policies trained on limited real-world data by 17.5%. Moreover, integrating BACA into VLA policies consistently boosts average task success across both simulation and real-world evaluations."
-    },
-    {
-      "id": "arxiv:2612.09980",
-      "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
-      "url": "https://arxiv.org/abs/2612.09980",
-      "publisher": "arXiv 2612.09980",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-06",
-      "lane": "simeval",
-      "score": 4.175,
-      "numbers": [
-        "12.6%",
-        "50 demonstrations",
-        "1.2%",
-        "47.1%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot",
+        "open_release",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Generalist manipulation policies -- vision-language-action models (VLAs), world action models (WAMs) and, increasingly, vision-language models (VLMs) acting as policies -- are now ranked on purely simulated benchmarks. Two questions are left open: do these simulated scores transfer to the real robot, and are policies with very different inference speeds compared fairly? We present RoboShadow, a benchmark whose simulator is the calibrated shadow of a real dual-arm workbench. We calibrate the workbench, teleoperate real tasks, and rebuild them in simulation with an agentic real-to-sim pipeline that matches the recorded trajectories frame by frame, while hardware-consistent joint limits keep simulated motion executable on the real arms. On this simulator we design 51 bimanual RS-Exam tasks, 17 task families at three levels, that emphasize millimeter precision, time-critical dynamics, semantics, memory, and tools and deformables, and that shrink the provided demonstrations from 50 to 5 to none. Policies are judged only from measured physical state, under a wall-clock-aligned protocol that charges inference time to the simulated clock. This gives the first paired sim-real evaluation of frontier VLM policies alongside VLAs and WAMs. On the nine RS-Real tasks, real and simulated success rates correlate with r=0.98 across six policies, and scores on their RS-Shadow copies predict those on RS-Exam (r=0.99 over six VLM policies). Eleven fine-tuned VLAs and WAMs are far from solving RoboShadow: the best succeeds in 12.6% of episodes with 50 demonstrations per task, in 1.2% with 5 and never without, while the best zero-shot VLM policy reaches 47.1% over all levels. Speed turns out to be a capability: running GPT-6-Astra at its ultrafast instead of its typical speed raises the success rate from 20.1% to 31.5%. All tasks, assets and evaluation code will be released at https://cscg.fit/roboshadow/"
+      "summary": "Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate. Optimized VLA inference exists for NVIDIA GPUs and for CPUs, but on AMD hardware only generic compilation is available, and a recent benchmark on an AMD Ryzen AI Max+ 395 finds no fused kernels or low-bit paths for VLAs there. We present vla-hip, a single HIP inference engine that runs eleven open policies on the Radeon 8060S integrated GPU of that chip (gfx1151): SmolVLA, pi0.5, GR00T N1.7, VLA-JEPA, TurboVLA, VLA-Adapter, Xiaomi-Robotics-0 and -1, LingBot-VLA-V2, X-VLA, and the world-action model LingBot-VA. Every model is gated numerically against an independent CPU reference (action cosine at least 0.9999 for the models with a C++ reference), every release is checked bit for bit against the previous one, and every model runs in a simulated closed loop, where its task success matches the reference engine's. vla-hip is 7.9 to 22.7 times faster than the CPU reference engines, 2.4 to 8.1 times faster than vla.cpp's own ROCm backend, 1.7 to 3.7 times faster than the best PyTorch configuration on the same GPU, and uses 3 to 13 times less energy per inference than vla.cpp's engines. In a GEAR-SONIC whole-body stack on a simulated Unitree G1, the same GR00T N1.7 checkpoint runs at half the observation-to-action latency of a PyTorch ROCm path on this chip (approximately 65 ms against 123 ms at 5 Hz), holds that margin for thirty minutes, and leaves the 1 kHz bus and 50 Hz decoder their own cores. An ablation shows that the gain comes from GEMM and attention kernels shaped for the few-row matrices of a VLA call, not from launch overhead: graph capture changes latency by at most 2%. The code, the gates and every measurement script are open source."
     },
     {
-      "id": "arxiv:2612.09895",
-      "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
-      "url": "https://arxiv.org/abs/2612.09895",
-      "publisher": "arXiv 2612.09895",
+      "id": "arxiv:2612.12066",
+      "title": "Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware",
+      "url": "https://arxiv.org/abs/2612.12066",
+      "publisher": "arXiv 2612.12066",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-06",
-      "lane": "data",
-      "score": 3.77,
+      "published": "2026-12-07",
+      "lane": "edge",
+      "score": 4.415,
       "numbers": [
-        "76.6%",
-        "8.1%",
-        "76.7%",
-        "70.8%"
+        "261 ms",
+        "398 ms",
+        "962 ms",
+        "30%"
+      ],
+      "signals": [
+        "numbers",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "Vision-language-action (VLA) models bring foundation-model perception to robot navigation, but they are commonly evaluated with the model off-board, while a robot in the field must run its policy on an embedded computer. We propose a deployment method that brings GemNav, a Gemma-4-based navigation VLA, fully on-board NVIDIA Jetson Thor and Orin: a single-forward discrete readout that removes the autoregressive action-decoding loop, a strongly-typed TensorRT export with precision assigned per component by graph surgery, and behavioral validation gates. The deployed engines run one control tick in 261 ms on Thor and 398 ms on Orin, track the PyTorch reference to within centimeters per goal modality, and reproduce its obstacle-avoidance behavior; with the same checkpoint, the autoregressive path takes 962 ms. An empirical study of the remaining deployment levers finds that on this hardware integer quantization buys memory at the cost of latency and energy: four-bit weights cut peak memory by about 30% but add 42-138% latency and lose the image-goal modality. Export failures are silent, and an engine can build, emit plausible trajectories, and be blind; the proposed gates catch what offline parity metrics miss."
+    },
+    {
+      "id": "arxiv:2612.12589",
+      "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
+      "url": "https://arxiv.org/abs/2612.12589",
+      "publisher": "arXiv 2612.12589",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-08",
+      "lane": "simeval",
+      "score": 4.225,
+      "numbers": [
+        "84%",
+        "90%",
+        "2%",
+        "93.3%"
       ],
       "signals": [
         "numbers",
@@ -80,109 +83,111 @@
         "open_release"
       ],
       "heat": 0.0,
-      "summary": "Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity. Recording humans with calibrated external cameras resolves occlusion but sacrifices wearable portability. We present Ego2Multi, a robot-data-free framework that bridges single-view human capture and multi-view robot deployment via lightweight simulation replay. By anchoring 3D hand--object trajectories in a shared tabletop marker frame, Ego2Multi replays each demonstration in an agent-built MuJoCo scene to render calibrated, synchronized side views with shared action labels. Using 50 human demonstrations per task, we post-train a dual-view flow-matching policy on paired real egocentric and simulated side-view RGB using a unified virtual-gripper representation, enabling zero-shot transfer from a moving head camera to fixed front and side robot cameras. Under heavy front-view occlusion, Ego2Multi achieves a mean success rate of 76.6% across three tasks and four simulated manipulators, exceeding the single-view baseline (8.1%) by 68.5 percentage points. Deployed zero-shot on physical xArm and ARX R5 robots, it achieves 76.7% overall success and 70.8% under physical occlusion (+56.7 percentage points over the baseline), demonstrating occlusion-robust, cross-embodiment control from human video alone. Code is available at https://github.com/LogSSim/Ego2Multi."
+      "summary": "Collecting real-world interaction data is expensive, limiting the scalability of robotic manipulation policies; synthesizing data at scale in simulation for zero-shot real-world transfer is a key path to overcoming this bottleneck. However, real robots and simulators suffer from simultaneous kinematic, sensing, and control mismatches, and existing work lacks an end-to-end Real-to-Sim-to-Real (R2S2R) pipeline connecting calibration with domain randomization (DR). To address this gap, we present RoboRAS (Robot Reality-Alignment System), a unified cross-embodiment R2S2R calibration and posterior-driven DR system requiring no external metrology -- relying solely on onboard sensors and low-cost calibration boards. In calibration, RoboRAS performs robust MAP estimation on a product manifold with second-moment covariance calibration to eliminate posterior collapse. In transfer, we introduce Sim-Admissible Equivalent Projection (SAEP) to optimally map the high-dimensional calibrated posterior onto simulator-tunable parameters, yielding a tuning-free joint DR distribution and theoretical bounds linking calibration error to real-world transfer success. Across dual-arm, wheeled-arm, and humanoid platforms, RoboRAS cuts reprojection error by up to 84% over open-source tools, reduces closed-loop 3D tracking error by nearly an order of magnitude, and restores 90% confidence coverage from <2% to 93.3% overall. The resulting DR achieves 88% zero-shot manipulation success, outperforming hand-tuned DR and other baselines."
     },
     {
-      "id": "leiphone:8b982d5c8890",
-      "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
-      "url": "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html",
-      "publisher": "雷峰网 Leiphone",
-      "source_id": "leiphone",
-      "evidence": "M",
+      "id": "arxiv:2612.12981",
+      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+      "url": "https://arxiv.org/abs/2612.12981",
+      "publisher": "arXiv 2612.12981",
+      "source_id": "arxiv",
+      "evidence": "R",
       "published": "2026-12-08",
-      "lane": "hardware",
-      "score": 2.88,
+      "lane": "edge",
+      "score": 3.457,
       "numbers": [
-        "40%",
-        "60%"
+        "1.3 Hz"
       ],
       "signals": [
         "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency",
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。整机要走进真实场景、批量落地，前提是能以更低的成本、更快的节奏量产交付。 整机成本的大头，落在关节上。麦肯锡 2026 年 4 月发布的人形机器人供应链分析指出，在整机核心硬件中，关节模组占物料清单（BOM）成本的 40% 至 60%，是最大的成本来源，也是拉开性能差距的首要因素。关节模组的成本，很大程度上决定了整机价格能降到哪里。 整机降本，从关节开始。 这也是钛虎机器人推出新一代高性能关节模组 Core-1 系列的出发点。依托全栈自研自产，Core-1 系列与高性能关节模组 Pro-2 系列相比，在性能保持同级的前提下，成本与售价均降低 60%，为人形机器人规模化量产提供一个更经济的选择。 60% 降本，来自设计与制造 Core-1 系列的降本，建立在全栈自研自产之上。从编码器、轴承到机加件，核心环节都由钛虎机器人自己把控，成本结构不依赖外购议价。 降本首先从部件设计开始。产品采用驱感一体编码器，将驱动器与双编码器合为一体，减少了一级结构与连接件；交叉滚子轴承采用一体式结构，省去了上下压盖。零件更少，功能未减。 降本也落在工厂里。主要机加件全部开模生产，模具投入随产量摊薄，产量越大，单件成本越低。产品线集中在六个型号，外径覆盖 40mm 至 …"
+      "summary": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in confined and cluttered environments. We propose AeroWAM, a world action model for aerial navigation that incorporates progress awareness to achieve long-horizon instruction following. First, we develop a compact temporal visual memory and compress historical observations into visual tokens with temporal encodings. Together with the current instruction, these tokens condition a diffusion transformer through cross-attention to generate history-aware actions. Second, we jointly predict a termination signal alongside the flight action and future states, so that termination decisions account for both past progress and anticipated motion outcomes. This progress-aware design substantially improves sub-instruction completion prediction, enabling more reliable long-horizon instruction following. On the IndoorUAV benchmark for 3D UAV navigation, AeroWAM substantially outperforms existing approaches, improving the long-horizon success rate in unseen environments by 26.27 percentage points. To reduce inference cost, we further develop activation-guided pruning and latent-guided distillation, reaching an inference rate of 1.3 Hz on a Jetson Orin NX. Finally, we show that with fully onboard inference, AeroWAM achieves continuous, smooth real-world flight in confined environments while following long-horizon language instructions."
     },
     {
-      "id": "leiphone:8310804d165d",
-      "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
-      "url": "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
+      "id": "leiphone:a160c503d177",
+      "title": "四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代",
+      "url": "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-08",
-      "lane": "hardware",
-      "score": 2.248,
+      "published": "2026-12-09",
+      "lane": "simeval",
+      "score": 2.02,
       "numbers": [],
       "signals": [
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。他同时透露，目前他所知道的能够实现机器人规模化制造的竞争对手都在中国。 这一判断将人形机器人的量产能力推向产业关注的焦点。 2026 年，人形机器人行业并不缺 “ 量产 ” 口号，缺的是把量产转化为真实生产力的路径。 绝大多数人形机器人产品还停留在单台样机演示、小范围POC单点测试阶段，更多在实验室或展台完成能力展示，难以进入持续作业的真实产业环境。 在这一背景下，极智嘉（Geek+，2590.HK）通用人形机器人Gino 1正在批量出货。从今年7月WAIC展会首次亮相，到批量交付落地仓储实景，Gino 1用时不足5个月。 Gino 1量产及出货，标志着 极智嘉正在以仓储场景原生优势、成熟工程量产能力、存量客户与全球交付底盘，推进人形机器人商业落地。 批量出货，人形机器人商业化提速 本次批量出货的 Gino 1 ，将直接进驻多家行业头部客户仓储，开展全场景作业验证。 随着 Gino 1 进入更多真实作业环境，海量仓储作业产生的物理交互数据，能够持续反哺Gravity具身智能模型迭代，构建“场景落地→数据积累→模型优化→产品成熟→更大规模落地”的正向闭环。 …"
+      "summary": "一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。Physical AI 的叙事，已经从“概念期”进入“落地拷问期”。 AI 走出数字世界，真正去操作、执行、完成物理世界里的真实任务。但第一步就撞上一笔铁账：物理世界的试错太贵。真机上摔一次，赔掉的是钱、是时间，甚至是一条产线的停摆。 行业的解法很直接： 让 AI 先在数字世界里预演、试错，练好了再上真机。 一些团队开始把目光投向数字训练场，比如英伟达开 源的 Isaac Sim 。 但数字训练场本身跟真实世界 gap 太大。绝大多数只做到“看起来对”：画面越来越逼真，物理规律经不起推敲，仿真里练出的策略，上了真机就失效。 在错误的世界里练， 练得越熟，也错得越稳； 练到最后，砸进去的算力、数据、人力全部作废。这是一笔越练越亏的经济账。 这笔账，资本市场最先算明白。潮水退去，资本不再为概念买单，行业第一次有了一把锋利的标尺：你建的数字训练场，到底“经不经得起测”。这把尺子筛掉的是拿着概念融资的玩家，留下的是真正解题的团队。 这道题的解题者本就不多。TensorWorld 物原科技绝对是其中一个不容忽视的新面孔：成立五个月，一个月内连续两轮融资过亿美元。它不仅拿到一张更严苛、也更稀缺的入场券，还率先交出了答卷。 物原科技给出的答卷，是 TensorOrbit ，一个从真实观测出发、构建可交互世界的物理世界模拟器 …"
     },
     {
-      "id": "aws-physical-ai:d51a89cb3688",
-      "title": "Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring",
-      "url": "https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/",
-      "publisher": "AWS Physical AI Blog",
-      "source_id": "aws-physical-ai",
+      "id": "unitree:40495c802742",
+      "title": "Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage",
+      "url": "https://www.unitree.com/news/50",
+      "publisher": "Unitree Robotics News",
+      "source_id": "unitree",
       "evidence": "O",
-      "published": "2026-12-08",
-      "lane": "safety",
-      "score": 2.035,
+      "published": "2026-12-10",
+      "lane": "hardware",
+      "score": 1.932,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "In today’s competitive industrial landscape, providers of industrial machines, such as construction and mining equipment, or robots and factory machinery, look for new ways to maximize the service quality for their customers while reducing costs, automating tasks, dealing with workforce challenges, and differentiating their products. Many machine builders have already connected their machines to the […]"
+      "summary": "Welcoming Myanmar President Min Aung Hlaing to Unitree2026-08-05Media Coverage Unitree founder Wang Xingxing graces the cover of Time magazine2026-08-05Media Coverage"
     },
     {
-      "id": "aws-physical-ai:32fe396b7239",
-      "title": "Physical AI at AWS re:Invent 2026: the recap",
-      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
-      "publisher": "AWS Physical AI Blog",
-      "source_id": "aws-physical-ai",
-      "evidence": "O",
-      "published": "2026-12-08",
-      "lane": "foundation",
-      "score": 2.0,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "AWS re:Invent 2026 ran from November 30 to December 4 in Las Vegas, and Physical AI was on the keynote stage. Odyssey showed a world model trained on AWS Trainium3 that adapts to robot arms, humanoids and cars. AWS CEO Matt Garman named NEURA Robotics, RLWRLD featured in a customer video, and DoorDash CEO Tony […]"
-    },
-    {
-      "id": "qbitai:e0a193af4ecb",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "url": "https://www.qbitai.com/2026/12/515914.html",
-      "publisher": "量子位 QbitAI",
-      "source_id": "qbitai",
+      "id": "the-robot-report:15d6d9db748a",
+      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "publisher": "The Robot Report",
+      "source_id": "the-robot-report",
       "evidence": "M",
-      "published": "2026-12-08",
-      "lane": "edge",
-      "score": 1.152,
+      "published": "2026-12-09",
+      "lane": "data",
+      "score": 1.218,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
+      "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots."
+    },
+    {
+      "id": "leiphone:322170185fe3",
+      "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+      "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-09",
+      "lane": "foundation",
+      "score": 1.1,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "一具身头部公司基模重磅交卷雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。 海外媒体报道截图 我们了解了一下来龙去脉，原因是千寻此次开源，选择了直接把全部权重推上 GitHub 开源仓库， 相关成果最早开始在海外学术社区及社交媒体平台引发关注与讨论，这才引发了多家海外科技媒体也进行了跟进报道。 各家关注重点不同，英国老牌机器人媒体 Robotics & Automation News 关注的是“学习效率”。 美国科技媒体 Interesting Engineering 关心数据能走得更远了。科技媒体 Superpower Daily 标题提到“用更少的数据学到更好的能力”，机器人垂直媒体 Bots n' Beans 则更看重开源权重“让任何人都能检查”。 过完一遍，我们意识到，虽然各个外媒关注的角度不同，但他们都在讨论千寻这版新模型的强大之处，以及它背后极高的数据效率。 先简单说它强在哪：在真实家庭里，它能一口气做完一串长程家务；面对从没见过的任务， 成功率是同场测试的主流开源模型的两倍多 ； 换到一台构型完全不同的机械臂上，性能 也依旧保持水准 。 但外媒真正在意的，不只是“它又变强了”，而是它变强的方式。答案藏在它和别的模型的差异里。 …"
     }
   ],
   "lane_counts": {
     "foundation": 10,
-    "data": 4,
+    "data": 5,
     "training": 3,
-    "simeval": 12,
-    "edge": 7,
-    "safety": 4,
-    "systems": 3,
+    "simeval": 13,
+    "edge": 8,
+    "safety": 3,
+    "systems": 1,
     "hardware": 7
   },
   "evidence_mix": {
-    "O": 6,
+    "O": 5,
     "R": 29,
-    "M": 15
+    "M": 16
   },
   "fetch": {
-    "items": 667,
+    "items": 678,
     "attempted": 25,
     "answered": 25,
     "failed": [],
@@ -211,11 +216,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 31,
+      "hn_stories": 36,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 88,
+      "arxiv": 97,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -228,14 +233,15 @@
       "openai": 21,
       "bair": 8,
       "mit-news-robotics": 50,
-      "techcrunch-robotics": 15,
+      "techcrunch-robotics": 16,
       "robohub": 75,
       "qbitai": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
       "github-mujoco": 1,
-      "1x": 1
+      "1x": 1,
+      "unitree": 1
     },
     "page_watch": {
       "enabled": true,
@@ -252,7 +258,7 @@
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 1
+      "items": 2
     }
   },
   "baseline_count": 29,

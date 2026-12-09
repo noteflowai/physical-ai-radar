@@ -13,6 +13,319 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.13120",
+      "url": "https://arxiv.org/abs/2612.13120",
+      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.13120 · 2026-12-08<br><b>Key numbers</b>: 65 ms · 123 ms · 5 Hz · 50 Hz<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights · latency or control-rate numbers</p>\n<blockquote>Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.13120 · 2026-12-08\nKey numbers: 65 ms · 123 ms · 5 Hz · 50 Hz\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights · latency or control-rate numbers\n\nVision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate.\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate.",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.13120"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "arxiv:2612.13120",
+        "url": "https://arxiv.org/abs/2612.13120",
+        "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
+        "publisher": "arXiv 2612.13120",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-08",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [
+          "65 ms",
+          "123 ms",
+          "5 Hz",
+          "50 Hz"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "open_release",
+          "latency"
+        ],
+        "excerpt": "Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.12066",
+      "url": "https://arxiv.org/abs/2612.12066",
+      "title": "Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.12066 · 2026-12-07<br><b>Key numbers</b>: 261 ms · 398 ms · 962 ms · 30%<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers</p>\n<blockquote>Vision-language-action (VLA) models bring foundation-model perception to robot navigation, but they are commonly evaluated with the model off-board, while a robot in the field must run its policy on an embedded computer.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.12066 · 2026-12-07\nKey numbers: 261 ms · 398 ms · 962 ms · 30%\nSignals: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers\n\nVision-language-action (VLA) models bring foundation-model perception to robot navigation, but they are commonly evaluated with the model off-board, while a robot in the field must run its policy on an embedded computer.\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "Vision-language-action (VLA) models bring foundation-model perception to robot navigation, but they are commonly evaluated with the model off-board, while a robot in the field must run its policy on an embedded computer.",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.12066"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "arxiv:2612.12066",
+        "url": "https://arxiv.org/abs/2612.12066",
+        "title": "Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware",
+        "publisher": "arXiv 2612.12066",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-12-07",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [
+          "261 ms",
+          "398 ms",
+          "962 ms",
+          "30%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot",
+          "open_release",
+          "latency"
+        ],
+        "excerpt": "Vision-language-action (VLA) models bring foundation-model perception to robot navigation, but they are commonly evaluated with the model off-board, while a robot in the field must run its policy on an embedded computer."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.12589",
+      "url": "https://arxiv.org/abs/2612.12589",
+      "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.12589 · 2026-12-08<br><b>Key numbers</b>: 84% · 90% · 2% · 93.3%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>Collecting real-world interaction data is expensive, limiting the scalability of robotic manipulation policies; synthesizing data at scale in simulation for zero-shot real-world transfer is a key path to overcoming this bottleneck.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.12589 · 2026-12-08\nKey numbers: 84% · 90% · 2% · 93.3%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights\n\nCollecting real-world interaction data is expensive, limiting the scalability of robotic manipulation policies; synthesizing data at scale in simulation for zero-shot real-world transfer is a key path to overcoming this bottleneck.\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "Collecting real-world interaction data is expensive, limiting the scalability of robotic manipulation policies; synthesizing data at scale in simulation for zero-shot real-world transfer is a key path to overcoming this bottleneck.",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.12589"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "arxiv:2612.12589",
+        "url": "https://arxiv.org/abs/2612.12589",
+        "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
+        "publisher": "arXiv 2612.12589",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-08",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [
+          "84%",
+          "90%",
+          "2%",
+          "93.3%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "open_release"
+        ],
+        "excerpt": "Collecting real-world interaction data is expensive, limiting the scalability of robotic manipulation policies; synthesizing data at scale in simulation for zero-shot real-world transfer is a key path to overcoming this bottleneck."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.12981",
+      "url": "https://arxiv.org/abs/2612.12981",
+      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.12981 · 2026-12-08<br><b>Key numbers</b>: 1.3 Hz<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers · industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.12981 · 2026-12-08\nKey numbers: 1.3 Hz\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers · industry event (funding, M&A, listing, production, policy)\n\nAerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in…\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in…",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.12981"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "arxiv:2612.12981",
+        "url": "https://arxiv.org/abs/2612.12981",
+        "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+        "publisher": "arXiv 2612.12981",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-12-08",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [
+          "1.3 Hz"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "latency",
+          "industry_event"
+        ],
+        "excerpt": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:a160c503d177",
+      "url": "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html",
+      "title": "四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-09<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。Physical AI 的叙事，已经从“概念期”进入“落地拷问期”。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-09\nSignals: industry event (funding, M&A, listing, production, policy)\n\n一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。Physical AI 的叙事，已经从“概念期”进入“落地拷问期”。\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。Physical AI 的叙事，已经从“概念期”进入“落地拷问期”。",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "leiphone:a160c503d177",
+        "url": "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html",
+        "title": "四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "simeval",
+        "published": "2026-12-09",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "industry_event"
+        ],
+        "excerpt": "一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。Physical AI 的叙事，已经从“概念期”进入“落地拷问期”。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:unitree:40495c802742",
+      "url": "https://www.unitree.com/news/50",
+      "title": "Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [O]<br><b>Source</b>: Unitree Robotics News · 2026-12-10</p>\n<blockquote>Welcoming Myanmar President Min Aung Hlaing to Unitree2026-08-05Media Coverage Unitree founder Wang Xingxing graces the cover of Time magazine2026-08-05Media Coverage</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [O]\nSource: Unitree Robotics News · 2026-12-10\n\nWelcoming Myanmar President Min Aung Hlaing to Unitree2026-08-05Media Coverage Unitree founder Wang Xingxing graces the cover of Time magazine2026-08-05Media Coverage\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "Welcoming Myanmar President Min Aung Hlaing to Unitree2026-08-05Media Coverage Unitree founder Wang Xingxing graces the cover of Time magazine2026-08-05Media Coverage",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "Unitree Robotics News"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "unitree:40495c802742",
+        "url": "https://www.unitree.com/news/50",
+        "title": "Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage",
+        "publisher": "Unitree Robotics News",
+        "source_id": "unitree",
+        "evidence": "O",
+        "lane": "hardware",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "Welcoming Myanmar President Min Aung Hlaing to Unitree2026-08-05Media Coverage Unitree founder Wang Xingxing graces the cover of Time magazine2026-08-05Media Coverage"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:15d6d9db748a",
+      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-12-09</p>\n<blockquote>1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [M]\nSource: The Robot Report · 2026-12-09\n\n1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots.\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots.",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "The Robot Report"
+        }
+      ],
+      "tags": [
+        "Data engine (collection / curation / scaling)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "the-robot-report:15d6d9db748a",
+        "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+        "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+        "publisher": "The Robot Report",
+        "source_id": "the-robot-report",
+        "evidence": "M",
+        "lane": "data",
+        "published": "2026-12-09",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:322170185fe3",
+      "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html",
+      "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-09</p>\n<blockquote>一具身头部公司基模重磅交卷雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html\">Full radar for 2026-12-10</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-09\n\n一具身头部公司基模重磅交卷雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。\n\nFull radar for 2026-12-10: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-10.en.html",
+      "summary": "一具身头部公司基模重磅交卷雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。",
+      "date_published": "2026-12-09T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-10",
+        "id": "leiphone:322170185fe3",
+        "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html",
+        "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "foundation",
+        "published": "2026-12-09",
+        "radar_published": "2026-12-09T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "一具身头部公司基模重磅交卷雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。"
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.10940",
       "url": "https://arxiv.org/abs/2612.10940",
       "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
@@ -3594,324 +3907,6 @@
           "real_robot"
         ],
         "excerpt": "Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.31577",
-      "url": "https://arxiv.org/abs/2611.31577",
-      "title": "FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.31577 · 2026-11-23<br><b>Key numbers</b>: 77% · 36% · 14%<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights</p>\n<blockquote>Fabric manipulation challenges robot policies with changing geometry, self-occlusion, and contact, yet standardized evaluation remains focused on rigid objects.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html\">Full radar for 2026-11-26</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.31577 · 2026-11-23\nKey numbers: 77% · 36% · 14%\nSignals: quantitative results · real-robot experiments · open code or weights\n\nFabric manipulation challenges robot policies with changing geometry, self-occlusion, and contact, yet standardized evaluation remains focused on rigid objects.\n\nFull radar for 2026-11-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html",
-      "summary": "Fabric manipulation challenges robot policies with changing geometry, self-occlusion, and contact, yet standardized evaluation remains focused on rigid objects.",
-      "date_published": "2026-11-25T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.31577"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-26",
-        "id": "arxiv:2611.31577",
-        "url": "https://arxiv.org/abs/2611.31577",
-        "title": "FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator",
-        "publisher": "arXiv 2611.31577",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-23",
-        "radar_published": "2026-11-25T23:40:00Z",
-        "numbers": [
-          "77%",
-          "36%",
-          "14%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "Fabric manipulation challenges robot policies with changing geometry, self-occlusion, and contact, yet standardized evaluation remains focused on rigid objects."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.31822",
-      "url": "https://arxiv.org/abs/2611.31822",
-      "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.31822 · 2026-11-24<br><b>Key numbers</b>: 60 ms · 7.6x · 48% · 54%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights · latency or control-rate numbers</p>\n<blockquote>World action models (WAMs) adapt pretrained video generators for robot control by jointly predicting future camera frames and actions, transferring physical priors learned from video into manipulation policies.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html\">Full radar for 2026-11-26</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.31822 · 2026-11-24\nKey numbers: 60 ms · 7.6x · 48% · 54%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights · latency or control-rate numbers\n\nWorld action models (WAMs) adapt pretrained video generators for robot control by jointly predicting future camera frames and actions, transferring physical priors learned from video into manipulation policies.\n\nFull radar for 2026-11-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html",
-      "summary": "World action models (WAMs) adapt pretrained video generators for robot control by jointly predicting future camera frames and actions, transferring physical priors learned from video into manipulation policies.",
-      "date_published": "2026-11-25T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.31822"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-26",
-        "id": "arxiv:2611.31822",
-        "url": "https://arxiv.org/abs/2611.31822",
-        "title": "G0.7: Scaling Up a Fast World Action Model with Long Context",
-        "publisher": "arXiv 2611.31822",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-24",
-        "radar_published": "2026-11-25T23:40:00Z",
-        "numbers": [
-          "60 ms",
-          "7.6x",
-          "48%",
-          "54%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "open_release",
-          "latency"
-        ],
-        "excerpt": "World action models (WAMs) adapt pretrained video generators for robot control by jointly predicting future camera frames and actions, transferring physical priors learned from video into manipulation policies."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.32260",
-      "url": "https://arxiv.org/abs/2611.32260",
-      "title": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.32260 · 2026-11-24<br><b>Key numbers</b>: 1,000 hours · 1,284 tasks<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights</p>\n<blockquote>Training humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation. Recent efforts convert egocentric human demonstrations into humanoid training data.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html\">Full radar for 2026-11-26</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.32260 · 2026-11-24\nKey numbers: 1,000 hours · 1,284 tasks\nSignals: quantitative results · real-robot experiments · open code or weights\n\nTraining humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation. Recent efforts convert egocentric human demonstrations into humanoid training data.\n\nFull radar for 2026-11-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html",
-      "summary": "Training humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation. Recent efforts convert egocentric human demonstrations into humanoid training data.",
-      "date_published": "2026-11-25T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.32260"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-26",
-        "id": "arxiv:2611.32260",
-        "url": "https://arxiv.org/abs/2611.32260",
-        "title": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances",
-        "publisher": "arXiv 2611.32260",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-11-24",
-        "radar_published": "2026-11-25T23:40:00Z",
-        "numbers": [
-          "1,000 hours",
-          "1,284 tasks"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "Training humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation. Recent efforts convert egocentric human demonstrations into humanoid training data."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:73a9b25fccb2",
-      "url": "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/",
-      "title": "FCC should focus on robot security, not country of origin",
-      "content_html": "<p><b>Lane</b>: Safety, permissions &amp; compliance<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-11-25<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>Where a robot was assembled tells you little about who controls it once it&#x27;s deployed, writes Brain Corp CEO David Pinn.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html\">Full radar for 2026-11-26</a></p>",
-      "content_text": "Lane: Safety, permissions & compliance\nEvidence: [M]\nSource: The Robot Report · 2026-11-25\nSignals: real-robot experiments\n\nWhere a robot was assembled tells you little about who controls it once it's deployed, writes Brain Corp CEO David Pinn.\n\nFull radar for 2026-11-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html",
-      "summary": "Where a robot was assembled tells you little about who controls it once it's deployed, writes Brain Corp CEO David Pinn.",
-      "date_published": "2026-11-25T23:40:00Z",
-      "authors": [
-        {
-          "name": "The Robot Report"
-        }
-      ],
-      "tags": [
-        "Safety, permissions & compliance",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-26",
-        "id": "the-robot-report:73a9b25fccb2",
-        "url": "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/",
-        "title": "FCC should focus on robot security, not country of origin",
-        "publisher": "The Robot Report",
-        "source_id": "the-robot-report",
-        "evidence": "M",
-        "lane": "safety",
-        "published": "2026-11-25",
-        "radar_published": "2026-11-25T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "real_robot"
-        ],
-        "excerpt": "Where a robot was assembled tells you little about who controls it once it's deployed, writes Brain Corp CEO David Pinn."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:1ede0b009052",
-      "url": "https://www.leiphone.com/category/industrynews/KnGzlsg6xlU9Nnpk.html",
-      "title": "多模型协同落地，浙江人形 NAVIAI 提升长序列任务作业稳定性",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-11-25</p>\n<blockquote>具身智能要真正走进现实世界，一个足够聪明的“大脑”还不够。 与以信息处理为主的数字世界不同，物理世界充满动态变化与不确定性。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html\">Full radar for 2026-11-26</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-11-25\n\n具身智能要真正走进现实世界，一个足够聪明的“大脑”还不够。 与以信息处理为主的数字世界不同，物理世界充满动态变化与不确定性。\n\nFull radar for 2026-11-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html",
-      "summary": "具身智能要真正走进现实世界，一个足够聪明的“大脑”还不够。 与以信息处理为主的数字世界不同，物理世界充满动态变化与不确定性。",
-      "date_published": "2026-11-25T23:40:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-26",
-        "id": "leiphone:1ede0b009052",
-        "url": "https://www.leiphone.com/category/industrynews/KnGzlsg6xlU9Nnpk.html",
-        "title": "多模型协同落地，浙江人形 NAVIAI 提升长序列任务作业稳定性",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "data",
-        "published": "2026-11-25",
-        "radar_published": "2026-11-25T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "具身智能要真正走进现实世界，一个足够聪明的“大脑”还不够。 与以信息处理为主的数字世界不同，物理世界充满动态变化与不确定性。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.31002",
-      "url": "https://arxiv.org/abs/2611.31002",
-      "title": "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.31002 · 2026-11-23<br><b>Signals</b>: closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>Agentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-25.en.html\">Full radar for 2026-11-25</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.31002 · 2026-11-23\nSignals: closed-loop success reported · real-robot experiments · open code or weights\n\nAgentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence.\n\nFull radar for 2026-11-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-25.en.html",
-      "summary": "Agentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence.",
-      "date_published": "2026-11-24T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.31002"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-25",
-        "id": "arxiv:2611.31002",
-        "url": "https://arxiv.org/abs/2611.31002",
-        "title": "RoboUniverse-10K: Toward the Scaling Era of Agentic Robotics via Real-to-Sim Environments",
-        "publisher": "arXiv 2611.31002",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-23",
-        "radar_published": "2026-11-24T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "closed_loop",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "Agentic Robotics, in which foundation models act as coding agents to control robots through executable programs, has emerged as a compelling paradigm for embodied intelligence."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.30997",
-      "url": "https://arxiv.org/abs/2611.30997",
-      "title": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
-      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.30997 · 2026-11-23<br><b>Key numbers</b>: 72.9% · 44.8% · 58.9%<br><b>Signals</b>: quantitative results · closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>Building general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-25.en.html\">Full radar for 2026-11-25</a></p>",
-      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2611.30997 · 2026-11-23\nKey numbers: 72.9% · 44.8% · 58.9%\nSignals: quantitative results · closed-loop success reported · latency or control-rate numbers\n\nBuilding general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls.\n\nFull radar for 2026-11-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-25.en.html",
-      "summary": "Building general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls.",
-      "date_published": "2026-11-24T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.30997"
-        }
-      ],
-      "tags": [
-        "Training & self-improvement (RL / post-training)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-25",
-        "id": "arxiv:2611.30997",
-        "url": "https://arxiv.org/abs/2611.30997",
-        "title": "Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
-        "publisher": "arXiv 2611.30997",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "training",
-        "published": "2026-11-23",
-        "radar_published": "2026-11-24T23:40:00Z",
-        "numbers": [
-          "72.9%",
-          "44.8%",
-          "58.9%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "latency"
-        ],
-        "excerpt": "Building general-purpose robots is a central goal in robotics. Agentic robotics pursues this goal with planners that control robots through tool calls."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.30898",
-      "url": "https://arxiv.org/abs/2611.30898",
-      "title": "World Models as Native Latent Action Models",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.30898 · 2026-11-23<br><b>Key numbers</b>: 93.6%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-25.en.html\">Full radar for 2026-11-25</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.30898 · 2026-11-23\nKey numbers: 93.6%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nLarge and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space.\n\nFull radar for 2026-11-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-25.en.html",
-      "summary": "Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space.",
-      "date_published": "2026-11-24T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.30898"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-25",
-        "id": "arxiv:2611.30898",
-        "url": "https://arxiv.org/abs/2611.30898",
-        "title": "World Models as Native Latent Action Models",
-        "publisher": "arXiv 2611.30898",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-11-23",
-        "radar_published": "2026-11-24T23:40:00Z",
-        "numbers": [
-          "93.6%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space."
       }
     }
   ]

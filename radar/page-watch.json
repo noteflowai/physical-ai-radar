@@ -51,14 +51,19 @@
       "link_count": 8
     },
     "unitree": {
-      "digest": "88acc338a26a85d92366b6cbd9ad8e628a874a6c456fd4f10934f31760befbca",
+      "digest": "662530f0f2dc105078d82a960d9209a613eeade865ed31e1ffe12bd32a6f87ee",
       "since": "2026-11-08",
-      "changed": "2026-11-20",
+      "changed": "2026-12-10",
       "links": [
         {
           "url": "https://www.unitree.com/news/38",
           "first_seen": "2026-11-08",
           "seeded": true
+        },
+        {
+          "url": "https://www.unitree.com/news/50",
+          "first_seen": "2026-12-10",
+          "offered": "2026-12-10"
         },
         {
           "url": "https://www.unitree.com/news/44",
@@ -112,7 +117,7 @@
         }
       ],
       "extractor": "static-1",
-      "link_count": 11
+      "link_count": 12
     },
     "figure": {
       "digest": "e1a6e417b95a5fd1550715b4d12fa8b3c943c7be509273129d2924886331b918",
@@ -306,7 +311,7 @@
         {
           "url": "https://www.1x.tech/discover/vikram-vp-operations",
           "first_seen": "2026-11-19",
-          "offered": "2026-12-09"
+          "offered": "2026-12-10"
         },
         {
           "url": "https://www.1x.tech/discover/tom-sanocki-vp-engineering",
