@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **OneExo** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-2. **RoboShadow** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-3. **Ego2Multi** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
-4. **钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
-5. **马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-6. **Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnos…** — First-party release; the text gives no figures. Watch what it changes for certification and deployment approval.
-7. **Physical AI at AWS re:Invent 2026** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-8. **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+1. **OneExo** — `AI draft` For humanoid loco-manipulation teams starved of robot interaction data, the authors report synthesizing over 3,200 demonstrations and a 17.5% margin relative to limited real-world data; the excerpt does not say what that 17.5% measures, and it is self-reported.
+2. **RoboShadow** — `AI draft` If you pick manipulation policies from purely simulated leaderboards, note this preprint's report that the best succeeds in only 12.6% of episodes with 50 demonstrations per task and 1.2% with 5, while a zero-shot VLM policy reaches 47.1%.
+3. **Ego2Multi** — `AI draft` Teams training on single-camera egocentric human video and deploying on one static camera should weigh arm self-occlusion and depth ambiguity: the authors report 76.6% mean success over three tasks against 8.1% for the single-view baseline, and 70.8% under occlusion.
+4. **钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始** — `AI draft` If you own a humanoid BOM, this secondary report cites a supply-chain analysis putting joint modules at 40% to 60% of core-hardware cost, which makes joints the first place to look; confirm Core-1's actual specs and pricing with the vendor.
+5. **马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付** — `AI draft` Per this secondary account, Musk expects Optimus scale production only in Q4 2027 and calls manufacturing at least 10 times harder than design, so a humanoid sourcing plan should not count on Tesla volume before then.
+6. **Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnos…** — `AI draft` Service providers for construction, mining or factory machines get AWS's first-party pitch for fleet diagnosis, but the excerpt shows no mechanism or figures for the safety monitoring, so read the post before letting it into a safety case.
+7. **Physical AI at AWS re:Invent 2026** — `AI draft` For teams already training on AWS, Odyssey showed a world model trained on Trainium3 that adapts to robot arms, humanoids and cars; the page gives no figures, so the cross-embodiment claim is a keynote demo for now.
+8. **OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座** — `AI draft` Edge deployment teams cannot size VLX-Decide from this yet: the secondary report only calls it an on-device native multimodal model and shows no target hardware, latency or control rate.
 
 </details>
 
