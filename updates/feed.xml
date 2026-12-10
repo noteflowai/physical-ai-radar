@@ -5,6 +5,13 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when an Inspect log's eval.config is not an object instead of crashing</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.8/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.8/</guid>
+      <description>An Inspect log whose eval.config is truthy but not a JSON object (an array, string, number or true) used to crash the Inspect loader in src/evalarc/results_diff.py with AttributeError: 'list' object has no attribute 'get', or the str/int/bool form. Now load_results raises a ValueError instead. The message names eval.config, says it must be an object, gives the JSON type it found and points to re-exporting the log with inspect log dump. evalarc diff reaches load_results, so it reports this error on stderr and exits with code 2, with no traceback. The check covers .json logs and .eval archives whose header.json supplies eval. A missing config, or a null, {}, [], empty-string, 0 or false config, still loads with identity epochs None. Object configs such as {"epochs": 2} load as before. The earlier sample, score and headline checks still run first. The commit adds tests/test_feature_97a31dee20f2.py for loader behavior and tests/test_feature_97a31dee20f2_cli.py for CLI exit code and stderr. It also adds a Malformed eval.config section to docs/results-diff-inspect-scores.md, with a CLI example, recovery steps and the list of inputs that still load, plus a CHANGELOG.md 0.23.8 entry that cites that section. The controller ran the checks, not me. On the pre-change source, tests/test_feature_97a31dee20f2.py had 5 failures and 8 passes. The failures were the four non-object types and the .eval archive case, all AttributeError at results_diff.py:670. On commit ef97e5d these commands all exited 0: that test file, the full python -m pytest -q (which includes the CLI test), ruff check ., ruff format --check ., python scripts/build_site.py and node scripts/check_site.cjs.</description>
+      <pubDate>Thu, 10 Dec 2026 18:30:22 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when a promptfoo gradingResult.componentResults entry or its assertion is not an object</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.7/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.7/</guid>
