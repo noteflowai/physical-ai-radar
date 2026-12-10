@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **vla-hip** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-2. **Fully On-Board** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
-3. **RoboRAS** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-4. **AeroWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
-5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.
-7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+1. **vla-hip** — `AI draft` If you are choosing the small computer that runs a VLA policy next to the robot, this self-reported preprint puts an AMD APU on the list, citing about 65 ms against 123 ms on the chip without the quoted context saying which setup each belongs to.
+2. **Fully On-Board** — `AI draft` Navigation teams that benchmark VLAs with the model off-board should budget for embedded latency instead: the authors report one control tick at 261 ms on Thor and 398 ms on Orin, while the autoregressive path takes 962 ms.
+3. **RoboRAS** — `AI draft` Teams synthesizing manipulation data in simulation for zero-shot transfer may want calibration checked before randomizing: the preprint reports cutting an unnamed error by up to 84% over open-source tools and restoring 90% confidence coverage from under 2% to 93.3%.
+4. **AeroWAM** — `AI draft` For UAV teams following long-horizon language instructions, the authors report 1.3 Hz inference on a Jetson; whether that rate is enough depends on how your flight stack separates the model from low-level control.
+5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — `AI draft` Before swapping simulators on the strength of this report, ask for the test protocol: the secondary piece claims one physical-world simulator addresses physical realism, closed-loop training and scaling, but the visible excerpt gives no figures to check.
+6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — `AI draft` An award mention on Unitree's own news page is recognition rather than a specification: the visible excerpt carries no price, availability or performance data, so on its own it should not move a procurement or design decision.
+7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — `AI draft` Humanoid data teams weighing capture spend could test this vendor pitch, relayed by a trade outlet, that small batches of biomechanically accurate human demonstrations can be expanded into multimodal training data; the excerpt shows no transfer results on a robot.
+8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — `AI draft` If you track Spirit v1.8, this secondary piece identifies its publisher Spirit AI as 千寻智能, and its data-efficiency claim should wait for the developer's own release material before it shapes a data-collection budget.
 
 </details>
 
