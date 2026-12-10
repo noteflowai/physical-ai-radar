@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-10",
+  "generated": "2026-12-10 13:39 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.13120": {
+      "zh": "为 VLA 策略挑选机器人旁的小型计算机时，可把 AMD APU 纳入评估：作者自报在该芯片上约 65 ms 对比 123 ms，但引文未说明两个数字各对应哪种配置。",
+      "en": "If you are choosing the small computer that runs a VLA policy next to the robot, this self-reported preprint puts an AMD APU on the list, citing about 65 ms against 123 ms on the chip without the quoted context saying which setup each belongs to.",
+      "ja": "ロボット脇の小型計算機でVLA方策を動かすならAMD APUを候補に加える材料になるが、著者がこのチップで対比させる約65 msと123 msがそれぞれどの構成の値かは、引用部分から読み取れない。"
+    },
+    "https://arxiv.org/abs/2612.12066": {
+      "zh": "习惯把 VLA 放在机外评测的导航团队，应按机载延迟重新做预算：作者自报 Thor 上一个控制周期 261 ms、Orin 上 398 ms，自回归路径则需 962 ms。",
+      "en": "Navigation teams that benchmark VLAs with the model off-board should budget for embedded latency instead: the authors report one control tick at 261 ms on Thor and 398 ms on Orin, while the autoregressive path takes 962 ms.",
+      "ja": "VLAを機外で評価してきたナビゲーション開発は組込み計算機での遅延を前提に設計を見直すべきで、著者の報告では1制御ティックがThorで261 ms、Orinで398 ms、自己回帰の経路は962 msかかる。"
+    },
+    "https://arxiv.org/abs/2612.12589": {
+      "zh": "在仿真中批量合成操作数据、打算零样本迁移的团队，可先查标定再加随机化：预印本自报某项误差比开源工具最多降低 84%，90% 置信覆盖率从不足 2% 恢复到 93.3%，误差具体指什么摘录未写明。",
+      "en": "Teams synthesizing manipulation data in simulation for zero-shot transfer may want calibration checked before randomizing: the preprint reports cutting an unnamed error by up to 84% over open-source tools and restoring 90% confidence coverage from under 2% to 93.3%.",
+      "ja": "シミュレーションで操作データを合成しゼロショット転移を狙うなら、ランダム化の前に較正を見直す価値があり、プレプリントの自己申告ではある誤差をオープンソースツール比で最大84%減らし、90%信頼の被覆率を2%未満から93.3%に戻したという。"
+    },
+    "https://arxiv.org/abs/2612.12981": {
+      "zh": "做无人机长程语言导航的团队要注意，作者自报在 Jetson 上的推理频率为 1.3 Hz；这个频率够不够用，取决于你的系统如何把模型与底层控制分开。",
+      "en": "For UAV teams following long-horizon language instructions, the authors report 1.3 Hz inference on a Jetson; whether that rate is enough depends on how your flight stack separates the model from low-level control.",
+      "ja": "UAVに長い言語指示を実行させる開発では、著者が報告するJetson上の推論1.3 Hzで足りるかを確かめたいが、それはモデルと低レベル制御をどう切り分けるか次第だ。"
+    },
+    "https://www.leiphone.com/category/academic/ppfhbriuw8hjprap.html": {
+      "zh": "据此更换仿真器之前，先要来盲测的具体协议：这篇二手报道称一款物理世界模拟器同时解决物理真实性、训练闭环和 Scaling 三个问题，但可见摘录没有可核对的数字。",
+      "en": "Before swapping simulators on the strength of this report, ask for the test protocol: the secondary piece claims one physical-world simulator addresses physical realism, closed-loop training and scaling, but the visible excerpt gives no figures to check.",
+      "ja": "この記事を理由にシミュレータを乗り換える前に比較試験の手順を一次情報で確かめたく、二次報道は一つの物理世界シミュレータが物理的な真実性、学習の閉ループ、スケーリングを解くと書くものの、抜粋に検証できる数値はない。"
+    },
+    "https://www.unitree.com/news/50": {
+      "zh": "宇树官网上的获奖消息属于荣誉而非规格：可见摘录没有价格、供货或性能信息，单凭它不足以改变采购或设计决策。",
+      "en": "An award mention on Unitree's own news page is recognition rather than a specification: the visible excerpt carries no price, availability or performance data, so on its own it should not move a procurement or design decision.",
+      "ja": "Unitree公式ニュースの受賞告知は評価であって仕様ではなく、抜粋に価格・供給・性能の情報がないため、これだけで調達や設計の判断を変える理由にはならない。"
+    },
+    "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training": {
+      "zh": "人形数据团队在权衡采集投入时，可以检验这条经行业媒体转述的厂商说法：少量生物力学上准确的人类示范能扩展成多模态训练数据；摘录未展示迁移到机器人上的结果。",
+      "en": "Humanoid data teams weighing capture spend could test this vendor pitch, relayed by a trade outlet, that small batches of biomechanically accurate human demonstrations can be expanded into multimodal training data; the excerpt shows no transfer results on a robot.",
+      "ja": "人型ロボットのデータ収集に予算を割くチームは、生体力学的に正確な少量の人間デモを多モーダル学習データへ拡張できるという、業界メディア経由のベンダーの主張を検証対象にできるが、抜粋にロボットへの転移結果は示されていない。"
+    },
+    "https://www.leiphone.com/category/ai/c5obzldjy5xjg3gl.html": {
+      "zh": "跟踪 Spirit v1.8 的团队可留意，这篇二手报道指出发布方 Spirit AI 就是千寻智能；其数据效率说法应等核对官方发布材料后再用于数据采集预算。",
+      "en": "If you track Spirit v1.8, this secondary piece identifies its publisher Spirit AI as 千寻智能, and its data-efficiency claim should wait for the developer's own release material before it shapes a data-collection budget.",
+      "ja": "Spirit v1.8を追うなら、この二次報道は発表元のSpirit AIを千寻智能と同一視しているが、データ効率の主張を収集予算に反映するのは開発元の一次資料を確認してからにしたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
