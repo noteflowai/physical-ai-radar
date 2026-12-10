@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:en</id>
   <title>Physical AI Radar</title>
   <subtitle>A daily radar on the Physical AI frontier: eight lanes, trilingual digests, traceable evidence.</subtitle>
-  <updated>2026-12-09T23:40:00Z</updated>
+  <updated>2026-12-10T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/en/" />
   <author>
@@ -11,6 +11,140 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.15351</id>
+    <title>Efficient Real-World RL Post-Training in OOD Environments</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.15351" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.15351</name>
+    </author>
+    <category term="training" label="Training &amp; self-improvement (RL / post-training)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Training &amp;amp; self-improvement (RL / post-training)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2612.15351 · 2026-12-09&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 96.7% · 73.3% · 56.7% · 13.3%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments&lt;/p&gt;
+&lt;blockquote&gt;Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.10559</id>
+    <title>LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.10559" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.10559</name>
+    </author>
+    <category term="simeval" label="Simulation &amp; evaluation (sim2real / closed-loop)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Simulation &amp;amp; evaluation (sim2real / closed-loop)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2612.10559 · 2026-12-07&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 0.2x · 71.5% · 98.0% · 88.1%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported&lt;/p&gt;
+&lt;blockquote&gt;Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.14407</id>
+    <title>Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.14407" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.14407</name>
+    </author>
+    <category term="foundation" label="Foundation models (VLA / WAM)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Specialist robot policies often outperform generalist vision-language-action (VLA) models on hard tasks, which makes distilling them back into the generalist attractive.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Foundation models (VLA / WAM)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2612.14407 · 2026-12-09&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 0.2% · 91.9% · 93.8%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · open code or weights&lt;/p&gt;
+&lt;blockquote&gt;Specialist robot policies often outperform generalist vision-language-action (VLA) models on hard tasks, which makes distilling them back into the generalist attractive.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.11069</id>
+    <title>RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.11069" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.11069</name>
+    </author>
+    <category term="simeval" label="Simulation &amp; evaluation (sim2real / closed-loop)" />
+    <category term="R" label="[R]" />
+    <summary type="text">Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Simulation &amp;amp; evaluation (sim2real / closed-loop)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2612.11069 · 2026-12-07&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: closed-loop success reported · real-robot experiments&lt;/p&gt;
+&lt;blockquote&gt;Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:github-lerobot:0cf6751e8986</id>
+    <title>LeRobot Release v0.7.1</title>
+    <link rel="alternate" href="https://github.com/huggingface/lerobot/releases/tag/v0.7.1" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>LeRobot releases (GitHub)</name>
+    </author>
+    <category term="data" label="Data engine (collection / curation / scaling)" />
+    <category term="O" label="[O]" />
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Data engine (collection / curation / scaling)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: LeRobot releases (GitHub) · 2026-12-10&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:dedceb5d8914</id>
+    <title>Teradyne Robotics sues China’s Dobot over cobot patents</title>
+    <link rel="alternate" href="https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>The Robot Report</name>
+    </author>
+    <category term="hardware" label="Embodiment &amp; supply chain (hardware / cost)" />
+    <category term="M" label="[M]" />
+    <summary type="text">The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: The Robot Report · 2026-12-10&lt;/p&gt;
+&lt;blockquote&gt;The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:f4453ffa6678</id>
+    <title>ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD</title>
+    <link rel="alternate" href="https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>雷峰网 Leiphone</name>
+    </author>
+    <category term="edge" label="Edge &amp; real-time (on-device inference / control rate)" />
+    <category term="M" label="[M]" />
+    <summary type="text">聚焦大模型推理系统，围绕 KV Cache 的压缩、复用与跨模型共享，探索更高效的 AI 基础设施。第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Edge &amp;amp; real-time (on-device inference / control rate)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-10&lt;/p&gt;
+&lt;blockquote&gt;聚焦大模型推理系统，围绕 KV Cache 的压缩、复用与跨模型共享，探索更高效的 AI 基础设施。第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:qbitai:534425dbad4f</id>
+    <title>考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一</title>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/516244.html" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html" />
+    <published>2026-12-10T23:40:00Z</published>
+    <updated>2026-12-10T23:40:00Z</updated>
+    <author>
+      <name>量子位 QbitAI</name>
+    </author>
+    <category term="systems" label="Systems &amp; orchestration (long-horizon / multi-policy)" />
+    <category term="M" label="[M]" />
+    <summary type="text">都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Systems &amp;amp; orchestration (long-horizon / multi-policy)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: 量子位 QbitAI · 2026-12-10&lt;/p&gt;
+&lt;blockquote&gt;都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html"&gt;Full radar for 2026-12-11&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.13120</id>
     <title>vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics</title>
@@ -1572,141 +1706,5 @@
     <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: 雷峰网 Leiphone · 2026-11-27&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 1000Hz&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · latency or control-rate numbers&lt;/p&gt;
 &lt;blockquote&gt;11月26日，中国国际高新技术成果交易会（简称“高交会”）在深圳国际会展中心开幕。具微科技集中展示了具身智能在高危特种工业场景的全栈创新成果，并线下首展新一代工业特种作业移动底座 MOVENEW P3S ，首发模块化换装补能基站 MICBOT PANDORA，重构工业无人化作业的技术底座与落地路径，重塑高危特种工业领域的生产范式。&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-28.en.html"&gt;Full radar for 2026-11-28&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.33772</id>
-    <title>Triage Before Fine-Tuning: Feasibility-Gated Selection and Monitored Adaptation of Embodied Foundation Models for a Fixed Physical Platform</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.33772" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html" />
-    <published>2026-11-26T23:40:00Z</published>
-    <updated>2026-11-26T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2611.33772</name>
-    </author>
-    <category term="simeval" label="Simulation &amp; evaluation (sim2real / closed-loop)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Embodied foundation models are increasingly deployed by selection: a practitioner picks a public checkpoint by benchmark rank and fine-tunes it on local data.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Simulation &amp;amp; evaluation (sim2real / closed-loop)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.33772 · 2026-11-25&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 90% · 75%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments · open code or weights · latency or control-rate numbers&lt;/p&gt;
-&lt;blockquote&gt;Embodied foundation models are increasingly deployed by selection: a practitioner picks a public checkpoint by benchmark rank and fine-tunes it on local data.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html"&gt;Full radar for 2026-11-27&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.33635</id>
-    <title>FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.33635" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html" />
-    <published>2026-11-26T23:40:00Z</published>
-    <updated>2026-11-26T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2611.33635</name>
-    </author>
-    <category term="foundation" label="Foundation models (VLA / WAM)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Learning reusable latent actions from action-free videos offers an effective route to improving Vision-Language-Action (VLA) policies.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Foundation models (VLA / WAM)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.33635 · 2026-11-25&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 98.2% · 98.0% · 3.6% · 80.4%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments&lt;/p&gt;
-&lt;blockquote&gt;Learning reusable latent actions from action-free videos offers an effective route to improving Vision-Language-Action (VLA) policies.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html"&gt;Full radar for 2026-11-27&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34257</id>
-    <title>CamAct: Learning Robotic Manipulation from In-the-Wild Videos via Camera Motion</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.34257" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html" />
-    <published>2026-11-26T23:40:00Z</published>
-    <updated>2026-11-26T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2611.34257</name>
-    </author>
-    <category term="data" label="Data engine (collection / curation / scaling)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Vision-Language-Action (VLA) models benefit from large, diverse datasets for robotic manipulation, yet collecting robot demonstrations remains costly.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Data engine (collection / curation / scaling)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.34257 · 2026-11-25&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 96.40% · 98.10% · 22.96% · 29.32%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments&lt;/p&gt;
-&lt;blockquote&gt;Vision-Language-Action (VLA) models benefit from large, diverse datasets for robotic manipulation, yet collecting robot demonstrations remains costly.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html"&gt;Full radar for 2026-11-27&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.33710</id>
-    <title>$\mathrm{M}^{2}$-WAM: Efficient Hierarchical Memory Across Modalities and Timescales for World-Action Models</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.33710" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html" />
-    <published>2026-11-26T23:40:00Z</published>
-    <updated>2026-11-26T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2611.33710</name>
-    </author>
-    <category term="systems" label="Systems &amp; orchestration (long-horizon / multi-policy)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Long-horizon robotic manipulation requires historical context, yet retaining extensive visual histories incurs growing storage and retrieval costs, while aggressive compression risks losing fine-grained information needed for subsequent…</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Systems &amp;amp; orchestration (long-horizon / multi-policy)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.33710 · 2026-11-25&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 53.2% · 61.2% · 29.3%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments&lt;/p&gt;
-&lt;blockquote&gt;Long-horizon robotic manipulation requires historical context, yet retaining extensive visual histories incurs growing storage and retrieval costs, while aggressive compression risks losing fine-grained information needed for subsequent…&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html"&gt;Full radar for 2026-11-27&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:a9a0d77b488e</id>
-    <title>深耕核心零部件，钛虎机器人轻量化关节模组Lite-1系列助力整机降本增效</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/hYv4Caentt6byJhj.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html" />
-    <published>2026-11-26T23:40:00Z</published>
-    <updated>2026-11-26T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="hardware" label="Embodiment &amp; supply chain (hardware / cost)" />
-    <category term="M" label="[M]" />
-    <summary type="text">近日，钛虎机器人科技（上海）有限公司（以下简称“钛虎机器人”）正式发布面向机器人批量落地场景的轻量化关节模组Lite-1系列。该产品通过结构精简，驱控板与编码器一体化设计，在压缩体积、提升集成度的同时保持控制精度与运行稳定性，为人形机器人整机设计与规模化生产提供了新的核心零部件选择。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: 雷峰网 Leiphone · 2026-11-26&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · industry event (funding, M&amp;amp;A, listing, production, policy)&lt;/p&gt;
-&lt;blockquote&gt;近日，钛虎机器人科技（上海）有限公司（以下简称“钛虎机器人”）正式发布面向机器人批量落地场景的轻量化关节模组Lite-1系列。该产品通过结构精简，驱控板与编码器一体化设计，在压缩体积、提升集成度的同时保持控制精度与运行稳定性，为人形机器人整机设计与规模化生产提供了新的核心零部件选择。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html"&gt;Full radar for 2026-11-27&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:tri:7ca7cd6c6ced</id>
-    <title>Memory Anchors for Continual Robot Learning</title>
-    <link rel="alternate" href="http://www.tri.global/research/memory-anchors-continual-robot-learning" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html" />
-    <published>2026-11-26T23:40:00Z</published>
-    <updated>2026-11-26T23:40:00Z</updated>
-    <author>
-      <name>Toyota Research Institute</name>
-    </author>
-    <category term="simeval" label="Simulation &amp; evaluation (sim2real / closed-loop)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Robot policies deployed in the wild should have the capability to continually learn new tasks without forgetting existing behaviors.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Simulation &amp;amp; evaluation (sim2real / closed-loop)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: Toyota Research Institute · 2026-11-23&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 10% · 4.5x · 63%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · real-robot experiments&lt;/p&gt;
-&lt;blockquote&gt;Robot policies deployed in the wild should have the capability to continually learn new tasks without forgetting existing behaviors.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html"&gt;Full radar for 2026-11-27&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:bf76c753f615</id>
-    <title>机器人量产背后，物理AI开始算新账：研发底座何必各自建？</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/chips/HQvbSEUnkDy0Tos9.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html" />
-    <published>2026-11-26T23:40:00Z</published>
-    <updated>2026-11-26T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="hardware" label="Embodiment &amp; supply chain (hardware / cost)" />
-    <category term="M" label="[M]" />
-    <summary type="text">2026年，人形机器人加速走出实验室。 但是让机器人在真实世界产生价值，依然复杂而成本高昂。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Embodiment &amp;amp; supply chain (hardware / cost)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: 雷峰网 Leiphone · 2026-11-26&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: industry event (funding, M&amp;amp;A, listing, production, policy)&lt;/p&gt;
-&lt;blockquote&gt;2026年，人形机器人加速走出实验室。 但是让机器人在真实世界产生价值，依然复杂而成本高昂。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-27.en.html"&gt;Full radar for 2026-11-27&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.32654</id>
-    <title>DexWAC: A Unified World-Actor-Critic Model for Dexterous Robot Manipulation</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2611.32654" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html" />
-    <published>2026-11-25T23:40:00Z</published>
-    <updated>2026-11-25T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2611.32654</name>
-    </author>
-    <category term="foundation" label="Foundation models (VLA / WAM)" />
-    <category term="R" label="[R]" />
-    <summary type="text">Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;Lane&lt;/b&gt;: Foundation models (VLA / WAM)&lt;br&gt;&lt;b&gt;Evidence&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;Source&lt;/b&gt;: arXiv 2611.32654 · 2026-11-24&lt;br&gt;&lt;b&gt;Key numbers&lt;/b&gt;: 75% · 45%&lt;br&gt;&lt;b&gt;Signals&lt;/b&gt;: quantitative results · closed-loop success reported · real-robot experiments&lt;/p&gt;
-&lt;blockquote&gt;Robot demonstrations provide more than actions to imitate: they reveal how actions change the world and how those changes contribute to task success.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-26.en.html"&gt;Full radar for 2026-11-26&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

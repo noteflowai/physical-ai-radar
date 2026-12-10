@@ -1,185 +1,171 @@
 {
-  "date": "2026-12-10",
-  "generated": "2026-12-09 23:40 UTC",
-  "window": "papers 2026-12-06 → 2026-12-10 · posts 2026-11-10 → 2026-12-10 (UTC)",
+  "date": "2026-12-11",
+  "generated": "2026-12-10 23:40 UTC",
+  "window": "papers 2026-12-07 → 2026-12-11 · posts 2026-11-11 → 2026-12-11 (UTC)",
   "window_detail": {
-    "day": "2026-12-10",
-    "papers_from": "2026-12-06",
-    "posts_from": "2026-11-10",
+    "day": "2026-12-11",
+    "papers_from": "2026-12-07",
+    "posts_from": "2026-11-11",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.13120",
-      "title": "vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics",
-      "url": "https://arxiv.org/abs/2612.13120",
-      "publisher": "arXiv 2612.13120",
+      "id": "arxiv:2612.15351",
+      "title": "Efficient Real-World RL Post-Training in OOD Environments",
+      "url": "https://arxiv.org/abs/2612.15351",
+      "publisher": "arXiv 2612.15351",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-08",
-      "lane": "foundation",
-      "score": 4.6,
+      "published": "2026-12-09",
+      "lane": "training",
+      "score": 3.8,
       "numbers": [
-        "65 ms",
-        "123 ms",
-        "5 Hz",
-        "50 Hz"
+        "96.7%",
+        "73.3%",
+        "56.7%",
+        "13.3%"
       ],
       "signals": [
         "numbers",
         "closed_loop",
-        "real_robot",
-        "open_release",
-        "latency"
+        "real_robot"
       ],
       "heat": 0.0,
-      "summary": "Vision-language-action (VLA) policies are deployed on small computers next to the robot, where their inference latency sets the control rate. Optimized VLA inference exists for NVIDIA GPUs and for CPUs, but on AMD hardware only generic compilation is available, and a recent benchmark on an AMD Ryzen AI Max+ 395 finds no fused kernels or low-bit paths for VLAs there. We present vla-hip, a single HIP inference engine that runs eleven open policies on the Radeon 8060S integrated GPU of that chip (gfx1151): SmolVLA, pi0.5, GR00T N1.7, VLA-JEPA, TurboVLA, VLA-Adapter, Xiaomi-Robotics-0 and -1, LingBot-VLA-V2, X-VLA, and the world-action model LingBot-VA. Every model is gated numerically against an independent CPU reference (action cosine at least 0.9999 for the models with a C++ reference), every release is checked bit for bit against the previous one, and every model runs in a simulated closed loop, where its task success matches the reference engine's. vla-hip is 7.9 to 22.7 times faster than the CPU reference engines, 2.4 to 8.1 times faster than vla.cpp's own ROCm backend, 1.7 to 3.7 times faster than the best PyTorch configuration on the same GPU, and uses 3 to 13 times less energy per inference than vla.cpp's engines. In a GEAR-SONIC whole-body stack on a simulated Unitree G1, the same GR00T N1.7 checkpoint runs at half the observation-to-action latency of a PyTorch ROCm path on this chip (approximately 65 ms against 123 ms at 5 Hz), holds that margin for thirty minutes, and leaves the 1 kHz bus and 50 Hz decoder their own cores. An ablation shows that the gain comes from GEMM and attention kernels shaped for the few-row matrices of a VLA call, not from launch overhead: graph capture changes latency by at most 2%. The code, the gates and every measurement script are open source."
+      "summary": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/"
     },
     {
-      "id": "arxiv:2612.12066",
-      "title": "Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware",
-      "url": "https://arxiv.org/abs/2612.12066",
-      "publisher": "arXiv 2612.12066",
+      "id": "arxiv:2612.10559",
+      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+      "url": "https://arxiv.org/abs/2612.10559",
+      "publisher": "arXiv 2612.10559",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-07",
-      "lane": "edge",
-      "score": 4.415,
+      "lane": "simeval",
+      "score": 3.71,
       "numbers": [
-        "261 ms",
-        "398 ms",
-        "962 ms",
-        "30%"
+        "0.2x",
+        "71.5%",
+        "98.0%",
+        "88.1%"
       ],
       "signals": [
         "numbers",
-        "real_robot",
-        "open_release",
-        "latency"
+        "closed_loop"
       ],
       "heat": 0.0,
-      "summary": "Vision-language-action (VLA) models bring foundation-model perception to robot navigation, but they are commonly evaluated with the model off-board, while a robot in the field must run its policy on an embedded computer. We propose a deployment method that brings GemNav, a Gemma-4-based navigation VLA, fully on-board NVIDIA Jetson Thor and Orin: a single-forward discrete readout that removes the autoregressive action-decoding loop, a strongly-typed TensorRT export with precision assigned per component by graph surgery, and behavioral validation gates. The deployed engines run one control tick in 261 ms on Thor and 398 ms on Orin, track the PyTorch reference to within centimeters per goal modality, and reproduce its obstacle-avoidance behavior; with the same checkpoint, the autoregressive path takes 962 ms. An empirical study of the remaining deployment levers finds that on this hardware integer quantization buys memory at the cost of latency and energy: four-bit weights cut peak memory by about 30% but add 42-138% latency and lose the image-goal modality. Export failures are silent, and an engine can build, emit plausible trajectories, and be blind; the proposed gates catch what offline parity metrics miss."
+      "summary": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks. A substantial sim-to-real gap limits the transfer of policies trained in physics-based simulators. To address these challenges, we introduce LinearEWM, a video world model that acts as a fast, closed-loop simulator for robot manipulation. Given a sequence of end-effector poses and gripper states, it predicts what the head camera and the two wrist cameras will see next. Our robot action positional embedding RPE encodes dual-wrist poses using per-token ray-coordinate transforms with linear complexity. Multiview Plücker encodes robot actions as dense ray fields aligned with the head and wrist views and injects the resulting features as per-token residuals. Together, these encodings form Unified Robot Action Encoding URAE, a lightweight adapter (0.2x the backbone parameters) that conditions a pretrained video transformer on robot actions. Furthermore, LinearEWM pairs the hybrid-attention Sana Video 2.0 backbone with four-step distillation for closed-loop video generation. On the official TriWorldBench benchmark for video generation quality, LinearEWM achieves the state-of-the-art score. We also validate LinearEWM as a simulator for improving downstream robot policies. Policies trained on its generated videos gain 26.5 points on RoboTwin (from 71.5% to 98.0%) and 8.7 points on LIBERO (from 88.1% to 96.8%) over their SFT baselines. Finally, real-robot experiments show that a policy trained on LinearEWM rollouts achieves improvements comparable to one trained on real-robot data."
     },
     {
-      "id": "arxiv:2612.12589",
-      "title": "RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real",
-      "url": "https://arxiv.org/abs/2612.12589",
-      "publisher": "arXiv 2612.12589",
+      "id": "arxiv:2612.14407",
+      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+      "url": "https://arxiv.org/abs/2612.14407",
+      "publisher": "arXiv 2612.14407",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-08",
-      "lane": "simeval",
-      "score": 4.225,
+      "published": "2026-12-09",
+      "lane": "foundation",
+      "score": 3.5,
       "numbers": [
-        "84%",
-        "90%",
-        "2%",
-        "93.3%"
+        "0.2%",
+        "91.9%",
+        "93.8%"
       ],
       "signals": [
         "numbers",
-        "closed_loop",
-        "real_robot",
         "open_release"
       ],
       "heat": 0.0,
-      "summary": "Collecting real-world interaction data is expensive, limiting the scalability of robotic manipulation policies; synthesizing data at scale in simulation for zero-shot real-world transfer is a key path to overcoming this bottleneck. However, real robots and simulators suffer from simultaneous kinematic, sensing, and control mismatches, and existing work lacks an end-to-end Real-to-Sim-to-Real (R2S2R) pipeline connecting calibration with domain randomization (DR). To address this gap, we present RoboRAS (Robot Reality-Alignment System), a unified cross-embodiment R2S2R calibration and posterior-driven DR system requiring no external metrology -- relying solely on onboard sensors and low-cost calibration boards. In calibration, RoboRAS performs robust MAP estimation on a product manifold with second-moment covariance calibration to eliminate posterior collapse. In transfer, we introduce Sim-Admissible Equivalent Projection (SAEP) to optimally map the high-dimensional calibrated posterior onto simulator-tunable parameters, yielding a tuning-free joint DR distribution and theoretical bounds linking calibration error to real-world transfer success. Across dual-arm, wheeled-arm, and humanoid platforms, RoboRAS cuts reprojection error by up to 84% over open-source tools, reduces closed-loop 3D tracking error by nearly an order of magnitude, and restores 90% confidence coverage from <2% to 93.3% overall. The resulting DR achieves 88% zero-shot manipulation success, outperforming hand-tuned DR and other baselines."
+      "summary": "Specialist robot policies often outperform generalist vision-language-action (VLA) models on hard tasks, which makes distilling them back into the generalist attractive. A common approach is on-policy distillation, and recent methods for VLAs supervise the student with the teacher's internal outputs, such as action-token distributions or flow-matching velocities. This requires white-box access to a teacher whose outputs have the same form as the student's, which excludes teachers from other model families or without a velocity field. It also requires both policies to share one action normalization, which does not hold even for two public pi0.5 checkpoints fine-tuned on the same benchmark. To remove both constraints, we propose Physical-Action Distillation (PAD), which treats the teacher purely as a black-box source of physical actions. PAD queries the teacher only for the actions it would execute at states visited by mixed teacher-student rollouts, normalizes these actions with the student's own statistics, and uses them as targets for the student's native flow-matching loss, so the training target is independent of the teacher's normalization, architecture and action chunking. Training jointly on general-skill demonstrations preserves the student's existing capabilities. On LIBERO-Long, PAD raises a pi0.5 student that has never seen a LIBERO-Long demonstration from 0.2% to 91.9%, close to its 93.8% teacher, and loses only 4 points under mismatched normalization, whereas velocity distillation loses 11 even with a static affine adapter. The same recipe distills pi0, GR00T N1.5, RL-refined and OpenVLA-OFT teachers without modifying the teachers."
     },
     {
-      "id": "arxiv:2612.12981",
-      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
-      "url": "https://arxiv.org/abs/2612.12981",
-      "publisher": "arXiv 2612.12981",
+      "id": "arxiv:2612.11069",
+      "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+      "url": "https://arxiv.org/abs/2612.11069",
+      "publisher": "arXiv 2612.11069",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-08",
-      "lane": "edge",
-      "score": 3.457,
-      "numbers": [
-        "1.3 Hz"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot",
-        "latency",
-        "industry_event"
-      ],
-      "heat": 0.0,
-      "summary": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in confined and cluttered environments. We propose AeroWAM, a world action model for aerial navigation that incorporates progress awareness to achieve long-horizon instruction following. First, we develop a compact temporal visual memory and compress historical observations into visual tokens with temporal encodings. Together with the current instruction, these tokens condition a diffusion transformer through cross-attention to generate history-aware actions. Second, we jointly predict a termination signal alongside the flight action and future states, so that termination decisions account for both past progress and anticipated motion outcomes. This progress-aware design substantially improves sub-instruction completion prediction, enabling more reliable long-horizon instruction following. On the IndoorUAV benchmark for 3D UAV navigation, AeroWAM substantially outperforms existing approaches, improving the long-horizon success rate in unseen environments by 26.27 percentage points. To reduce inference cost, we further develop activation-guided pruning and latent-guided distillation, reaching an inference rate of 1.3 Hz on a Jetson Orin NX. Finally, we show that with fully onboard inference, AeroWAM achieves continuous, smooth real-world flight in confined environments while following long-horizon language instructions."
-    },
-    {
-      "id": "leiphone:a160c503d177",
-      "title": "四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代",
-      "url": "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html",
-      "publisher": "雷峰网 Leiphone",
-      "source_id": "leiphone",
-      "evidence": "M",
-      "published": "2026-12-09",
+      "published": "2026-12-07",
       "lane": "simeval",
-      "score": 2.02,
+      "score": 3.425,
       "numbers": [],
       "signals": [
-        "industry_event"
+        "closed_loop",
+        "real_robot"
       ],
       "heat": 0.0,
-      "summary": "一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。Physical AI 的叙事，已经从“概念期”进入“落地拷问期”。 AI 走出数字世界，真正去操作、执行、完成物理世界里的真实任务。但第一步就撞上一笔铁账：物理世界的试错太贵。真机上摔一次，赔掉的是钱、是时间，甚至是一条产线的停摆。 行业的解法很直接： 让 AI 先在数字世界里预演、试错，练好了再上真机。 一些团队开始把目光投向数字训练场，比如英伟达开 源的 Isaac Sim 。 但数字训练场本身跟真实世界 gap 太大。绝大多数只做到“看起来对”：画面越来越逼真，物理规律经不起推敲，仿真里练出的策略，上了真机就失效。 在错误的世界里练， 练得越熟，也错得越稳； 练到最后，砸进去的算力、数据、人力全部作废。这是一笔越练越亏的经济账。 这笔账，资本市场最先算明白。潮水退去，资本不再为概念买单，行业第一次有了一把锋利的标尺：你建的数字训练场，到底“经不经得起测”。这把尺子筛掉的是拿着概念融资的玩家，留下的是真正解题的团队。 这道题的解题者本就不多。TensorWorld 物原科技绝对是其中一个不容忽视的新面孔：成立五个月，一个月内连续两轮融资过亿美元。它不仅拿到一张更严苛、也更稀缺的入场券，还率先交出了答卷。 物原科技给出的答卷，是 TensorOrbit ，一个从真实观测出发、构建可交互世界的物理世界模拟器 …"
+      "summary": "Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks. Task-relevant play broadens interaction coverage beyond prescribed solutions, yet existing play datasets remain limited in task, robot platform, and observation diversity. We introduce RoboWorld100, a framework and benchmark integrating human-play data collection with world-model training and evaluation. It covers ten categories of manipulation and physical interaction and over 100 task-platform settings across real and simulated environments, spanning diverse robots, collection schemes, and camera configurations. Beyond visual quality, our evaluation measures action consistency and task-progress consistency to assess whether predictions faithfully reflect supplied actions and execution outcomes. Closed-loop policy evaluation and in-model reinforcement learning further examine whether learned dynamics support policy optimization and whether improvements transfer to real robots."
     },
     {
-      "id": "unitree:40495c802742",
-      "title": "Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage",
-      "url": "https://www.unitree.com/news/50",
-      "publisher": "Unitree Robotics News",
-      "source_id": "unitree",
+      "id": "github-lerobot:0cf6751e8986",
+      "title": "LeRobot Release v0.7.1",
+      "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+      "publisher": "LeRobot releases (GitHub)",
+      "source_id": "github-lerobot",
       "evidence": "O",
       "published": "2026-12-10",
-      "lane": "hardware",
-      "score": 1.932,
+      "lane": "data",
+      "score": 1.842,
       "numbers": [],
       "signals": [],
-      "heat": 0.0,
-      "summary": "Welcoming Myanmar President Min Aung Hlaing to Unitree2026-08-05Media Coverage Unitree founder Wang Xingxing graces the cover of Time magazine2026-08-05Media Coverage"
+      "heat": 0.093,
+      "summary": ""
     },
     {
-      "id": "the-robot-report:15d6d9db748a",
-      "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
-      "url": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+      "id": "the-robot-report:dedceb5d8914",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
       "publisher": "The Robot Report",
       "source_id": "the-robot-report",
       "evidence": "M",
-      "published": "2026-12-09",
-      "lane": "data",
-      "score": 1.218,
+      "published": "2026-12-10",
+      "lane": "hardware",
+      "score": 1.182,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "1HMX’s Nexus turns small batches of biomechanically accurate human demonstrations into scalable, multimodal training data for humanoid robots."
+      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu."
     },
     {
-      "id": "leiphone:322170185fe3",
-      "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
-      "url": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html",
+      "id": "leiphone:f4453ffa6678",
+      "title": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD",
+      "url": "https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-09",
-      "lane": "foundation",
+      "published": "2026-12-10",
+      "lane": "edge",
+      "score": 1.152,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "聚焦大模型推理系统，围绕 KV Cache 的压缩、复用与跨模型共享，探索更高效的 AI 基础设施。第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 美国德克萨斯大学奥斯汀分校计算机科学系近日公布，Thinking Machines Lab 推理团队成员 Yuhan Liu 将于2027年秋季加入该校，担任助理教授，并加入校内 InfraAI Center。 InfraAI Center，是 UT Austin 聚焦 AI 系统与基础设施研究的中心，中心重点探索能够适应模型与硬件变化的 AI 软件栈，以及可以自主管理和优化的智能基础设施。 目前，她 已开放 1～2 名 2027 年秋季入学的博士生招募 ，研究方向为机器学习系统（Systems for Machine Learning）。 Homepage： https://yuhanliu11.github.io Yuhan Liu 于2026年获得美国芝加哥大学计算机科学博士学位，师从该校计算机科学系副教授 Junchen Jiang 和教授 Shan Lu。Junchen Jiang 主要研究网络化系统与机器学习系统，Shan Lu 长期从事软件可靠性与大型软件系统研究，是 ACM Distinguished …"
+    },
+    {
+      "id": "qbitai:534425dbad4f",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "publisher": "量子位 QbitAI",
+      "source_id": "qbitai",
+      "evidence": "M",
+      "published": "2026-12-10",
+      "lane": "systems",
       "score": 1.1,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "一具身头部公司基模重磅交卷雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。 海外媒体报道截图 我们了解了一下来龙去脉，原因是千寻此次开源，选择了直接把全部权重推上 GitHub 开源仓库， 相关成果最早开始在海外学术社区及社交媒体平台引发关注与讨论，这才引发了多家海外科技媒体也进行了跟进报道。 各家关注重点不同，英国老牌机器人媒体 Robotics & Automation News 关注的是“学习效率”。 美国科技媒体 Interesting Engineering 关心数据能走得更远了。科技媒体 Superpower Daily 标题提到“用更少的数据学到更好的能力”，机器人垂直媒体 Bots n' Beans 则更看重开源权重“让任何人都能检查”。 过完一遍，我们意识到，虽然各个外媒关注的角度不同，但他们都在讨论千寻这版新模型的强大之处，以及它背后极高的数据效率。 先简单说它强在哪：在真实家庭里，它能一口气做完一串长程家务；面对从没见过的任务， 成功率是同场测试的主流开源模型的两倍多 ； 换到一台构型完全不同的机械臂上，性能 也依旧保持水准 。 但外媒真正在意的，不只是“它又变强了”，而是它变强的方式。答案藏在它和别的模型的差异里。 …"
+      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
     }
   ],
   "lane_counts": {
     "foundation": 10,
-    "data": 5,
+    "data": 6,
     "training": 3,
     "simeval": 13,
-    "edge": 8,
+    "edge": 7,
     "safety": 3,
-    "systems": 1,
-    "hardware": 7
+    "systems": 2,
+    "hardware": 6
   },
   "evidence_mix": {
     "O": 5,
@@ -187,16 +173,24 @@
     "M": 16
   },
   "fetch": {
-    "items": 678,
-    "attempted": 25,
-    "answered": 25,
+    "items": 580,
+    "attempted": 24,
+    "answered": 24,
     "failed": [],
     "fallback": [],
     "unavailable": [],
-    "robots_skipped": [],
-    "robots_reasons": {},
-    "robots_detail": {},
-    "robots_newly_denied": {},
+    "robots_skipped": [
+      "deepmind"
+    ],
+    "robots_reasons": {
+      "deepmind": "unreachable"
+    },
+    "robots_detail": {
+      "deepmind": "unjudgeable"
+    },
+    "robots_newly_denied": {
+      "deepmind": "unreachable"
+    },
     "failed_reasons": {},
     "signals": {
       "attempted": [
@@ -216,15 +210,14 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 36,
+      "hn_stories": 37,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 97,
+      "arxiv": 98,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
-      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
@@ -235,7 +228,7 @@
       "mit-news-robotics": 50,
       "techcrunch-robotics": 16,
       "robohub": 75,
-      "qbitai": 1,
+      "qbitai": 2,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,

@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-10
+### 今日雷达 · 2026-12-11
 
-`生成时间: 2026-12-09 23:40 UTC` ｜ `统计窗口: 论文 2026-12-06 → 2026-12-10 · 博客与报道 2026-11-10 → 2026-12-10 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-10 23:40 UTC` ｜ `统计窗口: 论文 2026-12-07 → 2026-12-11 · 博客与报道 2026-11-11 → 2026-12-11 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120)**<br>`65 ms`&nbsp; `123 ms`&nbsp; `5 Hz`<br><sub>基座模型 · arXiv 2612.13120 · 2026‑12‑08</sub> |
-| 02<br>🔵&nbsp;`R` | **[Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066)**<br>`261 ms`&nbsp; `398 ms`&nbsp; `962 ms`<br><sub>边缘与实时性 · arXiv 2612.12066 · 2026‑12‑07</sub> |
-| 03<br>🔵&nbsp;`R` | **[RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.12589)**<br>`84%`&nbsp; `90%`&nbsp; `2%`<br><sub>仿真与评测 · arXiv 2612.12589 · 2026‑12‑08</sub> |
-| 04<br>🔵&nbsp;`R` | **[AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)**<br>`1.3 Hz`<br><sub>边缘与实时性 · arXiv 2612.12981 · 2026‑12‑08</sub> |
-| 05<br>🟡&nbsp;`M` | **[四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代](https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html)**<br><sub>仿真与评测 · 雷峰网 Leiphone · 2026‑12‑09</sub> |
-| 06<br>🟢&nbsp;`O` | **[Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage](https://www.unitree.com/news/50)**<br><sub>本体与供应链 · Unitree Robotics News · 2026‑12‑10</sub> |
-| 07<br>🟡&nbsp;`M` | **[Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/)**<br><sub>数据引擎 · The Robot Report · 2026‑12‑09</sub> |
-| 08<br>🟡&nbsp;`M` | **[外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了](https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑09</sub> |
+| 01<br>🔵&nbsp;`R` | **[Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351)**<br>`96.7%`&nbsp; `73.3%`&nbsp; `56.7%`<br><sub>训练与自我改进 · arXiv 2612.15351 · 2026‑12‑09</sub> |
+| 02<br>🔵&nbsp;`R` | **[LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559)**<br>`0.2x`&nbsp; `71.5%`&nbsp; `98.0%`<br><sub>仿真与评测 · arXiv 2612.10559 · 2026‑12‑07</sub> |
+| 03<br>🔵&nbsp;`R` | **[Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](https://arxiv.org/abs/2612.14407)**<br>`0.2%`&nbsp; `91.9%`&nbsp; `93.8%`<br><sub>基座模型 · arXiv 2612.14407 · 2026‑12‑09</sub> |
+| 04<br>🔵&nbsp;`R` | **[RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)**<br><sub>仿真与评测 · arXiv 2612.11069 · 2026‑12‑07</sub> |
+| 05<br>🟢&nbsp;`O` | **[LeRobot Release v0.7.1](https://github.com/huggingface/lerobot/releases/tag/v0.7.1)**<br><sub>数据引擎 · LeRobot releases (GitHub) · 2026‑12‑10</sub> |
+| 06<br>🟡&nbsp;`M` | **[Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)**<br><sub>本体与供应链 · The Robot Report · 2026‑12‑10</sub> |
+| 07<br>🟡&nbsp;`M` | **[ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD](https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html)**<br><sub>边缘与实时性 · 雷峰网 Leiphone · 2026‑12‑10</sub> |
+| 08<br>🟡&nbsp;`M` | **[考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一](https://www.qbitai.com/2026/12/516244.html)**<br><sub>系统与编排 · 量子位 QbitAI · 2026‑12‑10</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **vla-hip** — `AI 起草` 为 VLA 策略挑选机器人旁的小型计算机时，可把 AMD APU 纳入评估：作者自报在该芯片上约 65 ms 对比 123 ms，但引文未说明两个数字各对应哪种配置。
-2. **Fully On-Board** — `AI 起草` 习惯把 VLA 放在机外评测的导航团队，应按机载延迟重新做预算：作者自报 Thor 上一个控制周期 261 ms、Orin 上 398 ms，自回归路径则需 962 ms。
-3. **RoboRAS** — `AI 起草` 在仿真中批量合成操作数据、打算零样本迁移的团队，可先查标定再加随机化：预印本自报某项误差比开源工具最多降低 84%，90% 置信覆盖率从不足 2% 恢复到 93.3%，误差具体指什么摘录未写明。
-4. **AeroWAM** — `AI 起草` 做无人机长程语言导航的团队要注意，作者自报在 Jetson 上的推理频率为 1.3 Hz；这个频率够不够用，取决于你的系统如何把模型与底层控制分开。
-5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — `AI 起草` 据此更换仿真器之前，先要来盲测的具体协议：这篇二手报道称一款物理世界模拟器同时解决物理真实性、训练闭环和 Scaling 三个问题，但可见摘录没有可核对的数字。
-6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — `AI 起草` 宇树官网上的获奖消息属于荣誉而非规格：可见摘录没有价格、供货或性能信息，单凭它不足以改变采购或设计决策。
-7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — `AI 起草` 人形数据团队在权衡采集投入时，可以检验这条经行业媒体转述的厂商说法：少量生物力学上准确的人类示范能扩展成多模态训练数据；摘录未展示迁移到机器人上的结果。
-8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — `AI 起草` 跟踪 Spirit v1.8 的团队可留意，这篇二手报道指出发布方 Spirit AI 就是千寻智能；其数据效率说法应等核对官方发布材料后再用于数据采集预算。
+1. **Efficient Real-World RL Post-Training in OOD Environments** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
+2. **LinearEWM** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
+3. **Physical-Action Distillation** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果。关注它能否减少新任务或新本体所需的数据。
+4. **RoboWorld100** — 预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+5. **LeRobot Release v0.7.1** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+6. **Teradyne Robotics sues China’s Dobot over cobot patents** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+7. **ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+8. **考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-10.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-11.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

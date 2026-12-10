@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -10739,6 +10739,145 @@
       "signals": [],
       "numbers": [],
       "excerpt": "一具身头部公司基模重磅交卷雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的新一代具身基础模型 Spirit v1.8。 然而，熟悉具身行业的小伙伴一眼就发现，这不是咱们熟悉的千寻智能嘛。"
+    },
+    {
+      "id": "arxiv:2612.15351",
+      "date": "2026-12-11",
+      "published": "2026-12-09",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.15351",
+      "title": "Efficient Real-World RL Post-Training in OOD Environments",
+      "url": "https://arxiv.org/abs/2612.15351",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "96.7%",
+        "73.3%",
+        "56.7%",
+        "13.3%"
+      ],
+      "excerpt": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks."
+    },
+    {
+      "id": "arxiv:2612.10559",
+      "date": "2026-12-11",
+      "published": "2026-12-07",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.10559",
+      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+      "url": "https://arxiv.org/abs/2612.10559",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "0.2x",
+        "71.5%",
+        "98.0%",
+        "88.1%"
+      ],
+      "excerpt": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks."
+    },
+    {
+      "id": "arxiv:2612.14407",
+      "date": "2026-12-11",
+      "published": "2026-12-09",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.14407",
+      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
+      "url": "https://arxiv.org/abs/2612.14407",
+      "signals": [
+        "numbers",
+        "open_release"
+      ],
+      "numbers": [
+        "0.2%",
+        "91.9%",
+        "93.8%"
+      ],
+      "excerpt": "Specialist robot policies often outperform generalist vision-language-action (VLA) models on hard tasks, which makes distilling them back into the generalist attractive."
+    },
+    {
+      "id": "arxiv:2612.11069",
+      "date": "2026-12-11",
+      "published": "2026-12-07",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.11069",
+      "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+      "url": "https://arxiv.org/abs/2612.11069",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks."
+    },
+    {
+      "id": "github-lerobot:0cf6751e8986",
+      "date": "2026-12-11",
+      "published": "2026-12-10",
+      "lane": "data",
+      "evidence": "O",
+      "source_id": "github-lerobot",
+      "publisher": "LeRobot releases (GitHub)",
+      "title": "LeRobot Release v0.7.1",
+      "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+      "signals": [],
+      "numbers": [],
+      "excerpt": ""
+    },
+    {
+      "id": "the-robot-report:dedceb5d8914",
+      "date": "2026-12-11",
+      "published": "2026-12-10",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu."
+    },
+    {
+      "id": "leiphone:f4453ffa6678",
+      "date": "2026-12-11",
+      "published": "2026-12-10",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD",
+      "url": "https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "聚焦大模型推理系统，围绕 KV Cache 的压缩、复用与跨模型共享，探索更高效的 AI 基础设施。第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。"
+    },
+    {
+      "id": "qbitai:534425dbad4f",
+      "date": "2026-12-11",
+      "published": "2026-12-10",
+      "lane": "systems",
+      "evidence": "M",
+      "source_id": "qbitai",
+      "publisher": "量子位 QbitAI",
+      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+      "url": "https://www.qbitai.com/2026/12/516244.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
     }
   ]
 }

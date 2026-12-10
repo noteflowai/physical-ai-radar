@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-10
+### 本日のレーダー · 2026-12-11
 
-`生成時刻: 2026-12-09 23:40 UTC` ｜ `対象期間: 論文 2026-12-06 → 2026-12-10 · ブログ・報道 2026-11-10 → 2026-12-10 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-10 23:40 UTC` ｜ `対象期間: 論文 2026-12-07 → 2026-12-11 · ブログ・報道 2026-11-11 → 2026-12-11 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120)**<br>`65 ms`&nbsp; `123 ms`&nbsp; `5 Hz`<br><sub>基盤モデル · arXiv 2612.13120 · 2026‑12‑08</sub> |
-| 02<br>🔵&nbsp;`R` | **[Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066)**<br>`261 ms`&nbsp; `398 ms`&nbsp; `962 ms`<br><sub>エッジとリアルタイム · arXiv 2612.12066 · 2026‑12‑07</sub> |
-| 03<br>🔵&nbsp;`R` | **[RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.12589)**<br>`84%`&nbsp; `90%`&nbsp; `2%`<br><sub>シミュレーションと評価 · arXiv 2612.12589 · 2026‑12‑08</sub> |
-| 04<br>🔵&nbsp;`R` | **[AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)**<br>`1.3 Hz`<br><sub>エッジとリアルタイム · arXiv 2612.12981 · 2026‑12‑08</sub> |
-| 05<br>🟡&nbsp;`M` | **[四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代](https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html)**<br><sub>シミュレーションと評価 · 雷峰网 Leiphone · 2026‑12‑09</sub> |
-| 06<br>🟢&nbsp;`O` | **[Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage](https://www.unitree.com/news/50)**<br><sub>ハードウェアとサプライチェーン · Unitree Robotics News · 2026‑12‑10</sub> |
-| 07<br>🟡&nbsp;`M` | **[Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/)**<br><sub>データエンジン · The Robot Report · 2026‑12‑09</sub> |
-| 08<br>🟡&nbsp;`M` | **[外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了](https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑09</sub> |
+| 01<br>🔵&nbsp;`R` | **[Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351)**<br>`96.7%`&nbsp; `73.3%`&nbsp; `56.7%`<br><sub>学習と自己改善 · arXiv 2612.15351 · 2026‑12‑09</sub> |
+| 02<br>🔵&nbsp;`R` | **[LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559)**<br>`0.2x`&nbsp; `71.5%`&nbsp; `98.0%`<br><sub>シミュレーションと評価 · arXiv 2612.10559 · 2026‑12‑07</sub> |
+| 03<br>🔵&nbsp;`R` | **[Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](https://arxiv.org/abs/2612.14407)**<br>`0.2%`&nbsp; `91.9%`&nbsp; `93.8%`<br><sub>基盤モデル · arXiv 2612.14407 · 2026‑12‑09</sub> |
+| 04<br>🔵&nbsp;`R` | **[RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)**<br><sub>シミュレーションと評価 · arXiv 2612.11069 · 2026‑12‑07</sub> |
+| 05<br>🟢&nbsp;`O` | **[LeRobot Release v0.7.1](https://github.com/huggingface/lerobot/releases/tag/v0.7.1)**<br><sub>データエンジン · LeRobot releases (GitHub) · 2026‑12‑10</sub> |
+| 06<br>🟡&nbsp;`M` | **[Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑10</sub> |
+| 07<br>🟡&nbsp;`M` | **[ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD](https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html)**<br><sub>エッジとリアルタイム · 雷峰网 Leiphone · 2026‑12‑10</sub> |
+| 08<br>🟡&nbsp;`M` | **[考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一](https://www.qbitai.com/2026/12/516244.html)**<br><sub>システムとオーケストレーション · 量子位 QbitAI · 2026‑12‑10</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **vla-hip** — `AI 下書き` ロボット脇の小型計算機でVLA方策を動かすならAMD APUを候補に加える材料になるが、著者がこのチップで対比させる約65 msと123 msがそれぞれどの構成の値かは、引用部分から読み取れない。
-2. **Fully On-Board** — `AI 下書き` VLAを機外で評価してきたナビゲーション開発は組込み計算機での遅延を前提に設計を見直すべきで、著者の報告では1制御ティックがThorで261 ms、Orinで398 ms、自己回帰の経路は962 msかかる。
-3. **RoboRAS** — `AI 下書き` シミュレーションで操作データを合成しゼロショット転移を狙うなら、ランダム化の前に較正を見直す価値があり、プレプリントの自己申告ではある誤差をオープンソースツール比で最大84%減らし、90%信頼の被覆率を2%未満から93.3%に戻したという。
-4. **AeroWAM** — `AI 下書き` UAVに長い言語指示を実行させる開発では、著者が報告するJetson上の推論1.3 Hzで足りるかを確かめたいが、それはモデルと低レベル制御をどう切り分けるか次第だ。
-5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — `AI 下書き` この記事を理由にシミュレータを乗り換える前に比較試験の手順を一次情報で確かめたく、二次報道は一つの物理世界シミュレータが物理的な真実性、学習の閉ループ、スケーリングを解くと書くものの、抜粋に検証できる数値はない。
-6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — `AI 下書き` Unitree公式ニュースの受賞告知は評価であって仕様ではなく、抜粋に価格・供給・性能の情報がないため、これだけで調達や設計の判断を変える理由にはならない。
-7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — `AI 下書き` 人型ロボットのデータ収集に予算を割くチームは、生体力学的に正確な少量の人間デモを多モーダル学習データへ拡張できるという、業界メディア経由のベンダーの主張を検証対象にできるが、抜粋にロボットへの転移結果は示されていない。
-8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — `AI 下書き` Spirit v1.8を追うなら、この二次報道は発表元のSpirit AIを千寻智能と同一視しているが、データ効率の主張を収集予算に反映するのは開発元の一次資料を確認してからにしたい。
+1. **Efficient Real-World RL Post-Training in OOD Environments** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。学習タスクの外でも改善が保たれるかに注目。
+2. **LinearEWM** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **Physical-Action Distillation** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **RoboWorld100** — 査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+5. **LeRobot Release v0.7.1** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+6. **Teradyne Robotics sues China’s Dobot over cobot patents** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+7. **ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+8. **考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-10.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-11.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

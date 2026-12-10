@@ -734,16 +734,6 @@
       "date": "2026-11-10",
       "count": 8,
       "lanes": 5,
-      "urls": [
-        "https://arxiv.org/abs/2611.09490",
-        "https://arxiv.org/abs/2611.09888",
-        "https://arxiv.org/abs/2611.09124",
-        "https://arxiv.org/abs/2611.08987",
-        "https://blogs.nvidia.com/blog/korea-physical-ai-ecosystem",
-        "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5",
-        "https://www.therobotreport.com/boston-dynamics-adds-wheels-to-atlas-humanoid-to-test-whole-body-control",
-        "https://spectrum.ieee.org/agentic-robotics"
-      ],
       "failed": [],
       "fallback": [],
       "unavailable": [
@@ -2591,6 +2581,80 @@
           "edge": 2,
           "safety": 0,
           "systems": 0,
+          "hardware": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "count": 8,
+      "lanes": 7,
+      "urls": [
+        "https://arxiv.org/abs/2612.15351",
+        "https://arxiv.org/abs/2612.10559",
+        "https://arxiv.org/abs/2612.14407",
+        "https://arxiv.org/abs/2612.11069",
+        "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
+        "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents",
+        "https://www.leiphone.com/category/academic/k67kjzsdqzazipce.html",
+        "https://www.qbitai.com/2026/12/516244.html"
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [
+        "deepmind"
+      ],
+      "robots_reasons": {
+        "deepmind": "unreachable"
+      },
+      "robots_detail": {
+        "deepmind": "unjudgeable"
+      },
+      "robots_newly_denied": {
+        "deepmind": "unreachable"
+      },
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": "github-lerobot:0cf6751e8986",
+          "hot": null,
+          "event": null,
+          "event#2": null
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "hot"
+        ]
+      },
+      "pool": {
+        "live": 241,
+        "eligible": 91,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 18,
+          "data": 9,
+          "training": 5,
+          "simeval": 37,
+          "edge": 9,
+          "safety": 5,
+          "systems": 2,
+          "hardware": 6
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 1,
+          "training": 1,
+          "simeval": 2,
+          "edge": 1,
+          "safety": 0,
+          "systems": 1,
           "hardware": 1
         }
       }

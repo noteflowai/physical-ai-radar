@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-10
+### Today's radar · 2026-12-11
 
-`Generated: 2026-12-09 23:40 UTC` ｜ `Window: papers 2026-12-06 → 2026-12-10 · posts 2026-11-10 → 2026-12-10 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-10 23:40 UTC` ｜ `Window: papers 2026-12-07 → 2026-12-11 · posts 2026-11-11 → 2026-12-11 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics](https://arxiv.org/abs/2612.13120)**<br>`65 ms`&nbsp; `123 ms`&nbsp; `5 Hz`<br><sub>Foundation models · arXiv 2612.13120 · 2026‑12‑08</sub> |
-| 02<br>🔵&nbsp;`R` | **[Fully On-Board: Real-Time Multimodal VLA Navigation on Embedded Hardware](https://arxiv.org/abs/2612.12066)**<br>`261 ms`&nbsp; `398 ms`&nbsp; `962 ms`<br><sub>Edge & real-time · arXiv 2612.12066 · 2026‑12‑07</sub> |
-| 03<br>🔵&nbsp;`R` | **[RoboRAS: A Unified Calibration and Domain Randomization System for Zero-Shot Sim-to-Real](https://arxiv.org/abs/2612.12589)**<br>`84%`&nbsp; `90%`&nbsp; `2%`<br><sub>Simulation & evaluation · arXiv 2612.12589 · 2026‑12‑08</sub> |
-| 04<br>🔵&nbsp;`R` | **[AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation](https://arxiv.org/abs/2612.12981)**<br>`1.3 Hz`<br><sub>Edge & real-time · arXiv 2612.12981 · 2026‑12‑08</sub> |
-| 05<br>🟡&nbsp;`M` | **[四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代](https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html)**<br><sub>Simulation & evaluation · 雷峰网 Leiphone · 2026‑12‑09</sub> |
-| 06<br>🟢&nbsp;`O` | **[Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 20262026-12-09Media Coverage](https://www.unitree.com/news/50)**<br><sub>Embodiment & supply chain · Unitree Robotics News · 2026‑12‑10</sub> |
-| 07<br>🟡&nbsp;`M` | **[Why biomechanical accuracy matters more than photorealism in humanoid training](https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/)**<br><sub>Data engine · The Robot Report · 2026‑12‑09</sub> |
-| 08<br>🟡&nbsp;`M` | **[外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了](https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑09</sub> |
+| 01<br>🔵&nbsp;`R` | **[Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351)**<br>`96.7%`&nbsp; `73.3%`&nbsp; `56.7%`<br><sub>Training & self-improvement · arXiv 2612.15351 · 2026‑12‑09</sub> |
+| 02<br>🔵&nbsp;`R` | **[LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559)**<br>`0.2x`&nbsp; `71.5%`&nbsp; `98.0%`<br><sub>Simulation & evaluation · arXiv 2612.10559 · 2026‑12‑07</sub> |
+| 03<br>🔵&nbsp;`R` | **[Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](https://arxiv.org/abs/2612.14407)**<br>`0.2%`&nbsp; `91.9%`&nbsp; `93.8%`<br><sub>Foundation models · arXiv 2612.14407 · 2026‑12‑09</sub> |
+| 04<br>🔵&nbsp;`R` | **[RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)**<br><sub>Simulation & evaluation · arXiv 2612.11069 · 2026‑12‑07</sub> |
+| 05<br>🟢&nbsp;`O` | **[LeRobot Release v0.7.1](https://github.com/huggingface/lerobot/releases/tag/v0.7.1)**<br><sub>Data engine · LeRobot releases (GitHub) · 2026‑12‑10</sub> |
+| 06<br>🟡&nbsp;`M` | **[Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑10</sub> |
+| 07<br>🟡&nbsp;`M` | **[ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD](https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑10</sub> |
+| 08<br>🟡&nbsp;`M` | **[考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一](https://www.qbitai.com/2026/12/516244.html)**<br><sub>Systems & orchestration · 量子位 QbitAI · 2026‑12‑10</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **vla-hip** — `AI draft` If you are choosing the small computer that runs a VLA policy next to the robot, this self-reported preprint puts an AMD APU on the list, citing about 65 ms against 123 ms on the chip without the quoted context saying which setup each belongs to.
-2. **Fully On-Board** — `AI draft` Navigation teams that benchmark VLAs with the model off-board should budget for embedded latency instead: the authors report one control tick at 261 ms on Thor and 398 ms on Orin, while the autoregressive path takes 962 ms.
-3. **RoboRAS** — `AI draft` Teams synthesizing manipulation data in simulation for zero-shot transfer may want calibration checked before randomizing: the preprint reports cutting an unnamed error by up to 84% over open-source tools and restoring 90% confidence coverage from under 2% to 93.3%.
-4. **AeroWAM** — `AI draft` For UAV teams following long-horizon language instructions, the authors report 1.3 Hz inference on a Jetson; whether that rate is enough depends on how your flight stack separates the model from low-level control.
-5. **四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代** — `AI draft` Before swapping simulators on the strength of this report, ask for the test protocol: the secondary piece claims one physical-world simulator addresses physical realism, closed-loop training and scaling, but the visible excerpt gives no figures to check.
-6. **Unitree GD01 Transformable Mecha Named to TIME’s Best Inventions of 2026202…** — `AI draft` An award mention on Unitree's own news page is recognition rather than a specification: the visible excerpt carries no price, availability or performance data, so on its own it should not move a procurement or design decision.
-7. **Why biomechanical accuracy matters more than photorealism in humanoid train…** — `AI draft` Humanoid data teams weighing capture spend could test this vendor pitch, relayed by a trade outlet, that small batches of biomechanically accurate human demonstrations can be expanded into multimodal training data; the excerpt shows no transfer results on a robot.
-8. **外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了** — `AI draft` If you track Spirit v1.8, this secondary piece identifies its publisher Spirit AI as 千寻智能, and its data-efficiency claim should wait for the developer's own release material before it shapes a data-collection budget.
+1. **Efficient Real-World RL Post-Training in OOD Environments** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
+2. **LinearEWM** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+3. **Physical-Action Distillation** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+4. **RoboWorld100** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+5. **LeRobot Release v0.7.1** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+6. **Teradyne Robotics sues China’s Dobot over cobot patents** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+7. **ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+8. **考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-10.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-11.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
