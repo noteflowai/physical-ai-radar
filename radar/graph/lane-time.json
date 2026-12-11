@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "first_run": "2026-09-19",
   "pool_since": "2026-11-16",
   "per_lane_cap": 2,
@@ -156,6 +156,9 @@
   "source_evidence": {
     "arxiv": "R",
     "deepmind": "O",
+    "github-isaaclab": "O",
+    "github-lerobot": "O",
+    "github-mujoco": "O",
     "leiphone": "M",
     "tri": "R"
   },
@@ -5925,8 +5928,79 @@
           "pool": 6
         }
       }
+    },
+    {
+      "date": "2026-12-12",
+      "ran": true,
+      "count": 8,
+      "picks_known": true,
+      "failed_sources": [
+        "github-isaaclab",
+        "github-lerobot",
+        "github-mujoco"
+      ],
+      "unavailable": [],
+      "fallback": [],
+      "lanes": {
+        "foundation": {
+          "O": 0,
+          "R": 0,
+          "M": 1,
+          "picked": 1,
+          "pool": 14
+        },
+        "data": {
+          "O": 0,
+          "R": 0,
+          "M": 0,
+          "picked": 0,
+          "pool": 7
+        },
+        "training": {
+          "O": 0,
+          "R": 0,
+          "M": 0,
+          "picked": 0,
+          "pool": 5
+        },
+        "simeval": {
+          "O": 1,
+          "R": 1,
+          "M": 0,
+          "picked": 2,
+          "pool": 31
+        },
+        "edge": {
+          "O": 0,
+          "R": 2,
+          "M": 0,
+          "picked": 2,
+          "pool": 8
+        },
+        "safety": {
+          "O": 0,
+          "R": 1,
+          "M": 0,
+          "picked": 1,
+          "pool": 4
+        },
+        "systems": {
+          "O": 0,
+          "R": 0,
+          "M": 1,
+          "picked": 1,
+          "pool": 5
+        },
+        "hardware": {
+          "O": 0,
+          "R": 0,
+          "M": 1,
+          "picked": 1,
+          "pool": 6
+        }
+      }
     }
   ],
-  "items_sha256": "926b519adedf58da062bbec3f9985e5161888d23854ca791c4afacbc32d7b8ca",
-  "items_count": 607
+  "items_sha256": "8f3a0cbc481b4e2af8555e9aac1c8b212d974ff4ccecd361e7aed846d9a6c82b",
+  "items_count": 615
 }

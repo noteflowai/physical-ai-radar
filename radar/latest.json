@@ -1,29 +1,29 @@
 {
-  "date": "2026-12-11",
-  "generated": "2026-12-10 23:40 UTC",
-  "window": "papers 2026-12-07 → 2026-12-11 · posts 2026-11-11 → 2026-12-11 (UTC)",
+  "date": "2026-12-12",
+  "generated": "2026-12-11 16:34 UTC",
+  "window": "papers 2026-12-08 → 2026-12-12 · posts 2026-11-12 → 2026-12-12 (UTC)",
   "window_detail": {
-    "day": "2026-12-11",
-    "papers_from": "2026-12-07",
-    "posts_from": "2026-11-11",
+    "day": "2026-12-12",
+    "papers_from": "2026-12-08",
+    "posts_from": "2026-11-12",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.15351",
-      "title": "Efficient Real-World RL Post-Training in OOD Environments",
-      "url": "https://arxiv.org/abs/2612.15351",
-      "publisher": "arXiv 2612.15351",
+      "id": "arxiv:2612.16633",
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "url": "https://arxiv.org/abs/2612.16633",
+      "publisher": "arXiv 2612.16633",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-09",
-      "lane": "training",
-      "score": 3.8,
+      "published": "2026-12-10",
+      "lane": "simeval",
+      "score": 3.59,
       "numbers": [
-        "96.7%",
-        "73.3%",
-        "56.7%",
-        "13.3%"
+        "95%",
+        "95.6%",
+        "68%",
+        "52%"
       ],
       "signals": [
         "numbers",
@@ -31,167 +31,183 @@
         "real_robot"
       ],
       "heat": 0.0,
-      "summary": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks. Real-world reinforcement learning (RL) is widely used to adapt such policies, but when the SFT policy rarely succeeds in the target environment, existing real-world RL methods become inefficient and can fail to improve the policy. We study real-world RL in such out-of-distribution (OOD) target environments. Unlike most real-world RL methods, we collect no additional demonstrations in the OOD target environment, and instead reuse the demonstrations already collected for SFT. Our key insight is that the dynamics and the task progress captured by the demonstrations transfer to the OOD target environment even when the demonstrated actions do not. We propose DEPO, Dynamics-guided Exploration and Policy Optimization, which pretrains a dynamics model and a value function from the demonstrations, and uses both models to steer the exploration of the policy and to provide model-based gradients for optimizing flow-matching policies. On two contact-rich real-world tasks where the SFT policy has a near-zero success rate, DEPO reaches a success rate of 96.7% within 75 minutes of wall-clock training time and 73.3% within 54 minutes, while the strongest baseline reaches 56.7% and 13.3% with the same number of training episodes. Project page: https://um-arm-lab.github.io/DEPO/"
+      "summary": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas discard tied runs and output shifting Elo scores instead of task completion rates, and raw averages confound policy skill with lucky task or session draws. We address this from first principles with a closed-loop real-robot benchmarking framework, deployed as PhAIL (https://phail.ai). By running multi-policy batches on shared tabletop setups, an $L_2$-regularized additive log-odds model separates policy capability from task complexity and session variation, producing calibrated completion rates and 95% confidence intervals across sparse, unequal runs -- even when policies specialize across skills. Using those uncertainty estimates, an active scheduler selects which task and policy subset to run next by maximizing expected information gained per minute of lab time, automatically pairing new models and unseen tasks with fast calibrated reference policies (anchors). Validated on a 10,000-run simulation bank and deployed across 3,800 physical trials on 289 DROID tasks, PhAIL places eight robot policies, four zero-shot large language models, and human teleoperation (95.6%) on one completion scale. Video- and world-action models (61-68%) outperform standard vision-language-action policies (37-52%) across every skill family, and zero-shot OpenAI GPT-6.2 Astra leads autonomous models at 81.1%, yet every autonomous paradigm stays at or below 37% on multi-step tasks. Meanwhile, public simulator leaderboards correlate weakly with physical rankings (Kendall $τ= 0.42$-$0.50$), underscoring why continuous real-robot evaluation is essential."
     },
     {
-      "id": "arxiv:2612.10559",
-      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
-      "url": "https://arxiv.org/abs/2612.10559",
-      "publisher": "arXiv 2612.10559",
+      "id": "arxiv:2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "publisher": "arXiv 2612.17132",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-07",
-      "lane": "simeval",
-      "score": 3.71,
+      "published": "2026-12-10",
+      "lane": "edge",
+      "score": 3.08,
       "numbers": [
-        "0.2x",
-        "71.5%",
-        "98.0%",
-        "88.1%"
+        "31.3 ms"
       ],
       "signals": [
         "numbers",
-        "closed_loop"
+        "real_robot",
+        "latency"
       ],
-      "heat": 0.0,
-      "summary": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks. A substantial sim-to-real gap limits the transfer of policies trained in physics-based simulators. To address these challenges, we introduce LinearEWM, a video world model that acts as a fast, closed-loop simulator for robot manipulation. Given a sequence of end-effector poses and gripper states, it predicts what the head camera and the two wrist cameras will see next. Our robot action positional embedding RPE encodes dual-wrist poses using per-token ray-coordinate transforms with linear complexity. Multiview Plücker encodes robot actions as dense ray fields aligned with the head and wrist views and injects the resulting features as per-token residuals. Together, these encodings form Unified Robot Action Encoding URAE, a lightweight adapter (0.2x the backbone parameters) that conditions a pretrained video transformer on robot actions. Furthermore, LinearEWM pairs the hybrid-attention Sana Video 2.0 backbone with four-step distillation for closed-loop video generation. On the official TriWorldBench benchmark for video generation quality, LinearEWM achieves the state-of-the-art score. We also validate LinearEWM as a simulator for improving downstream robot policies. Policies trained on its generated videos gain 26.5 points on RoboTwin (from 71.5% to 98.0%) and 8.7 points on LIBERO (from 88.1% to 96.8%) over their SFT baselines. Finally, real-robot experiments show that a policy trained on LinearEWM rollouts achieves improvements comparable to one trained on real-robot data."
+      "heat": 0.153,
+      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control."
     },
     {
-      "id": "arxiv:2612.14407",
-      "title": "Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers",
-      "url": "https://arxiv.org/abs/2612.14407",
-      "publisher": "arXiv 2612.14407",
+      "id": "arxiv:2612.14886",
+      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+      "url": "https://arxiv.org/abs/2612.14886",
+      "publisher": "arXiv 2612.14886",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-09",
-      "lane": "foundation",
-      "score": 3.5,
+      "lane": "safety",
+      "score": 3.07,
       "numbers": [
-        "0.2%",
-        "91.9%",
-        "93.8%"
+        "20.5%",
+        "61.5%",
+        "32.7%"
       ],
       "signals": [
         "numbers",
+        "closed_loop",
+        "real_robot",
         "open_release"
       ],
       "heat": 0.0,
-      "summary": "Specialist robot policies often outperform generalist vision-language-action (VLA) models on hard tasks, which makes distilling them back into the generalist attractive. A common approach is on-policy distillation, and recent methods for VLAs supervise the student with the teacher's internal outputs, such as action-token distributions or flow-matching velocities. This requires white-box access to a teacher whose outputs have the same form as the student's, which excludes teachers from other model families or without a velocity field. It also requires both policies to share one action normalization, which does not hold even for two public pi0.5 checkpoints fine-tuned on the same benchmark. To remove both constraints, we propose Physical-Action Distillation (PAD), which treats the teacher purely as a black-box source of physical actions. PAD queries the teacher only for the actions it would execute at states visited by mixed teacher-student rollouts, normalizes these actions with the student's own statistics, and uses them as targets for the student's native flow-matching loss, so the training target is independent of the teacher's normalization, architecture and action chunking. Training jointly on general-skill demonstrations preserves the student's existing capabilities. On LIBERO-Long, PAD raises a pi0.5 student that has never seen a LIBERO-Long demonstration from 0.2% to 91.9%, close to its 93.8% teacher, and loses only 4 points under mismatched normalization, whereas velocity distillation loses 11 even with a static affine adapter. The same recipe distills pi0, GR00T N1.5, RL-refined and OpenVLA-OFT teachers without modifying the teachers."
+      "summary": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations. However, they have no mechanism to avoid collisions with a previously unseen or moving obstacle. We present PRESAGE, a training-free safety layer that uses a single control barrier function specification to protect the whole arm of a robot under a frozen generative policy against collisions. The specification is enforced as soft guidance at generation time, as a model predictive control filter at execution time, or as both. The layer reroutes every arm link and the carried object around the obstacle, using its predicted motion, instead of restricting the constraint to the end effector or braking along the motion plan. The layer is generator-agnostic and embodiment-agnostic by construction. We evaluate it on diffusion and flow-matching policies, across two manipulation tasks, four simulated robot arms and a real robot, with a human arm model as the moving obstacle. In the pick-and-place task with a moving human arm, the filter raises the safe success rate of Diffusion Policy from 20.5% to 61.5% with no collision, while no baseline exceeds 32.7% with our generators. Furthermore, we evaluate it on two vision-language-action benchmarks, where it lowers the collision rate of two checkpoints of a frozen policy without retraining. To the best of our knowledge this is the first training-free safety layer that reroutes the whole arm of a robot under a frozen generative policy around a moving obstacle, as is common in shared human-robot workspaces."
     },
     {
-      "id": "arxiv:2612.11069",
-      "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
-      "url": "https://arxiv.org/abs/2612.11069",
-      "publisher": "arXiv 2612.11069",
+      "id": "arxiv:2612.17331",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "url": "https://arxiv.org/abs/2612.17331",
+      "publisher": "arXiv 2612.17331",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-07",
-      "lane": "simeval",
-      "score": 3.425,
-      "numbers": [],
+      "published": "2026-12-10",
+      "lane": "edge",
+      "score": 3.057,
+      "numbers": [
+        "0.72 ms",
+        "24%",
+        "182%",
+        "10.9%"
+      ],
       "signals": [
+        "numbers",
         "closed_loop",
-        "real_robot"
+        "latency"
       ],
       "heat": 0.0,
-      "summary": "Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks. Task-relevant play broadens interaction coverage beyond prescribed solutions, yet existing play datasets remain limited in task, robot platform, and observation diversity. We introduce RoboWorld100, a framework and benchmark integrating human-play data collection with world-model training and evaluation. It covers ten categories of manipulation and physical interaction and over 100 task-platform settings across real and simulated environments, spanning diverse robots, collection schemes, and camera configurations. Beyond visual quality, our evaluation measures action consistency and task-progress consistency to assess whether predictions faithfully reflect supplied actions and execution outcomes. Closed-loop policy evaluation and in-model reinforcement learning further examine whether learned dynamics support policy optimization and whether improvements transfer to real robots."
+      "summary": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement, release, and withdrawal. Because contact Jacobians and gravity torques vary across the chain, floating-hand load checks can fail after arm inverse kinematics (IK), leaving downstream constraints unverified until trajectories and feedback barriers are evaluated. We present DexReach, a GPU-accelerated, task-driven whole-body grasp, contact-aware motion, and online safety formulation. DexReach runs batched GPU signed-distance closure, arm IK, posture re-closure, and a batched GPU interior-point LP to certify polyhedral task-wrench sets ($3.01\\times$ faster than C++ HiGHS at 3,584 LPs), ranks grasps lexicographically over receptacle-filtered GPU transfers ($15\\times$ faster detours, 0.72 ms/query) and parallel perturbed rollouts, co-optimizes motion and forces in $O(Tn_b^3)$ work via a banded GPU Gauss-Newton solver over $T$ paired-knot blocks of dimension $n_b$, and reuses the shared GPU primitives in an online tilt, barrier, and wrench safety filter. Across 177 objects and four embodiments, DexReach completed 24% to 182% more transfers than decoupled floating-hand selection (10.9% to 14.6% gain), exceeded static capacity ranking by 2.6% to 9.4% and BODex/FRoGGeR by 12.5% to 45.8%, solved 99.2% vs. 87.5% of constrained motion queries (CAMP), lifted 88% vs. 56% of HOPE trials (GraspGen-X), and raised perturbed concurrent bimanual completion from 49.4% to 65.4%. On a physical 26-DoF bimanual robot, DexReach fused depth onboard an 8 GB Jetson Orin NX in 1.51 s, gated displaced grasps via tactile feedback, and completed closed-loop relocation around moving obstacles on an RTX 5070 Ti (4.3 ms solve, 24.3 ms RTT) and 8 GB Orin NX (36.0 ms solve, 54.2 ms RTT)."
     },
     {
-      "id": "github-lerobot:0cf6751e8986",
-      "title": "LeRobot Release v0.7.1",
-      "url": "https://github.com/huggingface/lerobot/releases/tag/v0.7.1",
-      "publisher": "LeRobot releases (GitHub)",
-      "source_id": "github-lerobot",
-      "evidence": "O",
-      "published": "2026-12-10",
-      "lane": "data",
-      "score": 1.842,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.093,
-      "summary": ""
-    },
-    {
-      "id": "the-robot-report:dedceb5d8914",
-      "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
-      "url": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
-      "publisher": "The Robot Report",
-      "source_id": "the-robot-report",
-      "evidence": "M",
-      "published": "2026-12-10",
-      "lane": "hardware",
-      "score": 1.182,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW Learningwellsw, and Dobotnu."
-    },
-    {
-      "id": "leiphone:f4453ffa6678",
-      "title": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD",
-      "url": "https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html",
+      "id": "leiphone:8c0eb46d8917",
+      "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
+      "url": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
+      "published": "2026-12-11",
+      "lane": "foundation",
+      "score": 1.6,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。点击文末 “阅读原文”，即可报名参会。 雷峰网·鲸犀独家获悉， AI 服装设计平台 CREABRA 已获奇绩创坛独家首轮投资。 目前公司已启动新一轮融资， 拟募资 1500 万元人民币或等值美金，投后估值 1 亿元 。 CREABRA 成立于 2026 年，目前主要通过利用 AI 辅助服装设计与产品开发，并结合功能面料和制造资源开发服装。 目前，CREABRA 已布局包括面向欧洲通勤骑行人群的导湿凉感服装、针对英国夏季居住场景的凉感服装，以及轻量保暖的滑雪服饰等多个功能服装方向。 创始人 Serena 毕业于伦敦政治经济学院，在服装行业拥有 7 年经验。曾操盘硅谷独角兽旗下全球 DTC 品牌，后在达利国际主导 AI 数字化转型。 接触过 CREABRA 的投资人表示，相比于从技术出发寻找应用场景的大多数创业者，Serena 的优势在于熟悉服装产业从生产到销售的完整流程。既有品牌运营经验，又了解制造端的实际运作，这样的 复合型 00 后创业者在市场上并不多见 。 从行业来看，传统服装长期受困于开发周期长、市场需求传递慢的痛点：一件中高端服装从设计、打版到生产，往往需要反复沟通，耗时 50 至 150 …"
+    },
+    {
+      "id": "leiphone:abc28a89986a",
+      "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+      "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-11",
+      "lane": "hardware",
+      "score": 1.583,
+      "numbers": [
+        "97.5 ms",
+        "19.0 GB",
+        "100.9 ms",
+        "28.3 GB"
+      ],
+      "signals": [
+        "numbers",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms、吞吐达 194.4 tokens/s、峰值显存 19.0 GB；8B 首字延迟 100.9 ms、吞吐 139.1 tokens/s、峰值显存 28.3 GB。通过FlagOS技术栈的优化，进一步在华为昇腾910B、910C、沐曦C550、平头哥及英伟达A100的单卡上实现视频输入到首字节输出时延压缩到百毫秒以内，并完成了该模型在9款芯片上的适配。 机械臂刚把一件物体放进袋里，旁边的人随口问一句“桌上还剩什么”；戴上 AI 眼镜在陌生商场穿行，边走边随时打断追问路线与刚才路过的地标；让助手安静盯着画面变化，只在关键节点出现时开口提醒。这些在人眼看来再自然不过的实时视觉交互，却是物理AI的关键核心能力之一，也是当前多模态模型走向物理世界最难跨过的一道门槛。 现实世界的画面持续流动，不会等待模型逐字吐完上一帧的描述。过去一年，主流流式视频模型大多沿用自回归（AR）串行解码路线，通过外挂事件检测器、大幅抽帧或量化剪枝来缓解延迟；但逐字生成的计算特性决定了回复越长、等待越久，响应速度、交互准确率与单卡显存开销很难同时兼得。 …"
+    },
+    {
+      "id": "huggingface-blog:3b535143f8aa",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "publisher": "Hugging Face Blog",
+      "source_id": "huggingface-blog",
+      "evidence": "O",
       "published": "2026-12-10",
-      "lane": "edge",
-      "score": 1.152,
+      "lane": "simeval",
+      "score": 1.485,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "聚焦大模型推理系统，围绕 KV Cache 的压缩、复用与跨模型共享，探索更高效的 AI 基础设施。第九届 GAIR 大会即将召开，AIR 十年之约，雷峰网集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 美国德克萨斯大学奥斯汀分校计算机科学系近日公布，Thinking Machines Lab 推理团队成员 Yuhan Liu 将于2027年秋季加入该校，担任助理教授，并加入校内 InfraAI Center。 InfraAI Center，是 UT Austin 聚焦 AI 系统与基础设施研究的中心，中心重点探索能够适应模型与硬件变化的 AI 软件栈，以及可以自主管理和优化的智能基础设施。 目前，她 已开放 1～2 名 2027 年秋季入学的博士生招募 ，研究方向为机器学习系统（Systems for Machine Learning）。 Homepage： https://yuhanliu11.github.io Yuhan Liu 于2026年获得美国芝加哥大学计算机科学博士学位，师从该校计算机科学系副教授 Junchen Jiang 和教授 Shan Lu。Junchen Jiang 主要研究网络化系统与机器学习系统，Shan Lu 长期从事软件可靠性与大型软件系统研究，是 ACM Distinguished …"
+      "summary": ""
     },
     {
-      "id": "qbitai:534425dbad4f",
-      "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
-      "url": "https://www.qbitai.com/2026/12/516244.html",
-      "publisher": "量子位 QbitAI",
-      "source_id": "qbitai",
+      "id": "robohub:dbb74ff3af57",
+      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
+      "url": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
+      "publisher": "Robohub",
+      "source_id": "robohub",
       "evidence": "M",
-      "published": "2026-12-10",
+      "published": "2026-12-11",
       "lane": "systems",
       "score": 1.1,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
+      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions. Nina Mahmoudian is a Professor of Mechanical Engineering at Purdue University. Her research integrates machine learning, adaptive control, mission planning, and multi-robot coordination to enable resilient, energy-aware autonomy across underwater, surface, and aerial systems. Her work advances […]"
     }
   ],
   "lane_counts": {
     "foundation": 10,
-    "data": 6,
-    "training": 3,
-    "simeval": 13,
-    "edge": 7,
-    "safety": 3,
+    "data": 5,
+    "training": 1,
+    "simeval": 14,
+    "edge": 8,
+    "safety": 4,
     "systems": 2,
     "hardware": 6
   },
   "evidence_mix": {
-    "O": 5,
+    "O": 6,
     "R": 29,
-    "M": 16
+    "M": 15
   },
   "fetch": {
-    "items": 580,
-    "attempted": 24,
-    "answered": 24,
-    "failed": [],
+    "items": 664,
+    "attempted": 22,
+    "answered": 19,
+    "failed": [
+      "github-isaaclab",
+      "github-lerobot",
+      "github-mujoco"
+    ],
     "fallback": [],
     "unavailable": [],
-    "robots_skipped": [
-      "deepmind"
-    ],
-    "robots_reasons": {
-      "deepmind": "unreachable"
+    "robots_skipped": [],
+    "robots_reasons": {},
+    "robots_detail": {},
+    "robots_newly_denied": {},
+    "failed_reasons": {
+      "github-isaaclab": "rate-limited",
+      "github-lerobot": "rate-limited",
+      "github-mujoco": "rate-limited"
     },
-    "robots_detail": {
-      "deepmind": "unjudgeable"
-    },
-    "robots_newly_denied": {
-      "deepmind": "unreachable"
-    },
-    "failed_reasons": {},
     "signals": {
       "attempted": [
         "github:google-deepmind/mujoco",
@@ -205,19 +221,25 @@
         "hn:robot",
         "hn:robotics"
       ],
-      "failed": [],
+      "failed": [
+        "github:google-deepmind/mujoco",
+        "github:huggingface/lerobot",
+        "github:isaac-sim/isaaclab",
+        "github:physical-intelligence/openpi"
+      ],
       "robots_skipped": [],
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 37,
-      "repos": 4
+      "hn_stories": 29,
+      "repos": 0
     },
     "per_source": {
-      "arxiv": 98,
+      "arxiv": 87,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
+      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
@@ -229,29 +251,16 @@
       "techcrunch-robotics": 16,
       "robohub": 75,
       "qbitai": 2,
-      "import-ai": 2,
-      "github-lerobot": 1,
-      "github-isaaclab": 1,
-      "github-mujoco": 1,
-      "1x": 1,
-      "unitree": 1
+      "import-ai": 2
     },
     "page_watch": {
       "enabled": true,
-      "attempted": [
-        "figure",
-        "1x",
-        "unitree"
-      ],
-      "checked": [
-        "figure",
-        "1x",
-        "unitree"
-      ],
+      "attempted": [],
+      "checked": [],
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 2
+      "items": 0
     }
   },
   "baseline_count": 29,

@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-11
+### 本日のレーダー · 2026-12-12
 
-`生成時刻: 2026-12-10 23:40 UTC` ｜ `対象期間: 論文 2026-12-07 → 2026-12-11 · ブログ・報道 2026-11-11 → 2026-12-11 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-11 16:34 UTC` ｜ `対象期間: 論文 2026-12-08 → 2026-12-12 · ブログ・報道 2026-11-12 → 2026-12-12 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351)**<br>`96.7%`&nbsp; `73.3%`&nbsp; `56.7%`<br><sub>学習と自己改善 · arXiv 2612.15351 · 2026‑12‑09</sub> |
-| 02<br>🔵&nbsp;`R` | **[LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559)**<br>`0.2x`&nbsp; `71.5%`&nbsp; `98.0%`<br><sub>シミュレーションと評価 · arXiv 2612.10559 · 2026‑12‑07</sub> |
-| 03<br>🔵&nbsp;`R` | **[Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](https://arxiv.org/abs/2612.14407)**<br>`0.2%`&nbsp; `91.9%`&nbsp; `93.8%`<br><sub>基盤モデル · arXiv 2612.14407 · 2026‑12‑09</sub> |
-| 04<br>🔵&nbsp;`R` | **[RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)**<br><sub>シミュレーションと評価 · arXiv 2612.11069 · 2026‑12‑07</sub> |
-| 05<br>🟢&nbsp;`O` | **[LeRobot Release v0.7.1](https://github.com/huggingface/lerobot/releases/tag/v0.7.1)**<br><sub>データエンジン · LeRobot releases (GitHub) · 2026‑12‑10</sub> |
-| 06<br>🟡&nbsp;`M` | **[Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑10</sub> |
-| 07<br>🟡&nbsp;`M` | **[ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD](https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html)**<br><sub>エッジとリアルタイム · 雷峰网 Leiphone · 2026‑12‑10</sub> |
-| 08<br>🟡&nbsp;`M` | **[考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一](https://www.qbitai.com/2026/12/516244.html)**<br><sub>システムとオーケストレーション · 量子位 QbitAI · 2026‑12‑10</sub> |
+| 01<br>🔵&nbsp;`R` | **[PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633)**<br>`95%`&nbsp; `95.6%`&nbsp; `68%`<br><sub>シミュレーションと評価 · arXiv 2612.16633 · 2026‑12‑10</sub> |
+| 02<br>🔵&nbsp;`R` | **[Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)**<br>`31.3 ms`<br><sub>エッジとリアルタイム · arXiv 2612.17132 · 2026‑12‑10</sub> |
+| 03<br>🔵&nbsp;`R` | **[PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886)**<br>`20.5%`&nbsp; `61.5%`&nbsp; `32.7%`<br><sub>安全・権限・コンプライアンス · arXiv 2612.14886 · 2026‑12‑09</sub> |
+| 04<br>🔵&nbsp;`R` | **[DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331)**<br>`0.72 ms`&nbsp; `24%`&nbsp; `182%`<br><sub>エッジとリアルタイム · arXiv 2612.17331 · 2026‑12‑10</sub> |
+| 05<br>🟡&nbsp;`M` | **[独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿](https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑11</sub> |
+| 06<br>🟡&nbsp;`M` | **[智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)**<br>`97.5 ms`&nbsp; `19.0 GB`&nbsp; `100.9 ms`<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑11</sub> |
+| 07<br>🟢&nbsp;`O` | **[Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)**<br><sub>シミュレーションと評価 · Hugging Face Blog · 2026‑12‑10</sub> |
+| 08<br>🟡&nbsp;`M` | **[Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian](https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/)**<br><sub>システムとオーケストレーション · Robohub · 2026‑12‑11</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **Efficient Real-World RL Post-Training in OOD Environments** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。学習タスクの外でも改善が保たれるかに注目。
-2. **LinearEWM** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-3. **Physical-Action Distillation** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
-4. **RoboWorld100** — 査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-5. **LeRobot Release v0.7.1** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
-6. **Teradyne Robotics sues China’s Dobot over cobot patents** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
-7. **ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
-8. **考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
+1. **PhAIL** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **Real-Time VLAs with World Model Foresight** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+3. **PRESAGE** — 査読前のプレプリント。本文に実機での結果、定量データあり。認証や導入承認に何が変わるかに注目。
+4. **DexReach** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。
+7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-11.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-12.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

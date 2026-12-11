@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -10878,6 +10878,161 @@
       "signals": [],
       "numbers": [],
       "excerpt": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
+    },
+    {
+      "id": "arxiv:2612.16633",
+      "date": "2026-12-12",
+      "published": "2026-12-10",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.16633",
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "url": "https://arxiv.org/abs/2612.16633",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "95%",
+        "95.6%",
+        "68%",
+        "52%"
+      ],
+      "excerpt": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…"
+    },
+    {
+      "id": "arxiv:2612.17132",
+      "date": "2026-12-12",
+      "published": "2026-12-10",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "url": "https://arxiv.org/abs/2612.17132",
+      "signals": [
+        "numbers",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "31.3 ms"
+      ],
+      "excerpt": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control."
+    },
+    {
+      "id": "arxiv:2612.14886",
+      "date": "2026-12-12",
+      "published": "2026-12-09",
+      "lane": "safety",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.14886",
+      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
+      "url": "https://arxiv.org/abs/2612.14886",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release"
+      ],
+      "numbers": [
+        "20.5%",
+        "61.5%",
+        "32.7%"
+      ],
+      "excerpt": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations."
+    },
+    {
+      "id": "arxiv:2612.17331",
+      "date": "2026-12-12",
+      "published": "2026-12-10",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17331",
+      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
+      "url": "https://arxiv.org/abs/2612.17331",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [
+        "0.72 ms",
+        "24%",
+        "182%",
+        "10.9%"
+      ],
+      "excerpt": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…"
+    },
+    {
+      "id": "leiphone:8c0eb46d8917",
+      "date": "2026-12-12",
+      "published": "2026-12-11",
+      "lane": "foundation",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
+      "url": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。"
+    },
+    {
+      "id": "leiphone:abc28a89986a",
+      "date": "2026-12-12",
+      "published": "2026-12-11",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
+      "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
+      "signals": [
+        "numbers",
+        "latency"
+      ],
+      "numbers": [
+        "97.5 ms",
+        "19.0 GB",
+        "100.9 ms",
+        "28.3 GB"
+      ],
+      "excerpt": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。"
+    },
+    {
+      "id": "huggingface-blog:3b535143f8aa",
+      "date": "2026-12-12",
+      "published": "2026-12-10",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "huggingface-blog",
+      "publisher": "Hugging Face Blog",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "signals": [],
+      "numbers": [],
+      "excerpt": ""
+    },
+    {
+      "id": "robohub:dbb74ff3af57",
+      "date": "2026-12-12",
+      "published": "2026-12-11",
+      "lane": "systems",
+      "evidence": "M",
+      "source_id": "robohub",
+      "publisher": "Robohub",
+      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
+      "url": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions."
     }
   ]
 }

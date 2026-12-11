@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-11
+### Today's radar · 2026-12-12
 
-`Generated: 2026-12-10 23:40 UTC` ｜ `Window: papers 2026-12-07 → 2026-12-11 · posts 2026-11-11 → 2026-12-11 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-11 16:34 UTC` ｜ `Window: papers 2026-12-08 → 2026-12-12 · posts 2026-11-12 → 2026-12-12 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Efficient Real-World RL Post-Training in OOD Environments](https://arxiv.org/abs/2612.15351)**<br>`96.7%`&nbsp; `73.3%`&nbsp; `56.7%`<br><sub>Training & self-improvement · arXiv 2612.15351 · 2026‑12‑09</sub> |
-| 02<br>🔵&nbsp;`R` | **[LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator](https://arxiv.org/abs/2612.10559)**<br>`0.2x`&nbsp; `71.5%`&nbsp; `98.0%`<br><sub>Simulation & evaluation · arXiv 2612.10559 · 2026‑12‑07</sub> |
-| 03<br>🔵&nbsp;`R` | **[Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers](https://arxiv.org/abs/2612.14407)**<br>`0.2%`&nbsp; `91.9%`&nbsp; `93.8%`<br><sub>Foundation models · arXiv 2612.14407 · 2026‑12‑09</sub> |
-| 04<br>🔵&nbsp;`R` | **[RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play](https://arxiv.org/abs/2612.11069)**<br><sub>Simulation & evaluation · arXiv 2612.11069 · 2026‑12‑07</sub> |
-| 05<br>🟢&nbsp;`O` | **[LeRobot Release v0.7.1](https://github.com/huggingface/lerobot/releases/tag/v0.7.1)**<br><sub>Data engine · LeRobot releases (GitHub) · 2026‑12‑10</sub> |
-| 06<br>🟡&nbsp;`M` | **[Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑10</sub> |
-| 07<br>🟡&nbsp;`M` | **[ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD](https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑10</sub> |
-| 08<br>🟡&nbsp;`M` | **[考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一](https://www.qbitai.com/2026/12/516244.html)**<br><sub>Systems & orchestration · 量子位 QbitAI · 2026‑12‑10</sub> |
+| 01<br>🔵&nbsp;`R` | **[PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633)**<br>`95%`&nbsp; `95.6%`&nbsp; `68%`<br><sub>Simulation & evaluation · arXiv 2612.16633 · 2026‑12‑10</sub> |
+| 02<br>🔵&nbsp;`R` | **[Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)**<br>`31.3 ms`<br><sub>Edge & real-time · arXiv 2612.17132 · 2026‑12‑10</sub> |
+| 03<br>🔵&nbsp;`R` | **[PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886)**<br>`20.5%`&nbsp; `61.5%`&nbsp; `32.7%`<br><sub>Safety, permissions & compliance · arXiv 2612.14886 · 2026‑12‑09</sub> |
+| 04<br>🔵&nbsp;`R` | **[DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331)**<br>`0.72 ms`&nbsp; `24%`&nbsp; `182%`<br><sub>Edge & real-time · arXiv 2612.17331 · 2026‑12‑10</sub> |
+| 05<br>🟡&nbsp;`M` | **[独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿](https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑11</sub> |
+| 06<br>🟡&nbsp;`M` | **[智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)**<br>`97.5 ms`&nbsp; `19.0 GB`&nbsp; `100.9 ms`<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑11</sub> |
+| 07<br>🟢&nbsp;`O` | **[Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)**<br><sub>Simulation & evaluation · Hugging Face Blog · 2026‑12‑10</sub> |
+| 08<br>🟡&nbsp;`M` | **[Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian](https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/)**<br><sub>Systems & orchestration · Robohub · 2026‑12‑11</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Efficient Real-World RL Post-Training in OOD Environments** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
-2. **LinearEWM** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-3. **Physical-Action Distillation** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-4. **RoboWorld100** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-5. **LeRobot Release v0.7.1** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-6. **Teradyne Robotics sues China’s Dobot over cobot patents** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-7. **ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-8. **考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+1. **PhAIL** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+2. **Real-Time VLAs with World Model Foresight** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
+3. **PRESAGE** — Preprint, not yet peer-reviewed; the text gives real-robot results and figures. Watch what it changes for certification and deployment approval.
+4. **DexReach** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
+5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
+7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-11.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-12.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
