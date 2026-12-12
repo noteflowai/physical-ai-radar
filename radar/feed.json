@@ -13,6 +13,205 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17172",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17172 · 2026-12-10<br><b>Key numbers</b>: 45x · 57.1% · 3.8x<br><b>Signals</b>: quantitative results · closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.17172 · 2026-12-10\nKey numbers: 45x · 57.1% · 3.8x\nSignals: quantitative results · closed-loop success reported · latency or control-rate numbers\n\nRobot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
+      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.",
+      "date_published": "2026-12-12T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.17172"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-13",
+        "id": "arxiv:2612.17172",
+        "url": "https://arxiv.org/abs/2612.17172",
+        "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+        "publisher": "arXiv 2612.17172",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-12T23:40:00Z",
+        "numbers": [
+          "45x",
+          "57.1%",
+          "3.8x"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "latency"
+        ],
+        "excerpt": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17071",
+      "url": "https://arxiv.org/abs/2612.17071",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17071 · 2026-12-10<br><b>Key numbers</b>: 50%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.17071 · 2026-12-10\nKey numbers: 50%\nSignals: quantitative results · closed-loop success reported\n\nControllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
+      "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.",
+      "date_published": "2026-12-12T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.17071"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-13",
+        "id": "arxiv:2612.17071",
+        "url": "https://arxiv.org/abs/2612.17071",
+        "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+        "publisher": "arXiv 2612.17071",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-12T23:40:00Z",
+        "numbers": [
+          "50%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop"
+        ],
+        "excerpt": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16256",
+      "url": "https://arxiv.org/abs/2612.16256",
+      "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.16256 · 2026-12-10<br><b>Key numbers</b>: 97.4% · 81.0% · 83.1% · 84.0%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.16256 · 2026-12-10\nKey numbers: 97.4% · 81.0% · 83.1% · 84.0%\nSignals: quantitative results · real-robot experiments\n\nVideo foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
+      "summary": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.",
+      "date_published": "2026-12-12T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.16256"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-13",
+        "id": "arxiv:2612.16256",
+        "url": "https://arxiv.org/abs/2612.16256",
+        "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
+        "publisher": "arXiv 2612.16256",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-12T23:40:00Z",
+        "numbers": [
+          "97.4%",
+          "81.0%",
+          "83.1%",
+          "84.0%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot"
+        ],
+        "excerpt": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16126",
+      "url": "https://arxiv.org/abs/2612.16126",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.16126 · 2026-12-10<br><b>Key numbers</b>: 100% · 69%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
+      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2612.16126 · 2026-12-10\nKey numbers: 100% · 69%\nSignals: quantitative results · real-robot experiments\n\nLearning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
+      "summary": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…",
+      "date_published": "2026-12-12T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.16126"
+        }
+      ],
+      "tags": [
+        "Training & self-improvement (RL / post-training)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-13",
+        "id": "arxiv:2612.16126",
+        "url": "https://arxiv.org/abs/2612.16126",
+        "title": "Live Imitation: Robot Learning in Minutes",
+        "publisher": "arXiv 2612.16126",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "training",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-12T23:40:00Z",
+        "numbers": [
+          "100%",
+          "69%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot"
+        ],
+        "excerpt": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:9f8c335f6873",
+      "url": "https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/",
+      "title": "Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [O]<br><b>Source</b>: AWS Physical AI Blog · 2026-12-11<br><b>Signals</b>: latency or control-rate numbers</p>\n<blockquote>Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [O]\nSource: AWS Physical AI Blog · 2026-12-11\nSignals: latency or control-rate numbers\n\nIntroduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
+      "summary": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.",
+      "date_published": "2026-12-12T23:40:00Z",
+      "authors": [
+        {
+          "name": "AWS Physical AI Blog"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-13",
+        "id": "aws-physical-ai:9f8c335f6873",
+        "url": "https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/",
+        "title": "Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS",
+        "publisher": "AWS Physical AI Blog",
+        "source_id": "aws-physical-ai",
+        "evidence": "O",
+        "lane": "edge",
+        "published": "2026-12-11",
+        "radar_published": "2026-12-12T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "latency"
+        ],
+        "excerpt": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it."
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16633",
       "url": "https://arxiv.org/abs/2612.16633",
       "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
@@ -3695,199 +3894,6 @@
         "numbers": [],
         "signals": [],
         "excerpt": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34538",
-      "url": "https://arxiv.org/abs/2611.34538",
-      "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.34538 · 2026-11-25<br><b>Key numbers</b>: 95.8% · 1.6% · 2% · 38%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.34538 · 2026-11-25\nKey numbers: 95.8% · 1.6% · 2% · 38%\nSignals: quantitative results · closed-loop success reported\n\nVision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
-      "summary": "Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied.",
-      "date_published": "2026-11-28T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.34538"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-29",
-        "id": "arxiv:2611.34538",
-        "url": "https://arxiv.org/abs/2611.34538",
-        "title": "Dynamic Task Update Benchmark (DTU-Bench): Evaluating Runtime Task Adaptation in Robotic Manipulation",
-        "publisher": "arXiv 2611.34538",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-11-25",
-        "radar_published": "2026-11-28T23:40:00Z",
-        "numbers": [
-          "95.8%",
-          "1.6%",
-          "2%",
-          "38%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop"
-        ],
-        "excerpt": "Vision-language-action (VLA) policies perform well on fixed-instruction robotic manipulation benchmarks, but their ability to adapt to instruction changes during execution remains understudied."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34287",
-      "url": "https://arxiv.org/abs/2611.34287",
-      "title": "DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.34287 · 2026-11-25<br><b>Key numbers</b>: 340 episodes · 80% · 90%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.34287 · 2026-11-25\nKey numbers: 340 episodes · 80% · 90%\nSignals: quantitative results · real-robot experiments\n\nWe present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
-      "summary": "We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training.",
-      "date_published": "2026-11-28T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.34287"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-29",
-        "id": "arxiv:2611.34287",
-        "url": "https://arxiv.org/abs/2611.34287",
-        "title": "DataForgeVLA: Fully Synthetic Manipulation Demonstrations for Vision-Language-Action Training",
-        "publisher": "arXiv 2611.34287",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-11-25",
-        "radar_published": "2026-11-28T23:40:00Z",
-        "numbers": [
-          "340 episodes",
-          "80%",
-          "90%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot"
-        ],
-        "excerpt": "We present a dataset of 340 fully synthetic manipulation demonstrations generated from real seed data for Vision-Language-Action (VLA) training."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.34655",
-      "url": "https://arxiv.org/abs/2611.34655",
-      "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
-      "content_html": "<p><b>Lane</b>: Systems &amp; orchestration (long-horizon / multi-policy)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.34655 · 2026-11-25<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
-      "content_text": "Lane: Systems & orchestration (long-horizon / multi-policy)\nEvidence: [R]\nSource: arXiv 2611.34655 · 2026-11-25\nSignals: real-robot experiments\n\nDexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
-      "summary": "Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments.",
-      "date_published": "2026-11-28T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.34655"
-        }
-      ],
-      "tags": [
-        "Systems & orchestration (long-horizon / multi-policy)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-29",
-        "id": "arxiv:2611.34655",
-        "url": "https://arxiv.org/abs/2611.34655",
-        "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
-        "publisher": "arXiv 2611.34655",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "systems",
-        "published": "2026-11-25",
-        "radar_published": "2026-11-28T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "real_robot"
-        ],
-        "excerpt": "Dexterous mobile manipulation is essential for robots to perform useful tasks in complex, unstructured environments."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.33579",
-      "url": "https://arxiv.org/abs/2611.33579",
-      "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.33579 · 2026-11-25<br><b>Key numbers</b>: 65,000 trajectories · 325,000 episodes · 10x<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.33579 · 2026-11-25\nKey numbers: 65,000 trajectories · 325,000 episodes · 10x\nSignals: real-robot experiments\n\nA growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
-      "summary": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…",
-      "date_published": "2026-11-28T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.33579"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-29",
-        "id": "arxiv:2611.33579",
-        "url": "https://arxiv.org/abs/2611.33579",
-        "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-        "publisher": "arXiv 2611.33579",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-11-25",
-        "radar_published": "2026-11-28T23:40:00Z",
-        "numbers": [
-          "65,000 trajectories",
-          "325,000 episodes",
-          "10x"
-        ],
-        "signals": [
-          "real_robot"
-        ],
-        "excerpt": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:tri:bdd5cc2ece89",
-      "url": "http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion",
-      "title": "FastMap: Revisiting Dense and Scalable Structure from Motion",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: Toyota Research Institute · 2026-11-23</p>\n<blockquote>We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html\">Full radar for 2026-11-29</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: Toyota Research Institute · 2026-11-23\n\nWe propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…\n\nFull radar for 2026-11-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-29.en.html",
-      "summary": "We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…",
-      "date_published": "2026-11-28T23:40:00Z",
-      "authors": [
-        {
-          "name": "Toyota Research Institute"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-29",
-        "id": "tri:bdd5cc2ece89",
-        "url": "http://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion",
-        "title": "FastMap: Revisiting Dense and Scalable Structure from Motion",
-        "publisher": "Toyota Research Institute",
-        "source_id": "tri",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-23",
-        "radar_published": "2026-11-28T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "We propose FastMap, a new global structure from motion method focused on speed and simplicity. Previous methods like COLMAP and GLOMAP are able to estimate high-precision camera poses, but suffer from poor scalability when the number of…"
       }
     }
   ]

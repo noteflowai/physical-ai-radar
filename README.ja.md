@@ -60,37 +60,31 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-12
+### 本日のレーダー · 2026-12-13
 
-`生成時刻: 2026-12-11 16:34 UTC` ｜ `対象期間: 論文 2026-12-08 → 2026-12-12 · ブログ・報道 2026-11-12 → 2026-12-12 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-12 23:40 UTC` ｜ `対象期間: 論文 2026-12-09 → 2026-12-13 · ブログ・報道 2026-11-13 → 2026-12-13 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633)**<br>`95%`&nbsp; `95.6%`&nbsp; `68%`<br><sub>シミュレーションと評価 · arXiv 2612.16633 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)**<br>`31.3 ms`<br><sub>エッジとリアルタイム · arXiv 2612.17132 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886)**<br>`20.5%`&nbsp; `61.5%`&nbsp; `32.7%`<br><sub>安全・権限・コンプライアンス · arXiv 2612.14886 · 2026‑12‑09</sub> |
-| 04<br>🔵&nbsp;`R` | **[DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331)**<br>`0.72 ms`&nbsp; `24%`&nbsp; `182%`<br><sub>エッジとリアルタイム · arXiv 2612.17331 · 2026‑12‑10</sub> |
-| 05<br>🟡&nbsp;`M` | **[独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿](https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑11</sub> |
-| 06<br>🟡&nbsp;`M` | **[智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)**<br>`97.5 ms`&nbsp; `19.0 GB`&nbsp; `100.9 ms`<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑11</sub> |
-| 07<br>🟢&nbsp;`O` | **[Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)**<br><sub>シミュレーションと評価 · Hugging Face Blog · 2026‑12‑10</sub> |
-| 08<br>🟡&nbsp;`M` | **[Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian](https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/)**<br><sub>システムとオーケストレーション · Robohub · 2026‑12‑11</sub> |
+| 01<br>🔵&nbsp;`R` | **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>`45x`&nbsp; `57.1%`&nbsp; `3.8x`<br><sub>シミュレーションと評価 · arXiv 2612.17172 · 2026‑12‑10</sub> |
+| 02<br>🔵&nbsp;`R` | **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071)**<br>`50%`<br><sub>シミュレーションと評価 · arXiv 2612.17071 · 2026‑12‑10</sub> |
+| 03<br>🔵&nbsp;`R` | **[GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior](https://arxiv.org/abs/2612.16256)**<br>`97.4%`&nbsp; `81.0%`&nbsp; `83.1%`<br><sub>基盤モデル · arXiv 2612.16256 · 2026‑12‑10</sub> |
+| 04<br>🔵&nbsp;`R` | **[Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126)**<br>`100%`&nbsp; `69%`<br><sub>学習と自己改善 · arXiv 2612.16126 · 2026‑12‑10</sub> |
+| 05<br>🟢&nbsp;`O` | **[Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS](https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/)**<br><sub>エッジとリアルタイム · AWS Physical AI Blog · 2026‑12‑11</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–08</summary>
+<details><summary><b>重要な理由</b> · 01–05</summary>
 
-1. **PhAIL** — `AI 下書き` 標準的なVLAか動画・世界行動モデルかを選ぶ材料として、著者自身の実機ベンチマークは後者を61-68%、前者を37-52%と報告しており、乗り換える前に信頼区間とタスク構成を確かめたい。
-2. **Real-Time VLAs with World Model Foresight** — `AI 下書き` 著者は4.18 sから31.3 msへの短縮を報告しており、成り立てばVLAをリアルタイム制御に組み込む余地が出るが、ページは使用ハードウェアの記述の手前で切れており、自機の搭載計算資源で同じ条件かをまず確かめたい。
-3. **PRESAGE** — `AI 下書き` Diffusion Policyを使っているなら、公開コードで著者報告の20.5%から61.5%への向上を自社の環境で再現してから、安全性の根拠に組み込めるかを判断できる。
-4. **DexReach** — `AI 下書き` 多指ハンドの把持・搬送について、著者は1クエリ0.72 ms、搬送完了が24%から182%多いと報告しており、オンライン動作生成の評価候補にはなるが、ページに実機結果は見当たらず、自機での検証が先になる。
-5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — `AI 下書き` AIアパレル設計プラットフォームの資金調達の話で、ページにロボットや身体性AIの要素は見えず、ロボット開発の判断材料にはならない。「開発期間3日」も会社の目標であって実績ではない。
-6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — `AI 下書き` 映像を見ながら応答し、途中で割り込まれる機能をロボットに載せるなら、報道にある4Bモデルの量子化なしBF16・単一カードでのピークメモリ19.0 GBが搭載計算機の見積もり基準になる。ただし二次報道で、ロボットでの試験は示されていない。
-7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — `AI 下書き` ここでの manipulation はEU AI Office向けの有害な誘導・操作の評価を指し、ロボットのマニピュレーションではない。ページには題名しかなく、同機関に報告する立場でなければロボット評価のやり方は変わらない。
-8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — `AI 下書き` 研究ではなくポッドキャストの対談で、長期ミッション向けロボットを計画する際の背景知識にはなるが、耐久性やレジリエンスの目標値を決めるデータは含まれていない。
+1. **PyRUA-Coder 1.0** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **DriveVerse** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **GeoAlign-WAM** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **Live Imitation** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。
+5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — 当事者による一次発表。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-12.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-13.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

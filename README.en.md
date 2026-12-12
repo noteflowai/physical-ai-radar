@@ -60,37 +60,31 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-12
+### Today's radar · 2026-12-13
 
-`Generated: 2026-12-11 16:34 UTC` ｜ `Window: papers 2026-12-08 → 2026-12-12 · posts 2026-11-12 → 2026-12-12 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-12 23:40 UTC` ｜ `Window: papers 2026-12-09 → 2026-12-13 · posts 2026-11-13 → 2026-12-13 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PhAIL: Real-Robot Policy Benchmarking from First Principles](https://arxiv.org/abs/2612.16633)**<br>`95%`&nbsp; `95.6%`&nbsp; `68%`<br><sub>Simulation & evaluation · arXiv 2612.16633 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[Real-Time VLAs with World Model Foresight](https://arxiv.org/abs/2612.17132)**<br>`31.3 ms`<br><sub>Edge & real-time · arXiv 2612.17132 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[PRESAGE: Predictive RErouting for Safe Action GEneration](https://arxiv.org/abs/2612.14886)**<br>`20.5%`&nbsp; `61.5%`&nbsp; `32.7%`<br><sub>Safety, permissions & compliance · arXiv 2612.14886 · 2026‑12‑09</sub> |
-| 04<br>🔵&nbsp;`R` | **[DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering](https://arxiv.org/abs/2612.17331)**<br>`0.72 ms`&nbsp; `24%`&nbsp; `182%`<br><sub>Edge & real-time · arXiv 2612.17331 · 2026‑12‑10</sub> |
-| 05<br>🟡&nbsp;`M` | **[独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿](https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑11</sub> |
-| 06<br>🟡&nbsp;`M` | **[智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型](https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html)**<br>`97.5 ms`&nbsp; `19.0 GB`&nbsp; `100.9 ms`<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑11</sub> |
-| 07<br>🟢&nbsp;`O` | **[Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)**<br><sub>Simulation & evaluation · Hugging Face Blog · 2026‑12‑10</sub> |
-| 08<br>🟡&nbsp;`M` | **[Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian](https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/)**<br><sub>Systems & orchestration · Robohub · 2026‑12‑11</sub> |
+| 01<br>🔵&nbsp;`R` | **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>`45x`&nbsp; `57.1%`&nbsp; `3.8x`<br><sub>Simulation & evaluation · arXiv 2612.17172 · 2026‑12‑10</sub> |
+| 02<br>🔵&nbsp;`R` | **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071)**<br>`50%`<br><sub>Simulation & evaluation · arXiv 2612.17071 · 2026‑12‑10</sub> |
+| 03<br>🔵&nbsp;`R` | **[GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior](https://arxiv.org/abs/2612.16256)**<br>`97.4%`&nbsp; `81.0%`&nbsp; `83.1%`<br><sub>Foundation models · arXiv 2612.16256 · 2026‑12‑10</sub> |
+| 04<br>🔵&nbsp;`R` | **[Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126)**<br>`100%`&nbsp; `69%`<br><sub>Training & self-improvement · arXiv 2612.16126 · 2026‑12‑10</sub> |
+| 05<br>🟢&nbsp;`O` | **[Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS](https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/)**<br><sub>Edge & real-time · AWS Physical AI Blog · 2026‑12‑11</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–08</summary>
+<details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **PhAIL** — `AI draft` If you are choosing between a standard VLA and a video- or world-action model, this self-reported real-robot benchmark puts the latter at 61-68% against 37-52%, with confidence intervals worth checking before you switch.
-2. **Real-Time VLAs with World Model Foresight** — `AI draft` The authors report latency falling from 4.18 s to 31.3 ms, which would bring a VLA inside a real-time control budget, but the page cuts off before naming the hardware, so confirm it matches your onboard compute before planning around it.
-3. **PRESAGE** — `AI draft` If Diffusion Policy is already in your stack, the released code lets you reproduce the authors' reported rise from 20.5% to 61.5% on your own scenes before deciding whether it belongs in a safety case.
-4. **DexReach** — `AI draft` For multifingered grasp-and-transport, the authors report a 0.72 ms query cost and 24% to 182% more completed transfers, enough to list it for evaluation in online motion generation, but the page shows no real-robot result, so test it on your own hand first.
-5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — `AI draft` This is a funding story about an AI apparel platform with no robot or embodied component visible on the page, so it should not move robot-stack decisions; the 3-day development cycle is a stated aim, not a result.
-6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — `AI draft` For a robot that must answer while watching a video stream and accept interruptions, the reported 19.0 GB peak memory of the 4B model in unquantized BF16 on one card is the figure to size onboard compute against; the page shows no robot test.
-7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — `AI draft` Here 'manipulation' means the harmful-manipulation evaluations for the EU AI Office, not robot grasping, and the page shows only the title, so it changes nothing for robot evaluation unless you report to that office yourself.
-8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — `AI draft` This is a podcast conversation rather than a study, useful background for teams planning long-term robot missions, but it gives no data to set endurance or resilience targets against.
+1. **PyRUA-Coder 1.0** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+2. **DriveVerse** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+3. **GeoAlign-WAM** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+4. **Live Imitation** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.
+5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-12.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-13.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

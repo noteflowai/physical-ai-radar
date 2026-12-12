@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -11033,6 +11033,105 @@
       "signals": [],
       "numbers": [],
       "excerpt": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions."
+    },
+    {
+      "id": "arxiv:2612.17172",
+      "date": "2026-12-13",
+      "published": "2026-12-10",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "url": "https://arxiv.org/abs/2612.17172",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [
+        "45x",
+        "57.1%",
+        "3.8x"
+      ],
+      "excerpt": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization."
+    },
+    {
+      "id": "arxiv:2612.17071",
+      "date": "2026-12-13",
+      "published": "2026-12-10",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17071",
+      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+      "url": "https://arxiv.org/abs/2612.17071",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "50%"
+      ],
+      "excerpt": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation."
+    },
+    {
+      "id": "arxiv:2612.16256",
+      "date": "2026-12-13",
+      "published": "2026-12-10",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.16256",
+      "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
+      "url": "https://arxiv.org/abs/2612.16256",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "97.4%",
+        "81.0%",
+        "83.1%",
+        "84.0%"
+      ],
+      "excerpt": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control."
+    },
+    {
+      "id": "arxiv:2612.16126",
+      "date": "2026-12-13",
+      "published": "2026-12-10",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.16126",
+      "title": "Live Imitation: Robot Learning in Minutes",
+      "url": "https://arxiv.org/abs/2612.16126",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "100%",
+        "69%"
+      ],
+      "excerpt": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…"
+    },
+    {
+      "id": "aws-physical-ai:9f8c335f6873",
+      "date": "2026-12-13",
+      "published": "2026-12-11",
+      "lane": "edge",
+      "evidence": "O",
+      "source_id": "aws-physical-ai",
+      "publisher": "AWS Physical AI Blog",
+      "title": "Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS",
+      "url": "https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/",
+      "signals": [
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it."
     }
   ]
 }
