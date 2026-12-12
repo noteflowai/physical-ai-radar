@@ -81,14 +81,14 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **PhAIL** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
-2. **Real-Time VLAs with World Model Foresight** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注在目标硬件和实际控制频率下加速是否成立。
-3. **PRESAGE** — 预印本，尚未经过同行评审；原文给出了真机结果、量化数据。关注它对认证和上线审批意味着什么。
-4. **DexReach** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
-5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
-6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。
-7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
-8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
+1. **PhAIL** — `AI 起草` 在标准 VLA 与视频/世界动作模型之间选型时，这项作者自报的真机基准给出 61-68% 对 37-52%，并附 95% 置信区间；换路线前应先核对其任务设置与区间宽度。
+2. **Real-Time VLAs with World Model Foresight** — `AI 起草` 作者自报推理延迟从 4.18 s 降到 31.3 ms，若属实，VLA 有望进入实时控制预算；但页面在说明所用硬件之前就截断了，规划上车方案前先确认它与你的机载算力是否相当。
+3. **PRESAGE** — `AI 起草` 栈里已有 Diffusion Policy 的团队可以借公开代码，在自己的场景里复现作者自报的 20.5% 到 61.5% 的提升，再决定它能否写进安全论证。
+4. **DexReach** — `AI 起草` 对多指手的抓取与搬运，作者自报单次查询 0.72 ms、完成的搬运多出 24% 到 182%，可列入在线运动生成的评估候选；但页面未见真机结果，先在自己的手上测试再依赖。
+5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — `AI 起草` 这是一家 AI 服装设计平台的融资消息，页面上看不到机器人或具身相关内容，不应影响机器人技术选型；“3 天开发周期”是公司目标，不是已验证的结果。
+6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — `AI 起草` 若机器人需要边看视频流边应答、还能被中途打断，报道称 4B 版在未量化的 BF16 单卡上峰值显存 19.0 GB，可据此估算机载算力；但这是二手转述，页面也未见机器人测试。
+7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — `AI 起草` 这里的“manipulation”指提交给欧盟 AI 办公室的有害操纵评测，而非机器人操作；页面只有标题，除非你也要向该机构报告，否则它不改变机器人评测的做法。
+8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — `AI 起草` 这是一期访谈播客而非研究，适合作为规划长期任务机器人时的背景参考，但没有提供可用来设定续航或韧性指标的数据。
 
 </details>
 

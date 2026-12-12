@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **PhAIL** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-2. **Real-Time VLAs with World Model Foresight** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
-3. **PRESAGE** — Preprint, not yet peer-reviewed; the text gives real-robot results and figures. Watch what it changes for certification and deployment approval.
-4. **DexReach** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
-7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+1. **PhAIL** — `AI draft` If you are choosing between a standard VLA and a video- or world-action model, this self-reported real-robot benchmark puts the latter at 61-68% against 37-52%, with confidence intervals worth checking before you switch.
+2. **Real-Time VLAs with World Model Foresight** — `AI draft` The authors report latency falling from 4.18 s to 31.3 ms, which would bring a VLA inside a real-time control budget, but the page cuts off before naming the hardware, so confirm it matches your onboard compute before planning around it.
+3. **PRESAGE** — `AI draft` If Diffusion Policy is already in your stack, the released code lets you reproduce the authors' reported rise from 20.5% to 61.5% on your own scenes before deciding whether it belongs in a safety case.
+4. **DexReach** — `AI draft` For multifingered grasp-and-transport, the authors report a 0.72 ms query cost and 24% to 182% more completed transfers, enough to list it for evaluation in online motion generation, but the page shows no real-robot result, so test it on your own hand first.
+5. **独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿** — `AI draft` This is a funding story about an AI apparel platform with no robot or embodied component visible on the page, so it should not move robot-stack decisions; the 3-day development cycle is a stated aim, not a result.
+6. **智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型** — `AI draft` For a robot that must answer while watching a video stream and accept interruptions, the reported 19.0 GB peak memory of the 4B model in unquantized BF16 on one card is the figure to size onboard compute against; the page shows no robot test.
+7. **Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Ev…** — `AI draft` Here 'manipulation' means the harmful-manipulation evaluations for the EU AI Office, not robot grasping, and the page shows only the title, so it changes nothing for robot evaluation unless you report to that office yourself.
+8. **Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian** — `AI draft` This is a podcast conversation rather than a study, useful background for teams planning long-term robot missions, but it gives no data to set endurance or resilience targets against.
 
 </details>
 
