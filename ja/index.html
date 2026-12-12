@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16633" rel="noopener" target="_blank">PhAIL: Real-Robot Policy Benchmarking from First Principles</a></h3>
 <p class="figure"><strong>95%</strong><span class="context">“calibrated completion rates and 95% confidence intervals across”</span></p><p class="chips"><span class="chip">95.6%</span><span class="chip">68%</span><span class="chip">52%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 標準的なVLAか動画・世界行動モデルかを選ぶ材料として、著者自身の実機ベンチマークは後者を61-68%、前者を37-52%と報告しており、乗り換える前に信頼区間とタスク構成を確かめたい。</p>
 <p class="excerpt">Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17132" rel="noopener" target="_blank">Real-Time VLAs with World Model Foresight</a></h3>
 <p class="figure"><strong>31.3 ms</strong><span class="context">“from 4.18 s to 31.3 ms on a single”</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 著者は4.18 sから31.3 msへの短縮を報告しており、成り立てばVLAをリアルタイム制御に組み込む余地が出るが、ページは使用ハードウェアの記述の手前で切れており、自機の搭載計算資源で同じ条件かをまず確かめたい。</p>
 <p class="excerpt">The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.14886" rel="noopener" target="_blank">PRESAGE: Predictive RErouting for Safe Action GEneration</a></h3>
 <p class="figure"><strong>20.5%</strong><span class="context">“of Diffusion Policy from 20.5% to 61.5% with”</span></p><p class="chips"><span class="chip">61.5%</span><span class="chip">32.7%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、定量データあり。認証や導入承認に何が変わるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> Diffusion Policyを使っているなら、公開コードで著者報告の20.5%から61.5%への向上を自社の環境で再現してから、安全性の根拠に組み込めるかを判断できる。</p>
 <p class="excerpt">From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>コードまたは重み公開</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17331" rel="noopener" target="_blank">DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering</a></h3>
 <p class="figure"><strong>0.72 ms</strong><span class="context">“0.72 ms /query) and parallel”</span></p><p class="chips"><span class="chip">24%</span><span class="chip">182%</span><span class="chip">10.9%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 多指ハンドの把持・搬送について、著者は1クエリ0.72 ms、搬送完了が24%から182%多いと報告しており、オンライン動作生成の評価候補にはなるが、ページに実機結果は見当たらず、自機での検証が先になる。</p>
 <p class="excerpt">Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html" rel="noopener" target="_blank">独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> AIアパレル設計プラットフォームの資金調達の話で、ページにロボットや身体性AIの要素は見えず、ロボット開発の判断材料にはならない。「開発期間3日」も会社の目標であって実績ではない。</p>
 <p class="excerpt">公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -178,7 +178,7 @@
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html" rel="noopener" target="_blank">智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型</a></h3>
 <p class="figure"><strong>97.5 ms</strong><span class="context">“在未做任何量化的原生 BF16 单卡实测中，StreamDLM-4B 首字延迟压进 97.5 ms 、吞吐达 194.4 tokens/s、峰值显存”</span></p><p class="chips"><span class="chip">19.0 GB</span><span class="chip">100.9 ms</span><span class="chip">28.3 GB</span></p>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 映像を見ながら応答し、途中で割り込まれる機能をロボットに載せるなら、報道にある4Bモデルの量子化なしBF16・単一カードでのピークメモリ19.0 GBが搭載計算機の見積もり基準になる。ただし二次報道で、ロボットでの試験は示されていない。</p>
 <p class="excerpt">StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。</p>
 <ul class="signals"><li>定量結果あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -193,7 +193,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://huggingface.co/blog/evaleval-eu-ai-office" rel="noopener" target="_blank">Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ここでの manipulation はEU AI Office向けの有害な誘導・操作の評価を指し、ロボットのマニピュレーションではない。ページには題名しかなく、同機関に報告する立場でなければロボット評価のやり方は変わらない。</p>
 <footer>
 <span class="source">Hugging Face Blog · 2026-12-10</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html" data-text="Physical AI レーダー 2026-12-12：Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations" data-done="リンクをコピーしました">共有</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC+2026-12-12%EF%BC%9AOpen%2C+Standardized+Reporting+for+the+EU+AI+Office%E2%80%99s+Harmful+Manipulation+Evaluations&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-12.ja.html" rel="noopener" target="_blank">X に投稿</a></span>
@@ -206,7 +206,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/" rel="noopener" target="_blank">Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 研究ではなくポッドキャストの対談で、長期ミッション向けロボットを計画する際の背景知識にはなるが、耐久性やレジリエンスの目標値を決めるデータは含まれていない。</p>
 <p class="excerpt">Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions.</p>
 <footer>
 <span class="source">Robohub · 2026-12-11</span>
