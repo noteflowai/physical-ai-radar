@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-12",
+  "generated": "2026-12-12 13:48 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.16633": {
+      "zh": "在标准 VLA 与视频/世界动作模型之间选型时，这项作者自报的真机基准给出 61-68% 对 37-52%，并附 95% 置信区间；换路线前应先核对其任务设置与区间宽度。",
+      "en": "If you are choosing between a standard VLA and a video- or world-action model, this self-reported real-robot benchmark puts the latter at 61-68% against 37-52%, with confidence intervals worth checking before you switch.",
+      "ja": "標準的なVLAか動画・世界行動モデルかを選ぶ材料として、著者自身の実機ベンチマークは後者を61-68%、前者を37-52%と報告しており、乗り換える前に信頼区間とタスク構成を確かめたい。"
+    },
+    "https://arxiv.org/abs/2612.17132": {
+      "zh": "作者自报推理延迟从 4.18 s 降到 31.3 ms，若属实，VLA 有望进入实时控制预算；但页面在说明所用硬件之前就截断了，规划上车方案前先确认它与你的机载算力是否相当。",
+      "en": "The authors report latency falling from 4.18 s to 31.3 ms, which would bring a VLA inside a real-time control budget, but the page cuts off before naming the hardware, so confirm it matches your onboard compute before planning around it.",
+      "ja": "著者は4.18 sから31.3 msへの短縮を報告しており、成り立てばVLAをリアルタイム制御に組み込む余地が出るが、ページは使用ハードウェアの記述の手前で切れており、自機の搭載計算資源で同じ条件かをまず確かめたい。"
+    },
+    "https://arxiv.org/abs/2612.14886": {
+      "zh": "栈里已有 Diffusion Policy 的团队可以借公开代码，在自己的场景里复现作者自报的 20.5% 到 61.5% 的提升，再决定它能否写进安全论证。",
+      "en": "If Diffusion Policy is already in your stack, the released code lets you reproduce the authors' reported rise from 20.5% to 61.5% on your own scenes before deciding whether it belongs in a safety case.",
+      "ja": "Diffusion Policyを使っているなら、公開コードで著者報告の20.5%から61.5%への向上を自社の環境で再現してから、安全性の根拠に組み込めるかを判断できる。"
+    },
+    "https://arxiv.org/abs/2612.17331": {
+      "zh": "对多指手的抓取与搬运，作者自报单次查询 0.72 ms、完成的搬运多出 24% 到 182%，可列入在线运动生成的评估候选；但页面未见真机结果，先在自己的手上测试再依赖。",
+      "en": "For multifingered grasp-and-transport, the authors report a 0.72 ms query cost and 24% to 182% more completed transfers, enough to list it for evaluation in online motion generation, but the page shows no real-robot result, so test it on your own hand first.",
+      "ja": "多指ハンドの把持・搬送について、著者は1クエリ0.72 ms、搬送完了が24%から182%多いと報告しており、オンライン動作生成の評価候補にはなるが、ページに実機結果は見当たらず、自機での検証が先になる。"
+    },
+    "https://www.leiphone.com/category/weiwu/qayp1qggg5gqgjqs.html": {
+      "zh": "这是一家 AI 服装设计平台的融资消息，页面上看不到机器人或具身相关内容，不应影响机器人技术选型；“3 天开发周期”是公司目标，不是已验证的结果。",
+      "en": "This is a funding story about an AI apparel platform with no robot or embodied component visible on the page, so it should not move robot-stack decisions; the 3-day development cycle is a stated aim, not a result.",
+      "ja": "AIアパレル設計プラットフォームの資金調達の話で、ページにロボットや身体性AIの要素は見えず、ロボット開発の判断材料にはならない。「開発期間3日」も会社の目標であって実績ではない。"
+    },
+    "https://www.leiphone.com/category/industrynews/kqjfvnko4tbigd84.html": {
+      "zh": "若机器人需要边看视频流边应答、还能被中途打断，报道称 4B 版在未量化的 BF16 单卡上峰值显存 19.0 GB，可据此估算机载算力；但这是二手转述，页面也未见机器人测试。",
+      "en": "For a robot that must answer while watching a video stream and accept interruptions, the reported 19.0 GB peak memory of the 4B model in unquantized BF16 on one card is the figure to size onboard compute against; the page shows no robot test.",
+      "ja": "映像を見ながら応答し、途中で割り込まれる機能をロボットに載せるなら、報道にある4Bモデルの量子化なしBF16・単一カードでのピークメモリ19.0 GBが搭載計算機の見積もり基準になる。ただし二次報道で、ロボットでの試験は示されていない。"
+    },
+    "https://huggingface.co/blog/evaleval-eu-ai-office": {
+      "zh": "这里的“manipulation”指提交给欧盟 AI 办公室的有害操纵评测，而非机器人操作；页面只有标题，除非你也要向该机构报告，否则它不改变机器人评测的做法。",
+      "en": "Here 'manipulation' means the harmful-manipulation evaluations for the EU AI Office, not robot grasping, and the page shows only the title, so it changes nothing for robot evaluation unless you report to that office yourself.",
+      "ja": "ここでの manipulation はEU AI Office向けの有害な誘導・操作の評価を指し、ロボットのマニピュレーションではない。ページには題名しかなく、同機関に報告する立場でなければロボット評価のやり方は変わらない。"
+    },
+    "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian": {
+      "zh": "这是一期访谈播客而非研究，适合作为规划长期任务机器人时的背景参考，但没有提供可用来设定续航或韧性指标的数据。",
+      "en": "This is a podcast conversation rather than a study, useful background for teams planning long-term robot missions, but it gives no data to set endurance or resilience targets against.",
+      "ja": "研究ではなくポッドキャストの対談で、長期ミッション向けロボットを計画する際の背景知識にはなるが、耐久性やレジリエンスの目標値を決めるデータは含まれていない。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
