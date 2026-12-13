@@ -1,117 +1,129 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-12 23:40 UTC",
-  "window": "papers 2026-12-09 → 2026-12-13 · posts 2026-11-13 → 2026-12-13 (UTC)",
+  "date": "2026-12-14",
+  "generated": "2026-12-13 23:40 UTC",
+  "window": "papers 2026-12-10 → 2026-12-14 · posts 2026-11-14 → 2026-12-14 (UTC)",
   "window_detail": {
-    "day": "2026-12-13",
-    "papers_from": "2026-12-09",
-    "posts_from": "2026-11-13",
+    "day": "2026-12-14",
+    "papers_from": "2026-12-10",
+    "posts_from": "2026-11-14",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.17172",
-      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "url": "https://arxiv.org/abs/2612.17172",
-      "publisher": "arXiv 2612.17172",
+      "id": "arxiv:2612.17195",
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "url": "https://arxiv.org/abs/2612.17195",
+      "publisher": "arXiv 2612.17195",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-10",
       "lane": "simeval",
-      "score": 3.562,
+      "score": 2.94,
       "numbers": [
-        "45x",
-        "57.1%",
-        "3.8x"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "latency"
-      ],
-      "heat": 0.215,
-      "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context."
-    },
-    {
-      "id": "arxiv:2612.17071",
-      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-      "url": "https://arxiv.org/abs/2612.17071",
-      "publisher": "arXiv 2612.17071",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-10",
-      "lane": "simeval",
-      "score": 3.19,
-      "numbers": [
-        "50%"
+        "20%",
+        "64x",
+        "8x"
       ],
       "signals": [
         "numbers",
         "closed_loop"
       ],
       "heat": 0.0,
-      "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released."
+      "summary": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition. Hybrid systems theory accounts for shifted transition times with the saltation matrix, which in recent work was chained through open-loop trajectories. We extend this correction to closed-loop policies and show that it reduces to a local change in backpropagation at each transition, applying in principle to any method that differentiates through a simulator. Every quantity needed for the correction is extracted directly from MuJoCo MJX and inserted strictly in the backward pass, leaving the forward physics unchanged. We regularize the correction at grazing and resting contacts, and an ablation study was conducted to show that this regularization is necessary. We demonstrate the method on two commercial robots in simulation. On the Unitree Go1 quadruped and G1 humanoid, the short-horizon actor-critic algorithm (SHAC) reaches about 20% higher mean return with the corrected gradient than with the standard one, and none of its runs fail, against a quarter of the standard runs on the G1. It reaches similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC. Project page: https://mbrl-through-hybrid-transitions.netlify.app"
     },
     {
-      "id": "arxiv:2612.16256",
-      "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
-      "url": "https://arxiv.org/abs/2612.16256",
-      "publisher": "arXiv 2612.16256",
+      "id": "arxiv:2612.17206",
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "url": "https://arxiv.org/abs/2612.17206",
+      "publisher": "arXiv 2612.17206",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-10",
       "lane": "foundation",
-      "score": 2.95,
+      "score": 2.65,
       "numbers": [
-        "97.4%",
-        "81.0%",
-        "83.1%",
-        "84.0%"
+        "83.88%",
+        "82.34%",
+        "61.13%",
+        "21.28%"
       ],
       "signals": [
-        "numbers",
-        "real_robot"
+        "numbers"
       ],
       "heat": 0.0,
-      "summary": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control. Image pixels identify viewing rays rather than unique metric locations, whereas end-effector commands must resolve spatial relationships in the robot workspace. We present GeoAlign-WAM, a geometry-aware world action model that combines a pretrained video prior with pixel-aligned pointmaps in the robot base frame. RGB and pointmap features are encoded into compatible latent grids and concatenated along the spatial width dimension to jointly represent appearance, three-dimensional structure, and temporal evolution. An action expert predicts executable action chunks from the current multimodal context. A lightweight convolutional head reads the predicted future latent to produce an auxiliary action chunk, and a symmetric geometry-action alignment loss penalizes disagreement between the two predictions. Structured attention prevents the action branch from accessing future tokens, allowing the future-generation branch and auxiliary head to be removed at deployment. GeoAlign-WAM achieves 97.4% success on LIBERO, 81.0% on LIBERO-Plus, 83.1% on LIBERO-Occ, and 84.0% across three real-robot tasks. Compared with Fast WAM, mean success increases by 11.9 percentage points under occlusion and 13.3 points on the real robot. LIBERO-Plus results show substantial gains under camera shifts, although weaknesses remain under some language and lighting perturbations. Project page: https://lzrbit.github.io/GeoAlign-WAM/"
+      "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence."
     },
     {
-      "id": "arxiv:2612.16126",
-      "title": "Live Imitation: Robot Learning in Minutes",
-      "url": "https://arxiv.org/abs/2612.16126",
-      "publisher": "arXiv 2612.16126",
+      "id": "arxiv:2612.16392",
+      "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.16392",
+      "publisher": "arXiv 2612.16392",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-10",
-      "lane": "training",
-      "score": 2.95,
-      "numbers": [
-        "100%",
-        "69%"
-      ],
-      "signals": [
-        "numbers",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting offline demonstrations and then using online human interventions and experience to improve the policy with imitation or reinforcement learning (RL). We find that a strikingly simple algorithm, which we call live imitation, can improve both the time and sample efficiency of learning over more complex prior approaches. Its core principle is to update the policy as quickly as possible: performing gradient steps concurrently with intervention collection and deploying the latest weights at every policy query, even mid-episode. We start this process from a randomly initialized policy, bypassing offline demonstration collection and pretraining. When precise human corrections are hard to provide, the data collected during live imitation can also seed residual RL, again without offline data. Across nine real-world bimanual tasks, live imitation, with optional RL, reaches 88 to 100% success on seven tasks in 17 to 40 minutes from robot power-on, and 63 to 69% on the two hardest tasks within an hour. On three of the four tasks where we compare against prior methods, it reaches high success before they even begin online learning. With the same online learning time, live imitation, with optional RL, outperforms prior human-in-the-loop imitation and RL methods by 12 to 25 percentage points with comparable or fewer online samples, even though these past methods use significant offline data and training."
-    },
-    {
-      "id": "aws-physical-ai:9f8c335f6873",
-      "title": "Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS",
-      "url": "https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/",
-      "publisher": "AWS Physical AI Blog",
-      "source_id": "aws-physical-ai",
-      "evidence": "O",
-      "published": "2026-12-11",
-      "lane": "edge",
-      "score": 1.952,
+      "lane": "simeval",
+      "score": 2.47,
       "numbers": [],
       "signals": [
+        "closed_loop",
+        "real_robot",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it. This post shows how an edge-to-cloud loop built with NVIDIA DAQIRI (Data Acquisition for Integrated Real-time Instruments) and AWS lets labs keep up, a first step toward the autonomous lab. As NVIDIA describes, a particle collider keeps fewer than one […]"
+      "summary": "Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition. However, because reference estimation is decoupled from closed-loop control, even kinematically accurate video estimates frequently drift or lose balance during execution. We introduce TrackBack, a lightweight refinement module that improves the physical executability of humanoid reference motions by backpropagating closed-loop tracking dynamics through a differentiable world model. By locking the estimated root trajectory and refining only joint commands in a single forward pass, TrackBack reveals a striking physical mechanism: subtle reference joint edits alone can substantially improve executed root tracking and global path accuracy. Across real-world video benchmarks, non-RGB robot motions, and zero-shot transfer to an unseen controller, TrackBack achieves excellent performance at minimal pose cost and millisecond refinement latency. Together, these results demonstrate a practical, portable bridge from monocular video to physics-ready humanoid execution. Project page is available at TrackBack."
+    },
+    {
+      "id": "arxiv:2612.17024",
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.17024",
+      "publisher": "arXiv 2612.17024",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-10",
+      "lane": "safety",
+      "score": 2.255,
+      "numbers": [],
+      "signals": [
+        "closed_loop"
+      ],
+      "heat": 0.0,
+      "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate."
+    },
+    {
+      "id": "leiphone:aea2d053e401",
+      "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+      "url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-13",
+      "lane": "hardware",
+      "score": 2.215,
+      "numbers": [],
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。针对欧洲家庭普遍存在的长毛地毯深度清洁、复杂门槛越障等实际痛点，追觅扫地机围绕高速数字马达、仿生机械臂技术及仿生机械足越障等核心技术持续迭代，将前沿创新转化为贴合当地生活的实用体验，旗下产品也屡次斩获德国iF设计奖、德国红点设计大奖等国际权威奖项。 围绕高速数字马达、智能算法和仿生机械结构等核心技术，追觅扫地机持续推动技术研发与产品应用结合，并在全球市场拓展业务。 面对全球消费电子行业的结构性调整，追觅扫地机依托研发、供应链与全球渠道的高效协同，保持着稳健有序的发展节奏。目前，追觅扫地机不仅全面入驻欧洲主流电商平台与大型连锁商超，还在欧洲多国核心城市落地多家线下渠道，通过本地化团队的精细化运营，满足欧洲消费者从真机体验到售后维护的一体化需求。 在欧洲市场保持稳健的同时，追觅扫地机的全球化势能亦在北美等核心市场得到同步印证。以最新的北美“黑五”大促为例，追觅扫地机超13款机型进入美亚榜单TOP100，单型号销量突破2万台。依托持续的产品迭代与本地化运营体系，追觅扫地机正在全球智能清洁市场稳步拓展其长期价值。 雷峰网 雷峰网"
+    },
+    {
+      "id": "leiphone:0439ec624e62",
+      "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+      "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-13",
+      "lane": "hardware",
+      "score": 1.882,
+      "numbers": [],
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追觅扫地机通过持续的技术创新，逐步扩大欧洲市场份额，并在高端价格段建立优势。 从率先推出仿生机械臂技术，解决扫地机沿边清洁难题，到引入180°C蒸汽清洁技术，拓展家庭深度清洁场景，追觅扫地机不断以技术创新带动产品迭代，推动市场份额持续提升。 相较于单个季度的市场表现，前三季度的出货量与销售额双双位居欧洲第一，更能体现追觅扫地机在成熟市场的竞争韧性。这一成绩背后，是追觅扫地机多年技术创新、渠道建设和用户口碑积累所形成的市场基础。 雷峰网 雷峰网"
     }
   ],
   "lane_counts": {
@@ -119,23 +131,21 @@
     "data": 4,
     "training": 2,
     "simeval": 14,
-    "edge": 9,
-    "safety": 4,
+    "edge": 8,
+    "safety": 5,
     "systems": 2,
-    "hardware": 5
+    "hardware": 7
   },
   "evidence_mix": {
     "O": 7,
     "R": 27,
-    "M": 15
+    "M": 17
   },
   "fetch": {
-    "items": 548,
+    "items": 624,
     "attempted": 25,
-    "answered": 24,
-    "failed": [
-      "deepmind"
-    ],
+    "answered": 25,
+    "failed": [],
     "fallback": [],
     "unavailable": [],
     "robots_skipped": [],
@@ -161,14 +171,15 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 26,
+      "hn_stories": 18,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 67,
+      "arxiv": 43,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
+      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,

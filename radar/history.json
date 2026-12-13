@@ -815,15 +815,6 @@
       "date": "2026-11-13",
       "count": 7,
       "lanes": 4,
-      "urls": [
-        "https://arxiv.org/abs/2611.14257",
-        "https://arxiv.org/abs/2611.14432",
-        "https://arxiv.org/abs/2611.14365",
-        "https://arxiv.org/abs/2611.13690",
-        "https://github.com/google-deepmind/mujoco/releases/tag/4.0.1",
-        "https://www.leiphone.com/category/transportation/15g9g1m5ij7lvrse.html",
-        "https://www.leiphone.com/category/private/zldqiemmn9kxgnvw.html"
-      ],
       "failed": [],
       "fallback": [],
       "unavailable": [
@@ -2779,6 +2770,69 @@
           "safety": 0,
           "systems": 0,
           "hardware": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "count": 6,
+      "lanes": 4,
+      "urls": [
+        "https://arxiv.org/abs/2612.17195",
+        "https://arxiv.org/abs/2612.17206",
+        "https://arxiv.org/abs/2612.16392",
+        "https://arxiv.org/abs/2612.17024",
+        "https://www.leiphone.com/category/industrynews/dmgq6kgag1znxjxs.html",
+        "https://www.leiphone.com/category/industrynews/j1xzoalggoc7ia98.html"
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [],
+      "robots_reasons": {},
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": null,
+          "hot": null,
+          "event": "leiphone:aea2d053e401",
+          "event#2": "leiphone:0439ec624e62"
+        },
+        "unmet": [
+          "hot",
+          "official"
+        ]
+      },
+      "pool": {
+        "live": 190,
+        "eligible": 31,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 7,
+          "data": 1,
+          "training": 2,
+          "simeval": 10,
+          "edge": 2,
+          "safety": 1,
+          "systems": 3,
+          "hardware": 5
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 0,
+          "training": 0,
+          "simeval": 2,
+          "edge": 0,
+          "safety": 1,
+          "systems": 0,
+          "hardware": 2
         }
       }
     }

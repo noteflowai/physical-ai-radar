@@ -13,6 +13,236 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17195",
+      "url": "https://arxiv.org/abs/2612.17195",
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17195 · 2026-12-10<br><b>Key numbers</b>: 20% · 64x · 8x<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html\">Full radar for 2026-12-14</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.17195 · 2026-12-10\nKey numbers: 20% · 64x · 8x\nSignals: quantitative results · closed-loop success reported\n\nFirst-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.\n\nFull radar for 2026-12-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html",
+      "summary": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.",
+      "date_published": "2026-12-13T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.17195"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-14",
+        "id": "arxiv:2612.17195",
+        "url": "https://arxiv.org/abs/2612.17195",
+        "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+        "publisher": "arXiv 2612.17195",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-13T23:40:00Z",
+        "numbers": [
+          "20%",
+          "64x",
+          "8x"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop"
+        ],
+        "excerpt": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17206",
+      "url": "https://arxiv.org/abs/2612.17206",
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17206 · 2026-12-10<br><b>Key numbers</b>: 83.88% · 82.34% · 61.13% · 21.28%<br><b>Signals</b>: quantitative results</p>\n<blockquote>Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html\">Full radar for 2026-12-14</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.17206 · 2026-12-10\nKey numbers: 83.88% · 82.34% · 61.13% · 21.28%\nSignals: quantitative results\n\nLanguage-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.\n\nFull radar for 2026-12-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html",
+      "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
+      "date_published": "2026-12-13T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.17206"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-14",
+        "id": "arxiv:2612.17206",
+        "url": "https://arxiv.org/abs/2612.17206",
+        "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+        "publisher": "arXiv 2612.17206",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-13T23:40:00Z",
+        "numbers": [
+          "83.88%",
+          "82.34%",
+          "61.13%",
+          "21.28%"
+        ],
+        "signals": [
+          "numbers"
+        ],
+        "excerpt": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16392",
+      "url": "https://arxiv.org/abs/2612.16392",
+      "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.16392 · 2026-12-10<br><b>Signals</b>: closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html\">Full radar for 2026-12-14</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.16392 · 2026-12-10\nSignals: closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nRecovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition.\n\nFull radar for 2026-12-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html",
+      "summary": "Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition.",
+      "date_published": "2026-12-13T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.16392"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-14",
+        "id": "arxiv:2612.16392",
+        "url": "https://arxiv.org/abs/2612.16392",
+        "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+        "publisher": "arXiv 2612.16392",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-13T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "closed_loop",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17024",
+      "url": "https://arxiv.org/abs/2612.17024",
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "content_html": "<p><b>Lane</b>: Safety, permissions &amp; compliance<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17024 · 2026-12-10<br><b>Signals</b>: closed-loop success reported</p>\n<blockquote>Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html\">Full radar for 2026-12-14</a></p>",
+      "content_text": "Lane: Safety, permissions & compliance\nEvidence: [R]\nSource: arXiv 2612.17024 · 2026-12-10\nSignals: closed-loop success reported\n\nVision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging.\n\nFull radar for 2026-12-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html",
+      "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging.",
+      "date_published": "2026-12-13T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.17024"
+        }
+      ],
+      "tags": [
+        "Safety, permissions & compliance",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-14",
+        "id": "arxiv:2612.17024",
+        "url": "https://arxiv.org/abs/2612.17024",
+        "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+        "publisher": "arXiv 2612.17024",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "safety",
+        "published": "2026-12-10",
+        "radar_published": "2026-12-13T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "closed_loop"
+        ],
+        "excerpt": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:aea2d053e401",
+      "url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+      "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-13<br><b>Signals</b>: quantitative results · industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html\">Full radar for 2026-12-14</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-13\nSignals: quantitative results · industry event (funding, M&A, listing, production, policy)\n\n近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。\n\nFull radar for 2026-12-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html",
+      "summary": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。",
+      "date_published": "2026-12-13T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-14",
+        "id": "leiphone:aea2d053e401",
+        "url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+        "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-13",
+        "radar_published": "2026-12-13T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "numbers",
+          "industry_event"
+        ],
+        "excerpt": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:0439ec624e62",
+      "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+      "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-13<br><b>Signals</b>: quantitative results · industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html\">Full radar for 2026-12-14</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-13\nSignals: quantitative results · industry event (funding, M&A, listing, production, policy)\n\n近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。\n\nFull radar for 2026-12-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html",
+      "summary": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。",
+      "date_published": "2026-12-13T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-14",
+        "id": "leiphone:0439ec624e62",
+        "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+        "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-13",
+        "radar_published": "2026-12-13T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "numbers",
+          "industry_event"
+        ],
+        "excerpt": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。"
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17172",
       "url": "https://arxiv.org/abs/2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
@@ -3656,244 +3886,6 @@
           "industry_event"
         ],
         "excerpt": "China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.36267",
-      "url": "https://arxiv.org/abs/2611.36267",
-      "title": "Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.36267 · 2026-11-26<br><b>Key numbers</b>: 50 episodes · 68.6% · 78% · 72%<br><b>Signals</b>: quantitative results · closed-loop success reported · open code or weights · latency or control-rate numbers</p>\n<blockquote>Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2611.36267 · 2026-11-26\nKey numbers: 50 episodes · 68.6% · 78% · 72%\nSignals: quantitative results · closed-loop success reported · open code or weights · latency or control-rate numbers\n\nInference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
-      "summary": "Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop.",
-      "date_published": "2026-11-30T09:59:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.36267"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-30",
-        "id": "arxiv:2611.36267",
-        "url": "https://arxiv.org/abs/2611.36267",
-        "title": "Do Inference Optimisations Survive the Closed Loop? A Cross-Layer Time-Budget Analysis of SmolVLA with Jetson Orin Nano Inference",
-        "publisher": "arXiv 2611.36267",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "edge",
-        "published": "2026-11-26",
-        "radar_published": "2026-11-30T09:59:00Z",
-        "numbers": [
-          "50 episodes",
-          "68.6%",
-          "78%",
-          "72%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "open_release",
-          "latency"
-        ],
-        "excerpt": "Inference optimisations for vision-language-action (VLA) policies are often measured at a component or policy-call boundary, although deployment outcomes depend on whether those gains survive remote execution and the closed loop."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.35934",
-      "url": "https://arxiv.org/abs/2611.35934",
-      "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.35934 · 2026-11-26<br><b>Key numbers</b>: 57% · 52%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2611.35934 · 2026-11-26\nKey numbers: 57% · 52%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nGeneral-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
-      "summary": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.",
-      "date_published": "2026-11-30T09:59:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.35934"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-30",
-        "id": "arxiv:2611.35934",
-        "url": "https://arxiv.org/abs/2611.35934",
-        "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
-        "publisher": "arXiv 2611.35934",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-11-26",
-        "radar_published": "2026-11-30T09:59:00Z",
-        "numbers": [
-          "57%",
-          "52%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.37025",
-      "url": "https://arxiv.org/abs/2611.37025",
-      "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.37025 · 2026-11-27<br><b>Key numbers</b>: 74.3% · 69.4%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2611.37025 · 2026-11-27\nKey numbers: 74.3% · 69.4%\nSignals: quantitative results · real-robot experiments\n\nHumanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
-      "summary": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing.",
-      "date_published": "2026-11-30T09:59:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.37025"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-30",
-        "id": "arxiv:2611.37025",
-        "url": "https://arxiv.org/abs/2611.37025",
-        "title": "Predicting Body-Part Engagement for Humanoid Loco-Manipulation",
-        "publisher": "arXiv 2611.37025",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-11-27",
-        "radar_published": "2026-11-30T09:59:00Z",
-        "numbers": [
-          "74.3%",
-          "69.4%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot"
-        ],
-        "excerpt": "Humanoid loco-manipulation requires the torso, arms, wrists, hands and base to coordinate their motions throughout a task, with each part serving a distinct role and following its own timing."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2611.35867",
-      "url": "https://arxiv.org/abs/2611.35867",
-      "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2611.35867 · 2026-11-26<br><b>Key numbers</b>: 89.2% · 37.9% · 75.0%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2611.35867 · 2026-11-26\nKey numbers: 89.2% · 37.9% · 75.0%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nImitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
-      "summary": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness.",
-      "date_published": "2026-11-30T09:59:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2611.35867"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-30",
-        "id": "arxiv:2611.35867",
-        "url": "https://arxiv.org/abs/2611.35867",
-        "title": "GeoAlign: Distilling Geometric Priors for Real-Time Robot Manipulation",
-        "publisher": "arXiv 2611.35867",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-11-26",
-        "radar_published": "2026-11-30T09:59:00Z",
-        "numbers": [
-          "89.2%",
-          "37.9%",
-          "75.0%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "latency"
-        ],
-        "excerpt": "Imitation-learning policies for robotic manipulation largely rely on 2D visual representations with limited spatial awareness."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:ed8732d603a3",
-      "url": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
-      "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-11-30<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-11-30\nSignals: industry event (funding, M&A, listing, production, policy)\n\n2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
-      "summary": "2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。",
-      "date_published": "2026-11-30T09:59:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-30",
-        "id": "leiphone:ed8732d603a3",
-        "url": "https://www.leiphone.com/category/transportation/dK0PSHXeWuw1DEAR.html",
-        "title": "小鹏IRON在广州车展正式“上岗”，计划明年下半年全球上市",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "hardware",
-        "published": "2026-11-30",
-        "radar_published": "2026-11-30T09:59:00Z",
-        "numbers": [],
-        "signals": [
-          "industry_event"
-        ],
-        "excerpt": "2026年11月27日，第二十四届广州国际汽车展览会正式开幕，小鹏集团以“Physical AI For All”为主题重磅亮相，将「物理AI科技馆」搬进广州车展17.2馆现场。 本次车展，8台小鹏高阶通用人形机器人IRON首次公开亮相，正式在小鹏展台“上岗”，与公众近距离互动。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:1a56d00f34f0",
-      "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
-      "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
-      "content_html": "<p><b>Lane</b>: Systems &amp; orchestration (long-horizon / multi-policy)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-11-30</p>\n<blockquote>导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html\">Full radar for 2026-11-30</a></p>",
-      "content_text": "Lane: Systems & orchestration (long-horizon / multi-policy)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-11-30\n\n导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。\n\nFull radar for 2026-11-30: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-11-30.en.html",
-      "summary": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。",
-      "date_published": "2026-11-30T09:59:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Systems & orchestration (long-horizon / multi-policy)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-11-30",
-        "id": "leiphone:1a56d00f34f0",
-        "url": "https://www.leiphone.com/category/aijuejinzhi/pwdtzfNlrT3ZITRs.html",
-        "title": "第二十八届中国国际高新技术成果交易会AI 先锋论坛之主论坛：“大模型与智能体行业前沿应用论坛”成功举办",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "systems",
-        "published": "2026-11-30",
-        "radar_published": "2026-11-30T09:59:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "导语：模型能力只是起点，行业知识、业务流程与工程体系，决定AI能否真正创造产业价值。机器人在展台完成一次抓取，和它在仓库里连续处理不同尺寸的货箱，是两回事。"
       }
     }
   ]

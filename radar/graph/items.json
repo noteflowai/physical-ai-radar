@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-14",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -11132,6 +11132,116 @@
       ],
       "numbers": [],
       "excerpt": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it."
+    },
+    {
+      "id": "arxiv:2612.17195",
+      "date": "2026-12-14",
+      "published": "2026-12-10",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17195",
+      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "url": "https://arxiv.org/abs/2612.17195",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "20%",
+        "64x",
+        "8x"
+      ],
+      "excerpt": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator."
+    },
+    {
+      "id": "arxiv:2612.17206",
+      "date": "2026-12-14",
+      "published": "2026-12-10",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17206",
+      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+      "url": "https://arxiv.org/abs/2612.17206",
+      "signals": [
+        "numbers"
+      ],
+      "numbers": [
+        "83.88%",
+        "82.34%",
+        "61.13%",
+        "21.28%"
+      ],
+      "excerpt": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences."
+    },
+    {
+      "id": "arxiv:2612.16392",
+      "date": "2026-12-14",
+      "published": "2026-12-10",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.16392",
+      "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.16392",
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition."
+    },
+    {
+      "id": "arxiv:2612.17024",
+      "date": "2026-12-14",
+      "published": "2026-12-10",
+      "lane": "safety",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17024",
+      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.17024",
+      "signals": [
+        "closed_loop"
+      ],
+      "numbers": [],
+      "excerpt": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging."
+    },
+    {
+      "id": "leiphone:aea2d053e401",
+      "date": "2026-12-14",
+      "published": "2026-12-13",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
+      "url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。"
+    },
+    {
+      "id": "leiphone:0439ec624e62",
+      "date": "2026-12-14",
+      "published": "2026-12-13",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
+      "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。"
     }
   ]
 }

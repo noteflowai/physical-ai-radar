@@ -60,31 +60,33 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-13
+### Today's radar · 2026-12-14
 
-`Generated: 2026-12-12 23:40 UTC` ｜ `Window: papers 2026-12-09 → 2026-12-13 · posts 2026-11-13 → 2026-12-13 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-13 23:40 UTC` ｜ `Window: papers 2026-12-10 → 2026-12-14 · posts 2026-11-14 → 2026-12-14 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>`45x`&nbsp; `57.1%`&nbsp; `3.8x`<br><sub>Simulation & evaluation · arXiv 2612.17172 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071)**<br>`50%`<br><sub>Simulation & evaluation · arXiv 2612.17071 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior](https://arxiv.org/abs/2612.16256)**<br>`97.4%`&nbsp; `81.0%`&nbsp; `83.1%`<br><sub>Foundation models · arXiv 2612.16256 · 2026‑12‑10</sub> |
-| 04<br>🔵&nbsp;`R` | **[Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126)**<br>`100%`&nbsp; `69%`<br><sub>Training & self-improvement · arXiv 2612.16126 · 2026‑12‑10</sub> |
-| 05<br>🟢&nbsp;`O` | **[Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS](https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/)**<br><sub>Edge & real-time · AWS Physical AI Blog · 2026‑12‑11</sub> |
+| 01<br>🔵&nbsp;`R` | **[Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195)**<br>`20%`&nbsp; `64x`&nbsp; `8x`<br><sub>Simulation & evaluation · arXiv 2612.17195 · 2026‑12‑10</sub> |
+| 02<br>🔵&nbsp;`R` | **[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)**<br>`83.88%`&nbsp; `82.34%`&nbsp; `61.13%`<br><sub>Foundation models · arXiv 2612.17206 · 2026‑12‑10</sub> |
+| 03<br>🔵&nbsp;`R` | **[TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)**<br><sub>Simulation & evaluation · arXiv 2612.16392 · 2026‑12‑10</sub> |
+| 04<br>🔵&nbsp;`R` | **[DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)**<br><sub>Safety, permissions & compliance · arXiv 2612.17024 · 2026‑12‑10</sub> |
+| 05<br>🟡&nbsp;`M` | **[IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 06<br>🟡&nbsp;`M` | **[2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑13</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–05</summary>
+<details><summary><b>Why it matters</b> · 01–06</summary>
 
-1. **PyRUA-Coder 1.0** — `AI draft` If a reasoning agent is too slow to drive your robot in real time, the authors claim 18-45x lower token consumption and 57.1% success, but the page does not say on which tasks or hardware, so treat it as a lead to verify.
-2. **DriveVerse** — `AI draft` Before adopting controllable video generation as an interactive driving simulator, note that the page quotes success rates of only 20-50% without saying which system or setting they describe; check in the paper whether that is the baseline gap it targets.
-3. **GeoAlign-WAM** — `AI draft` For manipulation stacks built on video foundation priors, the authors argue image prediction does not tie scene geometry to Cartesian control; their self-reported 97.4% on LIBERO drops to 81.0% on LIBERO-Plus and 83.1% on LIBERO-Occ, and that gap is what to weigh.
-4. **Live Imitation** — `AI draft` If wall-clock time is what stalls each new manipulation task, this preprint optimises for time rather than sample efficiency and self-reports 88-100% success on seven evaluations and 63-69% on two others, though the page does not show the training time itself.
-5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — `AI draft` For labs whose instruments produce data faster than they can collect, store or analyse it, this first-party AWS and NVIDIA post offers a reference architecture, but the page gives no figures, so ask for measured throughput and latency before committing.
+1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+2. **Warp Your View, Rethink Your Action** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+3. **TrackBack** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+4. **DoS-VLA** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch what it changes for certification and deployment approval.
+5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
+6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-13.en.md)** · [Weekly roundup ›](radar/weekly/2026-W50.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-14.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

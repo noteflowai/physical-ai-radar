@@ -60,31 +60,33 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-13
+### 本日のレーダー · 2026-12-14
 
-`生成時刻: 2026-12-12 23:40 UTC` ｜ `対象期間: 論文 2026-12-09 → 2026-12-13 · ブログ・報道 2026-11-13 → 2026-12-13 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-13 23:40 UTC` ｜ `対象期間: 論文 2026-12-10 → 2026-12-14 · ブログ・報道 2026-11-14 → 2026-12-14 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>`45x`&nbsp; `57.1%`&nbsp; `3.8x`<br><sub>シミュレーションと評価 · arXiv 2612.17172 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071)**<br>`50%`<br><sub>シミュレーションと評価 · arXiv 2612.17071 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior](https://arxiv.org/abs/2612.16256)**<br>`97.4%`&nbsp; `81.0%`&nbsp; `83.1%`<br><sub>基盤モデル · arXiv 2612.16256 · 2026‑12‑10</sub> |
-| 04<br>🔵&nbsp;`R` | **[Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126)**<br>`100%`&nbsp; `69%`<br><sub>学習と自己改善 · arXiv 2612.16126 · 2026‑12‑10</sub> |
-| 05<br>🟢&nbsp;`O` | **[Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS](https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/)**<br><sub>エッジとリアルタイム · AWS Physical AI Blog · 2026‑12‑11</sub> |
+| 01<br>🔵&nbsp;`R` | **[Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195)**<br>`20%`&nbsp; `64x`&nbsp; `8x`<br><sub>シミュレーションと評価 · arXiv 2612.17195 · 2026‑12‑10</sub> |
+| 02<br>🔵&nbsp;`R` | **[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)**<br>`83.88%`&nbsp; `82.34%`&nbsp; `61.13%`<br><sub>基盤モデル · arXiv 2612.17206 · 2026‑12‑10</sub> |
+| 03<br>🔵&nbsp;`R` | **[TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)**<br><sub>シミュレーションと評価 · arXiv 2612.16392 · 2026‑12‑10</sub> |
+| 04<br>🔵&nbsp;`R` | **[DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)**<br><sub>安全・権限・コンプライアンス · arXiv 2612.17024 · 2026‑12‑10</sub> |
+| 05<br>🟡&nbsp;`M` | **[IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 06<br>🟡&nbsp;`M` | **[2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑13</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–05</summary>
+<details><summary><b>重要な理由</b> · 01–06</summary>
 
-1. **PyRUA-Coder 1.0** — `AI 下書き` 推論型エージェントでロボットを動かしたいが実時間性が足りないチームには、著者がトークン消費18-45x削減と成功率57.1%を自己申告している点が手がかりになるが、どのタスク・ハードウェアでの値かはページからは読み取れない。
-2. **DriveVerse** — `AI 下書き` 制御可能な動画生成を対話型の運転シミュレータとして採用する前に、ページが「わずか20-50%」という成功率を、どのシステム・条件の値か示さずに引用している点に注意し、それが著者の解こうとする既存手法の限界なのかを原文で確かめたい。
-3. **GeoAlign-WAM** — `AI 下書き` 動画基盤モデルの事前知識で操作方策を組むなら、画像予測だけではシーン幾何とデカルト空間の制御が結び付かないという著者の指摘が要点で、自己申告のLIBERO 97.4%がLIBERO-Plusで81.0%、LIBERO-Occで83.1%に下がる差を重く見るべきだ。
-4. **Live Imitation** — `AI 下書き` 新しい操作タスクのたびに実時間の学習コストが律速になっているなら、このプレプリントはサンプル効率ではなく時間効率を狙い、7件で88-100%、残り2件で63-69%の成功率を自己申告しているが、学習に実際何分かかったかはページに出ていない。
-5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — `AI 下書き` 装置のデータ生成が収集・保存・解析の能力を上回るラボにとって、AWSとNVIDIAによるこの一次情報は構成の参考になるが、ページに定量データはなく、採用前に実測のスループットと遅延を確認すべきだ。
+1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **Warp Your View, Rethink Your Action** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+3. **TrackBack** — 査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+4. **DoS-VLA** — 査読前のプレプリント。本文に実機での結果、定量データの記載なし。認証や導入承認に何が変わるかに注目。
+5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。
+6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-13.ja.md)** · [週間まとめ ›](radar/weekly/2026-W50.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-14.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

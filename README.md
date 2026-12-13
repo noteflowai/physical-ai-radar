@@ -62,31 +62,33 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-13
+### 今日雷达 · 2026-12-14
 
-`生成时间: 2026-12-12 23:40 UTC` ｜ `统计窗口: 论文 2026-12-09 → 2026-12-13 · 博客与报道 2026-11-13 → 2026-12-13 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-13 23:40 UTC` ｜ `统计窗口: 论文 2026-12-10 → 2026-12-14 · 博客与报道 2026-11-14 → 2026-12-14 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent](https://arxiv.org/abs/2612.17172)**<br>`45x`&nbsp; `57.1%`&nbsp; `3.8x`<br><sub>仿真与评测 · arXiv 2612.17172 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](https://arxiv.org/abs/2612.17071)**<br>`50%`<br><sub>仿真与评测 · arXiv 2612.17071 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior](https://arxiv.org/abs/2612.16256)**<br>`97.4%`&nbsp; `81.0%`&nbsp; `83.1%`<br><sub>基座模型 · arXiv 2612.16256 · 2026‑12‑10</sub> |
-| 04<br>🔵&nbsp;`R` | **[Live Imitation: Robot Learning in Minutes](https://arxiv.org/abs/2612.16126)**<br>`100%`&nbsp; `69%`<br><sub>训练与自我改进 · arXiv 2612.16126 · 2026‑12‑10</sub> |
-| 05<br>🟢&nbsp;`O` | **[Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS](https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/)**<br><sub>边缘与实时性 · AWS Physical AI Blog · 2026‑12‑11</sub> |
+| 01<br>🔵&nbsp;`R` | **[Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195)**<br>`20%`&nbsp; `64x`&nbsp; `8x`<br><sub>仿真与评测 · arXiv 2612.17195 · 2026‑12‑10</sub> |
+| 02<br>🔵&nbsp;`R` | **[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)**<br>`83.88%`&nbsp; `82.34%`&nbsp; `61.13%`<br><sub>基座模型 · arXiv 2612.17206 · 2026‑12‑10</sub> |
+| 03<br>🔵&nbsp;`R` | **[TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)**<br><sub>仿真与评测 · arXiv 2612.16392 · 2026‑12‑10</sub> |
+| 04<br>🔵&nbsp;`R` | **[DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)**<br><sub>安全、权限与合规 · arXiv 2612.17024 · 2026‑12‑10</sub> |
+| 05<br>🟡&nbsp;`M` | **[IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 06<br>🟡&nbsp;`M` | **[2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑13</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–05</summary>
+<details><summary><b>为什么重要</b> · 01–06</summary>
 
-1. **PyRUA-Coder 1.0** — `AI 起草` 想让推理型 agent 驱动机器人又不拖慢实时执行的团队可以留意：作者自报 token 消耗降低 18-45x、成功率 57.1%，但页面未说明在哪些任务和硬件上测得，只能当作待核实的线索。
-2. **DriveVerse** — `AI 起草` 打算把可控视频生成当作交互式驾驶仿真器的团队，应注意页面引用了“仅 20-50%”的成功率却没说明对应哪个系统或场景；采用前先读原文确认这是不是作者要解决的基线缺口。
-3. **GeoAlign-WAM** — `AI 起草` 基于视频基座先验做操作策略的团队值得一看：作者认为图像预测本身不约束场景几何与笛卡尔控制的关系，自报 LIBERO 97.4%，但在 LIBERO-Plus 和 LIBERO-Occ 上降到 81.0% 和 83.1%，鲁棒性落差才是该看的数。
-4. **Live Imitation** — `AI 起草` 如果新操作任务的瓶颈在训练所耗的实际时间，这篇预印本把目标从样本效率转向时间效率，并自报七项上 88-100%、另两项上 63-69% 的成功率；页面没有给出训练实际用了多久。
-5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — `AI 起草` 仪器产数快于采集、存储和分析能力的实验室，可以把这篇 AWS 与 NVIDIA 的一手文章当作架构参考，但页面没有任何量化数据，定方案前应先要到实测吞吐和延迟。
+1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
+2. **Warp Your View, Rethink Your Action** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果。关注它能否减少新任务或新本体所需的数据。
+3. **TrackBack** — 预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+4. **DoS-VLA** — 预印本，尚未经过同行评审；原文未提及真机结果、量化数据。关注它对认证和上线审批意味着什么。
+5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。
+6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-13.zh.md)** · [每周汇总 ›](radar/weekly/2026-W50.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-14.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
