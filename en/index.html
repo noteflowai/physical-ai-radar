@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17172" rel="noopener" target="_blank">PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</a></h3>
 <p class="figure"><strong>45x</strong><span class="context">“sized reasoning agent with 18-45x lower token consumption”</span></p><p class="chips"><span class="chip">57.1%</span><span class="chip">3.8x</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If a reasoning agent is too slow to drive your robot in real time, the authors claim 18-45x lower token consumption and 57.1% success, but the page does not say on which tasks or hardware, so treat it as a lead to verify.</p>
 <p class="excerpt">Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17071" rel="noopener" target="_blank">DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation</a></h3>
 <p class="figure"><strong>50%</strong><span class="context">“success rates of only 20--50%”</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Before adopting controllable video generation as an interactive driving simulator, note that the page quotes success rates of only 20-50% without saying which system or setting they describe; check in the paper whether that is the baseline gap it targets.</p>
 <p class="excerpt">Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16256" rel="noopener" target="_blank">GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior</a></h3>
 <p class="figure"><strong>97.4%</strong><span class="context">“GeoAlign-WAM achieves 97.4% success on LIBERO”</span></p><p class="chips"><span class="chip">81.0%</span><span class="chip">83.1%</span><span class="chip">84.0%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> For manipulation stacks built on video foundation priors, the authors argue image prediction does not tie scene geometry to Cartesian control; their self-reported 97.4% on LIBERO drops to 81.0% on LIBERO-Plus and 83.1% on LIBERO-Occ, and that gap is what to weigh.</p>
 <p class="excerpt">Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16126" rel="noopener" target="_blank">Live Imitation: Robot Learning in Minutes</a></h3>
 <p class="figure"><strong>100%</strong><span class="context">“reaches 88 to 100% success on seven”</span></p><p class="chips"><span class="chip">69%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.</p>
+<p class="why"><span class="draft">AI draft</span> If wall-clock time is what stalls each new manipulation task, this preprint optimises for time rather than sample efficiency and self-reports 88-100% success on seven evaluations and 63-69% on two others, though the page does not show the training time itself.</p>
 <p class="excerpt">Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li></ul>
 <footer>
@@ -159,7 +159,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/" rel="noopener" target="_blank">Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> For labs whose instruments produce data faster than they can collect, store or analyse it, this first-party AWS and NVIDIA post offers a reference architecture, but the page gives no figures, so ask for measured throughput and latency before committing.</p>
 <p class="excerpt">Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.</p>
 <ul class="signals"><li>latency or control-rate numbers</li></ul>
 <footer>

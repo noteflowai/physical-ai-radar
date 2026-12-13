@@ -1,0 +1,43 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-13",
+  "generated": "2026-12-13 13:41 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.17172": {
+      "zh": "想让推理型 agent 驱动机器人又不拖慢实时执行的团队可以留意：作者自报 token 消耗降低 18-45x、成功率 57.1%，但页面未说明在哪些任务和硬件上测得，只能当作待核实的线索。",
+      "en": "If a reasoning agent is too slow to drive your robot in real time, the authors claim 18-45x lower token consumption and 57.1% success, but the page does not say on which tasks or hardware, so treat it as a lead to verify.",
+      "ja": "推論型エージェントでロボットを動かしたいが実時間性が足りないチームには、著者がトークン消費18-45x削減と成功率57.1%を自己申告している点が手がかりになるが、どのタスク・ハードウェアでの値かはページからは読み取れない。"
+    },
+    "https://arxiv.org/abs/2612.17071": {
+      "zh": "打算把可控视频生成当作交互式驾驶仿真器的团队，应注意页面引用了“仅 20-50%”的成功率却没说明对应哪个系统或场景；采用前先读原文确认这是不是作者要解决的基线缺口。",
+      "en": "Before adopting controllable video generation as an interactive driving simulator, note that the page quotes success rates of only 20-50% without saying which system or setting they describe; check in the paper whether that is the baseline gap it targets.",
+      "ja": "制御可能な動画生成を対話型の運転シミュレータとして採用する前に、ページが「わずか20-50%」という成功率を、どのシステム・条件の値か示さずに引用している点に注意し、それが著者の解こうとする既存手法の限界なのかを原文で確かめたい。"
+    },
+    "https://arxiv.org/abs/2612.16256": {
+      "zh": "基于视频基座先验做操作策略的团队值得一看：作者认为图像预测本身不约束场景几何与笛卡尔控制的关系，自报 LIBERO 97.4%，但在 LIBERO-Plus 和 LIBERO-Occ 上降到 81.0% 和 83.1%，鲁棒性落差才是该看的数。",
+      "en": "For manipulation stacks built on video foundation priors, the authors argue image prediction does not tie scene geometry to Cartesian control; their self-reported 97.4% on LIBERO drops to 81.0% on LIBERO-Plus and 83.1% on LIBERO-Occ, and that gap is what to weigh.",
+      "ja": "動画基盤モデルの事前知識で操作方策を組むなら、画像予測だけではシーン幾何とデカルト空間の制御が結び付かないという著者の指摘が要点で、自己申告のLIBERO 97.4%がLIBERO-Plusで81.0%、LIBERO-Occで83.1%に下がる差を重く見るべきだ。"
+    },
+    "https://arxiv.org/abs/2612.16126": {
+      "zh": "如果新操作任务的瓶颈在训练所耗的实际时间，这篇预印本把目标从样本效率转向时间效率，并自报七项上 88-100%、另两项上 63-69% 的成功率；页面没有给出训练实际用了多久。",
+      "en": "If wall-clock time is what stalls each new manipulation task, this preprint optimises for time rather than sample efficiency and self-reports 88-100% success on seven evaluations and 63-69% on two others, though the page does not show the training time itself.",
+      "ja": "新しい操作タスクのたびに実時間の学習コストが律速になっているなら、このプレプリントはサンプル効率ではなく時間効率を狙い、7件で88-100%、残り2件で63-69%の成功率を自己申告しているが、学習に実際何分かかったかはページに出ていない。"
+    },
+    "https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws": {
+      "zh": "仪器产数快于采集、存储和分析能力的实验室，可以把这篇 AWS 与 NVIDIA 的一手文章当作架构参考，但页面没有任何量化数据，定方案前应先要到实测吞吐和延迟。",
+      "en": "For labs whose instruments produce data faster than they can collect, store or analyse it, this first-party AWS and NVIDIA post offers a reference architecture, but the page gives no figures, so ask for measured throughput and latency before committing.",
+      "ja": "装置のデータ生成が収集・保存・解析の能力を上回るラボにとって、AWSとNVIDIAによるこの一次情報は構成の参考になるが、ページに定量データはなく、採用前に実測のスループットと遅延を確認すべきだ。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

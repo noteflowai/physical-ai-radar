@@ -76,11 +76,11 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **PyRUA-Coder 1.0** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-2. **DriveVerse** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-3. **GeoAlign-WAM** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-4. **Live Imitation** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.
-5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+1. **PyRUA-Coder 1.0** — `AI draft` If a reasoning agent is too slow to drive your robot in real time, the authors claim 18-45x lower token consumption and 57.1% success, but the page does not say on which tasks or hardware, so treat it as a lead to verify.
+2. **DriveVerse** — `AI draft` Before adopting controllable video generation as an interactive driving simulator, note that the page quotes success rates of only 20-50% without saying which system or setting they describe; check in the paper whether that is the baseline gap it targets.
+3. **GeoAlign-WAM** — `AI draft` For manipulation stacks built on video foundation priors, the authors argue image prediction does not tie scene geometry to Cartesian control; their self-reported 97.4% on LIBERO drops to 81.0% on LIBERO-Plus and 83.1% on LIBERO-Occ, and that gap is what to weigh.
+4. **Live Imitation** — `AI draft` If wall-clock time is what stalls each new manipulation task, this preprint optimises for time rather than sample efficiency and self-reports 88-100% success on seven evaluations and 63-69% on two others, though the page does not show the training time itself.
+5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — `AI draft` For labs whose instruments produce data faster than they can collect, store or analyse it, this first-party AWS and NVIDIA post offers a reference architecture, but the page gives no figures, so ask for measured throughput and latency before committing.
 
 </details>
 

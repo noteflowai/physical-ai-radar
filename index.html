@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17172" rel="noopener" target="_blank">PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</a></h3>
 <p class="figure"><strong>45x</strong><span class="context">“sized reasoning agent with 18-45x lower token consumption”</span></p><p class="chips"><span class="chip">57.1%</span><span class="chip">3.8x</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 想让推理型 agent 驱动机器人又不拖慢实时执行的团队可以留意：作者自报 token 消耗降低 18-45x、成功率 57.1%，但页面未说明在哪些任务和硬件上测得，只能当作待核实的线索。</p>
 <p class="excerpt">Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17071" rel="noopener" target="_blank">DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation</a></h3>
 <p class="figure"><strong>50%</strong><span class="context">“success rates of only 20--50%”</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 打算把可控视频生成当作交互式驾驶仿真器的团队，应注意页面引用了“仅 20-50%”的成功率却没说明对应哪个系统或场景；采用前先读原文确认这是不是作者要解决的基线缺口。</p>
 <p class="excerpt">Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16256" rel="noopener" target="_blank">GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior</a></h3>
 <p class="figure"><strong>97.4%</strong><span class="context">“GeoAlign-WAM achieves 97.4% success on LIBERO”</span></p><p class="chips"><span class="chip">81.0%</span><span class="chip">83.1%</span><span class="chip">84.0%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 基于视频基座先验做操作策略的团队值得一看：作者认为图像预测本身不约束场景几何与笛卡尔控制的关系，自报 LIBERO 97.4%，但在 LIBERO-Plus 和 LIBERO-Occ 上降到 81.0% 和 83.1%，鲁棒性落差才是该看的数。</p>
 <p class="excerpt">Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16126" rel="noopener" target="_blank">Live Imitation: Robot Learning in Minutes</a></h3>
 <p class="figure"><strong>100%</strong><span class="context">“reaches 88 to 100% success on seven”</span></p><p class="chips"><span class="chip">69%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注提升在训练任务之外是否依然成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果新操作任务的瓶颈在训练所耗的实际时间，这篇预印本把目标从样本效率转向时间效率，并自报七项上 88-100%、另两项上 63-69% 的成功率；页面没有给出训练实际用了多久。</p>
 <p class="excerpt">Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -159,7 +159,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/" rel="noopener" target="_blank">Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 仪器产数快于采集、存储和分析能力的实验室，可以把这篇 AWS 与 NVIDIA 的一手文章当作架构参考，但页面没有任何量化数据，定方案前应先要到实测吞吐和延迟。</p>
 <p class="excerpt">Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.</p>
 <ul class="signals"><li>含延迟或控制频率</li></ul>
 <footer>
