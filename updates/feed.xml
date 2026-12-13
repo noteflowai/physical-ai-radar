@@ -5,6 +5,13 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when a promptfoo result row's vars is not a JSON object instead of crashing</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.9/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.9/</guid>
+      <description>evalarc diff now rejects a promptfoo export in which a result row's vars is a truthy value that is not a JSON object, such as ["x"], "x" or 5. The loader no longer crashes with AttributeError. The check is in the existing per-row validation loop in _promptfoo() in src/evalarc/results_diff.py, directly after the testCase check. It raises the existing promptfoo row error, which names results.results[N].vars and its JSON type (for example "must be an object (got array)"). The CLI diff command returns exit code 2 and prints that message on stderr. When vars is absent, null, an empty object or another falsy value, the file loads as it did before. docs/ci-gate.md (Exit codes) now lists a promptfoo result row whose `vars` is not an object among the exit-2 malformed inputs. The controller ran the checks; I ran nothing. In the acceptance-before run, tests/test_feature_49b98157e283.py exited 1 with 6 failed and 5 passed. Its log shows the AttributeError at results_diff.py:827 and the missing docs phrase, which is the pre-fix behavior. On candidate commit 55ab8cd, every command exited 0: that test file, the full pytest suite, ruff check, ruff format --check, scripts/build_site.py and scripts/check_site.cjs. An earlier attempt had failed ruff format --check on the new test file. That check now passes.</description>
+      <pubDate>Sun, 13 Dec 2026 18:30:25 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when an Inspect log's eval.config is not an object instead of crashing</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.8/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.8/</guid>
