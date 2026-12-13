@@ -78,11 +78,11 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–05</summary>
 
-1. **PyRUA-Coder 1.0** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
-2. **DriveVerse** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
-3. **GeoAlign-WAM** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。
-4. **Live Imitation** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注提升在训练任务之外是否依然成立。
-5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — 一手官方发布；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+1. **PyRUA-Coder 1.0** — `AI 起草` 想让推理型 agent 驱动机器人又不拖慢实时执行的团队可以留意：作者自报 token 消耗降低 18-45x、成功率 57.1%，但页面未说明在哪些任务和硬件上测得，只能当作待核实的线索。
+2. **DriveVerse** — `AI 起草` 打算把可控视频生成当作交互式驾驶仿真器的团队，应注意页面引用了“仅 20-50%”的成功率却没说明对应哪个系统或场景；采用前先读原文确认这是不是作者要解决的基线缺口。
+3. **GeoAlign-WAM** — `AI 起草` 基于视频基座先验做操作策略的团队值得一看：作者认为图像预测本身不约束场景几何与笛卡尔控制的关系，自报 LIBERO 97.4%，但在 LIBERO-Plus 和 LIBERO-Occ 上降到 81.0% 和 83.1%，鲁棒性落差才是该看的数。
+4. **Live Imitation** — `AI 起草` 如果新操作任务的瓶颈在训练所耗的实际时间，这篇预印本把目标从样本效率转向时间效率，并自报七项上 88-100%、另两项上 63-69% 的成功率；页面没有给出训练实际用了多久。
+5. **Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS** — `AI 起草` 仪器产数快于采集、存储和分析能力的实验室，可以把这篇 AWS 与 NVIDIA 的一手文章当作架构参考，但页面没有任何量化数据，定方案前应先要到实测吞吐和延迟。
 
 </details>
 

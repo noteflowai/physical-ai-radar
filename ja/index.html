@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17172" rel="noopener" target="_blank">PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</a></h3>
 <p class="figure"><strong>45x</strong><span class="context">“sized reasoning agent with 18-45x lower token consumption”</span></p><p class="chips"><span class="chip">57.1%</span><span class="chip">3.8x</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 推論型エージェントでロボットを動かしたいが実時間性が足りないチームには、著者がトークン消費18-45x削減と成功率57.1%を自己申告している点が手がかりになるが、どのタスク・ハードウェアでの値かはページからは読み取れない。</p>
 <p class="excerpt">Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17071" rel="noopener" target="_blank">DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation</a></h3>
 <p class="figure"><strong>50%</strong><span class="context">“success rates of only 20--50%”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 制御可能な動画生成を対話型の運転シミュレータとして採用する前に、ページが「わずか20-50%」という成功率を、どのシステム・条件の値か示さずに引用している点に注意し、それが著者の解こうとする既存手法の限界なのかを原文で確かめたい。</p>
 <p class="excerpt">Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16256" rel="noopener" target="_blank">GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior</a></h3>
 <p class="figure"><strong>97.4%</strong><span class="context">“GeoAlign-WAM achieves 97.4% success on LIBERO”</span></p><p class="chips"><span class="chip">81.0%</span><span class="chip">83.1%</span><span class="chip">84.0%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 動画基盤モデルの事前知識で操作方策を組むなら、画像予測だけではシーン幾何とデカルト空間の制御が結び付かないという著者の指摘が要点で、自己申告のLIBERO 97.4%がLIBERO-Plusで81.0%、LIBERO-Occで83.1%に下がる差を重く見るべきだ。</p>
 <p class="excerpt">Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16126" rel="noopener" target="_blank">Live Imitation: Robot Learning in Minutes</a></h3>
 <p class="figure"><strong>100%</strong><span class="context">“reaches 88 to 100% success on seven”</span></p><p class="chips"><span class="chip">69%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 新しい操作タスクのたびに実時間の学習コストが律速になっているなら、このプレプリントはサンプル効率ではなく時間効率を狙い、7件で88-100%、残り2件で63-69%の成功率を自己申告しているが、学習に実際何分かかったかはページに出ていない。</p>
 <p class="excerpt">Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -159,7 +159,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/" rel="noopener" target="_blank">Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 装置のデータ生成が収集・保存・解析の能力を上回るラボにとって、AWSとNVIDIAによるこの一次情報は構成の参考になるが、ページに定量データはなく、採用前に実測のスループットと遅延を確認すべきだ。</p>
 <p class="excerpt">Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.</p>
 <ul class="signals"><li>遅延・制御周期の数値あり</li></ul>
 <footer>
