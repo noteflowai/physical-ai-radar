@@ -60,33 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-14
+### Today's radar · 2026-12-15
 
-`Generated: 2026-12-13 23:40 UTC` ｜ `Window: papers 2026-12-10 → 2026-12-14 · posts 2026-11-14 → 2026-12-14 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-14 23:40 UTC` ｜ `Window: papers 2026-12-11 → 2026-12-15 · posts 2026-11-15 → 2026-12-15 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195)**<br>`20%`&nbsp; `64x`&nbsp; `8x`<br><sub>Simulation & evaluation · arXiv 2612.17195 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)**<br>`83.88%`&nbsp; `82.34%`&nbsp; `61.13%`<br><sub>Foundation models · arXiv 2612.17206 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)**<br><sub>Simulation & evaluation · arXiv 2612.16392 · 2026‑12‑10</sub> |
-| 04<br>🔵&nbsp;`R` | **[DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)**<br><sub>Safety, permissions & compliance · arXiv 2612.17024 · 2026‑12‑10</sub> |
-| 05<br>🟡&nbsp;`M` | **[IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑13</sub> |
-| 06<br>🟡&nbsp;`M` | **[2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 01<br>🔵&nbsp;`R` | **[Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043)**<br>`71.7%`&nbsp; `52.3%`<br><sub>Simulation & evaluation · arXiv 2612.18043 · 2026‑12‑11</sub> |
+| 02<br>🔵&nbsp;`R` | **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)**<br>`10x`<br><sub>Simulation & evaluation · arXiv 2612.18627 · 2026‑12‑11</sub> |
+| 03<br>🔵&nbsp;`R` | **[Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963)**<br>`500 ms`<br><sub>Foundation models · arXiv 2612.17963 · 2026‑12‑11</sub> |
+| 04<br>🔵&nbsp;`R` | **[Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955)**<br><sub>Training & self-improvement · arXiv 2612.17955 · 2026‑12‑11</sub> |
+| 05<br>🔵&nbsp;`R` | **[Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)**<br>`100%`&nbsp; `46%`<br><sub>Training & self-improvement · Berkeley AI Research (BAIR) Blog · 2026‑12‑13</sub> |
+| 06<br>🟡&nbsp;`M` | **[为什么这家新成立具身智能公司能连获产业方投资？](https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑14</sub> |
+| 07<br>🟡&nbsp;`M` | **[IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一](https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 08<br>🟡&nbsp;`M` | **[从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统](https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑14</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–06</summary>
+<details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — `AI draft` If PPO or SAC sample budgets are your bottleneck and you already have a differentiable simulator, the authors report similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC, though only as self-reported simulated returns.
-2. **Warp Your View, Rethink Your Action** — `AI draft` Teams building language-guided UAV navigation can add it to their baseline list: the authors claim 83.88% overall SR and, in another setting, 61.13% SR with 21.28% NDTW, but the page shows benchmark numbers only, no real flights.
-3. **TrackBack** — `AI draft` Teams planning to mine humanoid skills from monocular video should treat physical executability as its own check; the page flags real-robot and closed-loop experiments but quotes no figures, so the size of the gain cannot yet be judged.
-4. **DoS-VLA** — `AI draft` For teams that must show a VLA manipulator stays safe without losing task performance, this preprint is worth reading, but the page quotes no figures, so it cannot yet carry weight in a safety case or deployment review.
-5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — `AI draft` Suppliers sizing the European home robot-vacuum market get a reference point: the report relays IDC figures of 34.1% unit share and 35.8% revenue share for Dreame in Q1-Q3, but it is secondhand, so check IDC before planning on it.
-6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — `AI draft` This report names the IDC quarterly tracker for global home robot vacuums (Q3 2026), which gives anyone who wants to verify the 34.1% unit share and 35.8% revenue share a direct route to the primary source.
+1. **Practice to Recover, Learn to Practice** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
+2. **Lento 1.0** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+3. **Man in the Middle of the Robot** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
+4. **Learning from Expert Takeovers** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch whether the gain holds outside the training tasks.
+5. **Finite Difference Flow Optimization** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether the gain holds outside the training tasks.
+6. **为什么这家新成立具身智能公司能连获产业方投资？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+7. **IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
+8. **从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-14.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-15.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

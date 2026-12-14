@@ -1,151 +1,188 @@
 {
-  "date": "2026-12-14",
-  "generated": "2026-12-13 23:40 UTC",
-  "window": "papers 2026-12-10 → 2026-12-14 · posts 2026-11-14 → 2026-12-14 (UTC)",
+  "date": "2026-12-15",
+  "generated": "2026-12-14 23:40 UTC",
+  "window": "papers 2026-12-11 → 2026-12-15 · posts 2026-11-15 → 2026-12-15 (UTC)",
   "window_detail": {
-    "day": "2026-12-14",
-    "papers_from": "2026-12-10",
-    "posts_from": "2026-11-14",
+    "day": "2026-12-15",
+    "papers_from": "2026-12-11",
+    "posts_from": "2026-11-15",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.17195",
-      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
-      "url": "https://arxiv.org/abs/2612.17195",
-      "publisher": "arXiv 2612.17195",
+      "id": "arxiv:2612.18043",
+      "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+      "url": "https://arxiv.org/abs/2612.18043",
+      "publisher": "arXiv 2612.18043",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-10",
+      "published": "2026-12-11",
       "lane": "simeval",
-      "score": 2.94,
+      "score": 3.658,
       "numbers": [
-        "20%",
-        "64x",
-        "8x"
+        "71.7%",
+        "52.3%"
       ],
       "signals": [
         "numbers",
+        "real_robot"
+      ],
+      "heat": 0.059,
+      "summary": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples recovery skill learning with adaptive practice generation. Starting from a frozen nominal assembly program, RePract uses laser inspection to identify geometric deviations and collect deployment failure records. These records guide the selection of simulation models whose rollouts reproduce the observed failure classes. Executing the nominal program from perturbed layouts in the selected models generates recovery states, with practice prioritizing those the current recovery program cannot solve. Independent coding agents refine candidate recovery programs, and held-out simulation states select the program for the next round. RePract then updates the practice generator: recovery gains in simulation and reductions in corresponding deployment failures jointly guide simulation model sampling, while remaining failure frequencies determine practice allocation. This practice to recover, learn to practice loop connects recovery improvement with adaptation of the experience used for subsequent learning. Across six precision assembly tasks, RePract achieves 71.7% success in sim-to-sim evaluation from Isaac Sim to MuJoCo, compared with 52.3% for the strongest baseline. On physical robots, one round of recovery practice achieves 8/10 successes on Gear Mesh Insertion and 10/10 on Dual-Shaft Cover Assembly."
+    },
+    {
+      "id": "arxiv:2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://arxiv.org/abs/2612.18627",
+      "publisher": "arXiv 2612.18627",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-11",
+      "lane": "simeval",
+      "score": 3.276,
+      "numbers": [
+        "10x"
+      ],
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "heat": 0.214,
+      "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra."
+    },
+    {
+      "id": "arxiv:2612.17963",
+      "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+      "url": "https://arxiv.org/abs/2612.17963",
+      "publisher": "arXiv 2612.17963",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-11",
+      "lane": "foundation",
+      "score": 3.0,
+      "numbers": [
+        "500 ms"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution. Whereas prior VLA attacks target model inputs, weights or training data, we evaluate five action-in-transit attacks -- delay, selective holding, replay, bounded modification, and message dropping -- on SmolVLA and $π_0$ in LIBERO. The core evaluation comprises 1,210 retained closed-loop episodes, plus delay-budget and held-out detector experiments. We distinguish time-delay attacks available to an on-path adversary under transport layer security (TLS) from content attacks requiring an unprotected link or compromised server. A persistent bias constrained by per-coordinate training-action bounds reduced SmolVLA task success from 0.87 to 0.17. Under synchronous execution with a fixed 280-step budget and excluding server computation, a 500 ms per-chunk delay reduced $π_0$ success from 0.97 to 0.20; allowing 280 moving steps in addition to waiting increased success to 0.90. Within $π_0$, doubling the actions executed per chunk roughly doubled the tolerated delay. Robot-local checks detected replay and bounded bias in 29/30 and 24/30 held-out SmolVLA episodes but only 11/30 delayed episodes; early warning degraded, and calibration was sensitive to atypical clean runs. On $π_0$, the checks detected only 5/30 replay and 3/30 bias episodes, each after 5 cm of deviation. Rejecting flagged chunks and re-requesting over the same link did not improve task completion, suggesting recovery independent of the attacked link. These results distinguish deadline exhaustion from trajectory deviation and expose limitations in the timeliness, calibration robustness, and policy transferability of the evaluated robot-local checks."
+    },
+    {
+      "id": "arxiv:2612.17955",
+      "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.17955",
+      "publisher": "arXiv 2612.17955",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-11",
+      "lane": "training",
+      "score": 2.85,
+      "numbers": [],
+      "signals": [
         "closed_loop"
       ],
       "heat": 0.0,
-      "summary": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition. Hybrid systems theory accounts for shifted transition times with the saltation matrix, which in recent work was chained through open-loop trajectories. We extend this correction to closed-loop policies and show that it reduces to a local change in backpropagation at each transition, applying in principle to any method that differentiates through a simulator. Every quantity needed for the correction is extracted directly from MuJoCo MJX and inserted strictly in the backward pass, leaving the forward physics unchanged. We regularize the correction at grazing and resting contacts, and an ablation study was conducted to show that this regularization is necessary. We demonstrate the method on two commercial robots in simulation. On the Unitree Go1 quadruped and G1 humanoid, the short-horizon actor-critic algorithm (SHAC) reaches about 20% higher mean return with the corrected gradient than with the standard one, and none of its runs fail, against a quarter of the standard runs on the G1. It reaches similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC. Project page: https://mbrl-through-hybrid-transitions.netlify.app"
+      "summary": "End-to-end driving policies trained on fixed demonstrations suffer from closed-loop distribution shift, where small errors can lead to unseen safety-critical states. Expert takeover data offer targeted corrections for these failures without unsafe trial and error. However, effectively exploiting these data remains challenging: methods based on preference learning lack active exploration, and pipelines that sequentially apply supervised fine-tuning (SFT) and reinforcement learning (RL) are costly and sensitive to SFT initialization. We therefore propose \\textbf{Takeover-Driven Supervised-Reinforcement Fine-Tuning (TD-SRFT)}, an efficient single-stage post-training framework that leverages expert takeover data. A takeover-triggered collector captures diverse policy-conditioned failures, while expert-anchored SFT stabilizes learning and pseudo-simulation-based RL explores alternative actions. TD-SRFT further introduces \\textbf{Competence-Aware Optimization and Data Adaptation (CODA)} to suppress uninformative RL updates and prioritize underperforming semantic scenarios during single-stage post-training. By coupling a sample-level RL gate with scenario-level adaptive sampling, CODA dynamically balances imitation and exploration as policy competence evolves. Repeated collection and post-training form an iterative curriculum over the policy's remaining failures. On Bench2Drive, TD-SRFT consistently improves both the VLA policy SimLingo and the vision-action (VA) policy TFv5, with the post-trained SimLingo achieving state-of-the-art performance among VLA driving methods. Additional evaluation on Longest6 v2 shows clear gains, while ablations and multi-round experiments validate the framework's efficiency and the benefits of iterative learning."
     },
     {
-      "id": "arxiv:2612.17206",
-      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
-      "url": "https://arxiv.org/abs/2612.17206",
-      "publisher": "arXiv 2612.17206",
-      "source_id": "arxiv",
+      "id": "bair:4bc087cc5206",
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "publisher": "Berkeley AI Research (BAIR) Blog",
+      "source_id": "bair",
       "evidence": "R",
-      "published": "2026-12-10",
-      "lane": "foundation",
-      "score": 2.65,
+      "published": "2026-12-13",
+      "lane": "training",
+      "score": 1.85,
       "numbers": [
-        "83.88%",
-        "82.34%",
-        "61.13%",
-        "21.28%"
+        "100%",
+        "46%"
       ],
       "signals": [
         "numbers"
       ],
       "heat": 0.0,
-      "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence."
+      "summary": "/* Figures of this post. Captions use the blog's caption format. */ .fdfo-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 8px 0 0; } .fdfo-pairs { display: grid; gap: 20px; margin: 18px 0 0; } .fdfo-frame { position: relative; } .fdfo-frame img, .fdfo-grid4 img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; margin: 0; } .fdfo-grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 20px 0 0; } .fdfo-plot { display: block; width: 100%; height: auto; border: 0; aspect-ratio: 100 / 42; touch-action: manipulation; } .fdfo-plot--square { aspect-ratio: 100 / 70; } .fdfo-plot--pipeline { aspect-ratio: 100 / 20; } .fdfo-cfg { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 20px 0 0; } .fdfo-row3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4px; } .fdfo-row3 img { display: block; width: 100%; border-radius: 4px; margin: 0; } .fdfo-videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin: 24px 0 0; } .fdfo-videos video { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; background: #000; } .fdfo-label { margin-top: 6px; font-family: var(--bm-caption, serif); font-size: 13px; line-height: 1.35; text-align: center; color: #666; } .fdfo-shot { float: right; width: 46%; margin: 6px 0 16px 24px; } .fdfo-shot img { display: block; width: 100%; border-radius: 10px; margin: 0; } .fdfo-algorithm { border: 2px solid #333; border-radius: 8px; padding: 16px 24px; margin: 24px auto; max-width: 600px; background: rgba(0,0,0,0.02); } .fdfo-algorithm-title { margin: 0 0 12px; font-weight: bold; font-size: 20px; } .fdfo-algorithm ol { margin: 0; padding-left: 20px; line-height: 1.7; } .fdfo-details { border: 1px solid rgba(0,0,0,0.1); border-radius: 8px; padding: 0 16px; margin: 24px 0; background: rgba(0,0,0,0.015); } .fdfo-details summary { padding: 12px 0; cursor: pointer; font-size: 1.5rem; …"
     },
     {
-      "id": "arxiv:2612.16392",
-      "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
-      "url": "https://arxiv.org/abs/2612.16392",
-      "publisher": "arXiv 2612.16392",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-10",
-      "lane": "simeval",
-      "score": 2.47,
+      "id": "leiphone:7248773f497e",
+      "title": "为什么这家新成立具身智能公司能连获产业方投资？",
+      "url": "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-14",
+      "lane": "edge",
+      "score": 1.652,
       "numbers": [],
       "signals": [
-        "closed_loop",
-        "real_robot",
-        "latency"
+        "industry_event"
       ],
       "heat": 0.0,
-      "summary": "Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition. However, because reference estimation is decoupled from closed-loop control, even kinematically accurate video estimates frequently drift or lose balance during execution. We introduce TrackBack, a lightweight refinement module that improves the physical executability of humanoid reference motions by backpropagating closed-loop tracking dynamics through a differentiable world model. By locking the estimated root trajectory and refining only joint commands in a single forward pass, TrackBack reveals a striking physical mechanism: subtle reference joint edits alone can substantially improve executed root tracking and global path accuracy. Across real-world video benchmarks, non-RGB robot motions, and zero-shot transfer to an unseen controller, TrackBack achieves excellent performance at minimal pose cost and millisecond refinement latency. Together, these results demonstrate a practical, portable bridge from monocular video to physics-ready humanoid execution. Project page is available at TrackBack."
+      "summary": "近日，慧启动元获多家产业方数千万元新一轮投资，上海某头部具身智能公司等多个产投方参与。放在当前具身智能融资环境里，这条消息真正值得看的，不是“又一家公司拿了钱”，而是产业方为什么愿意在早期阶段连续下注。 先给结论：产业方押注的不是又一个机器人本体Demo，而是具身智能规模化应用的基础设施。慧启动元切的是一个更“脏活累活”的问题——机器人从单机能力走向真实作业的系统问题。用一句话说，就是让机器人不仅完成一个动作，而是完成一项工作。 切口不是单点能力，而是“作业系统”。 具身智能行业不缺会抓取、会行走、会巡检单点的演示，缺的是把感知、决策、设备能力组织进可执行、可反馈的作业流程。慧启动元的核心产品由具身智能体控制器与作业调度大脑构成：控制器面向机器人端侧，承担感知、推理、执行与反馈；调度大脑面向作业任务，负责理解环境和目标、拆解任务、匹配技能并组织调度。两者连接的是“设备当前执行”和“整项工作推进”。这一定位让公司不绑定单一本体形态，而是站在应用基础设施层。 第二，产品形态清晰，交付逻辑可验证。 传统工业作业系统的交钥匙交付，往往涉及多品牌设备适配、任务流程开发、现场调试与反复验证，周期长、门槛高。慧启动元不是替客户从头到尾完成传统“交钥匙工程”，而是把环节标准化、平台化、模块化，让客户以极短周期获得可运行、可交付的完整作业能力。原文披露，其目标是把具身智能行业交付周期从数月甚至更久缩短95%以上。对产业方而言，这意味着投的不是一次性项目，而是可复用、可规模化的交付底座。 第三，团队能力栈与切口匹配。 …"
     },
     {
-      "id": "arxiv:2612.17024",
-      "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.17024",
-      "publisher": "arXiv 2612.17024",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-10",
-      "lane": "safety",
-      "score": 2.255,
-      "numbers": [],
-      "signals": [
-        "closed_loop"
-      ],
-      "heat": 0.0,
-      "summary": "Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging. Existing runtime safety filters typically enforce geometric constraints by minimizing deviations from nominal actions, yet lack explicit guidance for advancing the task when those actions are obstructed. To address this limitation, we propose DoS-VLA, a two-stage framework comprising task-guided safety teacher construction and event-aware policy distillation. In the first stage, the teacher incorporates stage-dependent geometric goals into a control barrier function-based quadratic program to promote task progress under safety constraints. A reinforcement learning policy adaptively adjusts the guidance strength to balance adherence to nominal actions with progress toward these goals. In the second stage, event-aware flow matching distills the teacher's executed actions from successful, collision-free trajectories into a VLA student. The resulting student generates actions directly from observations and language instructions, without requiring privileged geometric information or online safety optimization. On SafeLIBERO, the adaptive teacher achieves a $64.25\\%$ safe success rate (SSR) across 32 task--level configurations. Event-aware sampling achieves $66.94\\%$ student SSR, compared with $64.50\\%$ for uniform sampling, while attaining an $81.00\\%$ task success rate."
-    },
-    {
-      "id": "leiphone:aea2d053e401",
-      "title": "IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一",
-      "url": "https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html",
+      "id": "leiphone:8298146a8b99",
+      "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
+      "url": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
       "published": "2026-12-13",
       "lane": "hardware",
-      "score": 2.215,
+      "score": 1.583,
       "numbers": [],
       "signals": [
         "numbers",
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。针对欧洲家庭普遍存在的长毛地毯深度清洁、复杂门槛越障等实际痛点，追觅扫地机围绕高速数字马达、仿生机械臂技术及仿生机械足越障等核心技术持续迭代，将前沿创新转化为贴合当地生活的实用体验，旗下产品也屡次斩获德国iF设计奖、德国红点设计大奖等国际权威奖项。 围绕高速数字马达、智能算法和仿生机械结构等核心技术，追觅扫地机持续推动技术研发与产品应用结合，并在全球市场拓展业务。 面对全球消费电子行业的结构性调整，追觅扫地机依托研发、供应链与全球渠道的高效协同，保持着稳健有序的发展节奏。目前，追觅扫地机不仅全面入驻欧洲主流电商平台与大型连锁商超，还在欧洲多国核心城市落地多家线下渠道，通过本地化团队的精细化运营，满足欧洲消费者从真机体验到售后维护的一体化需求。 在欧洲市场保持稳健的同时，追觅扫地机的全球化势能亦在北美等核心市场得到同步印证。以最新的北美“黑五”大促为例，追觅扫地机超13款机型进入美亚榜单TOP100，单型号销量突破2万台。依托持续的产品迭代与本地化运营体系，追觅扫地机正在全球智能清洁市场稳步拓展其长期价值。 雷峰网 雷峰网"
+      "summary": "近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。近年来，追觅扫地机围绕高速数字马达、智能算法及仿生机械结构等核心技术持续创新，先后推出仿生机械臂、仿生机械足、蒸汽清洁等创新技术，不断提升产品在复杂家庭环境下的综合清洁能力。 从核心技术突破到产品体验升级，追觅扫地机持续巩固在欧洲高端市场的竞争优势。此次出货量与销售额份额双双位居欧洲第一，也进一步体现了追觅扫地机技术创新与产品价值获得海外市场认可。 雷峰网 雷峰网"
     },
     {
-      "id": "leiphone:0439ec624e62",
-      "title": "2026年前三季度，追觅扫地机销额出货量位居欧洲第一",
-      "url": "https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html",
+      "id": "leiphone:a14ae2cadb4d",
+      "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+      "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-13",
-      "lane": "hardware",
-      "score": 1.882,
+      "published": "2026-12-14",
+      "lane": "data",
+      "score": 1.118,
       "numbers": [],
-      "signals": [
-        "numbers",
-        "industry_event"
-      ],
+      "signals": [],
       "heat": 0.0,
-      "summary": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场，也是全球主流品牌竞争最为激烈的市场之一。自进入欧洲市场以来，追觅扫地机通过持续的技术创新，逐步扩大欧洲市场份额，并在高端价格段建立优势。 从率先推出仿生机械臂技术，解决扫地机沿边清洁难题，到引入180°C蒸汽清洁技术，拓展家庭深度清洁场景，追觅扫地机不断以技术创新带动产品迭代，推动市场份额持续提升。 相较于单个季度的市场表现，前三季度的出货量与销售额双双位居欧洲第一，更能体现追觅扫地机在成熟市场的竞争韧性。这一成绩背后，是追觅扫地机多年技术创新、渠道建设和用户口碑积累所形成的市场基础。 雷峰网 雷峰网"
+      "summary": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向 数据源头 。行业急需来自真实环境且 可直接用于训练的高质量数据 ，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。 围绕这一需求，光鉴科技正式发布 Nova 第一人称具身数据系统 。不同于以采集数据为主的常规Ego 设备，Nova 从机器人本体的数据需求 出发，在 光学参数、轨迹精度、复杂场景识别及多传感器扩展 等方面形成系统优势，让训练数据从采集源头对齐本体。 Nova 采用 头环、双腕环与随身背包 组成的可穿戴形态，整机配置 10 路 相机：头环 6 颗相机记录第一人称视角画面与周围环境；双腕各 2 颗组成双目，紧贴双手捕捉近距离操作细节；电路与扩展接口集中于随身背包内，一次采集即可同步输出 RGB 画面、深度信息及头手运动轨迹与位姿 三路同源数据。 为什么采集的数据难以直接用于具身本体训练？ 随着具身智能模型对操作精细度要求不断提高，仅满足基础记录的通用示范数据已难以支撑大规模真机训练，行业更需要能够 直接服务于机器人本体训练的高质量数据 。这也使得传统数据采集方式在实际落地中的短板日益凸显。 首先，采集设备与机器人本体相机在 光学参数与技术路线 上普遍存在差异，采集的数据往往需要额外投入人力与云端算力进行数据转换、重标定与视角换算，难以直接投入真机训练。 其次，不少设备因结构设计与标定保障不足，长期佩戴后相机内外参容易发生偏移，造成 不同批次数据质量波动 …"
     }
   ],
   "lane_counts": {
-    "foundation": 9,
+    "foundation": 8,
     "data": 4,
-    "training": 2,
+    "training": 4,
     "simeval": 14,
     "edge": 8,
-    "safety": 5,
+    "safety": 3,
     "systems": 2,
-    "hardware": 7
+    "hardware": 8
   },
   "evidence_mix": {
-    "O": 7,
-    "R": 27,
+    "O": 6,
+    "R": 28,
     "M": 17
   },
   "fetch": {
-    "items": 624,
+    "items": 521,
     "attempted": 25,
-    "answered": 25,
-    "failed": [],
+    "answered": 24,
+    "failed": [
+      "deepmind"
+    ],
     "fallback": [],
     "unavailable": [],
     "robots_skipped": [],
@@ -171,15 +208,14 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 18,
+      "hn_stories": 24,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 43,
+      "arxiv": 41,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
-      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
@@ -190,7 +226,6 @@
       "mit-news-robotics": 50,
       "techcrunch-robotics": 16,
       "robohub": 75,
-      "qbitai": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,

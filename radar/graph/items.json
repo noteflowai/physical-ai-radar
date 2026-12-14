@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -11242,6 +11242,149 @@
       ],
       "numbers": [],
       "excerpt": "近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。"
+    },
+    {
+      "id": "arxiv:2612.18043",
+      "date": "2026-12-15",
+      "published": "2026-12-11",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.18043",
+      "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+      "url": "https://arxiv.org/abs/2612.18043",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "71.7%",
+        "52.3%"
+      ],
+      "excerpt": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities."
+    },
+    {
+      "id": "arxiv:2612.18627",
+      "date": "2026-12-15",
+      "published": "2026-12-11",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "url": "https://arxiv.org/abs/2612.18627",
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "10x"
+      ],
+      "excerpt": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and…"
+    },
+    {
+      "id": "arxiv:2612.17963",
+      "date": "2026-12-15",
+      "published": "2026-12-11",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17963",
+      "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+      "url": "https://arxiv.org/abs/2612.17963",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [
+        "500 ms"
+      ],
+      "excerpt": "Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution."
+    },
+    {
+      "id": "arxiv:2612.17955",
+      "date": "2026-12-15",
+      "published": "2026-12-11",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.17955",
+      "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
+      "url": "https://arxiv.org/abs/2612.17955",
+      "signals": [
+        "closed_loop"
+      ],
+      "numbers": [],
+      "excerpt": "End-to-end driving policies trained on fixed demonstrations suffer from closed-loop distribution shift, where small errors can lead to unseen safety-critical states."
+    },
+    {
+      "id": "bair:4bc087cc5206",
+      "date": "2026-12-15",
+      "published": "2026-12-13",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "bair",
+      "publisher": "Berkeley AI Research (BAIR) Blog",
+      "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+      "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+      "signals": [
+        "numbers"
+      ],
+      "numbers": [
+        "100%",
+        "46%"
+      ],
+      "excerpt": "/* Figures of this post. Captions use the blog's caption format."
+    },
+    {
+      "id": "leiphone:7248773f497e",
+      "date": "2026-12-15",
+      "published": "2026-12-14",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "为什么这家新成立具身智能公司能连获产业方投资？",
+      "url": "https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "近日，慧启动元获多家产业方数千万元新一轮投资，上海某头部具身智能公司等多个产投方参与。放在当前具身智能融资环境里，这条消息真正值得看的，不是“又一家公司拿了钱”，而是产业方为什么愿意在早期阶段连续下注。"
+    },
+    {
+      "id": "leiphone:8298146a8b99",
+      "date": "2026-12-15",
+      "published": "2026-12-13",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
+      "url": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html",
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。"
+    },
+    {
+      "id": "leiphone:a14ae2cadb4d",
+      "date": "2026-12-15",
+      "published": "2026-12-14",
+      "lane": "data",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统",
+      "url": "https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向 数据源头 。行业急需来自真实环境且 可直接用于训练的高质量数据 ，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。"
     }
   ]
 }

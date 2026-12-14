@@ -60,33 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-14
+### 本日のレーダー · 2026-12-15
 
-`生成時刻: 2026-12-13 23:40 UTC` ｜ `対象期間: 論文 2026-12-10 → 2026-12-14 · ブログ・報道 2026-11-14 → 2026-12-14 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-14 23:40 UTC` ｜ `対象期間: 論文 2026-12-11 → 2026-12-15 · ブログ・報道 2026-11-15 → 2026-12-15 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195)**<br>`20%`&nbsp; `64x`&nbsp; `8x`<br><sub>シミュレーションと評価 · arXiv 2612.17195 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)**<br>`83.88%`&nbsp; `82.34%`&nbsp; `61.13%`<br><sub>基盤モデル · arXiv 2612.17206 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)**<br><sub>シミュレーションと評価 · arXiv 2612.16392 · 2026‑12‑10</sub> |
-| 04<br>🔵&nbsp;`R` | **[DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)**<br><sub>安全・権限・コンプライアンス · arXiv 2612.17024 · 2026‑12‑10</sub> |
-| 05<br>🟡&nbsp;`M` | **[IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑13</sub> |
-| 06<br>🟡&nbsp;`M` | **[2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 01<br>🔵&nbsp;`R` | **[Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043)**<br>`71.7%`&nbsp; `52.3%`<br><sub>シミュレーションと評価 · arXiv 2612.18043 · 2026‑12‑11</sub> |
+| 02<br>🔵&nbsp;`R` | **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)**<br>`10x`<br><sub>シミュレーションと評価 · arXiv 2612.18627 · 2026‑12‑11</sub> |
+| 03<br>🔵&nbsp;`R` | **[Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963)**<br>`500 ms`<br><sub>基盤モデル · arXiv 2612.17963 · 2026‑12‑11</sub> |
+| 04<br>🔵&nbsp;`R` | **[Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955)**<br><sub>学習と自己改善 · arXiv 2612.17955 · 2026‑12‑11</sub> |
+| 05<br>🔵&nbsp;`R` | **[Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)**<br>`100%`&nbsp; `46%`<br><sub>学習と自己改善 · Berkeley AI Research (BAIR) Blog · 2026‑12‑13</sub> |
+| 06<br>🟡&nbsp;`M` | **[为什么这家新成立具身智能公司能连获产业方投资？](https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html)**<br><sub>エッジとリアルタイム · 雷峰网 Leiphone · 2026‑12‑14</sub> |
+| 07<br>🟡&nbsp;`M` | **[IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一](https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 08<br>🟡&nbsp;`M` | **[从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统](https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑14</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–06</summary>
+<details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — `AI 下書き` 微分可能シミュレータを持ちながらPPOやSACのサンプル数に悩むチームには、PPO比21-64x、SAC比3-8x少ないサンプルで同等のリターンという著者の主張が参考になるが、ページ上は自己申告のシミュレーション結果のみ。
-2. **Warp Your View, Rethink Your Action** — `AI 下書き` 言語指示によるUAVナビゲーションを開発するチームは比較対象に加える価値がある。著者は全体SR 83.88%、別条件でSR 61.13%・NDTW 21.28%と報告するが、ページにあるのは評価値のみで実機飛行の根拠は見えない。
-3. **TrackBack** — `AI 下書き` 単眼動画からヒューマノイドの動作を大量に得ようとするチームは、実行可能性を独立した検証項目として扱うべきだ。ページは実機・閉ループ実験を示すが数値の引用はなく、改善幅はまだ判断できない。
-4. **DoS-VLA** — `AI 下書き` VLAマニピュレータの安全性とタスク性能の両立を示す必要があるチームには読む価値のあるプレプリントだが、ページに数値の引用がなく、現時点では安全性の論拠や導入審査の材料にはならない。
-5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — `AI 下書き` 欧州の家庭用ロボット掃除機市場を見積もるサプライヤーには目安になる。記事はIDCの数字としてDreameの1-3四半期の出荷シェア34.1%、売上シェア35.8%を伝えるが、二次情報なのでIDC原典で確認したい。
-6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — `AI 下書き` この記事はIDCの世界家庭用スマートロボット掃除機市場の四半期トラッカー（2026年第3四半期）を名指ししており、出荷シェア34.1%と売上シェア35.8%を検証したい人は一次情報に直接当たれる。
+1. **Practice to Recover, Learn to Practice** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **Lento 1.0** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **Man in the Middle of the Robot** — 査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **Learning from Expert Takeovers** — 査読前のプレプリント。本文に実機での結果、定量データの記載なし。学習タスクの外でも改善が保たれるかに注目。
+5. **Finite Difference Flow Optimization** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。
+6. **为什么这家新成立具身智能公司能连获产业方投资？** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+7. **IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。
+8. **从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-14.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-15.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

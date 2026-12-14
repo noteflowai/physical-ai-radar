@@ -62,33 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-14
+### 今日雷达 · 2026-12-15
 
-`生成时间: 2026-12-13 23:40 UTC` ｜ `统计窗口: 论文 2026-12-10 → 2026-12-14 · 博客与报道 2026-11-14 → 2026-12-14 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-14 23:40 UTC` ｜ `统计窗口: 论文 2026-12-11 → 2026-12-15 · 博客与报道 2026-11-15 → 2026-12-15 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Model-Based Reinforcement Learning Through Hybrid Transitions](https://arxiv.org/abs/2612.17195)**<br>`20%`&nbsp; `64x`&nbsp; `8x`<br><sub>仿真与评测 · arXiv 2612.17195 · 2026‑12‑10</sub> |
-| 02<br>🔵&nbsp;`R` | **[Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation](https://arxiv.org/abs/2612.17206)**<br>`83.88%`&nbsp; `82.34%`&nbsp; `61.13%`<br><sub>基座模型 · arXiv 2612.17206 · 2026‑12‑10</sub> |
-| 03<br>🔵&nbsp;`R` | **[TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback](https://arxiv.org/abs/2612.16392)**<br><sub>仿真与评测 · arXiv 2612.16392 · 2026‑12‑10</sub> |
-| 04<br>🔵&nbsp;`R` | **[DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models](https://arxiv.org/abs/2612.17024)**<br><sub>安全、权限与合规 · arXiv 2612.17024 · 2026‑12‑10</sub> |
-| 05<br>🟡&nbsp;`M` | **[IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一](https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑13</sub> |
-| 06<br>🟡&nbsp;`M` | **[2026年前三季度，追觅扫地机销额出货量位居欧洲第一](https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 01<br>🔵&nbsp;`R` | **[Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043)**<br>`71.7%`&nbsp; `52.3%`<br><sub>仿真与评测 · arXiv 2612.18043 · 2026‑12‑11</sub> |
+| 02<br>🔵&nbsp;`R` | **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)**<br>`10x`<br><sub>仿真与评测 · arXiv 2612.18627 · 2026‑12‑11</sub> |
+| 03<br>🔵&nbsp;`R` | **[Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963)**<br>`500 ms`<br><sub>基座模型 · arXiv 2612.17963 · 2026‑12‑11</sub> |
+| 04<br>🔵&nbsp;`R` | **[Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955)**<br><sub>训练与自我改进 · arXiv 2612.17955 · 2026‑12‑11</sub> |
+| 05<br>🔵&nbsp;`R` | **[Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)**<br>`100%`&nbsp; `46%`<br><sub>训练与自我改进 · Berkeley AI Research (BAIR) Blog · 2026‑12‑13</sub> |
+| 06<br>🟡&nbsp;`M` | **[为什么这家新成立具身智能公司能连获产业方投资？](https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html)**<br><sub>边缘与实时性 · 雷峰网 Leiphone · 2026‑12‑14</sub> |
+| 07<br>🟡&nbsp;`M` | **[IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一](https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑13</sub> |
+| 08<br>🟡&nbsp;`M` | **[从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统](https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑14</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–06</summary>
+<details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — `AI 起草` 已有可微仿真器、又被 PPO/SAC 样本量卡住的团队值得一读：页面引用了比 PPO 少 21-64x、比 SAC 少 3-8x 样本的说法，但这是作者自报的仿真回报，页面看不到真机结果。
-2. **Warp Your View, Rethink Your Action** — `AI 起草` 做语言指令无人机导航的团队可以把它列入基线对比：作者自报 83.88% 总体成功率，另一设定下为 61.13% SR、21.28% NDTW，但页面只有评测数字，没有实飞证据。
-3. **TrackBack** — `AI 起草` 打算用单目视频批量获取人形机器人动作的团队，应把动作能否真正执行当作独立环节来检查；页面标出了真机与闭环实验，却没有引用任何数字，现在还无法判断改进幅度。
-4. **DoS-VLA** — `AI 起草` 需要证明 VLA 操作臂既安全又不丢任务表现的团队可以先读这篇预印本，但页面没有引用数字，它目前还撑不起安全论证或上线审批材料。
-5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — `AI 起草` 评估欧洲家用扫地机器人市场的供应商可以参考：报道转述 IDC 称追觅前三季度欧洲出货量份额 34.1%、销售额份额 35.8%，但这是二手转述，做规划前应核对 IDC 原报告。
-6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — `AI 起草` 这篇报道给出了 IDC《全球家用智能扫地机器人市场季度跟踪报告》（2026 年第三季度）的名称，想核实 34.1% 出货量份额与 35.8% 销售额份额的人可以据此直接找原始来源。
+1. **Practice to Recover, Learn to Practice** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。
+2. **Lento 1.0** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+3. **Man in the Middle of the Robot** — 预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。
+4. **Learning from Expert Takeovers** — 预印本，尚未经过同行评审；原文未提及真机结果、量化数据。关注提升在训练任务之外是否依然成立。
+5. **Finite Difference Flow Optimization** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果。关注提升在训练任务之外是否依然成立。
+6. **为什么这家新成立具身智能公司能连获产业方投资？** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+7. **IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。
+8. **从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-14.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-15.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
