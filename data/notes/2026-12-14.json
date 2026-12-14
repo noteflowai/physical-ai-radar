@@ -1,0 +1,48 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-14",
+  "generated": "2026-12-14 13:34 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.17195": {
+      "zh": "已有可微仿真器、又被 PPO/SAC 样本量卡住的团队值得一读：页面引用了比 PPO 少 21-64x、比 SAC 少 3-8x 样本的说法，但这是作者自报的仿真回报，页面看不到真机结果。",
+      "en": "If PPO or SAC sample budgets are your bottleneck and you already have a differentiable simulator, the authors report similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC, though only as self-reported simulated returns.",
+      "ja": "微分可能シミュレータを持ちながらPPOやSACのサンプル数に悩むチームには、PPO比21-64x、SAC比3-8x少ないサンプルで同等のリターンという著者の主張が参考になるが、ページ上は自己申告のシミュレーション結果のみ。"
+    },
+    "https://arxiv.org/abs/2612.17206": {
+      "zh": "做语言指令无人机导航的团队可以把它列入基线对比：作者自报 83.88% 总体成功率，另一设定下为 61.13% SR、21.28% NDTW，但页面只有评测数字，没有实飞证据。",
+      "en": "Teams building language-guided UAV navigation can add it to their baseline list: the authors claim 83.88% overall SR and, in another setting, 61.13% SR with 21.28% NDTW, but the page shows benchmark numbers only, no real flights.",
+      "ja": "言語指示によるUAVナビゲーションを開発するチームは比較対象に加える価値がある。著者は全体SR 83.88%、別条件でSR 61.13%・NDTW 21.28%と報告するが、ページにあるのは評価値のみで実機飛行の根拠は見えない。"
+    },
+    "https://arxiv.org/abs/2612.16392": {
+      "zh": "打算用单目视频批量获取人形机器人动作的团队，应把动作能否真正执行当作独立环节来检查；页面标出了真机与闭环实验，却没有引用任何数字，现在还无法判断改进幅度。",
+      "en": "Teams planning to mine humanoid skills from monocular video should treat physical executability as its own check; the page flags real-robot and closed-loop experiments but quotes no figures, so the size of the gain cannot yet be judged.",
+      "ja": "単眼動画からヒューマノイドの動作を大量に得ようとするチームは、実行可能性を独立した検証項目として扱うべきだ。ページは実機・閉ループ実験を示すが数値の引用はなく、改善幅はまだ判断できない。"
+    },
+    "https://arxiv.org/abs/2612.17024": {
+      "zh": "需要证明 VLA 操作臂既安全又不丢任务表现的团队可以先读这篇预印本，但页面没有引用数字，它目前还撑不起安全论证或上线审批材料。",
+      "en": "For teams that must show a VLA manipulator stays safe without losing task performance, this preprint is worth reading, but the page quotes no figures, so it cannot yet carry weight in a safety case or deployment review.",
+      "ja": "VLAマニピュレータの安全性とタスク性能の両立を示す必要があるチームには読む価値のあるプレプリントだが、ページに数値の引用がなく、現時点では安全性の論拠や導入審査の材料にはならない。"
+    },
+    "https://www.leiphone.com/category/industrynews/dmgq6kgag1znxjxs.html": {
+      "zh": "评估欧洲家用扫地机器人市场的供应商可以参考：报道转述 IDC 称追觅前三季度欧洲出货量份额 34.1%、销售额份额 35.8%，但这是二手转述，做规划前应核对 IDC 原报告。",
+      "en": "Suppliers sizing the European home robot-vacuum market get a reference point: the report relays IDC figures of 34.1% unit share and 35.8% revenue share for Dreame in Q1-Q3, but it is secondhand, so check IDC before planning on it.",
+      "ja": "欧州の家庭用ロボット掃除機市場を見積もるサプライヤーには目安になる。記事はIDCの数字としてDreameの1-3四半期の出荷シェア34.1%、売上シェア35.8%を伝えるが、二次情報なのでIDC原典で確認したい。"
+    },
+    "https://www.leiphone.com/category/industrynews/j1xzoalggoc7ia98.html": {
+      "zh": "这篇报道给出了 IDC《全球家用智能扫地机器人市场季度跟踪报告》（2026 年第三季度）的名称，想核实 34.1% 出货量份额与 35.8% 销售额份额的人可以据此直接找原始来源。",
+      "en": "This report names the IDC quarterly tracker for global home robot vacuums (Q3 2026), which gives anyone who wants to verify the 34.1% unit share and 35.8% revenue share a direct route to the primary source.",
+      "ja": "この記事はIDCの世界家庭用スマートロボット掃除機市場の四半期トラッカー（2026年第3四半期）を名指ししており、出荷シェア34.1%と売上シェア35.8%を検証したい人は一次情報に直接当たれる。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

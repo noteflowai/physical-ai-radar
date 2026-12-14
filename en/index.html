@@ -77,7 +77,7 @@
 <a href="#p3" class="blip" style="--lane:#fb923c;--delay:1.05s"><circle cx="86.1" cy="102.6" r="11" class="halo"/><circle cx="86.1" cy="102.6" r="5"/><title>TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback</title></a>
 <a href="#p4" class="blip" style="--lane:#facc15;--delay:1.40s"><circle cx="-90.1" cy="90.1" r="11" class="halo"/><circle cx="-90.1" cy="90.1" r="5"/><title>DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models</title></a>
 <a href="#p5" class="blip" style="--lane:#22d3ee;--delay:1.75s"><circle cx="-96.6" cy="-81.1" r="11" class="halo"/><circle cx="-96.6" cy="-81.1" r="5"/><title>IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</title></a>
-<a href="#p6" class="blip" style="--lane:#22d3ee;--delay:2.10s"><circle cx="-74.5" cy="-88.8" r="11" class="halo"/><circle cx="-74.5" cy="-88.8" r="5"/><title>2026年前三季度，追觅扫地机销额出货量位居欧洲第一</title></a>
+<a href="#p6" class="blip" style="--lane:#22d3ee;--delay:2.10s"><circle cx="-74.5" cy="-88.7" r="11" class="halo"/><circle cx="-74.5" cy="-88.7" r="5"/><title>2026年前三季度，追觅扫地机销额出货量位居欧洲第一</title></a>
 <circle class="core" r="3"/></svg>
 <ul class="lane-legend"><li style="--lane:#8b5cf6">Foundation models <b>9</b></li><li style="--lane:#38bdf8">Data engine <b>4</b></li><li style="--lane:#34d399">Training &amp; self-improvement <b>2</b></li><li style="--lane:#fb923c">Simulation &amp; evaluation <b>14</b></li><li style="--lane:#f472b6">Edge &amp; real-time <b>8</b></li><li style="--lane:#facc15">Safety &amp; compliance <b>5</b></li><li style="--lane:#a3e635">Systems &amp; orchestration <b>2</b></li><li style="--lane:#22d3ee">Embodiment &amp; supply chain <b>7</b></li></ul>
 <figcaption>Eight lanes · area is picks over the last 7 days · lit dots are today&#x27;s picks</figcaption>
@@ -97,7 +97,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17195" rel="noopener" target="_blank">Model-Based Reinforcement Learning Through Hybrid Transitions</a></h3>
 <p class="figure"><strong>20%</strong><span class="context">“algorithm (SHAC) reaches about 20% higher mean return”</span></p><p class="chips"><span class="chip">64x</span><span class="chip">8x</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If PPO or SAC sample budgets are your bottleneck and you already have a differentiable simulator, the authors report similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC, though only as self-reported simulated returns.</p>
 <p class="excerpt">First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17206" rel="noopener" target="_blank">Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation</a></h3>
 <p class="figure"><strong>83.88%</strong><span class="context">“WarpGeo-VLA achieves 83.88% overall SR and”</span></p><p class="chips"><span class="chip">82.34%</span><span class="chip">61.13%</span><span class="chip">21.28%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> Teams building language-guided UAV navigation can add it to their baseline list: the authors claim 83.88% overall SR and, in another setting, 61.13% SR with 21.28% NDTW, but the page shows benchmark numbers only, no real flights.</p>
 <p class="excerpt">Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.</p>
 <ul class="signals"><li>quantitative results</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16392" rel="noopener" target="_blank">TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Teams planning to mine humanoid skills from monocular video should treat physical executability as its own check; the page flags real-robot and closed-loop experiments but quotes no figures, so the size of the gain cannot yet be judged.</p>
 <p class="excerpt">Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition.</p>
 <ul class="signals"><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -143,7 +143,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17024" rel="noopener" target="_blank">DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch what it changes for certification and deployment approval.</p>
+<p class="why"><span class="draft">AI draft</span> For teams that must show a VLA manipulator stays safe without losing task performance, this preprint is worth reading, but the page quotes no figures, so it cannot yet carry weight in a safety case or deployment review.</p>
 <p class="excerpt">Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging.</p>
 <ul class="signals"><li>closed-loop success reported</li></ul>
 <footer>
@@ -158,7 +158,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html" rel="noopener" target="_blank">IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Suppliers sizing the European home robot-vacuum market get a reference point: the report relays IDC figures of 34.1% unit share and 35.8% revenue share for Dreame in Q1-Q3, but it is secondhand, so check IDC before planning on it.</p>
 <p class="excerpt">近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。</p>
 <ul class="signals"><li>quantitative results</li><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -173,7 +173,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html" rel="noopener" target="_blank">2026年前三季度，追觅扫地机销额出货量位居欧洲第一</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> This report names the IDC quarterly tracker for global home robot vacuums (Q3 2026), which gives anyone who wants to verify the 34.1% unit share and 35.8% revenue share a direct route to the primary source.</p>
 <p class="excerpt">近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。</p>
 <ul class="signals"><li>quantitative results</li><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
