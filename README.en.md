@@ -77,12 +77,12 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–06</summary>
 
-1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-2. **Warp Your View, Rethink Your Action** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-3. **TrackBack** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-4. **DoS-VLA** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch what it changes for certification and deployment approval.
-5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
-6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
+1. **Model-Based Reinforcement Learning Through Hybrid Transitions** — `AI draft` If PPO or SAC sample budgets are your bottleneck and you already have a differentiable simulator, the authors report similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC, though only as self-reported simulated returns.
+2. **Warp Your View, Rethink Your Action** — `AI draft` Teams building language-guided UAV navigation can add it to their baseline list: the authors claim 83.88% overall SR and, in another setting, 61.13% SR with 21.28% NDTW, but the page shows benchmark numbers only, no real flights.
+3. **TrackBack** — `AI draft` Teams planning to mine humanoid skills from monocular video should treat physical executability as its own check; the page flags real-robot and closed-loop experiments but quotes no figures, so the size of the gain cannot yet be judged.
+4. **DoS-VLA** — `AI draft` For teams that must show a VLA manipulator stays safe without losing task performance, this preprint is worth reading, but the page quotes no figures, so it cannot yet carry weight in a safety case or deployment review.
+5. **IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一** — `AI draft` Suppliers sizing the European home robot-vacuum market get a reference point: the report relays IDC figures of 34.1% unit share and 35.8% revenue share for Dreame in Q1-Q3, but it is secondhand, so check IDC before planning on it.
+6. **2026年前三季度，追觅扫地机销额出货量位居欧洲第一** — `AI draft` This report names the IDC quarterly tracker for global home robot vacuums (Q3 2026), which gives anyone who wants to verify the 34.1% unit share and 35.8% revenue share a direct route to the primary source.
 
 </details>
 

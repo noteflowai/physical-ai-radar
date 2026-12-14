@@ -77,7 +77,7 @@
 <a href="#p3" class="blip" style="--lane:#fb923c;--delay:1.05s"><circle cx="86.1" cy="102.6" r="11" class="halo"/><circle cx="86.1" cy="102.6" r="5"/><title>TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback</title></a>
 <a href="#p4" class="blip" style="--lane:#facc15;--delay:1.40s"><circle cx="-90.1" cy="90.1" r="11" class="halo"/><circle cx="-90.1" cy="90.1" r="5"/><title>DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models</title></a>
 <a href="#p5" class="blip" style="--lane:#22d3ee;--delay:1.75s"><circle cx="-96.6" cy="-81.1" r="11" class="halo"/><circle cx="-96.6" cy="-81.1" r="5"/><title>IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</title></a>
-<a href="#p6" class="blip" style="--lane:#22d3ee;--delay:2.10s"><circle cx="-74.5" cy="-88.8" r="11" class="halo"/><circle cx="-74.5" cy="-88.8" r="5"/><title>2026年前三季度，追觅扫地机销额出货量位居欧洲第一</title></a>
+<a href="#p6" class="blip" style="--lane:#22d3ee;--delay:2.10s"><circle cx="-74.5" cy="-88.7" r="11" class="halo"/><circle cx="-74.5" cy="-88.7" r="5"/><title>2026年前三季度，追觅扫地机销额出货量位居欧洲第一</title></a>
 <circle class="core" r="3"/></svg>
 <ul class="lane-legend"><li style="--lane:#8b5cf6">基座模型（VLA / WAM） <b>9</b></li><li style="--lane:#38bdf8">数据引擎（采集 / 清洗 / scaling） <b>4</b></li><li style="--lane:#34d399">训练与自我改进（RL / 后训练） <b>2</b></li><li style="--lane:#fb923c">仿真与评测（sim2real / 闭环） <b>14</b></li><li style="--lane:#f472b6">边缘与实时性（端侧推理 / 控制频率） <b>8</b></li><li style="--lane:#facc15">安全、权限与合规 <b>5</b></li><li style="--lane:#a3e635">系统与编排（长程 / 多策略） <b>2</b></li><li style="--lane:#22d3ee">本体与供应链（硬件 / 成本） <b>7</b></li></ul>
 <figcaption>外圈八条主线 · 面积为近 7 天入选数 · 亮点为今日入选</figcaption>
@@ -97,7 +97,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17195" rel="noopener" target="_blank">Model-Based Reinforcement Learning Through Hybrid Transitions</a></h3>
 <p class="figure"><strong>20%</strong><span class="context">“algorithm (SHAC) reaches about 20% higher mean return”</span></p><p class="chips"><span class="chip">64x</span><span class="chip">8x</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 已有可微仿真器、又被 PPO/SAC 样本量卡住的团队值得一读：页面引用了比 PPO 少 21-64x、比 SAC 少 3-8x 样本的说法，但这是作者自报的仿真回报，页面看不到真机结果。</p>
 <p class="excerpt">First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17206" rel="noopener" target="_blank">Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation</a></h3>
 <p class="figure"><strong>83.88%</strong><span class="context">“WarpGeo-VLA achieves 83.88% overall SR and”</span></p><p class="chips"><span class="chip">82.34%</span><span class="chip">61.13%</span><span class="chip">21.28%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果、闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 做语言指令无人机导航的团队可以把它列入基线对比：作者自报 83.88% 总体成功率，另一设定下为 61.13% SR、21.28% NDTW，但页面只有评测数字，没有实飞证据。</p>
 <p class="excerpt">Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.</p>
 <ul class="signals"><li>含量化指标</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.16392" rel="noopener" target="_blank">TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 打算用单目视频批量获取人形机器人动作的团队，应把动作能否真正执行当作独立环节来检查；页面标出了真机与闭环实验，却没有引用任何数字，现在还无法判断改进幅度。</p>
 <p class="excerpt">Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition.</p>
 <ul class="signals"><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -143,7 +143,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17024" rel="noopener" target="_blank">DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果、量化数据。关注它对认证和上线审批意味着什么。</p>
+<p class="why"><span class="draft">AI 起草</span> 需要证明 VLA 操作臂既安全又不丢任务表现的团队可以先读这篇预印本，但页面没有引用数字，它目前还撑不起安全论证或上线审批材料。</p>
 <p class="excerpt">Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging.</p>
 <ul class="signals"><li>含闭环成功率</li></ul>
 <footer>
@@ -158,7 +158,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html" rel="noopener" target="_blank">IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 评估欧洲家用扫地机器人市场的供应商可以参考：报道转述 IDC 称追觅前三季度欧洲出货量份额 34.1%、销售额份额 35.8%，但这是二手转述，做规划前应核对 IDC 原报告。</p>
 <p class="excerpt">近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。</p>
 <ul class="signals"><li>含量化指标</li><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -173,7 +173,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html" rel="noopener" target="_blank">2026年前三季度，追觅扫地机销额出货量位居欧洲第一</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 这篇报道给出了 IDC《全球家用智能扫地机器人市场季度跟踪报告》（2026 年第三季度）的名称，想核实 34.1% 出货量份额与 35.8% 销售额份额的人可以据此直接找原始来源。</p>
 <p class="excerpt">近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。</p>
 <ul class="signals"><li>含量化指标</li><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
