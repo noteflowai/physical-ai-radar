@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-15
+### Today's radar · 2026-12-16
 
-`Generated: 2026-12-14 23:40 UTC` ｜ `Window: papers 2026-12-11 → 2026-12-15 · posts 2026-11-15 → 2026-12-15 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-15 20:27 UTC` ｜ `Window: papers 2026-12-12 → 2026-12-16 · posts 2026-11-16 → 2026-12-16 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice](https://arxiv.org/abs/2612.18043)**<br>`71.7%`&nbsp; `52.3%`<br><sub>Simulation & evaluation · arXiv 2612.18043 · 2026‑12‑11</sub> |
-| 02<br>🔵&nbsp;`R` | **[Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces](https://arxiv.org/abs/2612.18627)**<br>`10x`<br><sub>Simulation & evaluation · arXiv 2612.18627 · 2026‑12‑11</sub> |
-| 03<br>🔵&nbsp;`R` | **[Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference](https://arxiv.org/abs/2612.17963)**<br>`500 ms`<br><sub>Foundation models · arXiv 2612.17963 · 2026‑12‑11</sub> |
-| 04<br>🔵&nbsp;`R` | **[Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving](https://arxiv.org/abs/2612.17955)**<br><sub>Training & self-improvement · arXiv 2612.17955 · 2026‑12‑11</sub> |
-| 05<br>🔵&nbsp;`R` | **[Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators](https://bair.berkeley.edu/blog/2026/12/13/fdfo/)**<br>`100%`&nbsp; `46%`<br><sub>Training & self-improvement · Berkeley AI Research (BAIR) Blog · 2026‑12‑13</sub> |
-| 06<br>🟡&nbsp;`M` | **[为什么这家新成立具身智能公司能连获产业方投资？](https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑14</sub> |
-| 07<br>🟡&nbsp;`M` | **[IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一](https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑13</sub> |
-| 08<br>🟡&nbsp;`M` | **[从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统](https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑14</sub> |
+| 01<br>🔵&nbsp;`R` | **[APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](https://arxiv.org/abs/2612.20788)**<br>`4.9x`&nbsp; `9.7x`&nbsp; `53.8%`<br><sub>Edge & real-time · arXiv 2612.20788 · 2026‑12‑13</sub> |
+| 02<br>🔵&nbsp;`R` | **[I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://arxiv.org/abs/2612.21000)**<br>`51.7%`&nbsp; `2.0 tasks`&nbsp; `57.4%`<br><sub>Data engine · arXiv 2612.21000 · 2026‑12‑13</sub> |
+| 03<br>🔵&nbsp;`R` | **[WindowWorld0: The Interface Between Video Prediction and Robot Control](https://arxiv.org/abs/2612.22650)**<br>`30 Hz`&nbsp; `25.75 TB`&nbsp; `281,524 episodes`<br><sub>Foundation models · arXiv 2612.22650 · 2026‑12‑14</sub> |
+| 04<br>🔵&nbsp;`R` | **[ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting](https://arxiv.org/abs/2612.22931)**<br>`7,100 demonstrations`&nbsp; `72.4%`&nbsp; `32.0%`<br><sub>Data engine · arXiv 2612.22931 · 2026‑12‑14</sub> |
+| 05<br>🟢&nbsp;`O` | **[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)**<br>`8 GB`<br><sub>Edge & real-time · Hugging Face Blog · 2026‑12‑15</sub> |
+| 06<br>🟡&nbsp;`M` | **[景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人](https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html)**<br><sub>Simulation & evaluation · 雷峰网 Leiphone · 2026‑12‑15</sub> |
+| 07<br>🟡&nbsp;`M` | **[Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo)**<br><sub>Simulation & evaluation · IEEE Spectrum Robotics · 2026‑12‑11</sub> |
+| 08<br>🔵&nbsp;`R` | **[BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)**<br><sub>Systems & orchestration · Berkeley AI Research (BAIR) Blog · 2026‑12‑14</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Practice to Recover, Learn to Practice** — `AI draft` Precision-assembly teams should stop treating a visual success check as proof of seating, since the authors note parts can stay tilted or partly seated; the visible 71.7% versus 52.3% is a self-reported sim-to-sim result.
-2. **Lento 1.0** — `AI draft` If your VLM-based robot agent is held back by remote API calls and verbose chain-of-thought code, the authors claim over 10x faster than GPT-6 and flag an open release, so reproduce it before redesigning your stack.
-3. **Man in the Middle of the Robot** — `AI draft` Anyone offloading VLA inference should treat the action-chunk link as an attack surface, because the robot executes a chunk before new feedback arrives; the authors say a 500 ms per-chunk delay degraded results, with no real-robot result visible.
-4. **Learning from Expert Takeovers** — `AI draft` Fleets that already log human takeovers may get a post-training signal against the closed-loop drift that fixed demonstrations cause, but the page states the problem without figures, so the size of any gain is unknown.
-5. **Finite Difference Flow Optimization** — `AI draft` Relevant only if you RL-post-train flow-based models: the visible page concerns image generators, its excerpt is caption markup and its figures lack context, so any transfer to robot policies is speculation for now.
-6. **为什么这家新成立具身智能公司能连获产业方投资？** — `AI draft` Worth noting when mapping partners: industry investors, including a leading Shanghai embodied-AI company, backed 慧启动元 at an early stage, but this secondary report shows no technical or product detail to judge the company on.
-7. **IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一** — `AI draft` Home-robot makers eyeing Europe face a leader holding 34.1% of robot-vacuum shipments and 35.8% of sales value there, per IDC as relayed by Leiphone; check the IDC report itself before planning around it.
-8. **从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统** — `AI draft` Teams buying data-collection kit can make embodiment match and train-ready output their acceptance questions; this secondary report frames the industry need but gives no specifications or measured results for the system.
+1. **APXInf-RACE** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
+2. **I-WAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
+3. **WindowWorld0** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
+4. **ImPress** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the data is reusable beyond the authors' own robot.
+5. **Ash drives a real robot arm from an 8 GB Jetson, with skills learned in sim…** — First-party release; the text gives figures. Watch whether the speed-up holds on the target hardware at control rate.
+6. **景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+7. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+8. **BAIR at CDC 2026** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether it holds up over long tasks without human resets.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-15.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-16.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

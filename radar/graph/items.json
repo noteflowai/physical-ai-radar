@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -11385,6 +11385,164 @@
       "signals": [],
       "numbers": [],
       "excerpt": "随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向 数据源头 。行业急需来自真实环境且 可直接用于训练的高质量数据 ，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。"
+    },
+    {
+      "id": "arxiv:2612.20788",
+      "date": "2026-12-16",
+      "published": "2026-12-13",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.20788",
+      "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
+      "url": "https://arxiv.org/abs/2612.20788",
+      "signals": [
+        "numbers",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "4.9x",
+        "9.7x",
+        "53.8%",
+        "18.3%"
+      ],
+      "excerpt": "Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency."
+    },
+    {
+      "id": "arxiv:2612.21000",
+      "date": "2026-12-16",
+      "published": "2026-12-13",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.21000",
+      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+      "url": "https://arxiv.org/abs/2612.21000",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "51.7%",
+        "2.0 tasks",
+        "57.4%"
+      ],
+      "excerpt": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time."
+    },
+    {
+      "id": "arxiv:2612.22650",
+      "date": "2026-12-16",
+      "published": "2026-12-14",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.22650",
+      "title": "WindowWorld0: The Interface Between Video Prediction and Robot Control",
+      "url": "https://arxiv.org/abs/2612.22650",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "30 Hz",
+        "25.75 TB",
+        "281,524 episodes",
+        "39.7%"
+      ],
+      "excerpt": "WindowWorld0 is a robot foundation model that denoises, with one transformer, two future video latents per camera and a 32-step action chunk under a shared flow time, and its design is organized around three interface decisions: each…"
+    },
+    {
+      "id": "arxiv:2612.22931",
+      "date": "2026-12-16",
+      "published": "2026-12-14",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.22931",
+      "title": "ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting",
+      "url": "https://arxiv.org/abs/2612.22931",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "7,100 demonstrations",
+        "72.4%",
+        "32.0%",
+        "32.9%"
+      ],
+      "excerpt": "Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings."
+    },
+    {
+      "id": "huggingface-blog:ba2aeecae33d",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "lane": "edge",
+      "evidence": "O",
+      "source_id": "huggingface-blog",
+      "publisher": "Hugging Face Blog",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "8 GB"
+      ],
+      "excerpt": ""
+    },
+    {
+      "id": "leiphone:d9cdab42b9ea",
+      "date": "2026-12-16",
+      "published": "2026-12-15",
+      "lane": "simeval",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
+      "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。"
+    },
+    {
+      "id": "ieee-spectrum-robotics:1ae0e9d29d2f",
+      "date": "2026-12-16",
+      "published": "2026-12-11",
+      "lane": "simeval",
+      "evidence": "M",
+      "source_id": "ieee-spectrum-robotics",
+      "publisher": "IEEE Spectrum Robotics",
+      "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+      "url": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+      "signals": [
+        "open_release",
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "We took Kangaroo again off the lab floor and onto pavement, grass, dirt and sand in Barcelona, walking, jumping down and jogging with the team, with no mats or staged surfaces."
+    },
+    {
+      "id": "bair:16c7959b587c",
+      "date": "2026-12-16",
+      "published": "2026-12-14",
+      "lane": "systems",
+      "evidence": "R",
+      "source_id": "bair",
+      "publisher": "Berkeley AI Research (BAIR) Blog",
+      "title": "BAIR at CDC 2026",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14."
     }
   ]
 }
