@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-15",
+  "generated": "2026-12-15 13:39 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.18043": {
+      "zh": "做精密装配的团队要注意：作者指出零件可能在视觉上看似成功时仍倾斜或未插到位，只靠视觉判定成功并不够；但页面上的 71.7% 对 52.3% 是 sim-to-sim 的自报结果。",
+      "en": "Precision-assembly teams should stop treating a visual success check as proof of seating, since the authors note parts can stay tilted or partly seated; the visible 71.7% versus 52.3% is a self-reported sim-to-sim result.",
+      "ja": "精密組立では視覚的な成功判定を鵜呑みにできない。部品が傾いたまま、あるいは半挿入のまま残り得ると著者は指摘する。ただしページ上の71.7%対52.3%はsim-to-simでの自己申告値にとどまる。"
+    },
+    "https://arxiv.org/abs/2612.18627": {
+      "zh": "用闭源大 VLM 做机器人 agent、被远程 API 和冗长 CoT 代码拖慢的团队可以关注：作者自报比 GPT-6 快 10x 以上，并标注有开放代码，值得先复现再决定是否改架构。",
+      "en": "If your VLM-based robot agent is held back by remote API calls and verbose chain-of-thought code, the authors claim over 10x faster than GPT-6 and flag an open release, so reproduce it before redesigning your stack.",
+      "ja": "リモートAPIや冗長なCoTコードで遅くなっているVLMベースのロボットエージェントなら、著者はGPT-6比10x以上の高速化を主張し、コード公開も示している。構成を見直す前に再現を試す価値がある。"
+    },
+    "https://arxiv.org/abs/2612.17963": {
+      "zh": "把 VLA 推理放到远端的团队应把动作块的传输链路当作攻击面：机器人在收到新反馈前就执行整块动作，作者称单块 500 ms 延迟即可拉低结果；页面未见真机结果。",
+      "en": "Anyone offloading VLA inference should treat the action-chunk link as an attack surface, because the robot executes a chunk before new feedback arrives; the authors say a 500 ms per-chunk delay degraded results, with no real-robot result visible.",
+      "ja": "VLA推論を遠隔化するなら、行動チャンクの伝送経路を攻撃面として扱うべきだ。ロボットは次のフィードバック前にチャンクを実行するため、著者はチャンクあたり500 msの遅延で結果が下がったとする。実機結果は見当たらない。"
+    },
+    "https://arxiv.org/abs/2612.17955": {
+      "zh": "已经在记录人工接管的车队可以考虑把这些片段用于后训练，以应对固定示范带来的闭环分布偏移；不过页面只有问题陈述，没有给出数字，收益尚无法判断。",
+      "en": "Fleets that already log human takeovers may get a post-training signal against the closed-loop drift that fixed demonstrations cause, but the page states the problem without figures, so the size of any gain is unknown.",
+      "ja": "人による介入ログを既に持つフリートは、固定デモ由来の閉ループ分布シフト対策として事後学習に使える可能性がある。ただしページは課題提示のみで数値がなく、効果の大きさは判断できない。"
+    },
+    "https://bair.berkeley.edu/blog/2026/12/13/fdfo/": {
+      "zh": "只与给流式模型做 RL 后训练的团队有关：页面讲的是图像生成器，摘录只是图注标记，数字缺少上下文，能否迁移到机器人策略目前只是推测。",
+      "en": "Relevant only if you RL-post-train flow-based models: the visible page concerns image generators, its excerpt is caption markup and its figures lack context, so any transfer to robot policies is speculation for now.",
+      "ja": "フローベースモデルをRLで事後学習するチーム向けに限られる。対象は画像生成器で、抜粋は図キャプションのマークアップ、数値に文脈もないため、ロボット方策への転用は現時点では推測にすぎない。"
+    },
+    "https://www.leiphone.com/category/industrynews/4gcxcaean7a8ulmc.html": {
+      "zh": "评估合作方或融资环境时可记一笔：产业方（含一家上海头部具身公司）在早期阶段参投慧启动元；但这是二手报道，页面没有技术与产品细节，不足以判断其能力。",
+      "en": "Worth noting when mapping partners: industry investors, including a leading Shanghai embodied-AI company, backed 慧启动元 at an early stage, but this secondary report shows no technical or product detail to judge the company on.",
+      "ja": "提携先や資金環境を見る上での材料。上海の大手エンボディドAI企業を含む事業会社が慧启动元に早期段階で出資したが、二次報道でありページに技術や製品の情報はなく、実力は判断できない。"
+    },
+    "https://www.leiphone.com/category/industrynews/eud5hawsoyiwgjfg.html": {
+      "zh": "做家用服务机器人、考虑进入欧洲的团队要看到追觅已占出货量 34.1%、销售额 35.8% 的份额；数据转引自 IDC，引用前应核对原报告。",
+      "en": "Home-robot makers eyeing Europe face a leader holding 34.1% of robot-vacuum shipments and 35.8% of sales value there, per IDC as relayed by Leiphone; check the IDC report itself before planning around it.",
+      "ja": "欧州進出を考える家庭用ロボット事業者は、追觅が出荷台数シェア34.1%、販売額シェア35.8%を握る点を前提にすべきだ。IDCの数字の転載なので、計画に使う前に原報告を確認したい。"
+    },
+    "https://www.leiphone.com/category/robot/f3v1xnrmtix5akvy.html": {
+      "zh": "采购数据采集方案的团队可以把“数据是否匹配自家本体、能否直接用于训练”作为验收问题；这篇二手报道只给了行业判断，没有规格或实测数据。",
+      "en": "Teams buying data-collection kit can make embodiment match and train-ready output their acceptance questions; this secondary report frames the industry need but gives no specifications or measured results for the system.",
+      "ja": "データ収集系を導入するなら、自社機体との適合と学習へ直接使えるかを受け入れ条件にしたい。この二次報道は業界の課題認識を述べるだけで、仕様や実測データは示していない。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
