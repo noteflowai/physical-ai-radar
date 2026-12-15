@@ -77,7 +77,7 @@
 <a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="0.0" cy="-132.2" r="11" class="halo"/><circle cx="0.0" cy="-132.2" r="5"/><title>Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference</title></a>
 <a href="#p4" class="blip" style="--lane:#34d399;--delay:1.40s"><circle cx="128.0" cy="-11.2" r="11" class="halo"/><circle cx="128.0" cy="-11.2" r="5"/><title>Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving</title></a>
 <a href="#p5" class="blip" style="--lane:#34d399;--delay:1.75s"><circle cx="103.3" cy="9.0" r="11" class="halo"/><circle cx="103.3" cy="9.0" r="5"/><title>Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators</title></a>
-<a href="#p6" class="blip" style="--lane:#f472b6;--delay:2.10s"><circle cx="0.0" cy="98.8" r="11" class="halo"/><circle cx="0.0" cy="98.8" r="5"/><title>为什么这家新成立具身智能公司能连获产业方投资？</title></a>
+<a href="#p6" class="blip" style="--lane:#f472b6;--delay:2.10s"><circle cx="0.0" cy="98.7" r="11" class="halo"/><circle cx="0.0" cy="98.7" r="5"/><title>为什么这家新成立具身智能公司能连获产业方投资？</title></a>
 <a href="#p7" class="blip" style="--lane:#22d3ee;--delay:2.45s"><circle cx="-68.6" cy="-68.6" r="11" class="halo"/><circle cx="-68.6" cy="-68.6" r="5"/><title>IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一</title></a>
 <a href="#p8" class="blip" style="--lane:#38bdf8;--delay:2.80s"><circle cx="60.4" cy="-60.4" r="11" class="halo"/><circle cx="60.4" cy="-60.4" r="5"/><title>从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统</title></a>
 <circle class="core" r="3"/></svg>
@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.18043" rel="noopener" target="_blank">Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice</a></h3>
 <p class="figure"><strong>71.7%</strong><span class="context">“RePract achieves 71.7% success in sim-to-sim”</span></p><p class="chips"><span class="chip">52.3%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 精密組立では視覚的な成功判定を鵜呑みにできない。部品が傾いたまま、あるいは半挿入のまま残り得ると著者は指摘する。ただしページ上の71.7%対52.3%はsim-to-simでの自己申告値にとどまる。</p>
 <p class="excerpt">Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot&#x27;s changing capabilities.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.18627" rel="noopener" target="_blank">Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces</a></h3>
 <p class="figure"><strong>10x</strong><span class="context">“over 10x faster than GPT-6”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> リモートAPIや冗長なCoTコードで遅くなっているVLMベースのロボットエージェントなら、著者はGPT-6比10x以上の高速化を主張し、コード公開も示している。構成を見直す前に再現を試す価値がある。</p>
 <p class="excerpt">Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and…</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17963" rel="noopener" target="_blank">Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference</a></h3>
 <p class="figure"><strong>500 ms</strong><span class="context">“a 500 ms per-chunk delay reduced”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> VLA推論を遠隔化するなら、行動チャンクの伝送経路を攻撃面として扱うべきだ。ロボットは次のフィードバック前にチャンクを実行するため、著者はチャンクあたり500 msの遅延で結果が下がったとする。実機結果は見当たらない。</p>
 <p class="excerpt">Remote vision-language-action (VLA) inference transmits action chunks that robots execute before receiving further policy feedback, exposing control to interference between prediction and execution.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.17955" rel="noopener" target="_blank">Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving</a></h3>
-<p class="why">査読前のプレプリント。本文に実機での結果、定量データの記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 人による介入ログを既に持つフリートは、固定デモ由来の閉ループ分布シフト対策として事後学習に使える可能性がある。ただしページは課題提示のみで数値がなく、効果の大きさは判断できない。</p>
 <p class="excerpt">End-to-end driving policies trained on fixed demonstrations suffer from closed-loop distribution shift, where small errors can lead to unseen safety-critical states.</p>
 <ul class="signals"><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 </header>
 <h3><a href="https://bair.berkeley.edu/blog/2026/12/13/fdfo/" rel="noopener" target="_blank">Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators</a></h3>
 <p class="figure"><strong>100%</strong></p><p class="chips"><span class="chip">46%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> フローベースモデルをRLで事後学習するチーム向けに限られる。対象は画像生成器で、抜粋は図キャプションのマークアップ、数値に文脈もないため、ロボット方策への転用は現時点では推測にすぎない。</p>
 <p class="excerpt">/* Figures of this post. Captions use the blog&#x27;s caption format.</p>
 <ul class="signals"><li>定量結果あり</li></ul>
 <footer>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/4gCXCaEan7A8UlMc.html" rel="noopener" target="_blank">为什么这家新成立具身智能公司能连获产业方投资？</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 提携先や資金環境を見る上での材料。上海の大手エンボディドAI企業を含む事業会社が慧启动元に早期段階で出資したが、二次報道でありページに技術や製品の情報はなく、実力は判断できない。</p>
 <p class="excerpt">近日，慧启动元获多家产业方数千万元新一轮投资，上海某头部具身智能公司等多个产投方参与。放在当前具身智能融资环境里，这条消息真正值得看的，不是“又一家公司拿了钱”，而是产业方为什么愿意在早期阶段连续下注。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html" rel="noopener" target="_blank">IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 欧州進出を考える家庭用ロボット事業者は、追觅が出荷台数シェア34.1%、販売額シェア35.8%を握る点を前提にすべきだ。IDCの数字の転載なので、計画に使う前に原報告を確認したい。</p>
 <p class="excerpt">近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。</p>
 <ul class="signals"><li>定量結果あり</li><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -207,7 +207,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/robot/f3v1XnRMtIx5akVy.html" rel="noopener" target="_blank">从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> データ収集系を導入するなら、自社機体との適合と学習へ直接使えるかを受け入れ条件にしたい。この二次報道は業界の課題認識を述べるだけで、仕様や実測データは示していない。</p>
 <p class="excerpt">随着多模态大模型与视觉—语言—动作（VLA）模型持续演进，具身智能的落地瓶颈正从决策端转向 数据源头 。行业急需来自真实环境且 可直接用于训练的高质量数据 ，如何让采集的数据更加匹配机器人本体的需求，已成为具身智能数据环节需要突破的重要课题。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-14</span>

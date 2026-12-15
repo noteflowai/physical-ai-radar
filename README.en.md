@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Practice to Recover, Learn to Practice** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
-2. **Lento 1.0** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-3. **Man in the Middle of the Robot** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
-4. **Learning from Expert Takeovers** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch whether the gain holds outside the training tasks.
-5. **Finite Difference Flow Optimization** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether the gain holds outside the training tasks.
-6. **为什么这家新成立具身智能公司能连获产业方投资？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-7. **IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
-8. **从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+1. **Practice to Recover, Learn to Practice** — `AI draft` Precision-assembly teams should stop treating a visual success check as proof of seating, since the authors note parts can stay tilted or partly seated; the visible 71.7% versus 52.3% is a self-reported sim-to-sim result.
+2. **Lento 1.0** — `AI draft` If your VLM-based robot agent is held back by remote API calls and verbose chain-of-thought code, the authors claim over 10x faster than GPT-6 and flag an open release, so reproduce it before redesigning your stack.
+3. **Man in the Middle of the Robot** — `AI draft` Anyone offloading VLA inference should treat the action-chunk link as an attack surface, because the robot executes a chunk before new feedback arrives; the authors say a 500 ms per-chunk delay degraded results, with no real-robot result visible.
+4. **Learning from Expert Takeovers** — `AI draft` Fleets that already log human takeovers may get a post-training signal against the closed-loop drift that fixed demonstrations cause, but the page states the problem without figures, so the size of any gain is unknown.
+5. **Finite Difference Flow Optimization** — `AI draft` Relevant only if you RL-post-train flow-based models: the visible page concerns image generators, its excerpt is caption markup and its figures lack context, so any transfer to robot policies is speculation for now.
+6. **为什么这家新成立具身智能公司能连获产业方投资？** — `AI draft` Worth noting when mapping partners: industry investors, including a leading Shanghai embodied-AI company, backed 慧启动元 at an early stage, but this secondary report shows no technical or product detail to judge the company on.
+7. **IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一** — `AI draft` Home-robot makers eyeing Europe face a leader holding 34.1% of robot-vacuum shipments and 35.8% of sales value there, per IDC as relayed by Leiphone; check the IDC report itself before planning around it.
+8. **从本体数据需求出发，光鉴科技发布 Nova 第一人称具身数据系统** — `AI draft` Teams buying data-collection kit can make embodiment match and train-ready output their acceptance questions; this secondary report frames the industry need but gives no specifications or measured results for the system.
 
 </details>
 
