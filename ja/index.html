@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.20788" rel="noopener" target="_blank">APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution</a></h3>
 <p class="figure"><strong>4.9x</strong><span class="context">“per successful episode by 4.9x”</span></p><p class="chips"><span class="chip">9.7x</span><span class="chip">53.8%</span><span class="chip">18.3%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> クラウド基盤モデルへのAPI呼び出しがコストと遅延を押し上げているなら検討に値する。成功エピソードあたり4.9x・53.8%の削減、Jetson Thorでさらに18.3%・49.1%低いと著者は自己申告するが、何の指標かはページから読み取れない。</p>
 <p class="excerpt">Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.21000" rel="noopener" target="_blank">I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens</a></h3>
 <p class="figure"><strong>51.7%</strong><span class="context">“I-WAM achieves 51.7% success on unseen”</span></p><p class="chips"><span class="chip">2.0 tasks</span><span class="chip">57.4%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 人間の動画1本から、テスト時に重みを更新せず新しい操作タスクを実行させたいチームには参考値になる。未見のRoboTwin 2.0タスクで成功率51.7%、平均57.4%と著者は報告するが、自己申告の段階だ。</p>
 <p class="excerpt">In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22650" rel="noopener" target="_blank">WindowWorld0: The Interface Between Video Prediction and Robot Control</a></h3>
 <p class="figure"><strong>30 Hz</strong><span class="context">“remain dense at the 30 Hz control rate”</span></p><p class="chips"><span class="chip">25.75 TB</span><span class="chip">281,524 episodes</span><span class="chip">39.7%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 動画予測を制御の土台に使うか迷っているなら、カメラごとの将来動画潜在と32ステップの行動チャンクを共有flow timeで1つのtransformerが同時にデノイズする設計に注目したい。実機成功率39.7%→62.7%は著者の自己申告。</p>
 <p class="excerpt">WindowWorld0 is a robot foundation model that denoises, with one transformer, two future video latents per camera and a 32-step action chunk under a shared flow time, and its design is organized around three interface decisions: each…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22931" rel="noopener" target="_blank">ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting</a></h3>
 <p class="figure"><strong>7,100 demonstrations</strong><span class="context">“resulting ImPress dataset contains 7,100 demonstrations of 71 contact-rich”</span></p><p class="chips"><span class="chip">72.4%</span><span class="chip">32.0%</span><span class="chip">32.9%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> VRで集めた手のデモを巧緻操作に転用するなら、リターゲティングに接触圧を使う手がある。最強ベースライン32.0%に対し72.4%と著者は報告するが、ページに実機結果は見当たらず、自己申告のベンチマーク値として扱うべきだ。</p>
 <p class="excerpt">Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -163,7 +163,7 @@
 </header>
 <h3><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" rel="noopener" target="_blank">Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</a></h3>
 <p class="figure"><strong>8 GB</strong><span class="context">“robot arm from an 8 GB Jetson”</span></p>
-<p class="why">当事者による一次発表。本文に定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> シミュレーションで学んだ技能を8 GBのJetsonで実機アームに載せたという一次発表で、端末側の計算資源を見積もる材料になる。ただし成功率も遅延もページにはなく、機材選定の前に両方を確かめたい。</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
 <span class="source">Hugging Face Blog · 2026-12-15</span>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html" rel="noopener" target="_blank">景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 学習データ基盤の調達先を探しているなら、同社を注視リストに加える程度でよい。二次的な人物記事で、ページの抜粋はWeRideの経緯に限られ、製品・顧客・規模の情報はない。</p>
 <p class="excerpt">2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo" rel="noopener" target="_blank">Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 脚式ロボットを評価するなら、マットなしで舗装路・芝・土・砂を歩き跳び降りる場面のほうが実運用に近い。ただし二次的な動画まとめで数値はなく、できることは示しても信頼性までは示さない。</p>
 <p class="excerpt">We took Kangaroo again off the lab floor and onto pavement, grass, dirt and sand in Barcelona, walking, jumping down and jogging with the team, with no mats or staged surfaces.</p>
 <ul class="signals"><li>コードまたは重み公開</li><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -207,7 +207,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/" rel="noopener" target="_blank">BAIR at CDC 2026</a></h3>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ページの抜粋はCDCの日程と会場だけで、結果は何も示されていない。制御・ロボティクスのチームがBAIRのCDCでの発表を追う入口としては使えるが、現時点で判断を変える材料にはならない。</p>
 <p class="excerpt">The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14.</p>
 <footer>
 <span class="source">Berkeley AI Research (BAIR) Blog · 2026-12-14</span>
