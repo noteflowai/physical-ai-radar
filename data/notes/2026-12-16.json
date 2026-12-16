@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-16",
+  "generated": "2026-12-16 14:08 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.20788": {
+      "zh": "机器人 agent 若反复调用云端基座模型、成本和延迟都在涨，可以看看云边协同路由：作者自报每次成功 episode 降低 4.9x 和 53.8%，Jetson Thor 上再低 18.3% 与 49.1%，但页面未写明降的是哪项指标。",
+      "en": "If repeated cloud API calls are driving up your robot agent's cost and latency, this cloud-edge routing preprint claims 4.9x and 53.8% reductions per successful episode, plus 18.3% and 49.1% lower on Jetson Thor, though the page leaves the metric unnamed.",
+      "ja": "クラウド基盤モデルへのAPI呼び出しがコストと遅延を押し上げているなら検討に値する。成功エピソードあたり4.9x・53.8%の削減、Jetson Thorでさらに18.3%・49.1%低いと著者は自己申告するが、何の指標かはページから読み取れない。"
+    },
+    "https://arxiv.org/abs/2612.21000": {
+      "zh": "想让策略看一段人类视频就做新操作任务、测试时不更新权重的团队，可以拿它当基线：作者自报在未见过的 RoboTwin 2.0 任务上成功率 51.7%，平均 57.4%，属于预印本自报结果。",
+      "en": "Teams hoping to add manipulation tasks from a single human video without test-time weight updates get a self-reported reference point: 51.7% success on unseen RoboTwin 2.0 tasks and 57.4% on average, still to be reproduced.",
+      "ja": "人間の動画1本から、テスト時に重みを更新せず新しい操作タスクを実行させたいチームには参考値になる。未見のRoboTwin 2.0タスクで成功率51.7%、平均57.4%と著者は報告するが、自己申告の段階だ。"
+    },
+    "https://arxiv.org/abs/2612.22650": {
+      "zh": "在考虑用视频预测做控制骨干的团队值得一读：单个 transformer 在共享 flow time 下同时去噪各相机的未来视频 latent 与 32 步动作块，作者自报真机成功率从 39.7% 升到 62.7%，并标注有开放发布。",
+      "en": "If you are weighing video prediction as a control backbone, note the design of one transformer denoising per-camera video latents and a 32-step action chunk under a shared flow time; the authors self-report real-robot success rising from 39.7% to 62.7%.",
+      "ja": "動画予測を制御の土台に使うか迷っているなら、カメラごとの将来動画潜在と32ステップの行動チャンクを共有flow timeで1つのtransformerが同時にデノイズする設計に注目したい。実機成功率39.7%→62.7%は著者の自己申告。"
+    },
+    "https://arxiv.org/abs/2612.22931": {
+      "zh": "用 VR 采集人手演示做灵巧操作的团队，可考虑在重定向时引入接触压力：作者自报 7,100 条演示、成功率 72.4% 对最强基线 32.0%，但页面没有显示真机结果，先按自报的基准数字看待。",
+      "en": "Teams retargeting VR hand demonstrations for contact-rich dexterous tasks may want contact pressure in the loop: the authors report 72.4% against 32.0% for the strongest baseline, but the page shows no real-robot result, so read it as a self-reported benchmark.",
+      "ja": "VRで集めた手のデモを巧緻操作に転用するなら、リターゲティングに接触圧を使う手がある。最強ベースライン32.0%に対し72.4%と著者は報告するが、ページに実機結果は見当たらず、自己申告のベンチマーク値として扱うべきだ。"
+    },
+    "https://huggingface.co/blog/multiversecomputingcai/ash-on-a-real-robot-arm": {
+      "zh": "这篇一手博客称仿真中学到的技能能在 8 GB Jetson 上驱动真实机械臂，可作为端侧算力预算的参考；但页面没有给出成功率或延迟，选型前要先查这两项。",
+      "en": "This first-party post puts a sim-trained arm skill on an 8 GB Jetson, a useful data point for on-device compute budgets, but the page gives no success rate or latency, so check both before sizing hardware around it.",
+      "ja": "シミュレーションで学んだ技能を8 GBのJetsonで実機アームに載せたという一次発表で、端末側の計算資源を見積もる材料になる。ただし成功率も遅延もページにはなく、機材選定の前に両方を確かめたい。"
+    },
+    "https://www.leiphone.com/category/transportation/lc80el5srjyzo016.html": {
+      "zh": "在找模型训练数据基础设施供应商的团队，可以把景烁科技列入观察名单；不过这是二手人物报道，页面摘录只交代了文远知行的背景，没有产品、客户或数据规模。",
+      "en": "Teams shopping for training-data infrastructure can add this company to a watch list, but this is a secondary profile piece and the visible excerpt covers only WeRide's background, with no product, customer or scale details.",
+      "ja": "学習データ基盤の調達先を探しているなら、同社を注視リストに加える程度でよい。二次的な人物記事で、ページの抜粋はWeRideの経緯に限られ、製品・顧客・規模の情報はない。"
+    },
+    "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo": {
+      "zh": "评估腿足机器人时，铺装路面、草地、泥土和沙地且不铺垫子才是更接近部署的场景；但这只是二手视频合集里的片段，没有任何数字，只能说明能做到，不能说明有多可靠。",
+      "en": "For anyone evaluating legged robots, walking and jumping down on pavement, grass, dirt and sand without mats is closer to deployment than a lab floor, yet this is a secondary video roundup with no figures, so it shows capability, not reliability.",
+      "ja": "脚式ロボットを評価するなら、マットなしで舗装路・芝・土・砂を歩き跳び降りる場面のほうが実運用に近い。ただし二次的な動画まとめで数値はなく、できることは示しても信頼性までは示さない。"
+    },
+    "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026": {
+      "zh": "页面摘录只有 CDC 会议的时间地点，没有任何结果；做控制与机器人的团队可把它当作查找 BAIR 在 CDC 上工作的入口，暂无可据以改变决策的内容。",
+      "en": "The visible excerpt gives only CDC conference logistics and no results, so treat it as a pointer to BAIR's work at CDC for control teams to follow up on, not as evidence to change any design decision yet.",
+      "ja": "ページの抜粋はCDCの日程と会場だけで、結果は何も示されていない。制御・ロボティクスのチームがBAIRのCDCでの発表を追う入口としては使えるが、現時点で判断を変える材料にはならない。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

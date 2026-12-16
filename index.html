@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.20788" rel="noopener" target="_blank">APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution</a></h3>
 <p class="figure"><strong>4.9x</strong><span class="context">“per successful episode by 4.9x”</span></p><p class="chips"><span class="chip">9.7x</span><span class="chip">53.8%</span><span class="chip">18.3%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 机器人 agent 若反复调用云端基座模型、成本和延迟都在涨，可以看看云边协同路由：作者自报每次成功 episode 降低 4.9x 和 53.8%，Jetson Thor 上再低 18.3% 与 49.1%，但页面未写明降的是哪项指标。</p>
 <p class="excerpt">Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li><li>有开放代码或权重</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.21000" rel="noopener" target="_blank">I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens</a></h3>
 <p class="figure"><strong>51.7%</strong><span class="context">“I-WAM achieves 51.7% success on unseen”</span></p><p class="chips"><span class="chip">2.0 tasks</span><span class="chip">57.4%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 想让策略看一段人类视频就做新操作任务、测试时不更新权重的团队，可以拿它当基线：作者自报在未见过的 RoboTwin 2.0 任务上成功率 51.7%，平均 57.4%，属于预印本自报结果。</p>
 <p class="excerpt">In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22650" rel="noopener" target="_blank">WindowWorld0: The Interface Between Video Prediction and Robot Control</a></h3>
 <p class="figure"><strong>30 Hz</strong><span class="context">“remain dense at the 30 Hz control rate”</span></p><p class="chips"><span class="chip">25.75 TB</span><span class="chip">281,524 episodes</span><span class="chip">39.7%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 在考虑用视频预测做控制骨干的团队值得一读：单个 transformer 在共享 flow time 下同时去噪各相机的未来视频 latent 与 32 步动作块，作者自报真机成功率从 39.7% 升到 62.7%，并标注有开放发布。</p>
 <p class="excerpt">WindowWorld0 is a robot foundation model that denoises, with one transformer, two future video latents per camera and a 32-step action chunk under a shared flow time, and its design is organized around three interface decisions: each…</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>有开放代码或权重</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22931" rel="noopener" target="_blank">ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting</a></h3>
 <p class="figure"><strong>7,100 demonstrations</strong><span class="context">“resulting ImPress dataset contains 7,100 demonstrations of 71 contact-rich”</span></p><p class="chips"><span class="chip">72.4%</span><span class="chip">32.0%</span><span class="chip">32.9%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 用 VR 采集人手演示做灵巧操作的团队，可考虑在重定向时引入接触压力：作者自报 7,100 条演示、成功率 72.4% 对最强基线 32.0%，但页面没有显示真机结果，先按自报的基准数字看待。</p>
 <p class="excerpt">Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -163,7 +163,7 @@
 </header>
 <h3><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" rel="noopener" target="_blank">Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</a></h3>
 <p class="figure"><strong>8 GB</strong><span class="context">“robot arm from an 8 GB Jetson”</span></p>
-<p class="why">一手官方发布；原文给出了量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 这篇一手博客称仿真中学到的技能能在 8 GB Jetson 上驱动真实机械臂，可作为端侧算力预算的参考；但页面没有给出成功率或延迟，选型前要先查这两项。</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
 <span class="source">Hugging Face Blog · 2026-12-15</span>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html" rel="noopener" target="_blank">景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 在找模型训练数据基础设施供应商的团队，可以把景烁科技列入观察名单；不过这是二手人物报道，页面摘录只交代了文远知行的背景，没有产品、客户或数据规模。</p>
 <p class="excerpt">2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo" rel="noopener" target="_blank">Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 评估腿足机器人时，铺装路面、草地、泥土和沙地且不铺垫子才是更接近部署的场景；但这只是二手视频合集里的片段，没有任何数字，只能说明能做到，不能说明有多可靠。</p>
 <p class="excerpt">We took Kangaroo again off the lab floor and onto pavement, grass, dirt and sand in Barcelona, walking, jumping down and jogging with the team, with no mats or staged surfaces.</p>
 <ul class="signals"><li>有开放代码或权重</li><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -207,7 +207,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/" rel="noopener" target="_blank">BAIR at CDC 2026</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注在没有人工重置的长程任务中是否可靠。</p>
+<p class="why"><span class="draft">AI 起草</span> 页面摘录只有 CDC 会议的时间地点，没有任何结果；做控制与机器人的团队可把它当作查找 BAIR 在 CDC 上工作的入口，暂无可据以改变决策的内容。</p>
 <p class="excerpt">The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14.</p>
 <footer>
 <span class="source">Berkeley AI Research (BAIR) Blog · 2026-12-14</span>

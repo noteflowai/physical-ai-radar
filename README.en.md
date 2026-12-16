@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **APXInf-RACE** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.
-2. **I-WAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
-3. **WindowWorld0** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
-4. **ImPress** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the data is reusable beyond the authors' own robot.
-5. **Ash drives a real robot arm from an 8 GB Jetson, with skills learned in sim…** — First-party release; the text gives figures. Watch whether the speed-up holds on the target hardware at control rate.
-6. **景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-7. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-8. **BAIR at CDC 2026** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether it holds up over long tasks without human resets.
+1. **APXInf-RACE** — `AI draft` If repeated cloud API calls are driving up your robot agent's cost and latency, this cloud-edge routing preprint claims 4.9x and 53.8% reductions per successful episode, plus 18.3% and 49.1% lower on Jetson Thor, though the page leaves the metric unnamed.
+2. **I-WAM** — `AI draft` Teams hoping to add manipulation tasks from a single human video without test-time weight updates get a self-reported reference point: 51.7% success on unseen RoboTwin 2.0 tasks and 57.4% on average, still to be reproduced.
+3. **WindowWorld0** — `AI draft` If you are weighing video prediction as a control backbone, note the design of one transformer denoising per-camera video latents and a 32-step action chunk under a shared flow time; the authors self-report real-robot success rising from 39.7% to 62.7%.
+4. **ImPress** — `AI draft` Teams retargeting VR hand demonstrations for contact-rich dexterous tasks may want contact pressure in the loop: the authors report 72.4% against 32.0% for the strongest baseline, but the page shows no real-robot result, so read it as a self-reported benchmark.
+5. **Ash drives a real robot arm from an 8 GB Jetson, with skills learned in sim…** — `AI draft` This first-party post puts a sim-trained arm skill on an 8 GB Jetson, a useful data point for on-device compute budgets, but the page gives no success rate or latency, so check both before sizing hardware around it.
+6. **景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人** — `AI draft` Teams shopping for training-data infrastructure can add this company to a watch list, but this is a secondary profile piece and the visible excerpt covers only WeRide's background, with no product, customer or scale details.
+7. **Video Friday** — `AI draft` For anyone evaluating legged robots, walking and jumping down on pavement, grass, dirt and sand without mats is closer to deployment than a lab floor, yet this is a secondary video roundup with no figures, so it shows capability, not reliability.
+8. **BAIR at CDC 2026** — `AI draft` The visible excerpt gives only CDC conference logistics and no results, so treat it as a pointer to BAIR's work at CDC for control teams to follow up on, not as evidence to change any design decision yet.
 
 </details>
 

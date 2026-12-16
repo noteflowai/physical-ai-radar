@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.20788" rel="noopener" target="_blank">APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution</a></h3>
 <p class="figure"><strong>4.9x</strong><span class="context">“per successful episode by 4.9x”</span></p><p class="chips"><span class="chip">9.7x</span><span class="chip">53.8%</span><span class="chip">18.3%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> If repeated cloud API calls are driving up your robot agent&#x27;s cost and latency, this cloud-edge routing preprint claims 4.9x and 53.8% reductions per successful episode, plus 18.3% and 49.1% lower on Jetson Thor, though the page leaves the metric unnamed.</p>
 <p class="excerpt">Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li><li>open code or weights</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.21000" rel="noopener" target="_blank">I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens</a></h3>
 <p class="figure"><strong>51.7%</strong><span class="context">“I-WAM achieves 51.7% success on unseen”</span></p><p class="chips"><span class="chip">2.0 tasks</span><span class="chip">57.4%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> Teams hoping to add manipulation tasks from a single human video without test-time weight updates get a self-reported reference point: 51.7% success on unseen RoboTwin 2.0 tasks and 57.4% on average, still to be reproduced.</p>
 <p class="excerpt">In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22650" rel="noopener" target="_blank">WindowWorld0: The Interface Between Video Prediction and Robot Control</a></h3>
 <p class="figure"><strong>30 Hz</strong><span class="context">“remain dense at the 30 Hz control rate”</span></p><p class="chips"><span class="chip">25.75 TB</span><span class="chip">281,524 episodes</span><span class="chip">39.7%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> If you are weighing video prediction as a control backbone, note the design of one transformer denoising per-camera video latents and a 32-step action chunk under a shared flow time; the authors self-report real-robot success rising from 39.7% to 62.7%.</p>
 <p class="excerpt">WindowWorld0 is a robot foundation model that denoises, with one transformer, two future video latents per camera and a 32-step action chunk under a shared flow time, and its design is organized around three interface decisions: each…</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>open code or weights</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -147,7 +147,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22931" rel="noopener" target="_blank">ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting</a></h3>
 <p class="figure"><strong>7,100 demonstrations</strong><span class="context">“resulting ImPress dataset contains 7,100 demonstrations of 71 contact-rich”</span></p><p class="chips"><span class="chip">72.4%</span><span class="chip">32.0%</span><span class="chip">32.9%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> Teams retargeting VR hand demonstrations for contact-rich dexterous tasks may want contact pressure in the loop: the authors report 72.4% against 32.0% for the strongest baseline, but the page shows no real-robot result, so read it as a self-reported benchmark.</p>
 <p class="excerpt">Dexterous manipulation depends on how the hand interacts with an object and how the object interacts with its surroundings.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -163,7 +163,7 @@
 </header>
 <h3><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm" rel="noopener" target="_blank">Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</a></h3>
 <p class="figure"><strong>8 GB</strong><span class="context">“robot arm from an 8 GB Jetson”</span></p>
-<p class="why">First-party release; the text gives figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> This first-party post puts a sim-trained arm skill on an 8 GB Jetson, a useful data point for on-device compute budgets, but the page gives no success rate or latency, so check both before sizing hardware around it.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li></ul>
 <footer>
 <span class="source">Hugging Face Blog · 2026-12-15</span>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html" rel="noopener" target="_blank">景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Teams shopping for training-data infrastructure can add this company to a watch list, but this is a secondary profile piece and the visible excerpt covers only WeRide&#x27;s background, with no product, customer or scale details.</p>
 <p class="excerpt">2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -192,7 +192,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo" rel="noopener" target="_blank">Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> For anyone evaluating legged robots, walking and jumping down on pavement, grass, dirt and sand without mats is closer to deployment than a lab floor, yet this is a secondary video roundup with no figures, so it shows capability, not reliability.</p>
 <p class="excerpt">We took Kangaroo again off the lab floor and onto pavement, grass, dirt and sand in Barcelona, walking, jumping down and jogging with the team, with no mats or staged surfaces.</p>
 <ul class="signals"><li>open code or weights</li><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -207,7 +207,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/" rel="noopener" target="_blank">BAIR at CDC 2026</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether it holds up over long tasks without human resets.</p>
+<p class="why"><span class="draft">AI draft</span> The visible excerpt gives only CDC conference logistics and no results, so treat it as a pointer to BAIR&#x27;s work at CDC for control teams to follow up on, not as evidence to change any design decision yet.</p>
 <p class="excerpt">The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14.</p>
 <footer>
 <span class="source">Berkeley AI Research (BAIR) Blog · 2026-12-14</span>
