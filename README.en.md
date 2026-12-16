@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-16
+### Today's radar · 2026-12-17
 
-`Generated: 2026-12-15 20:27 UTC` ｜ `Window: papers 2026-12-12 → 2026-12-16 · posts 2026-11-16 → 2026-12-16 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-16 23:40 UTC` ｜ `Window: papers 2026-12-13 → 2026-12-17 · posts 2026-11-17 → 2026-12-17 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](https://arxiv.org/abs/2612.20788)**<br>`4.9x`&nbsp; `9.7x`&nbsp; `53.8%`<br><sub>Edge & real-time · arXiv 2612.20788 · 2026‑12‑13</sub> |
-| 02<br>🔵&nbsp;`R` | **[I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://arxiv.org/abs/2612.21000)**<br>`51.7%`&nbsp; `2.0 tasks`&nbsp; `57.4%`<br><sub>Data engine · arXiv 2612.21000 · 2026‑12‑13</sub> |
-| 03<br>🔵&nbsp;`R` | **[WindowWorld0: The Interface Between Video Prediction and Robot Control](https://arxiv.org/abs/2612.22650)**<br>`30 Hz`&nbsp; `25.75 TB`&nbsp; `281,524 episodes`<br><sub>Foundation models · arXiv 2612.22650 · 2026‑12‑14</sub> |
-| 04<br>🔵&nbsp;`R` | **[ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting](https://arxiv.org/abs/2612.22931)**<br>`7,100 demonstrations`&nbsp; `72.4%`&nbsp; `32.0%`<br><sub>Data engine · arXiv 2612.22931 · 2026‑12‑14</sub> |
-| 05<br>🟢&nbsp;`O` | **[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)**<br>`8 GB`<br><sub>Edge & real-time · Hugging Face Blog · 2026‑12‑15</sub> |
-| 06<br>🟡&nbsp;`M` | **[景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人](https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html)**<br><sub>Simulation & evaluation · 雷峰网 Leiphone · 2026‑12‑15</sub> |
-| 07<br>🟡&nbsp;`M` | **[Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo)**<br><sub>Simulation & evaluation · IEEE Spectrum Robotics · 2026‑12‑11</sub> |
-| 08<br>🔵&nbsp;`R` | **[BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)**<br><sub>Systems & orchestration · Berkeley AI Research (BAIR) Blog · 2026‑12‑14</sub> |
+| 01<br>🔵&nbsp;`R` | **[SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756)**<br>`20 tasks`<br><sub>Simulation & evaluation · arXiv 2612.23756 · 2026‑12‑15</sub> |
+| 02<br>🔵&nbsp;`R` | **[Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913)**<br>`1M parameters`&nbsp; `88.1%`&nbsp; `99.1%`<br><sub>Foundation models · arXiv 2612.23913 · 2026‑12‑15</sub> |
+| 03<br>🔵&nbsp;`R` | **[Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)**<br>`1%`&nbsp; `95%`&nbsp; `2000 episodes`<br><sub>Foundation models · arXiv 2612.22954 · 2026‑12‑14</sub> |
+| 04<br>🟢&nbsp;`O` | **[Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS](https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/)**<br><sub>Systems & orchestration · AWS Physical AI Blog · 2026‑12‑16</sub> |
+| 05<br>🟡&nbsp;`M` | **[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**<br>`16.7 ms`&nbsp; `8.3 ms`&nbsp; `20 ms`<br><sub>Edge & real-time · IEEE Spectrum Robotics · 2026‑12‑16</sub> |
+| 06<br>🟡&nbsp;`M` | **[交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？](https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑16</sub> |
+| 07<br>🟡&nbsp;`M` | **[具身/ AIR周报 \| 银河通用补齐自研本体，DeepSeek 加码具身智能](https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html)**<br><sub>Training & self-improvement · 雷峰网 Leiphone · 2026‑12‑16</sub> |
+| 08<br>🟡&nbsp;`M` | **[智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？](https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html)**<br><sub>Simulation & evaluation · 雷峰网 Leiphone · 2026‑12‑15</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **APXInf-RACE** — `AI draft` If repeated cloud API calls are driving up your robot agent's cost and latency, this cloud-edge routing preprint claims 4.9x and 53.8% reductions per successful episode, plus 18.3% and 49.1% lower on Jetson Thor, though the page leaves the metric unnamed.
-2. **I-WAM** — `AI draft` Teams hoping to add manipulation tasks from a single human video without test-time weight updates get a self-reported reference point: 51.7% success on unseen RoboTwin 2.0 tasks and 57.4% on average, still to be reproduced.
-3. **WindowWorld0** — `AI draft` If you are weighing video prediction as a control backbone, note the design of one transformer denoising per-camera video latents and a 32-step action chunk under a shared flow time; the authors self-report real-robot success rising from 39.7% to 62.7%.
-4. **ImPress** — `AI draft` Teams retargeting VR hand demonstrations for contact-rich dexterous tasks may want contact pressure in the loop: the authors report 72.4% against 32.0% for the strongest baseline, but the page shows no real-robot result, so read it as a self-reported benchmark.
-5. **Ash drives a real robot arm from an 8 GB Jetson, with skills learned in sim…** — `AI draft` This first-party post puts a sim-trained arm skill on an 8 GB Jetson, a useful data point for on-device compute budgets, but the page gives no success rate or latency, so check both before sizing hardware around it.
-6. **景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人** — `AI draft` Teams shopping for training-data infrastructure can add this company to a watch list, but this is a secondary profile piece and the visible excerpt covers only WeRide's background, with no product, customer or scale details.
-7. **Video Friday** — `AI draft` For anyone evaluating legged robots, walking and jumping down on pavement, grass, dirt and sand without mats is closer to deployment than a lab floor, yet this is a secondary video roundup with no figures, so it shows capability, not reliability.
-8. **BAIR at CDC 2026** — `AI draft` The visible excerpt gives only CDC conference logistics and no results, so treat it as a pointer to BAIR's work at CDC for control teams to follow up on, not as evidence to change any design decision yet.
+1. **SurgForge** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
+2. **Cosmos-Latent-Policy** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+3. **Don't Retrain, Re-Frame** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+4. **Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS** — First-party release; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+5. **Ping-Pong Robot Is a Breakthrough for Humanoids** — Secondary report, so check the primary source before citing; the text gives figures. Watch whether the speed-up holds on the target hardware at control rate.
+6. **交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+7. **具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the gain holds outside the training tasks.
+8. **智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-16.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-17.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

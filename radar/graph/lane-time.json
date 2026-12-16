@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "first_run": "2026-09-19",
   "pool_since": "2026-11-16",
   "per_lane_cap": 2,
@@ -6273,8 +6273,75 @@
           "pool": 5
         }
       }
+    },
+    {
+      "date": "2026-12-17",
+      "ran": true,
+      "count": 8,
+      "picks_known": true,
+      "failed_sources": [],
+      "unavailable": [],
+      "fallback": [],
+      "lanes": {
+        "foundation": {
+          "O": 0,
+          "R": 2,
+          "M": 0,
+          "picked": 2,
+          "pool": 14
+        },
+        "data": {
+          "O": 0,
+          "R": 0,
+          "M": 0,
+          "picked": 0,
+          "pool": 7
+        },
+        "training": {
+          "O": 0,
+          "R": 0,
+          "M": 1,
+          "picked": 1,
+          "pool": 10
+        },
+        "simeval": {
+          "O": 0,
+          "R": 1,
+          "M": 1,
+          "picked": 2,
+          "pool": 25
+        },
+        "edge": {
+          "O": 0,
+          "R": 0,
+          "M": 1,
+          "picked": 1,
+          "pool": 11
+        },
+        "safety": {
+          "O": 0,
+          "R": 0,
+          "M": 0,
+          "picked": 0,
+          "pool": 4
+        },
+        "systems": {
+          "O": 1,
+          "R": 0,
+          "M": 0,
+          "picked": 1,
+          "pool": 6
+        },
+        "hardware": {
+          "O": 0,
+          "R": 0,
+          "M": 1,
+          "picked": 1,
+          "pool": 3
+        }
+      }
     }
   ],
-  "items_sha256": "90ace16e98ef167903e94f14b7c99b52fa448c4471ffb27799bbddf8aae72e30",
-  "items_count": 642
+  "items_sha256": "908059e6d3cb1262da1022f2768a738f36805e0c3869ead6b6399cb4cad2f66f",
+  "items_count": 650
 }

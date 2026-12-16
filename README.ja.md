@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-16
+### 本日のレーダー · 2026-12-17
 
-`生成時刻: 2026-12-15 20:27 UTC` ｜ `対象期間: 論文 2026-12-12 → 2026-12-16 · ブログ・報道 2026-11-16 → 2026-12-16 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-16 23:40 UTC` ｜ `対象期間: 論文 2026-12-13 → 2026-12-17 · ブログ・報道 2026-11-17 → 2026-12-17 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution](https://arxiv.org/abs/2612.20788)**<br>`4.9x`&nbsp; `9.7x`&nbsp; `53.8%`<br><sub>エッジとリアルタイム · arXiv 2612.20788 · 2026‑12‑13</sub> |
-| 02<br>🔵&nbsp;`R` | **[I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://arxiv.org/abs/2612.21000)**<br>`51.7%`&nbsp; `2.0 tasks`&nbsp; `57.4%`<br><sub>データエンジン · arXiv 2612.21000 · 2026‑12‑13</sub> |
-| 03<br>🔵&nbsp;`R` | **[WindowWorld0: The Interface Between Video Prediction and Robot Control](https://arxiv.org/abs/2612.22650)**<br>`30 Hz`&nbsp; `25.75 TB`&nbsp; `281,524 episodes`<br><sub>基盤モデル · arXiv 2612.22650 · 2026‑12‑14</sub> |
-| 04<br>🔵&nbsp;`R` | **[ImPress: Imitation Learning from VR Human Demonstrations via Contact Pressure-Guided Retargeting](https://arxiv.org/abs/2612.22931)**<br>`7,100 demonstrations`&nbsp; `72.4%`&nbsp; `32.0%`<br><sub>データエンジン · arXiv 2612.22931 · 2026‑12‑14</sub> |
-| 05<br>🟢&nbsp;`O` | **[Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)**<br>`8 GB`<br><sub>エッジとリアルタイム · Hugging Face Blog · 2026‑12‑15</sub> |
-| 06<br>🟡&nbsp;`M` | **[景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人](https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html)**<br><sub>シミュレーションと評価 · 雷峰网 Leiphone · 2026‑12‑15</sub> |
-| 07<br>🟡&nbsp;`M` | **[Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo)**<br><sub>シミュレーションと評価 · IEEE Spectrum Robotics · 2026‑12‑11</sub> |
-| 08<br>🔵&nbsp;`R` | **[BAIR at CDC 2026](https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/)**<br><sub>システムとオーケストレーション · Berkeley AI Research (BAIR) Blog · 2026‑12‑14</sub> |
+| 01<br>🔵&nbsp;`R` | **[SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756)**<br>`20 tasks`<br><sub>シミュレーションと評価 · arXiv 2612.23756 · 2026‑12‑15</sub> |
+| 02<br>🔵&nbsp;`R` | **[Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913)**<br>`1M parameters`&nbsp; `88.1%`&nbsp; `99.1%`<br><sub>基盤モデル · arXiv 2612.23913 · 2026‑12‑15</sub> |
+| 03<br>🔵&nbsp;`R` | **[Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)**<br>`1%`&nbsp; `95%`&nbsp; `2000 episodes`<br><sub>基盤モデル · arXiv 2612.22954 · 2026‑12‑14</sub> |
+| 04<br>🟢&nbsp;`O` | **[Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS](https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/)**<br><sub>システムとオーケストレーション · AWS Physical AI Blog · 2026‑12‑16</sub> |
+| 05<br>🟡&nbsp;`M` | **[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**<br>`16.7 ms`&nbsp; `8.3 ms`&nbsp; `20 ms`<br><sub>エッジとリアルタイム · IEEE Spectrum Robotics · 2026‑12‑16</sub> |
+| 06<br>🟡&nbsp;`M` | **[交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？](https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑16</sub> |
+| 07<br>🟡&nbsp;`M` | **[具身/ AIR周报 \| 银河通用补齐自研本体，DeepSeek 加码具身智能](https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html)**<br><sub>学習と自己改善 · 雷峰网 Leiphone · 2026‑12‑16</sub> |
+| 08<br>🟡&nbsp;`M` | **[智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？](https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html)**<br><sub>シミュレーションと評価 · 雷峰网 Leiphone · 2026‑12‑15</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **APXInf-RACE** — `AI 下書き` クラウド基盤モデルへのAPI呼び出しがコストと遅延を押し上げているなら検討に値する。成功エピソードあたり4.9x・53.8%の削減、Jetson Thorでさらに18.3%・49.1%低いと著者は自己申告するが、何の指標かはページから読み取れない。
-2. **I-WAM** — `AI 下書き` 人間の動画1本から、テスト時に重みを更新せず新しい操作タスクを実行させたいチームには参考値になる。未見のRoboTwin 2.0タスクで成功率51.7%、平均57.4%と著者は報告するが、自己申告の段階だ。
-3. **WindowWorld0** — `AI 下書き` 動画予測を制御の土台に使うか迷っているなら、カメラごとの将来動画潜在と32ステップの行動チャンクを共有flow timeで1つのtransformerが同時にデノイズする設計に注目したい。実機成功率39.7%→62.7%は著者の自己申告。
-4. **ImPress** — `AI 下書き` VRで集めた手のデモを巧緻操作に転用するなら、リターゲティングに接触圧を使う手がある。最強ベースライン32.0%に対し72.4%と著者は報告するが、ページに実機結果は見当たらず、自己申告のベンチマーク値として扱うべきだ。
-5. **Ash drives a real robot arm from an 8 GB Jetson, with skills learned in sim…** — `AI 下書き` シミュレーションで学んだ技能を8 GBのJetsonで実機アームに載せたという一次発表で、端末側の計算資源を見積もる材料になる。ただし成功率も遅延もページにはなく、機材選定の前に両方を確かめたい。
-6. **景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人** — `AI 下書き` 学習データ基盤の調達先を探しているなら、同社を注視リストに加える程度でよい。二次的な人物記事で、ページの抜粋はWeRideの経緯に限られ、製品・顧客・規模の情報はない。
-7. **Video Friday** — `AI 下書き` 脚式ロボットを評価するなら、マットなしで舗装路・芝・土・砂を歩き跳び降りる場面のほうが実運用に近い。ただし二次的な動画まとめで数値はなく、できることは示しても信頼性までは示さない。
-8. **BAIR at CDC 2026** — `AI 下書き` ページの抜粋はCDCの日程と会場だけで、結果は何も示されていない。制御・ロボティクスのチームがBAIRのCDCでの発表を追う入口としては使えるが、現時点で判断を変える材料にはならない。
+1. **SurgForge** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **Cosmos-Latent-Policy** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+3. **Don't Retrain, Re-Frame** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS** — 当事者による一次発表。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
+5. **Ping-Pong Robot Is a Breakthrough for Humanoids** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+6. **交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+7. **具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。学習タスクの外でも改善が保たれるかに注目。
+8. **智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-16.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-17.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">
