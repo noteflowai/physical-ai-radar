@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-17
+### Today's radar · 2026-12-18
 
-`Generated: 2026-12-16 23:40 UTC` ｜ `Window: papers 2026-12-13 → 2026-12-17 · posts 2026-11-17 → 2026-12-17 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-17 23:40 UTC` ｜ `Window: papers 2026-12-14 → 2026-12-18 · posts 2026-11-18 → 2026-12-18 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756)**<br>`20 tasks`<br><sub>Simulation & evaluation · arXiv 2612.23756 · 2026‑12‑15</sub> |
-| 02<br>🔵&nbsp;`R` | **[Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913)**<br>`1M parameters`&nbsp; `88.1%`&nbsp; `99.1%`<br><sub>Foundation models · arXiv 2612.23913 · 2026‑12‑15</sub> |
-| 03<br>🔵&nbsp;`R` | **[Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)**<br>`1%`&nbsp; `95%`&nbsp; `2000 episodes`<br><sub>Foundation models · arXiv 2612.22954 · 2026‑12‑14</sub> |
-| 04<br>🟢&nbsp;`O` | **[Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS](https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/)**<br><sub>Systems & orchestration · AWS Physical AI Blog · 2026‑12‑16</sub> |
-| 05<br>🟡&nbsp;`M` | **[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**<br>`16.7 ms`&nbsp; `8.3 ms`&nbsp; `20 ms`<br><sub>Edge & real-time · IEEE Spectrum Robotics · 2026‑12‑16</sub> |
-| 06<br>🟡&nbsp;`M` | **[交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？](https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑16</sub> |
-| 07<br>🟡&nbsp;`M` | **[具身/ AIR周报 \| 银河通用补齐自研本体，DeepSeek 加码具身智能](https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html)**<br><sub>Training & self-improvement · 雷峰网 Leiphone · 2026‑12‑16</sub> |
-| 08<br>🟡&nbsp;`M` | **[智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？](https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html)**<br><sub>Simulation & evaluation · 雷峰网 Leiphone · 2026‑12‑15</sub> |
+| 01<br>🔵&nbsp;`R` | **[Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459)**<br>`87.5%`&nbsp; `96.55%`&nbsp; `95.75%`<br><sub>Foundation models · arXiv 2612.26459 · 2026‑12‑16</sub> |
+| 02<br>🔵&nbsp;`R` | **[CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488)**<br><sub>Edge & real-time · arXiv 2612.26488 · 2026‑12‑16</sub> |
+| 03<br>🔵&nbsp;`R` | **[Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)**<br>`2.1x`<br><sub>Training & self-improvement · arXiv 2612.26675 · 2026‑12‑16</sub> |
+| 04<br>🔵&nbsp;`R` | **[Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745)**<br>`76.22%`<br><sub>Simulation & evaluation · arXiv 2612.25745 · 2026‑12‑16</sub> |
+| 05<br>🟡&nbsp;`M` | **[OpenAI Skydive 引爆具身圈，VLA、WAM 要完？](https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 06<br>🟢&nbsp;`O` | **[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)**<br><sub>Simulation & evaluation · NVIDIA Blog · 2026‑12‑17</sub> |
+| 07<br>🟡&nbsp;`M` | **[SuperMimic作者廖洽源开源roto，让动作重定向不再穿模](https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 08<br>🟡&nbsp;`M` | **[深圳让全球先见未来：一场 AI 硬件的 “提前上映”](https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑17</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **SurgForge** — `AI draft` Surgical-robot teams short of synchronized state, action and visual data could evaluate this synthetic-data platform, which offers over 20 tasks, but it is a self-reported preprint and the page does not show how its simulated results carry over to real procedures.
-2. **Cosmos-Latent-Policy** — `AI draft` For teams put off by the training cost and slow iterative future synthesis of world-action models, the authors highlight queries of only about 1M parameters and give self-reported benchmark scores of 99.1% on LIBERO, 88.1% on LIBERO-Plus and 90.8% on RoboTwin 2.0.
-3. **Don't Retrain, Re-Frame** — `AI draft` If you run a slow planner over a fast VLA, this geometric interface for a frozen policy claims under 1% added per-step latency, but the page's results include episodes on simulator-rendered frames and show no real-robot result, so treat spatial generalization as unproven on hardware.
-4. **Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS** — `AI draft` ROS 2 fleets already on AWS IoT now have a first-party open-source package for connecting robots to it, but the post gives no performance figures, so measure latency and behaviour on link loss on your own network before relying on it for remote operation.
-5. **Ping-Pong Robot Is a Breakthrough for Humanoids** — `AI draft` The report gives a reference budget for onboard-camera-only humanoid control: 3D localization at 16.7 ms per frame, ego-localization at 8.3 ms and joint commands every 20 ms; it is secondary coverage, so check the primary source before sizing your own perception stack against it.
-6. **交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？** — `AI draft` Anyone planning around home-humanoid availability should note the report that 1X has published no NEO delivery progress more than a year after opening pre-orders; this is secondary coverage, so treat the delivery date as unconfirmed until 1X states it.
-7. **具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能** — `AI draft` Integrators who pair a leading embodied-AI company's models with someone else's body should revisit that arrangement: the weekly says 银河通用 released its own full-size biped and frames leading firms as moving to full-stack control, a secondary reading worth checking against the company's own announcement.
-8. **智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？** — `AI draft` Teams weighing autonomous trunk-line freight should read this as a market signal, not evidence: the piece relays an industry insider asking why several new autonomous-truck companies are entering trunk-line operations now, and it gives no operating or financial figures.
+1. **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Lang…** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+2. **CoLa-WAM** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+3. **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Roboti…** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
+4. **Web-VLA** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+5. **OpenAI Skydive 引爆具身圈，VLA、WAM 要完？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+6. **Into the Omniverse** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+7. **SuperMimic作者廖洽源开源roto，让动作重定向不再穿模** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+8. **深圳让全球先见未来：一场 AI 硬件的 “提前上映”** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-17.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-18.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

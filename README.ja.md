@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-17
+### 本日のレーダー · 2026-12-18
 
-`生成時刻: 2026-12-16 23:40 UTC` ｜ `対象期間: 論文 2026-12-13 → 2026-12-17 · ブログ・報道 2026-11-17 → 2026-12-17 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-17 23:40 UTC` ｜ `対象期間: 論文 2026-12-14 → 2026-12-18 · ブログ・報道 2026-11-18 → 2026-12-18 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756)**<br>`20 tasks`<br><sub>シミュレーションと評価 · arXiv 2612.23756 · 2026‑12‑15</sub> |
-| 02<br>🔵&nbsp;`R` | **[Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913)**<br>`1M parameters`&nbsp; `88.1%`&nbsp; `99.1%`<br><sub>基盤モデル · arXiv 2612.23913 · 2026‑12‑15</sub> |
-| 03<br>🔵&nbsp;`R` | **[Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)**<br>`1%`&nbsp; `95%`&nbsp; `2000 episodes`<br><sub>基盤モデル · arXiv 2612.22954 · 2026‑12‑14</sub> |
-| 04<br>🟢&nbsp;`O` | **[Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS](https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/)**<br><sub>システムとオーケストレーション · AWS Physical AI Blog · 2026‑12‑16</sub> |
-| 05<br>🟡&nbsp;`M` | **[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**<br>`16.7 ms`&nbsp; `8.3 ms`&nbsp; `20 ms`<br><sub>エッジとリアルタイム · IEEE Spectrum Robotics · 2026‑12‑16</sub> |
-| 06<br>🟡&nbsp;`M` | **[交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？](https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑16</sub> |
-| 07<br>🟡&nbsp;`M` | **[具身/ AIR周报 \| 银河通用补齐自研本体，DeepSeek 加码具身智能](https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html)**<br><sub>学習と自己改善 · 雷峰网 Leiphone · 2026‑12‑16</sub> |
-| 08<br>🟡&nbsp;`M` | **[智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？](https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html)**<br><sub>シミュレーションと評価 · 雷峰网 Leiphone · 2026‑12‑15</sub> |
+| 01<br>🔵&nbsp;`R` | **[Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459)**<br>`87.5%`&nbsp; `96.55%`&nbsp; `95.75%`<br><sub>基盤モデル · arXiv 2612.26459 · 2026‑12‑16</sub> |
+| 02<br>🔵&nbsp;`R` | **[CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488)**<br><sub>エッジとリアルタイム · arXiv 2612.26488 · 2026‑12‑16</sub> |
+| 03<br>🔵&nbsp;`R` | **[Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)**<br>`2.1x`<br><sub>学習と自己改善 · arXiv 2612.26675 · 2026‑12‑16</sub> |
+| 04<br>🔵&nbsp;`R` | **[Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745)**<br>`76.22%`<br><sub>シミュレーションと評価 · arXiv 2612.25745 · 2026‑12‑16</sub> |
+| 05<br>🟡&nbsp;`M` | **[OpenAI Skydive 引爆具身圈，VLA、WAM 要完？](https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 06<br>🟢&nbsp;`O` | **[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)**<br><sub>シミュレーションと評価 · NVIDIA Blog · 2026‑12‑17</sub> |
+| 07<br>🟡&nbsp;`M` | **[SuperMimic作者廖洽源开源roto，让动作重定向不再穿模](https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 08<br>🟡&nbsp;`M` | **[深圳让全球先见未来：一场 AI 硬件的 “提前上映”](https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑17</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **SurgForge** — `AI 下書き` ロボット状態・行動・視覚観測の同期データが足りない手術ロボット開発では、20以上のタスクを備えるこの合成データ基盤が補完候補になる。ただし著者自己申告のプレプリントで、シミュレーション結果が実手技へどこまで移るかはページから分からない。
-2. **Cosmos-Latent-Policy** — `AI 下書き` 世界行動モデルの学習コストや、未来予測を反復生成する推論の遅さが導入の壁なら注目したい。著者はクエリが約1Mパラメータにすぎない点を強調し、LIBERO 99.1%、LIBERO-Plus 88.1%、RoboTwin 2.0 90.8%を報告するが、いずれもベンチマーク上の自己申告値だ。
-3. **Don't Retrain, Re-Frame** — `AI 下書き` 低速プランナーと高速VLAの二層構成を使うなら、重みを凍結したまま使える幾何的インターフェースとして検討の余地がある。1ステップあたりの遅延増は1%未満とされるが、結果にはシミュレータ描画フレーム上のエピソードが含まれ、実機の結果はページにない。
-4. **Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS** — `AI 下書き` AWS IoTを使うROS 2の機体群にとって、公式のオープンソース接続パッケージという選択肢が増えた。ただし記事に性能値はなく、遠隔操作に使う前に自社ネットワークで遅延と通信断時の挙動を測る必要がある。
-5. **Ping-Pong Robot Is a Breakthrough for Humanoids** — `AI 下書き` 機載カメラだけで動くヒューマノイドの処理予算の目安になる。3D位置推定は1フレーム16.7 ms、自己位置推定は8.3 ms、関節指令は20 msごととされる。二次報道なので、自社の認識系の設計根拠にする前に一次情報を確認したい。
-6. **交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？** — `AI 下書き` 家庭用ヒューマノイドの供給を計画に織り込むなら、1XがNEOの予約開始から1年以上たっても納品の進捗を公表していないという報道に留意したい。二次報道であり、公式発表までは納期を未確定として扱うべきだ。
-7. **具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能** — `AI 下書き` 大手の具身知能企業のモデルを他社の機体と組み合わせている統合事業者は、分担を見直す材料になる。週報は銀河通用が自社開発の全身サイズ二足機体を発表し、大手が「モデル＋統合」から全スタック自社管理へ移りつつあると見るが、二次的な解釈なので公式発表で確かめたい。
-8. **智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？** — `AI 下書き` 幹線輸送の自動運転トラックを検討するなら、根拠ではなく市場の兆候として読むべき記事だ。新たな自動運転トラック企業が相次いで幹線運行に参入する理由を業界関係者が問う内容を伝えるが、運行や収支の数値は示していない。
+1. **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Lang…** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+2. **CoLa-WAM** — 査読前のプレプリント。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+3. **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Roboti…** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。学習タスクの外でも改善が保たれるかに注目。
+4. **Web-VLA** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+5. **OpenAI Skydive 引爆具身圈，VLA、WAM 要完？** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+6. **Into the Omniverse** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+7. **SuperMimic作者廖洽源开源roto，让动作重定向不再穿模** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+8. **深圳让全球先见未来：一场 AI 硬件的 “提前上映”** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-17.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-18.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

@@ -1,178 +1,171 @@
 {
-  "date": "2026-12-17",
-  "generated": "2026-12-16 23:40 UTC",
-  "window": "papers 2026-12-13 → 2026-12-17 · posts 2026-11-17 → 2026-12-17 (UTC)",
+  "date": "2026-12-18",
+  "generated": "2026-12-17 23:40 UTC",
+  "window": "papers 2026-12-14 → 2026-12-18 · posts 2026-11-18 → 2026-12-18 (UTC)",
   "window_detail": {
-    "day": "2026-12-17",
-    "papers_from": "2026-12-13",
-    "posts_from": "2026-11-17",
+    "day": "2026-12-18",
+    "papers_from": "2026-12-14",
+    "posts_from": "2026-11-18",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.23756",
-      "title": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
-      "url": "https://arxiv.org/abs/2612.23756",
-      "publisher": "arXiv 2612.23756",
+      "id": "arxiv:2612.26459",
+      "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2612.26459",
+      "publisher": "arXiv 2612.26459",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-15",
-      "lane": "simeval",
-      "score": 3.81,
-      "numbers": [
-        "20 tasks"
-      ],
-      "signals": [
-        "real_robot",
-        "open_release"
-      ],
-      "heat": 0.0,
-      "summary": "Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce. Simulation is therefore essential for scalable data generation, policy development, and systematic evaluation. Yet, existing platforms are often tied to specific physics solvers or ren- derings, limiting their extensibility across robotic systems and learning workflows. To address these challenges, we present SurgForge, a GPU-accelerated simulation platform for surgical robot learning that integrates simulation and synthetic-data generation within an extensible infrastructure built on the Newton physics engine. Unlike task-specific surgical simulators, SurgForge provides a unified platform that integrates multiple physics solvers to support diverse surgical robotic systems and deformable tissue models. SurgForge supports both interactive simulation and large-scale parallel rollouts, while decoupling visual rendering from physics to enable diverse, annotated datasets to be generated from reusable interaction trajectories. SurgForge currently provides over 20 tasks, primarily developed for the commercial Sentire Surgical System (C1000) developed by Cornerstone Robotics (CSR), with additional support for the open-source da Vinci Research Kit (dVRK). Together, these capabilities provide a common foundation for simulation, data generation, and policy development. Experiments demon- strate support for reinforcement learning, imitation learning, and agentic research like code-as-polices, alongside sim-to-real transfer of visuomotor policies."
-    },
-    {
-      "id": "arxiv:2612.23913",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "url": "https://arxiv.org/abs/2612.23913",
-      "publisher": "arXiv 2612.23913",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-15",
-      "lane": "foundation",
-      "score": 3.15,
-      "numbers": [
-        "1M parameters",
-        "88.1%",
-        "99.1%",
-        "90.8%"
-      ],
-      "signals": [
-        "numbers",
-        "real_robot",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline."
-    },
-    {
-      "id": "arxiv:2612.22954",
-      "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
-      "url": "https://arxiv.org/abs/2612.22954",
-      "publisher": "arXiv 2612.22954",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-14",
-      "lane": "foundation",
-      "score": 3.1,
-      "numbers": [
-        "1%",
-        "95%",
-        "2000 episodes"
-      ],
-      "signals": [
-        "numbers",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how. VLAs fine-tuned from a few demonstrations fail when an object is moved from its demonstrated position, yet current interfaces carry no coordinate frame, require training the low-level policy, or take the skill away from it. We propose a geometric interface. Once per episode, System 2 sends the identities of the grasped object and the placement target and their offsets from the demonstrated positions. System 1 is the frozen VLA inside a test-time kinematic re-anchoring wrapper that maps the policy's state and images into the training frame, maps its actions back through the robot's kinematics, and hands the anchor from the object to the target as transport progresses. The interface is training-free and model-agnostic; with real images it adds under 1% to per-step latency. On LIBERO-PRO's pure position shifts of 7-28 cm, the state-reading pi0.5 rises from 335 to 713 of 750 scenes (95%) when a consistent view is synthesized from one fixed camera with true masks and offsets, and to 706 with deployable perception and no large language model (LLM). Under the official LIBERO-PRO position protocol, which swaps objects, true offsets raise the same policy from 269 to at least 1151 of 2000 episodes with simulator-rendered training-frame views, and a state-free pi0.5 from 692 to 1133 with real images; on a simulated 5-DoF arm, with such views, they raise a single-position SmolVLA from 26 to 235 of 256. Offset errors of 5 mm caused no measurable loss. On an agentic harness's scenes, a two-call harness on the interface solves 10 of a step-by-step planner's 17 at a twentieth of its LLM cost. Geometric messages are a training-free first tier for frozen VLAs, to try before step-by-step planning."
-    },
-    {
-      "id": "aws-physical-ai:bfb86355d974",
-      "title": "Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS",
-      "url": "https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/",
-      "publisher": "AWS Physical AI Blog",
-      "source_id": "aws-physical-ai",
-      "evidence": "O",
       "published": "2026-12-16",
-      "lane": "systems",
-      "score": 2.25,
-      "numbers": [],
+      "lane": "foundation",
+      "score": 3.65,
+      "numbers": [
+        "87.5%",
+        "96.55%",
+        "95.75%",
+        "97.00%"
+      ],
       "signals": [
-        "open_release"
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
       ],
       "heat": 0.0,
-      "summary": "Introduction IoT Bridge for ROS 2 on AWS is a new open-source ROS 2 package that connects ROS 2 robots and physical AI devices to AWS IoT. The Robot Operating System (ROS) is a set of open-source libraries and tools used in many robots and physical AI solutions. ABI Research estimated in 2025 that ROS […]"
+      "summary": "Vision-language-action policies process long visual sequences each time they predict a new action chunk. Many tokens describe the same surface and add to prediction cost, while a few patches carry distinct cues about the end effector or target. We propose KGOT-VLA, a training-free method that compresses visual tokens at the input to a frozen policy's language backbone. It probes current visual features with time-aligned action queries from the last prediction adopted by the controller. A joint affinity kernel combines visual similarity and query responses to select complementary anchors and guide optimal transport of source features to them. The compressed visual tokens retain anchor positions and use mass-dependent attention biases. We measure prediction latency on an RTX~4090. At 87.5% pruning on LIBERO, KGOT-VLA speeds up prediction by $1.62\\times$ for OpenVLA-OFT and $1.20\\times$ for $π_{0.5}$. Their success rates are 96.55% and 95.75%, compared with 97.00% and 96.90% unpruned. At 75% pruning on RoboTwin 2.0, FlashVLA $π_{0.5}$ and DM0.5 achieve $1.47\\times$ and $1.41\\times$ speedups, with success rates of 88.86% and 92.28%, respectively. On a physical robot, $π_{0.5}$ at 75% pruning succeeds in 28 of 30 bottle pick-and-place trials and 25 of 30 BinFill trials, matching its unpruned success rates on both tasks."
     },
     {
-      "id": "ieee-spectrum-robotics:ab7ff3151f6a",
-      "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-      "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-      "publisher": "IEEE Spectrum Robotics",
-      "source_id": "ieee-spectrum-robotics",
-      "evidence": "M",
+      "id": "arxiv:2612.26488",
+      "title": "CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models",
+      "url": "https://arxiv.org/abs/2612.26488",
+      "publisher": "arXiv 2612.26488",
+      "source_id": "arxiv",
+      "evidence": "R",
       "published": "2026-12-16",
       "lane": "edge",
-      "score": 2.105,
-      "numbers": [
-        "16.7 ms",
-        "8.3 ms",
-        "20 ms"
-      ],
+      "score": 3.56,
+      "numbers": [],
       "signals": [
-        "numbers",
+        "closed_loop",
+        "real_robot",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments. The new capability could also vastly expand the range of environments and the scope of tasks humanoids could perform, enabling deployments in disaster zones, warehouses, or as household help. Developed by a team of researchers from the University of Hong Kong and the Chinese embodied AI company Kinetix , the SMASH humanoid system is one of many robots to have tried their hand at the world’s most popular indoor sport. But while the earlier robotic ping-pong champions required complex and expensive external motion capture systems to track the ping-pong ball, the robot itself, and the opponent, SMASH is ready to play anywhere and anytime, relying purely on the robot’s onboard cameras. “This is the first work that has achieved that,” Junli Ren, a Ph.D. student at the University of Hong Kong’s Multimedia Laboratory and project lead, told IEEE Spectrum . “Other teams that made humanoid robots play ping-pong had to put the robot into a motion capture room. But we managed to make the robot play in outdoor environments. Anywhere with just a ping-pong table.” The achievement is not just a technical curiosity. Ping-pong, Ren explains, offers a convenient benchmark to assess robotic ability. The ball is small and zooms across the table in a fraction of a second. Even an intermediate player can easily produce speeds of up to 70 kilometers per hour, challenging the AI algorithms that analyze the ball’s motion and guide the robot’s response in real time. “To react within that tight window, our entire perception-to-action loop runs with sub-20-millisecond end-to-end latency,” said Ren. “Ball detection and 3D localization run at 16.7 ms per frame, ego-localization runs at 8.3 ms, and our whole-body reinforcement learning control policy outputs joint commands every 20 ms.” Ren describes …"
+      "summary": "World action models (WAMs) improve robotic action generation by jointly modeling future observations and actions, enabling policies to anticipate the consequences of their actions and act more robustly. Pixel-space WAMs, however, incur high inference latency by synthesizing future frames, hindering real-time control. Recent latent-space WAMs avoid pixel-level synthesis by predicting in the feature space of pretrained visual foundation models, but their dense scene representations retain task-irrelevant information and remain costly to process because of their large token counts. To address these limitations, we present CoLa-WAM, which learns a compact latent space that preserves task-aware information for future prediction and action generation. CoLa-WAM extracts object-centric features with DINOv3 and geometric features with Depth Anything 3, then uses language- and state-conditioned attention to aggregate them into compact latents. Historical features are also fused into the current latents to capture temporal dependencies across observations. A Mixture-of-Transformers jointly predicts future latents and action chunks from these compact latents. Benefiting from compact latent prediction, CoLa-WAM generates an action chunk at about 60\\,Hz on a single RTX 4090D GPU, achieving real-time closed-loop inference without post-training distillation or quantization. Furthermore, CoLa-WAM achieves state-of-the-art performances on both the LIBERO and LIBERO-Plus benchmarks and substantially outperforms strong baselines in real-world evaluations."
     },
     {
-      "id": "leiphone:40c4f28e81d9",
-      "title": "交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？",
-      "url": "https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html",
+      "id": "arxiv:2612.26675",
+      "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.26675",
+      "publisher": "arXiv 2612.26675",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-16",
+      "lane": "training",
+      "score": 3.5,
+      "numbers": [
+        "2.1x"
+      ],
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence. On-policy distillation (OPD) provides dense teacher guidance but does not directly optimize task success and can constrain later improvements. We propose Reinforced On-Policy Distillation (ReOPD), which dynamically shifts priority from teacher guidance to environmental feedback and retains secondary credits only when they favor the same policy update direction as the leading signal. This supports rapid initial learning by the student policy and continued exploration to surpass the teacher. ReOPD supports both parallel discrete and flow-matching continuous action generation, instantiated as ReOPD-OFT and ReOPD-Flow. We further introduce HIL-ReOPD, which incorporates human-corrected trajectory segments alongside autonomous rollouts for efficient real-world robot learning. On LIBERO and RoboTwin 2.0 benchmarks, both instantiations converge rapidly and outperform RL-only training, with the resulting 1B student policies ultimately surpassing their corresponding 4B teachers in task performance. Across four real-world tasks on two robot embodiments, HIL-ReOPD improves task success and generalization over supervised fine-tuning and RL baselines, while the trained student policies achieve a 2.1x inference speedup over their teachers. Project page: https://zzzyzh.github.io/reopd.github.io/"
+    },
+    {
+      "id": "arxiv:2612.25745",
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "url": "https://arxiv.org/abs/2612.25745",
+      "publisher": "arXiv 2612.25745",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-16",
+      "lane": "simeval",
+      "score": 3.455,
+      "numbers": [
+        "76.22%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release"
+      ],
+      "heat": 0.0,
+      "summary": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but face high collection cost and limited scene coverage, whereas open Internet videos offer rich objects, scenes, and skills yet consist largely of uncontrolled third-person footage, challenging action supervision extraction and cross-viewpoint, cross-embodiment transfer. We present Web-VLA to systematically investigate whether third-person-rich in-the-wild Internet videos provide effective, complementary supervision for VLA action pretraining. We build an automated curation pipeline integrating coarse-to-fine manipulation clip extraction, 3D hand motion estimation, quality filtering, and distribution resampling to distill 85K hours of pretraining data with explicit action supervision from 1.5M hours of raw videos. Within a unified state-action space, Web-VLA follows a three-stage training paradigm: action pretraining on the 85K-hour Internet corpus, heterogeneous mid-training on open-source egocentric human, real-robot, and simulation trajectories to bridge toward physical robot control, and downstream adaptation via agent-guided recursive self-improvement (RSI) that optimizes multi-source fine-tuning mixtures from task feedback. Ablations show that even atop large-scale egocentric human and robot data, third-person-dominated Internet pretraining yields substantial complementary gains across domain gaps. Web-VLA achieves a 76.22% mean success rate on RoboTwin 2.0 C2R---ranking first among evaluated VLA methods---and consistently outperforms $π_{0.5}$ in real-world out-of-distribution evaluations across tabletop arm and dexterous hand platforms. Project page: https://fffstrong.github.io/Web-VLA/."
+    },
+    {
+      "id": "leiphone:29a2384604cb",
+      "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+      "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-16",
-      "lane": "hardware",
-      "score": 1.748,
+      "published": "2026-12-17",
+      "lane": "foundation",
+      "score": 2.0,
+      "numbers": [],
+      "signals": [
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。灵巧手都解决了。” “作为robotics专业的学生，看到Skydive的发布，感觉这是最好的时代，也是最坏的时代。” 12月14日，OpenAI发布Skydive，将ChatGPT的电脑操作能力带入 实 时交互 阶段。 短短两天，国内外开发者已经尝试将Skydive接入双臂机器人、人形机器人和仿真机械臂，测试抓取、放置等操作任务。 这让一条此前主要出现在研究和开发者社区中的技术路线受到更多关注： Robot Use Agent（RUA，机器人操作智能体） 。 让通用大模型像操作电脑一样调用机器人能力，能否成为具身智能开发的新路径？ 围绕实时交互、机器人操作能力，以及RUA与VLA、WAM之间的路线竞争，开发者展开了新一轮讨论。 01 响应速度最高提升26倍， Skydive实现实时多模态交互 Skydive最明显的变化，是让 AI操作电脑从一轮轮等待，变成了持续交互 。 过去，Computer Use …"
+    },
+    {
+      "id": "nvidia-blog:baf7193e75c1",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "publisher": "NVIDIA Blog",
+      "source_id": "nvidia-blog",
+      "evidence": "O",
+      "published": "2026-12-17",
+      "lane": "simeval",
+      "score": 1.835,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。 然而，一年多过去了，当年支付定金的消费者至今仍未收到过这款机器人，官方也无任何最新进度公布。 围绕NEO的交付问题，海外社交平台近期出现了不少质疑声。 有消息称，受供应链及产能不足等因素影响，NEO或将延期交付，但这一消息尚未得到官方证实。 不只是NEO，近年来不少海外机器人项目在发布时备受关注，实际交付进度却不及预期，比如特斯拉的Optimus。 2024年4月，马斯克称Optimus最早有望于2025年底对外销售，三个月后，又将大规模生产目标定在2026年。近期，马斯克再次调整预期，称于2027年第四季度实现规模化生产。可见，Optimus的商业化时间表一再推迟。 这不禁让人想起十年前的智能硬件创业潮。彼时，不少明星项目在经历多次交付延期后，最终陷入经营困境。如今，智能硬件的“PPT陷阱”是否也在具身智能行业重演？ 01 交了定金，机器人呢？ 2025年10月，1X发布人形机器人NEO。在官方展示的视频中，NEO能够整理物品、操作家电、打扫卫生，还能与家庭成员进行自然交互。 为了降低消费者购买门槛，1X推出了两种方案，包括售价为2万美元的买断方案，以及每月499美元的订阅方案。消费者可以通过支付定金，提前预订这款机器人。 如今，一年多过去了，很多网友在社交平台吐槽，自己在今年年初支付定金，至今仍未收到产品。 …"
+      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, investigating failures and improving designs. Developers direct AI agents through […]"
     },
     {
-      "id": "leiphone:41c711096e00",
-      "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
-      "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
+      "id": "leiphone:944694e3531f",
+      "title": "SuperMimic作者廖洽源开源roto，让动作重定向不再穿模",
+      "url": "https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-16",
-      "lane": "training",
-      "score": 1.6,
+      "published": "2026-12-17",
+      "lane": "data",
+      "score": 1.485,
       "numbers": [],
-      "signals": [
-        "industry_event"
-      ],
+      "signals": [],
       "heat": 0.0,
-      "summary": "周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。此前其硬件依赖外部采购及与宇树联合研发，此次补齐意味着本体环节不再受制于人。同步升级的还有AstraBrain，推出WAM 0.5世界动作模型、URA跨本体真机强化学习（真机调试周期从数周压缩到10分钟以内）和RoboPSer灵巧操作。更值得关注的是配套动作：投入10亿元建设开发者生态、计划培养1万名开发者。 为什么这件事重要： 当大模型能力逐渐趋同、整机出货集中度已经抬升，差异化变量正从“模型好不好”转向“本体自研深度+生态绑定能力”。银河通用从集成走向全栈，是这个逻辑变化的第一个明确信号。接下来值得盯的是：其他头部厂商是否跟进自研本体，以及“10亿元+1万开发者”的生态投入能否换来真实的开发者留存，而非发布会数字。 02 具身智能热点 ·产业落地与信号 ▎ 大模型厂商集体“下沉”物理世界，DeepSeek三个月三次落子 DeepSeek新增入股上海温宇瓦力科技，为三个月内第三次在具身赛道出手；MiniMax、阶跃星辰、月之暗面、智谱同期放出机器人相关招聘；海外Anthropic发布具身智能安全研究员岗位，OpenAI持续推进机器人布局。 信号意义： …"
+      "summary": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。CoRL 2026 最佳论文《SuperMimic》第一作者 、 加州大学伯克利分校博士生廖洽源，在 GitHub 开源了新项目 roto。 这一次，他将目光投向了机器人训练前的动作数据处理环节。 人类做一个下蹲、转身动作，动作捕捉系统就能记录下完整的运动轨迹。但人和机器人的身体结构不一样。骨骼比例、关节数量和活动范围的差异，使得 即使捕捉到了完整的人类动作，也不能直接将其作为机器人运动跟踪的参考轨迹。 导致将人的动作映射到人形机器人上，会出现手臂穿过身体、身体陷进地面，关节突然跳变等情况。 这中间还差一道工序，叫 动作重定向（Motion Retargeting）。 简单说，就是把人类动作转换成符合机器人身体结构和运动限制的轨迹。 roto 的思路是， 不再逐帧独立调整机器人的姿势，而是把整段动作放进同一个优化过程中。 从官方公布的六组对比案例来看，roto 有效减少了动作重定向过程中出现的身体穿透、穿地、关节突跳和脚底滑动等问题。 01 roto把整段动作放在一起调整 先看 roto 到底在做什么。 它的输入不是一段普通视频，而是已经 提取好人体运动信息的动作数据 ，包括基于 BONES-SEED 的 SOMA BVH 动作文件，以及 PARC 格式的动作数据。 输出则是 机器人每一帧的关节位置轨迹 。可以把它理解为一份动作说明书，告诉机器人在每个时刻，各个关节应该处于什么位置。 …"
     },
     {
-      "id": "leiphone:5c8e6ff19d13",
-      "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
-      "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
+      "id": "leiphone:212209a89208",
+      "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
+      "url": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-15",
-      "lane": "simeval",
-      "score": 0.935,
+      "published": "2026-12-17",
+      "lane": "hardware",
+      "score": 1.415,
       "numbers": [],
-      "signals": [
-        "industry_event",
-        "press_release"
-      ],
+      "signals": [],
       "heat": 0.0,
-      "summary": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。 今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。 乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。 几年前，干线无人驾驶卡车曾是自动驾驶行业最受资本关注的赛道之一。但经过数年的研发和商业化探索，一些企业转向辅助驾驶，一些企业则因为资金问题收缩业务，甚至退出市场。 上一批创业公司尚未盈利，新一批企业却开始入场。相比几年前，今天的干线智驾卡车生意，是否已经更容易了？ 自主干线智驾，入场门槛降低 几年前，自动驾驶公司进入一个新的应用场景，通常需要重新采集大量数据，并针对特定场景开发算法。随着端到端及大模型技术的成熟，智驾公司能以更低成本，开拓新业务。 以卓驭为例，将乘用车智驾基础模型迁移至重卡，仅用了两至三个月就完成了技术可行性验证。此前，卓驭已经使用30亿公里的乘用车数据训练智驾模型，而商用车的数据采集成本是乘用车的数倍。 如果从零开发一套重卡智驾系统，仅数据采集一项，就需要企业承担大量前期投入。 对于缺乏公开道路数据的企业，生成式仿真提供了补充数据的方式。希迪智驾无人重卡事业部总经理盛维天表示，一些实际路测中难以遇到的场景，可以通过大模型批量生成，用于模型训练。 …"
+      "summary": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。距 CES 2027 开幕不到一个月，20 余款 AI 硬件选择在这里先亮一次相：人形机器人、灵巧手、智能戒指、智能运动眼镜、智能水翼船、脑机交互设备…… 几乎覆盖了 AI 进入生活的每一条路径。 本届 PULSE 由 BrandForce、WeBranding、VANZO AI 联合主办，以国际化科技发布为核心，把前沿主题演讲、科研成果发布、圆桌论坛、品牌走秀和沉浸式产品体验压缩进同一个空间。上一分钟，台上还在讨论 “机器人要不要长得像人”；下一分钟，从同一块 T 台走过的就是人形机器人和智能戒指。雷峰网也参加了这次活动。主办方对标的对象也很明确：做 “中国的 CES”—— 让全球市场在飞往拉斯维加斯之前，先来深圳看一眼。 来自全球的科学家、经济学家、产业专家、科技品牌创始人，以及投资机构和国内外媒体代表聚在深圳，议题最后都指向同一个方向：Physical AI，以及它如何走进普通人的客厅、书桌和手腕。 一、一场不太像展会的发布会 PULSE 创办人、BrandForce 创始人 Jennifer Wei 在开幕致辞里，讲了这档活动的起点：一个 “让好产品被看见” 的念头。 “希望让优秀的产品被看见，让产品背后的品牌被记住。” …"
     }
   ],
   "lane_counts": {
-    "foundation": 8,
+    "foundation": 9,
     "data": 4,
     "training": 5,
     "simeval": 14,
     "edge": 8,
     "safety": 2,
-    "systems": 4,
+    "systems": 3,
     "hardware": 6
   },
   "evidence_mix": {
@@ -181,14 +174,18 @@
     "M": 17
   },
   "fetch": {
-    "items": 666,
-    "attempted": 25,
-    "answered": 25,
+    "items": 663,
+    "attempted": 24,
+    "answered": 24,
     "failed": [],
     "fallback": [],
     "unavailable": [],
-    "robots_skipped": [],
-    "robots_reasons": {},
+    "robots_skipped": [
+      "the-robot-report"
+    ],
+    "robots_reasons": {
+      "the-robot-report": "forbidden"
+    },
     "robots_detail": {},
     "robots_newly_denied": {},
     "failed_reasons": {},
@@ -214,23 +211,22 @@
       "repos": 4
     },
     "per_source": {
-      "arxiv": 83,
+      "arxiv": 92,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
       "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
-      "the-robot-report": 15,
       "tri": 10,
       "leiphone": 20,
       "openai": 22,
       "bair": 8,
       "mit-news-robotics": 50,
       "nature-machine-intelligence": 1,
-      "techcrunch-robotics": 16,
+      "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 1,
+      "qbitai": 5,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,

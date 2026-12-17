@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -11690,6 +11690,146 @@
       ],
       "numbers": [],
       "excerpt": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。"
+    },
+    {
+      "id": "arxiv:2612.26459",
+      "date": "2026-12-18",
+      "published": "2026-12-16",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.26459",
+      "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
+      "url": "https://arxiv.org/abs/2612.26459",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "87.5%",
+        "96.55%",
+        "95.75%",
+        "97.00%"
+      ],
+      "excerpt": "Vision-language-action policies process long visual sequences each time they predict a new action chunk. Many tokens describe the same surface and add to prediction cost, while a few patches carry distinct cues about the end effector or…"
+    },
+    {
+      "id": "arxiv:2612.26488",
+      "date": "2026-12-18",
+      "published": "2026-12-16",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.26488",
+      "title": "CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models",
+      "url": "https://arxiv.org/abs/2612.26488",
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "World action models (WAMs) improve robotic action generation by jointly modeling future observations and actions, enabling policies to anticipate the consequences of their actions and act more robustly."
+    },
+    {
+      "id": "arxiv:2612.26675",
+      "date": "2026-12-18",
+      "published": "2026-12-16",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.26675",
+      "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.26675",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "2.1x"
+      ],
+      "excerpt": "In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence."
+    },
+    {
+      "id": "arxiv:2612.25745",
+      "date": "2026-12-18",
+      "published": "2026-12-16",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.25745",
+      "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+      "url": "https://arxiv.org/abs/2612.25745",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release"
+      ],
+      "numbers": [
+        "76.22%"
+      ],
+      "excerpt": "Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but…"
+    },
+    {
+      "id": "leiphone:29a2384604cb",
+      "date": "2026-12-18",
+      "published": "2026-12-17",
+      "lane": "foundation",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+      "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+      "signals": [
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。"
+    },
+    {
+      "id": "nvidia-blog:baf7193e75c1",
+      "date": "2026-12-18",
+      "published": "2026-12-17",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "nvidia-blog",
+      "publisher": "NVIDIA Blog",
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended."
+    },
+    {
+      "id": "leiphone:944694e3531f",
+      "date": "2026-12-18",
+      "published": "2026-12-17",
+      "lane": "data",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "SuperMimic作者廖洽源开源roto，让动作重定向不再穿模",
+      "url": "https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。"
+    },
+    {
+      "id": "leiphone:212209a89208",
+      "date": "2026-12-18",
+      "published": "2026-12-17",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "深圳让全球先见未来：一场 AI 硬件的 “提前上映”",
+      "url": "https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。"
     }
   ]
 }

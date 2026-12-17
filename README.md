@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-17
+### 今日雷达 · 2026-12-18
 
-`生成时间: 2026-12-16 23:40 UTC` ｜ `统计窗口: 论文 2026-12-13 → 2026-12-17 · 博客与报道 2026-11-17 → 2026-12-17 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-17 23:40 UTC` ｜ `统计窗口: 论文 2026-12-14 → 2026-12-18 · 博客与报道 2026-11-18 → 2026-12-18 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning](https://arxiv.org/abs/2612.23756)**<br>`20 tasks`<br><sub>仿真与评测 · arXiv 2612.23756 · 2026‑12‑15</sub> |
-| 02<br>🔵&nbsp;`R` | **[Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space](https://arxiv.org/abs/2612.23913)**<br>`1M parameters`&nbsp; `88.1%`&nbsp; `99.1%`<br><sub>基座模型 · arXiv 2612.23913 · 2026‑12‑15</sub> |
-| 03<br>🔵&nbsp;`R` | **[Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs](https://arxiv.org/abs/2612.22954)**<br>`1%`&nbsp; `95%`&nbsp; `2000 episodes`<br><sub>基座模型 · arXiv 2612.22954 · 2026‑12‑14</sub> |
-| 04<br>🟢&nbsp;`O` | **[Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS](https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/)**<br><sub>系统与编排 · AWS Physical AI Blog · 2026‑12‑16</sub> |
-| 05<br>🟡&nbsp;`M` | **[Ping-Pong Robot Is a Breakthrough for Humanoids](https://spectrum.ieee.org/ping-pong-humanoid-robot)**<br>`16.7 ms`&nbsp; `8.3 ms`&nbsp; `20 ms`<br><sub>边缘与实时性 · IEEE Spectrum Robotics · 2026‑12‑16</sub> |
-| 06<br>🟡&nbsp;`M` | **[交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？](https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑16</sub> |
-| 07<br>🟡&nbsp;`M` | **[具身/ AIR周报 \| 银河通用补齐自研本体，DeepSeek 加码具身智能](https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html)**<br><sub>训练与自我改进 · 雷峰网 Leiphone · 2026‑12‑16</sub> |
-| 08<br>🟡&nbsp;`M` | **[智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？](https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html)**<br><sub>仿真与评测 · 雷峰网 Leiphone · 2026‑12‑15</sub> |
+| 01<br>🔵&nbsp;`R` | **[Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459)**<br>`87.5%`&nbsp; `96.55%`&nbsp; `95.75%`<br><sub>基座模型 · arXiv 2612.26459 · 2026‑12‑16</sub> |
+| 02<br>🔵&nbsp;`R` | **[CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488)**<br><sub>边缘与实时性 · arXiv 2612.26488 · 2026‑12‑16</sub> |
+| 03<br>🔵&nbsp;`R` | **[Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)**<br>`2.1x`<br><sub>训练与自我改进 · arXiv 2612.26675 · 2026‑12‑16</sub> |
+| 04<br>🔵&nbsp;`R` | **[Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745)**<br>`76.22%`<br><sub>仿真与评测 · arXiv 2612.25745 · 2026‑12‑16</sub> |
+| 05<br>🟡&nbsp;`M` | **[OpenAI Skydive 引爆具身圈，VLA、WAM 要完？](https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 06<br>🟢&nbsp;`O` | **[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)**<br><sub>仿真与评测 · NVIDIA Blog · 2026‑12‑17</sub> |
+| 07<br>🟡&nbsp;`M` | **[SuperMimic作者廖洽源开源roto，让动作重定向不再穿模](https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 08<br>🟡&nbsp;`M` | **[深圳让全球先见未来：一场 AI 硬件的 “提前上映”](https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑17</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **SurgForge** — `AI 起草` 做手术机器人学习、苦于缺少同步的机器人状态、动作与视觉数据的团队，可以考虑用这个合成数据平台补数据，目前提供 20 多个任务；但这是预印本，页面没有说明仿真结果迁移到真机的效果。
-2. **Cosmos-Latent-Policy** — `AI 起草` 如果世界动作模型的训练成本和迭代生成未来画面带来的推理延迟让你却步，可以关注这条路线：作者强调其中的 queries 仅约 1M 参数，自报 LIBERO 99.1%、LIBERO-Plus 88.1%、RoboTwin 2.0 90.8%，均为基准成绩。
-3. **Don't Retrain, Re-Frame** — `AI 起草` 采用慢速规划器加快速 VLA 双系统架构的团队，可以先评估这种不改权重的几何接口，作者称每步延迟增加不到 1%；但页面上的结果包括仿真渲染画面上的 episode，没有真机数据。
-4. **Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS** — `AI 起草` 已在用 AWS IoT 的 ROS 2 机队，多了一个官方开源的接入包可选；不过官方页面没有给出任何性能数据，远程操作前仍需在自己的网络里实测延迟和断连表现。
-5. **Ping-Pong Robot Is a Breakthrough for Humanoids** — `AI 起草` 这篇报道给出了仅靠机载摄像头的人形机器人实时预算参考：3D 定位每帧 16.7 ms，自身定位 8.3 ms，每 20 ms 输出关节指令；属二手报道，拿来定自家感知预算前应先核对原始论文。
-6. **交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？** — `AI 起草` 把家用人形机器人供货排进计划的团队要留意：报道称 1X 开放 NEO 预订一年多仍未公布交付进展；这是二手报道，交付时间在官方确认前都应视为未定。
-7. **具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能** — `AI 起草` 依赖头部具身公司做模型、自己做集成的合作方要重新评估分工：周报称银河通用发布了自研全尺寸双足本体，头部公司正从“模型+集成”转向全栈自控；这是二手转述，细节以银河通用官方为准。
-8. **智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？** — `AI 起草` 评估干线自动驾驶货运的团队可以把它当作市场信号而非证据：文章转述业内人士对多家新智驾卡车公司此时入局干线运营的疑问，没有给出任何运营或财务数据。
+1. **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Lang…** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+2. **CoLa-WAM** — 预印本，尚未经过同行评审；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+3. **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Roboti…** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
+4. **Web-VLA** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+5. **OpenAI Skydive 引爆具身圈，VLA、WAM 要完？** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+6. **Into the Omniverse** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+7. **SuperMimic作者廖洽源开源roto，让动作重定向不再穿模** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+8. **深圳让全球先见未来：一场 AI 硬件的 “提前上映”** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-17.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-18.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
