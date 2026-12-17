@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>fix: name the malformed field when a promptfoo output&#x27;s results.stats is not an object or holds a non-integer count instead of crashing · NoteFlowAI</title><meta name="description" content="evalarc diff now checks the results.stats block of a promptfoo export before it computes the promptfoo pass-rate headline. The check rejects two kinds of input. First, a truthy stats value that is not an object (an array, string, number or boolean) r"><link rel="canonical" href="https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.10/"><meta property="og:type" content="article"><meta property="og:title" content="fix: name the malformed field when a promptfoo output&#x27;s results.stats is not an object or holds a non-integer count instead of crashing"><meta property="og:description" content="evalarc diff now checks the results.stats block of a promptfoo export before it computes the promptfoo pass-rate headline. The check rejects two kinds of input. First, a truthy stats value that is not an object (an array, string, number or boolean) r"><meta property="og:url" content="https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.10/"><meta property="og:image" content="https://noteflowai.github.io/physical-ai-radar/assets/og.en.png"><link rel="alternate" type="application/rss+xml" title="Verified project releases" href="https://noteflowai.github.io/physical-ai-radar/updates/feed.xml"><style>body{font:17px/1.65 system-ui,sans-serif;margin:0;background:#080d18;color:#e8edf6}
+main,nav{max-width:960px;margin:auto;padding:24px}nav{display:flex;gap:24px;flex-wrap:wrap}
+a{color:#9ecbff}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15}h2{line-height:1.3}
+article{padding:24px 0;border-top:1px solid #314058}p{max-width:80ch}.meta{color:#a8b7cd}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:20px;background:#111d31;border-radius:8px}
+code{overflow-wrap:anywhere}.links{display:flex;gap:22px;flex-wrap:wrap}footer{margin:40px 0}</style></head><body><nav aria-label="Main navigation"><a href="https://noteflowai.github.io/physical-ai-radar/en/">Physical AI Radar</a><a href="https://noteflowai.github.io/physical-ai-radar/updates/">Project updates</a><a href="https://noteflowai.github.io/physical-ai-radar/updates/feed.xml">Subscribe via RSS</a></nav><main><p class="meta">noteflowai/evalarc · 0.23.10 · 2026-12-17</p><h1>fix: name the malformed field when a promptfoo output&#x27;s results.stats is not an object or holds a non-integer count instead of crashing</h1><p>evalarc diff now checks the results.stats block of a promptfoo export before it computes the promptfoo pass-rate headline. The check rejects two kinds of input. First, a truthy stats value that is not an object (an array, string, number or boolean) raises ValueError: promptfoo output field results.stats must be an object (got array): the pass-rate headline cannot be read. Re-export with promptfoo eval --output instead of editing results. Second, each of successes, failures and errors must be missing, null or a non-boolean integer of 0 or more. Any other count is reported with its field name and JSON type, for example results.stats.successes must be a non-negative integer (got string). Missing, null or empty stats still give no headline. Valid stats give the same headline as before (successes 3, failures 1 gives 0.75). Other stats keys such as tokenUsage are not read.
+
+Old behavior, from the controller&#x27;s run of the new tests against the code before the fix (23 failed, 10 passed): a non-object stats raised AttributeError. String, array and object counts raised TypeError. Boolean, negative (-1) and fractional (1.5) counts raised no error and were counted, which distorted the headline. The old CLI already exited 2, but stderr said only evalarc: &#x27;list&#x27; object has no attribute &#x27;get&#x27;, with no field name. It now names the field.
+
+The controller ran these checks on commit 208b8a7. All exited 0: the focused test file, the full pytest suite, ruff check, ruff format --check, scripts/build_site.py and scripts/check_site.cjs. I did not run anything myself.</p><h2>Use it</h2><pre>Prerequisites: Python 3, evalarc installed from commit 208b8a7, and a real promptfoo JSON export named results.json (for example from: promptfoo eval --output results.json). The script below makes hand-edited, synthetic copies of that export to show the new errors.
+
+python - &lt;&lt;&#x27;EOF&#x27;
+import copy, json
+doc = json.load(open(&quot;results.json&quot;))
+bad = copy.deepcopy(doc)
+bad[&quot;results&quot;][&quot;stats&quot;] = [1]
+json.dump(bad, open(&quot;bad-stats.json&quot;, &quot;w&quot;))
+bad = copy.deepcopy(doc)
+stats = dict(bad[&quot;results&quot;].get(&quot;stats&quot;) or {})
+stats[&quot;successes&quot;] = &quot;3&quot;
+bad[&quot;results&quot;][&quot;stats&quot;] = stats
+json.dump(bad, open(&quot;bad-count.json&quot;, &quot;w&quot;))
+EOF
+
+evalarc diff bad-stats.json results.json; echo &quot;exit=$?&quot;
+# expected: exit=2; stderr contains: promptfoo output field results.stats must be an object (got array): the pass-rate headline cannot be read. Re-export with promptfoo eval --output instead of editing results.
+
+evalarc diff bad-count.json results.json; echo &quot;exit=$?&quot;
+# expected: exit=2; stderr contains: results.stats.successes must be a non-negative integer (got string)
+
+The stats check runs after the existing per-row checks. If results.json itself has a malformed row, the row error is reported first.
+
+To run the focused tests: python -m pytest -q tests/test_feature_4b720049b690.py</pre><h2>Scope</h2><p>Scope: the check covers only results.stats and its successes, failures and errors counts in the promptfoo parser that evalarc diff uses. It does not validate other stats keys, a top-level config that is not an object, a row provider that is not an object, or Inspect and JUnit inputs. No new flags or output fields were added. A falsy stats value (0, false, empty string, empty list) still means no headline rather than an error, following the existing eval.config precedent.
+
+Evidence: the tests use synthetic, hand-built promptfoo documents. They prove the cases they encode, not behavior across every promptfoo version or export. How often malformed stats occur in practice was not measured. The CLI test checks exit code 2 and the stderr message. The body of _results_diff and whether a partial report is written on error were not inspected.
+
+The check_site.cjs browser regression checks ran and passed at widths 1440, 390 and 320, plus offline modes. They exercise the existing showcase pages, not this change, which has no UI. No visual review applies to this change.
+
+The prior review flagged the CHANGELOG 0.23.10 wording about old behavior. That file was not re-read for this metadata.</p><h2>Upgrade and rollback</h2><p>Install the release that contains commit 208b8a7. Valid promptfoo exports, including ones without stats, parse as before with the same headline and cases. Exports with a malformed results.stats now stop with a ValueError that names the field, and the CLI exits 2.
+
+Before this change:
+- A non-object stats raised AttributeError.
+- String, array and object counts raised TypeError. In both cases the CLI exited 2 with a raw Python message.
+- Boolean, negative and fractional counts were accepted silently and produced a wrong pass rate. Such exports are now rejected.
+
+To fix a rejected export, re-export it with promptfoo eval --output instead of editing results. No stored data, schema or report format changes. Rolling back to the previous version restores the old behavior with no data loss.</p><p class="links"><a href="https://github.com/noteflowai/evalarc/releases/tag/v0.23.10">Release and downloads</a><a href="https://github.com/noteflowai/evalarc/pull/106">Implementation and checks</a></p><p class="meta">Source commit: <code>457a27563539d897b2562622502e0f109d05c6be</code></p><footer>Release notes from NoteFlowAI’s open-source projects.</footer></main></body></html>

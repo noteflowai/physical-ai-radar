@@ -5,6 +5,17 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when a promptfoo output's results.stats is not an object or holds a non-integer count instead of crashing</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.10/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.10/</guid>
+      <description>evalarc diff now checks the results.stats block of a promptfoo export before it computes the promptfoo pass-rate headline. The check rejects two kinds of input. First, a truthy stats value that is not an object (an array, string, number or boolean) raises ValueError: promptfoo output field results.stats must be an object (got array): the pass-rate headline cannot be read. Re-export with promptfoo eval --output instead of editing results. Second, each of successes, failures and errors must be missing, null or a non-boolean integer of 0 or more. Any other count is reported with its field name and JSON type, for example results.stats.successes must be a non-negative integer (got string). Missing, null or empty stats still give no headline. Valid stats give the same headline as before (successes 3, failures 1 gives 0.75). Other stats keys such as tokenUsage are not read.
+
+Old behavior, from the controller's run of the new tests against the code before the fix (23 failed, 10 passed): a non-object stats raised AttributeError. String, array and object counts raised TypeError. Boolean, negative (-1) and fractional (1.5) counts raised no error and were counted, which distorted the headline. The old CLI already exited 2, but stderr said only evalarc: 'list' object has no attribute 'get', with no field name. It now names the field.
+
+The controller ran these checks on commit 208b8a7. All exited 0: the focused test file, the full pytest suite, ruff check, ruff format --check, scripts/build_site.py and scripts/check_site.cjs. I did not run anything myself.</description>
+      <pubDate>Thu, 17 Dec 2026 13:34:21 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when a promptfoo result row's vars is not a JSON object instead of crashing</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.9/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.9/</guid>
