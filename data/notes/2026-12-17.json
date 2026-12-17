@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-17",
+  "generated": "2026-12-17 13:40 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.23756": {
+      "zh": "做手术机器人学习、苦于缺少同步的机器人状态、动作与视觉数据的团队，可以考虑用这个合成数据平台补数据，目前提供 20 多个任务；但这是预印本，页面没有说明仿真结果迁移到真机的效果。",
+      "en": "Surgical-robot teams short of synchronized state, action and visual data could evaluate this synthetic-data platform, which offers over 20 tasks, but it is a self-reported preprint and the page does not show how its simulated results carry over to real procedures.",
+      "ja": "ロボット状態・行動・視覚観測の同期データが足りない手術ロボット開発では、20以上のタスクを備えるこの合成データ基盤が補完候補になる。ただし著者自己申告のプレプリントで、シミュレーション結果が実手技へどこまで移るかはページから分からない。"
+    },
+    "https://arxiv.org/abs/2612.23913": {
+      "zh": "如果世界动作模型的训练成本和迭代生成未来画面带来的推理延迟让你却步，可以关注这条路线：作者强调其中的 queries 仅约 1M 参数，自报 LIBERO 99.1%、LIBERO-Plus 88.1%、RoboTwin 2.0 90.8%，均为基准成绩。",
+      "en": "For teams put off by the training cost and slow iterative future synthesis of world-action models, the authors highlight queries of only about 1M parameters and give self-reported benchmark scores of 99.1% on LIBERO, 88.1% on LIBERO-Plus and 90.8% on RoboTwin 2.0.",
+      "ja": "世界行動モデルの学習コストや、未来予測を反復生成する推論の遅さが導入の壁なら注目したい。著者はクエリが約1Mパラメータにすぎない点を強調し、LIBERO 99.1%、LIBERO-Plus 88.1%、RoboTwin 2.0 90.8%を報告するが、いずれもベンチマーク上の自己申告値だ。"
+    },
+    "https://arxiv.org/abs/2612.22954": {
+      "zh": "采用慢速规划器加快速 VLA 双系统架构的团队，可以先评估这种不改权重的几何接口，作者称每步延迟增加不到 1%；但页面上的结果包括仿真渲染画面上的 episode，没有真机数据。",
+      "en": "If you run a slow planner over a fast VLA, this geometric interface for a frozen policy claims under 1% added per-step latency, but the page's results include episodes on simulator-rendered frames and show no real-robot result, so treat spatial generalization as unproven on hardware.",
+      "ja": "低速プランナーと高速VLAの二層構成を使うなら、重みを凍結したまま使える幾何的インターフェースとして検討の余地がある。1ステップあたりの遅延増は1%未満とされるが、結果にはシミュレータ描画フレーム上のエピソードが含まれ、実機の結果はページにない。"
+    },
+    "https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws": {
+      "zh": "已在用 AWS IoT 的 ROS 2 机队，多了一个官方开源的接入包可选；不过官方页面没有给出任何性能数据，远程操作前仍需在自己的网络里实测延迟和断连表现。",
+      "en": "ROS 2 fleets already on AWS IoT now have a first-party open-source package for connecting robots to it, but the post gives no performance figures, so measure latency and behaviour on link loss on your own network before relying on it for remote operation.",
+      "ja": "AWS IoTを使うROS 2の機体群にとって、公式のオープンソース接続パッケージという選択肢が増えた。ただし記事に性能値はなく、遠隔操作に使う前に自社ネットワークで遅延と通信断時の挙動を測る必要がある。"
+    },
+    "https://spectrum.ieee.org/ping-pong-humanoid-robot": {
+      "zh": "这篇报道给出了仅靠机载摄像头的人形机器人实时预算参考：3D 定位每帧 16.7 ms，自身定位 8.3 ms，每 20 ms 输出关节指令；属二手报道，拿来定自家感知预算前应先核对原始论文。",
+      "en": "The report gives a reference budget for onboard-camera-only humanoid control: 3D localization at 16.7 ms per frame, ego-localization at 8.3 ms and joint commands every 20 ms; it is secondary coverage, so check the primary source before sizing your own perception stack against it.",
+      "ja": "機載カメラだけで動くヒューマノイドの処理予算の目安になる。3D位置推定は1フレーム16.7 ms、自己位置推定は8.3 ms、関節指令は20 msごととされる。二次報道なので、自社の認識系の設計根拠にする前に一次情報を確認したい。"
+    },
+    "https://www.leiphone.com/category/ai/tyzogf8khorylf7m.html": {
+      "zh": "把家用人形机器人供货排进计划的团队要留意：报道称 1X 开放 NEO 预订一年多仍未公布交付进展；这是二手报道，交付时间在官方确认前都应视为未定。",
+      "en": "Anyone planning around home-humanoid availability should note the report that 1X has published no NEO delivery progress more than a year after opening pre-orders; this is secondary coverage, so treat the delivery date as unconfirmed until 1X states it.",
+      "ja": "家庭用ヒューマノイドの供給を計画に織り込むなら、1XがNEOの予約開始から1年以上たっても納品の進捗を公表していないという報道に留意したい。二次報道であり、公式発表までは納期を未確定として扱うべきだ。"
+    },
+    "https://www.leiphone.com/category/ai/8mvwmwimipfsadho.html": {
+      "zh": "依赖头部具身公司做模型、自己做集成的合作方要重新评估分工：周报称银河通用发布了自研全尺寸双足本体，头部公司正从“模型+集成”转向全栈自控；这是二手转述，细节以银河通用官方为准。",
+      "en": "Integrators who pair a leading embodied-AI company's models with someone else's body should revisit that arrangement: the weekly says 银河通用 released its own full-size biped and frames leading firms as moving to full-stack control, a secondary reading worth checking against the company's own announcement.",
+      "ja": "大手の具身知能企業のモデルを他社の機体と組み合わせている統合事業者は、分担を見直す材料になる。週報は銀河通用が自社開発の全身サイズ二足機体を発表し、大手が「モデル＋統合」から全スタック自社管理へ移りつつあると見るが、二次的な解釈なので公式発表で確かめたい。"
+    },
+    "https://www.leiphone.com/category/transportation/arnv1d2s97iv0c9n.html": {
+      "zh": "评估干线自动驾驶货运的团队可以把它当作市场信号而非证据：文章转述业内人士对多家新智驾卡车公司此时入局干线运营的疑问，没有给出任何运营或财务数据。",
+      "en": "Teams weighing autonomous trunk-line freight should read this as a market signal, not evidence: the piece relays an industry insider asking why several new autonomous-truck companies are entering trunk-line operations now, and it gives no operating or financial figures.",
+      "ja": "幹線輸送の自動運転トラックを検討するなら、根拠ではなく市場の兆候として読むべき記事だ。新たな自動運転トラック企業が相次いで幹線運行に参入する理由を業界関係者が問う内容を伝えるが、運行や収支の数値は示していない。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

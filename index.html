@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.23756" rel="noopener" target="_blank">SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning</a></h3>
 <p class="figure"><strong>20 tasks</strong><span class="context">“SurgForge currently provides over 20 tasks”</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 做手术机器人学习、苦于缺少同步的机器人状态、动作与视觉数据的团队，可以考虑用这个合成数据平台补数据，目前提供 20 多个任务；但这是预印本，页面没有说明仿真结果迁移到真机的效果。</p>
 <p class="excerpt">Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce.</p>
 <ul class="signals"><li>含真机实验</li><li>有开放代码或权重</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.23913" rel="noopener" target="_blank">Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space</a></h3>
 <p class="figure"><strong>1M parameters</strong><span class="context">“queries with only about 1M parameters form the sole”</span></p><p class="chips"><span class="chip">88.1%</span><span class="chip">99.1%</span><span class="chip">90.8%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果世界动作模型的训练成本和迭代生成未来画面带来的推理延迟让你却步，可以关注这条路线：作者强调其中的 queries 仅约 1M 参数，自报 LIBERO 99.1%、LIBERO-Plus 88.1%、RoboTwin 2.0 90.8%，均为基准成绩。</p>
 <p class="excerpt">World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22954" rel="noopener" target="_blank">Don&#x27;t Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs</a></h3>
 <p class="figure"><strong>1%</strong><span class="context">“images it adds under 1% to per-step latency”</span></p><p class="chips"><span class="chip">95%</span><span class="chip">2000 episodes</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果、闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 采用慢速规划器加快速 VLA 双系统架构的团队，可以先评估这种不改权重的几何接口，作者称每步延迟增加不到 1%；但页面上的结果包括仿真渲染画面上的 episode，没有真机数据。</p>
 <p class="excerpt">Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how.</p>
 <ul class="signals"><li>含量化指标</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/" rel="noopener" target="_blank">Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。</p>
+<p class="why"><span class="draft">AI 起草</span> 已在用 AWS IoT 的 ROS 2 机队，多了一个官方开源的接入包可选；不过官方页面没有给出任何性能数据，远程操作前仍需在自己的网络里实测延迟和断连表现。</p>
 <p class="excerpt">Introduction IoT Bridge for ROS 2 on AWS is a new open-source ROS 2 package that connects ROS 2 robots and physical AI devices to AWS IoT.</p>
 <ul class="signals"><li>有开放代码或权重</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 </header>
 <h3><a href="https://spectrum.ieee.org/ping-pong-humanoid-robot" rel="noopener" target="_blank">Ping-Pong Robot Is a Breakthrough for Humanoids</a></h3>
 <p class="figure"><strong>16.7 ms</strong><span class="context">“3D localization run at 16.7 ms per frame”</span></p><p class="chips"><span class="chip">8.3 ms</span><span class="chip">20 ms</span></p>
-<p class="why">二手报道，引用前请核对原始来源；原文给出了量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 这篇报道给出了仅靠机载摄像头的人形机器人实时预算参考：3D 定位每帧 16.7 ms，自身定位 8.3 ms，每 20 ms 输出关节指令；属二手报道，拿来定自家感知预算前应先核对原始论文。</p>
 <p class="excerpt">The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments.</p>
 <ul class="signals"><li>含量化指标</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html" rel="noopener" target="_blank">交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 把家用人形机器人供货排进计划的团队要留意：报道称 1X 开放 NEO 预订一年多仍未公布交付进展；这是二手报道，交付时间在官方确认前都应视为未定。</p>
 <p class="excerpt">开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-16</span>
@@ -191,7 +191,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html" rel="noopener" target="_blank">具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注提升在训练任务之外是否依然成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 依赖头部具身公司做模型、自己做集成的合作方要重新评估分工：周报称银河通用发布了自研全尺寸双足本体，头部公司正从“模型+集成”转向全栈自控；这是二手转述，细节以银河通用官方为准。</p>
 <p class="excerpt">周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -206,7 +206,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html" rel="noopener" target="_blank">智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 评估干线自动驾驶货运的团队可以把它当作市场信号而非证据：文章转述业内人士对多家新智驾卡车公司此时入局干线运营的疑问，没有给出任何运营或财务数据。</p>
 <p class="excerpt">“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li><li>新闻稿</li></ul>
 <footer>

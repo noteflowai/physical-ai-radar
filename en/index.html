@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.23756" rel="noopener" target="_blank">SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning</a></h3>
 <p class="figure"><strong>20 tasks</strong><span class="context">“SurgForge currently provides over 20 tasks”</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Surgical-robot teams short of synchronized state, action and visual data could evaluate this synthetic-data platform, which offers over 20 tasks, but it is a self-reported preprint and the page does not show how its simulated results carry over to real procedures.</p>
 <p class="excerpt">Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce.</p>
 <ul class="signals"><li>real-robot experiments</li><li>open code or weights</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.23913" rel="noopener" target="_blank">Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space</a></h3>
 <p class="figure"><strong>1M parameters</strong><span class="context">“queries with only about 1M parameters form the sole”</span></p><p class="chips"><span class="chip">88.1%</span><span class="chip">99.1%</span><span class="chip">90.8%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> For teams put off by the training cost and slow iterative future synthesis of world-action models, the authors highlight queries of only about 1M parameters and give self-reported benchmark scores of 99.1% on LIBERO, 88.1% on LIBERO-Plus and 90.8% on RoboTwin 2.0.</p>
 <p class="excerpt">World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.22954" rel="noopener" target="_blank">Don&#x27;t Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs</a></h3>
 <p class="figure"><strong>1%</strong><span class="context">“images it adds under 1% to per-step latency”</span></p><p class="chips"><span class="chip">95%</span><span class="chip">2000 episodes</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> If you run a slow planner over a fast VLA, this geometric interface for a frozen policy claims under 1% added per-step latency, but the page&#x27;s results include episodes on simulator-rendered frames and show no real-robot result, so treat spatial generalization as unproven on hardware.</p>
 <p class="excerpt">Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how.</p>
 <ul class="signals"><li>quantitative results</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/" rel="noopener" target="_blank">Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch whether it holds up over long tasks without human resets.</p>
+<p class="why"><span class="draft">AI draft</span> ROS 2 fleets already on AWS IoT now have a first-party open-source package for connecting robots to it, but the post gives no performance figures, so measure latency and behaviour on link loss on your own network before relying on it for remote operation.</p>
 <p class="excerpt">Introduction IoT Bridge for ROS 2 on AWS is a new open-source ROS 2 package that connects ROS 2 robots and physical AI devices to AWS IoT.</p>
 <ul class="signals"><li>open code or weights</li></ul>
 <footer>
@@ -162,7 +162,7 @@
 </header>
 <h3><a href="https://spectrum.ieee.org/ping-pong-humanoid-robot" rel="noopener" target="_blank">Ping-Pong Robot Is a Breakthrough for Humanoids</a></h3>
 <p class="figure"><strong>16.7 ms</strong><span class="context">“3D localization run at 16.7 ms per frame”</span></p><p class="chips"><span class="chip">8.3 ms</span><span class="chip">20 ms</span></p>
-<p class="why">Secondary report, so check the primary source before citing; the text gives figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> The report gives a reference budget for onboard-camera-only humanoid control: 3D localization at 16.7 ms per frame, ego-localization at 8.3 ms and joint commands every 20 ms; it is secondary coverage, so check the primary source before sizing your own perception stack against it.</p>
 <p class="excerpt">The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments.</p>
 <ul class="signals"><li>quantitative results</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -177,7 +177,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html" rel="noopener" target="_blank">交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Anyone planning around home-humanoid availability should note the report that 1X has published no NEO delivery progress more than a year after opening pre-orders; this is secondary coverage, so treat the delivery date as unconfirmed until 1X states it.</p>
 <p class="excerpt">开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-16</span>
@@ -191,7 +191,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html" rel="noopener" target="_blank">具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the gain holds outside the training tasks.</p>
+<p class="why"><span class="draft">AI draft</span> Integrators who pair a leading embodied-AI company&#x27;s models with someone else&#x27;s body should revisit that arrangement: the weekly says 银河通用 released its own full-size biped and frames leading firms as moving to full-stack control, a secondary reading worth checking against the company&#x27;s own announcement.</p>
 <p class="excerpt">周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -206,7 +206,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html" rel="noopener" target="_blank">智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Teams weighing autonomous trunk-line freight should read this as a market signal, not evidence: the piece relays an industry insider asking why several new autonomous-truck companies are entering trunk-line operations now, and it gives no operating or financial figures.</p>
 <p class="excerpt">“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li><li>press release</li></ul>
 <footer>
