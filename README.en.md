@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **SurgForge** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
-2. **Cosmos-Latent-Policy** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-3. **Don't Retrain, Re-Frame** — Preprint, not yet peer-reviewed; the text gives no real-robot results or closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-4. **Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS** — First-party release; the text gives no figures. Watch whether it holds up over long tasks without human resets.
-5. **Ping-Pong Robot Is a Breakthrough for Humanoids** — Secondary report, so check the primary source before citing; the text gives figures. Watch whether the speed-up holds on the target hardware at control rate.
-6. **交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-7. **具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the gain holds outside the training tasks.
-8. **智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+1. **SurgForge** — `AI draft` Surgical-robot teams short of synchronized state, action and visual data could evaluate this synthetic-data platform, which offers over 20 tasks, but it is a self-reported preprint and the page does not show how its simulated results carry over to real procedures.
+2. **Cosmos-Latent-Policy** — `AI draft` For teams put off by the training cost and slow iterative future synthesis of world-action models, the authors highlight queries of only about 1M parameters and give self-reported benchmark scores of 99.1% on LIBERO, 88.1% on LIBERO-Plus and 90.8% on RoboTwin 2.0.
+3. **Don't Retrain, Re-Frame** — `AI draft` If you run a slow planner over a fast VLA, this geometric interface for a frozen policy claims under 1% added per-step latency, but the page's results include episodes on simulator-rendered frames and show no real-robot result, so treat spatial generalization as unproven on hardware.
+4. **Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS** — `AI draft` ROS 2 fleets already on AWS IoT now have a first-party open-source package for connecting robots to it, but the post gives no performance figures, so measure latency and behaviour on link loss on your own network before relying on it for remote operation.
+5. **Ping-Pong Robot Is a Breakthrough for Humanoids** — `AI draft` The report gives a reference budget for onboard-camera-only humanoid control: 3D localization at 16.7 ms per frame, ego-localization at 8.3 ms and joint commands every 20 ms; it is secondary coverage, so check the primary source before sizing your own perception stack against it.
+6. **交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？** — `AI draft` Anyone planning around home-humanoid availability should note the report that 1X has published no NEO delivery progress more than a year after opening pre-orders; this is secondary coverage, so treat the delivery date as unconfirmed until 1X states it.
+7. **具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能** — `AI draft` Integrators who pair a leading embodied-AI company's models with someone else's body should revisit that arrangement: the weekly says 银河通用 released its own full-size biped and frames leading firms as moving to full-stack control, a secondary reading worth checking against the company's own announcement.
+8. **智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？** — `AI draft` Teams weighing autonomous trunk-line freight should read this as a market signal, not evidence: the piece relays an industry insider asking why several new autonomous-truck companies are entering trunk-line operations now, and it gives no operating or financial figures.
 
 </details>
 
