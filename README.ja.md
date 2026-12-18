@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-18
+### 本日のレーダー · 2026-12-19
 
-`生成時刻: 2026-12-17 23:40 UTC` ｜ `対象期間: 論文 2026-12-14 → 2026-12-18 · ブログ・報道 2026-11-18 → 2026-12-18 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-18 23:40 UTC` ｜ `対象期間: 論文 2026-12-15 → 2026-12-19 · ブログ・報道 2026-11-19 → 2026-12-19 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459)**<br>`87.5%`&nbsp; `96.55%`&nbsp; `95.75%`<br><sub>基盤モデル · arXiv 2612.26459 · 2026‑12‑16</sub> |
-| 02<br>🔵&nbsp;`R` | **[CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488)**<br><sub>エッジとリアルタイム · arXiv 2612.26488 · 2026‑12‑16</sub> |
-| 03<br>🔵&nbsp;`R` | **[Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)**<br>`2.1x`<br><sub>学習と自己改善 · arXiv 2612.26675 · 2026‑12‑16</sub> |
-| 04<br>🔵&nbsp;`R` | **[Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745)**<br>`76.22%`<br><sub>シミュレーションと評価 · arXiv 2612.25745 · 2026‑12‑16</sub> |
-| 05<br>🟡&nbsp;`M` | **[OpenAI Skydive 引爆具身圈，VLA、WAM 要完？](https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑17</sub> |
-| 06<br>🟢&nbsp;`O` | **[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)**<br><sub>シミュレーションと評価 · NVIDIA Blog · 2026‑12‑17</sub> |
-| 07<br>🟡&nbsp;`M` | **[SuperMimic作者廖洽源开源roto，让动作重定向不再穿模](https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑17</sub> |
-| 08<br>🟡&nbsp;`M` | **[深圳让全球先见未来：一场 AI 硬件的 “提前上映”](https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 01<br>🔵&nbsp;`R` | **[Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337)**<br>`15.0x`&nbsp; `20.3x`&nbsp; `10.2x`<br><sub>シミュレーションと評価 · arXiv 2612.29337 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)**<br><sub>基盤モデル · arXiv 2612.29037 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342)**<br>`78.7%`&nbsp; `80.7%`&nbsp; `97.1%`<br><sub>エッジとリアルタイム · arXiv 2612.29342 · 2026‑12‑17</sub> |
+| 04<br>🔵&nbsp;`R` | **[Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606)**<br>`62.4%`&nbsp; `73.5%`<br><sub>基盤モデル · arXiv 2612.28606 · 2026‑12‑17</sub> |
+| 05<br>🟢&nbsp;`O` | **[Fine-Tuning Vision-Language Models to Power Physical AI Perception](https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/)**<br><sub>学習と自己改善 · AWS Physical AI Blog · 2026‑12‑18</sub> |
+| 06<br>🟢&nbsp;`O` | **[MuJoCo 4.2.0](https://github.com/google-deepmind/mujoco/releases/tag/4.2.0)**<br><sub>シミュレーションと評価 · MuJoCo releases (GitHub) · 2026‑12‑16</sub> |
+| 07<br>🟡&nbsp;`M` | **[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**<br>`2x`&nbsp; `98%`<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑18</sub> |
+| 08<br>🟡&nbsp;`M` | **[Congratulations to the IEEE RAS Humanoids 2026 award winners](https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/)**<br><sub>ハードウェアとサプライチェーン · Robohub · 2026‑12‑18</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Lang…** — `AI 下書き` アクションチャンクごとの視覚トークン処理がVLA推論の重さの原因なら試す価値がある。著者はLIBEROで87.5%を剪定しても成功率96.55%と95.75%（剪定なしは97.00%と96.90%）と報告するが、プレプリントのベンチマーク値で、実機での差は原文で確かめたい。
-2. **CoLa-WAM** — `AI 下書き` 世界行動モデルを制御ループに組み込むか検討中なら、判断はまだ早い。実機と閉ループの実験があるとされるが、ページには遅延も成功率も数値がなく、リアルタイム性は現時点で著者の主張にとどまる。
-3. **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Roboti…** — `AI 下書き` 疎な報酬によるVLAのRL事後学習で序盤の収束が遅いなら参考になる。失敗軌道の中の妥当な途中行動まで罰してしまう点を著者は問題視し、生徒方策で2.1倍の推論高速化を報告している。ただしプレプリントの自己申告だ。
-4. **Web-VLA** — `AI 下書き` 遠隔操作やハンドヘルド機器によるデータ量がVLA事前学習の上限になっているなら、ネット動画の活用を検討する材料になる。著者は平均成功率76.22%とコード・重みの公開を示すが、その値がシミュレーションか実機かはページから読み取れない。
-5. **OpenAI Skydive 引爆具身圈，VLA、WAM 要完？** — `AI 下書き` 二次報道で、抜粋はリアルタイムのマルチモーダル対話やゼロショットのロボット操作といった方向性を挙げるだけでデータがない。VLAやWAMの方針を変える根拠にはならず、まずOpenAIの一次資料を確認すべきだ。
-6. **Into the Omniverse** — `AI 下書き` アセットの組み立て、物理とレンダリングの接続、シーンの挙動確認にシミュレーション工数の多くを取られているなら、NVIDIAの手法は見ておきたい。ただし削減効果の数値はなく、自社のパイプラインで測る必要がある。
-7. **SuperMimic作者廖洽源开源roto，让动作重定向不再穿模** — `AI 下書き` 人間のモーションを捉えてもロボットがそのまま再現できるわけではない。リターゲティングをデータ基盤に組み込むチームは、オープンソース化されたとされるrotoを候補に加えられるが、数値のない二次報道なので自社の機体で検証したい。
-8. **深圳让全球先见未来：一场 AI 硬件的 “提前上映”** — `AI 下書き` 深圳で開かれたAIハードウェア展示会PULSE 2026の二次報道で、抜粋には具体的な製品、価格、供給条件が出てこない。現時点では機体選定や調達の判断材料にはならない。
+1. **Metamorphysics** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **DirectAct** — 査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+3. **SwiftWAM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+4. **Graph2Act-VLA** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — 当事者による一次発表。本文に定量データあり。学習タスクの外でも改善が保たれるかに注目。
+6. **MuJoCo 4.2.0** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。
+8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-18.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-19.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

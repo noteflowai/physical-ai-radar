@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-18
+### Today's radar · 2026-12-19
 
-`Generated: 2026-12-17 23:40 UTC` ｜ `Window: papers 2026-12-14 → 2026-12-18 · posts 2026-11-18 → 2026-12-18 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-18 23:40 UTC` ｜ `Window: papers 2026-12-15 → 2026-12-19 · posts 2026-11-19 → 2026-12-19 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies](https://arxiv.org/abs/2612.26459)**<br>`87.5%`&nbsp; `96.55%`&nbsp; `95.75%`<br><sub>Foundation models · arXiv 2612.26459 · 2026‑12‑16</sub> |
-| 02<br>🔵&nbsp;`R` | **[CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models](https://arxiv.org/abs/2612.26488)**<br><sub>Edge & real-time · arXiv 2612.26488 · 2026‑12‑16</sub> |
-| 03<br>🔵&nbsp;`R` | **[Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation](https://arxiv.org/abs/2612.26675)**<br>`2.1x`<br><sub>Training & self-improvement · arXiv 2612.26675 · 2026‑12‑16</sub> |
-| 04<br>🔵&nbsp;`R` | **[Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos](https://arxiv.org/abs/2612.25745)**<br>`76.22%`<br><sub>Simulation & evaluation · arXiv 2612.25745 · 2026‑12‑16</sub> |
-| 05<br>🟡&nbsp;`M` | **[OpenAI Skydive 引爆具身圈，VLA、WAM 要完？](https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑17</sub> |
-| 06<br>🟢&nbsp;`O` | **[Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/)**<br><sub>Simulation & evaluation · NVIDIA Blog · 2026‑12‑17</sub> |
-| 07<br>🟡&nbsp;`M` | **[SuperMimic作者廖洽源开源roto，让动作重定向不再穿模](https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑17</sub> |
-| 08<br>🟡&nbsp;`M` | **[深圳让全球先见未来：一场 AI 硬件的 “提前上映”](https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑17</sub> |
+| 01<br>🔵&nbsp;`R` | **[Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337)**<br>`15.0x`&nbsp; `20.3x`&nbsp; `10.2x`<br><sub>Simulation & evaluation · arXiv 2612.29337 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)**<br><sub>Foundation models · arXiv 2612.29037 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342)**<br>`78.7%`&nbsp; `80.7%`&nbsp; `97.1%`<br><sub>Edge & real-time · arXiv 2612.29342 · 2026‑12‑17</sub> |
+| 04<br>🔵&nbsp;`R` | **[Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606)**<br>`62.4%`&nbsp; `73.5%`<br><sub>Foundation models · arXiv 2612.28606 · 2026‑12‑17</sub> |
+| 05<br>🟢&nbsp;`O` | **[Fine-Tuning Vision-Language Models to Power Physical AI Perception](https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/)**<br><sub>Training & self-improvement · AWS Physical AI Blog · 2026‑12‑18</sub> |
+| 06<br>🟢&nbsp;`O` | **[MuJoCo 4.2.0](https://github.com/google-deepmind/mujoco/releases/tag/4.2.0)**<br><sub>Simulation & evaluation · MuJoCo releases (GitHub) · 2026‑12‑16</sub> |
+| 07<br>🟡&nbsp;`M` | **[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**<br>`2x`&nbsp; `98%`<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑18</sub> |
+| 08<br>🟡&nbsp;`M` | **[Congratulations to the IEEE RAS Humanoids 2026 award winners](https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/)**<br><sub>Embodiment & supply chain · Robohub · 2026‑12‑18</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Lang…** — `AI draft` If visual tokens are what slows each action-chunk prediction in your VLA, this pruning is worth a trial: the authors report 96.55% and 95.75% success at 87.5% pruning on LIBERO against 97.00% and 96.90% unpruned, benchmark figures from a preprint.
-2. **CoLa-WAM** — `AI draft` Teams considering a world action model inside the control loop should hold off on a decision: the page flags real-robot and closed-loop experiments but shows no latency or success figure, so the real-time claim is the authors' word for now.
-3. **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Roboti…** — `AI draft` Teams whose sparse-reward RL post-training of a VLA converges slowly early on should look here: the authors argue failed trajectories penalize valid intermediate actions, and report a 2.1x inference speedup for the student policies, a self-reported preprint result.
-4. **Web-VLA** — `AI draft` If teleoperation and handheld-interface data cap how far your VLA pretraining can scale, internet video is an option to evaluate; the authors report a 76.22% mean success rate and an open release, but the page does not say whether that figure is simulated or real.
-5. **OpenAI Skydive 引爆具身圈，VLA、WAM 要完？** — `AI draft` This secondary report's excerpt only names directions such as real-time multimodal interaction and zero-shot robot manipulation, with no data, which is not enough to revise a VLA or WAM roadmap; go to OpenAI's own material first.
-6. **Into the Omniverse** — `AI draft` Where most simulation effort goes into assembling assets, wiring physics to rendering and checking the scene behaves, NVIDIA's approach is worth a look, though the post gives no figure for time saved, so measure it on your own pipeline.
-7. **SuperMimic作者廖洽源开源roto，让动作重定向不再穿模** — `AI draft` Captured human motion does not translate directly into robot motion, so teams building retargeting into their data pipeline can add roto to the shortlist; this is a secondary report with no figures, so test it on your own embodiment.
-8. **深圳让全球先见未来：一场 AI 硬件的 “提前上映”** — `AI draft` This is a secondary report on the PULSE 2026 AI hardware show in Shenzhen, and its excerpt names no product, price or supply terms, so it does not yet bear on hardware selection or procurement.
+1. **Metamorphysics** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
+2. **DirectAct** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+3. **SwiftWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
+4. **Graph2Act-VLA** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — First-party release; the text gives figures. Watch whether the gain holds outside the training tasks.
+6. **MuJoCo 4.2.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
+8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-18.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-19.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

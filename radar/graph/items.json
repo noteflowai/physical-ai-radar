@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -11830,6 +11830,154 @@
       "signals": [],
       "numbers": [],
       "excerpt": "12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。"
+    },
+    {
+      "id": "arxiv:2612.29337",
+      "date": "2026-12-19",
+      "published": "2026-12-17",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.29337",
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "url": "https://arxiv.org/abs/2612.29337",
+      "signals": [
+        "numbers",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "15.0x",
+        "20.3x",
+        "10.2x",
+        "35.4%"
+      ],
+      "excerpt": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer."
+    },
+    {
+      "id": "arxiv:2612.29037",
+      "date": "2026-12-19",
+      "published": "2026-12-17",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.29037",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "url": "https://arxiv.org/abs/2612.29037",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising."
+    },
+    {
+      "id": "arxiv:2612.29342",
+      "date": "2026-12-19",
+      "published": "2026-12-17",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "url": "https://arxiv.org/abs/2612.29342",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "78.7%",
+        "80.7%",
+        "97.1%",
+        "66.4%"
+      ],
+      "excerpt": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution."
+    },
+    {
+      "id": "arxiv:2612.28606",
+      "date": "2026-12-19",
+      "published": "2026-12-17",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.28606",
+      "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+      "url": "https://arxiv.org/abs/2612.28606",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "62.4%",
+        "73.5%"
+      ],
+      "excerpt": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation."
+    },
+    {
+      "id": "aws-physical-ai:b815ef73b091",
+      "date": "2026-12-19",
+      "published": "2026-12-18",
+      "lane": "training",
+      "evidence": "O",
+      "source_id": "aws-physical-ai",
+      "publisher": "AWS Physical AI Blog",
+      "title": "Fine-Tuning Vision-Language Models to Power Physical AI Perception",
+      "url": "https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/",
+      "signals": [
+        "numbers"
+      ],
+      "numbers": [],
+      "excerpt": "Fine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain."
+    },
+    {
+      "id": "github-mujoco:4b7a9ff5f5cf",
+      "date": "2026-12-19",
+      "published": "2026-12-16",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "github-mujoco",
+      "publisher": "MuJoCo releases (GitHub)",
+      "title": "MuJoCo 4.2.0",
+      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
+      "signals": [],
+      "numbers": [],
+      "excerpt": ""
+    },
+    {
+      "id": "the-robot-report:75f6a1d90d3a",
+      "date": "2026-12-19",
+      "published": "2026-12-18",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "signals": [
+        "numbers"
+      ],
+      "numbers": [
+        "2x",
+        "98%"
+      ],
+      "excerpt": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help."
+    },
+    {
+      "id": "robohub:3cea1fa227ab",
+      "date": "2026-12-19",
+      "published": "2026-12-18",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "robohub",
+      "publisher": "Robohub",
+      "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+      "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!"
     }
   ]
 }

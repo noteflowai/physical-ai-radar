@@ -13,6 +13,314 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.29337",
+      "url": "https://arxiv.org/abs/2612.29337",
+      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.29337 · 2026-12-17<br><b>Key numbers</b>: 15.0x · 20.3x · 10.2x · 35.4%<br><b>Signals</b>: quantitative results · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.29337 · 2026-12-17\nKey numbers: 15.0x · 20.3x · 10.2x · 35.4%\nSignals: quantitative results · real-robot experiments · latency or control-rate numbers\n\nMetamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer.\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer.",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.29337"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "arxiv:2612.29337",
+        "url": "https://arxiv.org/abs/2612.29337",
+        "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+        "publisher": "arXiv 2612.29337",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-17",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [
+          "15.0x",
+          "20.3x",
+          "10.2x",
+          "35.4%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.29037",
+      "url": "https://arxiv.org/abs/2612.29037",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.29037 · 2026-12-17<br><b>Signals</b>: closed-loop success reported · real-robot experiments</p>\n<blockquote>Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.29037 · 2026-12-17\nSignals: closed-loop success reported · real-robot experiments\n\nFlow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.29037"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "arxiv:2612.29037",
+        "url": "https://arxiv.org/abs/2612.29037",
+        "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+        "publisher": "arXiv 2612.29037",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-17",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.29342",
+      "url": "https://arxiv.org/abs/2612.29342",
+      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.29342 · 2026-12-17<br><b>Key numbers</b>: 78.7% · 80.7% · 97.1% · 66.4%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.29342 · 2026-12-17\nKey numbers: 78.7% · 80.7% · 97.1% · 66.4%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nWhile robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution.\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution.",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.29342"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "arxiv:2612.29342",
+        "url": "https://arxiv.org/abs/2612.29342",
+        "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+        "publisher": "arXiv 2612.29342",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-12-17",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [
+          "78.7%",
+          "80.7%",
+          "97.1%",
+          "66.4%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.28606",
+      "url": "https://arxiv.org/abs/2612.28606",
+      "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.28606 · 2026-12-17<br><b>Key numbers</b>: 62.4% · 73.5%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.28606 · 2026-12-17\nKey numbers: 62.4% · 73.5%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nRecent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation.\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation.",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.28606"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "arxiv:2612.28606",
+        "url": "https://arxiv.org/abs/2612.28606",
+        "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+        "publisher": "arXiv 2612.28606",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-17",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [
+          "62.4%",
+          "73.5%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:b815ef73b091",
+      "url": "https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/",
+      "title": "Fine-Tuning Vision-Language Models to Power Physical AI Perception",
+      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [O]<br><b>Source</b>: AWS Physical AI Blog · 2026-12-18<br><b>Signals</b>: quantitative results</p>\n<blockquote>Fine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [O]\nSource: AWS Physical AI Blog · 2026-12-18\nSignals: quantitative results\n\nFine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain.\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "Fine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain.",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "AWS Physical AI Blog"
+        }
+      ],
+      "tags": [
+        "Training & self-improvement (RL / post-training)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "aws-physical-ai:b815ef73b091",
+        "url": "https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/",
+        "title": "Fine-Tuning Vision-Language Models to Power Physical AI Perception",
+        "publisher": "AWS Physical AI Blog",
+        "source_id": "aws-physical-ai",
+        "evidence": "O",
+        "lane": "training",
+        "published": "2026-12-18",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "numbers"
+        ],
+        "excerpt": "Fine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:github-mujoco:4b7a9ff5f5cf",
+      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
+      "title": "MuJoCo 4.2.0",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [O]<br><b>Source</b>: MuJoCo releases (GitHub) · 2026-12-16</p>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [O]\nSource: MuJoCo releases (GitHub) · 2026-12-16\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "MuJoCo 4.2.0",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "MuJoCo releases (GitHub)"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "github-mujoco:4b7a9ff5f5cf",
+        "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
+        "title": "MuJoCo 4.2.0",
+        "publisher": "MuJoCo releases (GitHub)",
+        "source_id": "github-mujoco",
+        "evidence": "O",
+        "lane": "simeval",
+        "published": "2026-12-16",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": ""
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:75f6a1d90d3a",
+      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-12-18<br><b>Key numbers</b>: 2x · 98%<br><b>Signals</b>: quantitative results</p>\n<blockquote>Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: The Robot Report · 2026-12-18\nKey numbers: 2x · 98%\nSignals: quantitative results\n\nBoston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "The Robot Report"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "the-robot-report:75f6a1d90d3a",
+        "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
+        "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+        "publisher": "The Robot Report",
+        "source_id": "the-robot-report",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-18",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [
+          "2x",
+          "98%"
+        ],
+        "signals": [
+          "numbers"
+        ],
+        "excerpt": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:robohub:3cea1fa227ab",
+      "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+      "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: Robohub · 2026-12-18</p>\n<blockquote>The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html\">Full radar for 2026-12-19</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: Robohub · 2026-12-18\n\nThe main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!\n\nFull radar for 2026-12-19: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html",
+      "summary": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!",
+      "date_published": "2026-12-18T23:40:00Z",
+      "authors": [
+        {
+          "name": "Robohub"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-19",
+        "id": "robohub:3cea1fa227ab",
+        "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
+        "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
+        "publisher": "Robohub",
+        "source_id": "robohub",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-18",
+        "radar_published": "2026-12-18T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!"
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.26459",
       "url": "https://arxiv.org/abs/2612.26459",
       "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
@@ -3561,316 +3869,6 @@
           "industry_event"
         ],
         "excerpt": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:bair:77160041c2df",
-      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: Berkeley AI Research (BAIR) Blog · 2026-12-03<br><b>Key numbers</b>: 58%<br><b>Signals</b>: quantitative results</p>\n<blockquote>FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html\">Full radar for 2026-12-06</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: Berkeley AI Research (BAIR) Blog · 2026-12-03\nKey numbers: 58%\nSignals: quantitative results\n\nFrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.\n\nFull radar for 2026-12-06: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html",
-      "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics.",
-      "date_published": "2026-12-05T23:40:00Z",
-      "authors": [
-        {
-          "name": "Berkeley AI Research (BAIR) Blog"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-06",
-        "id": "bair:77160041c2df",
-        "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-        "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-        "publisher": "Berkeley AI Research (BAIR) Blog",
-        "source_id": "bair",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-05T23:40:00Z",
-        "numbers": [
-          "58%"
-        ],
-        "signals": [
-          "numbers"
-        ],
-        "excerpt": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05027",
-      "url": "https://arxiv.org/abs/2612.05027",
-      "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05027 · 2026-12-03<br><b>Key numbers</b>: 100 Hz · 86.9% · 15.0% · 11.7%<br><b>Signals</b>: quantitative results · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html\">Full radar for 2026-12-05</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.05027 · 2026-12-03\nKey numbers: 100 Hz · 86.9% · 15.0% · 11.7%\nSignals: quantitative results · real-robot experiments · latency or control-rate numbers\n\nVision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…\n\nFull radar for 2026-12-05: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html",
-      "summary": "Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…",
-      "date_published": "2026-12-04T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05027"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-05",
-        "id": "arxiv:2612.05027",
-        "url": "https://arxiv.org/abs/2612.05027",
-        "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision",
-        "publisher": "arXiv 2612.05027",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-04T23:40:00Z",
-        "numbers": [
-          "100 Hz",
-          "86.9%",
-          "15.0%",
-          "11.7%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "latency"
-        ],
-        "excerpt": "Vision-language-action (VLA) models have recently been applied to moving objects, but they have mostly been evaluated at up to about 1 m/s, and faster objects have mainly been struck or caught in flight, which tolerates larger errors than…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05317",
-      "url": "https://arxiv.org/abs/2612.05317",
-      "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05317 · 2026-12-03<br><b>Key numbers</b>: 59.0% · 61.1%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html\">Full radar for 2026-12-05</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.05317 · 2026-12-03\nKey numbers: 59.0% · 61.1%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights\n\nVision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode.\n\nFull radar for 2026-12-05: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html",
-      "summary": "Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode.",
-      "date_published": "2026-12-04T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05317"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-05",
-        "id": "arxiv:2612.05317",
-        "url": "https://arxiv.org/abs/2612.05317",
-        "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
-        "publisher": "arXiv 2612.05317",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-04T23:40:00Z",
-        "numbers": [
-          "59.0%",
-          "61.1%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "Vision-Language-Action (VLA) policies usually execute whatever a single decode proposes, so one out-of-phase action chunk can sink a long-horizon episode."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05221",
-      "url": "https://arxiv.org/abs/2612.05221",
-      "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
-      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05221 · 2026-12-03<br><b>Key numbers</b>: 40% · 39%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html\">Full radar for 2026-12-05</a></p>",
-      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2612.05221 · 2026-12-03\nKey numbers: 40% · 39%\nSignals: quantitative results · closed-loop success reported\n\nVision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step.\n\nFull radar for 2026-12-05: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html",
-      "summary": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step.",
-      "date_published": "2026-12-04T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05221"
-        }
-      ],
-      "tags": [
-        "Training & self-improvement (RL / post-training)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-05",
-        "id": "arxiv:2612.05221",
-        "url": "https://arxiv.org/abs/2612.05221",
-        "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
-        "publisher": "arXiv 2612.05221",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "training",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-04T23:40:00Z",
-        "numbers": [
-          "40%",
-          "39%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop"
-        ],
-        "excerpt": "Vision-language-action (VLA) models enable generalist robotic manipulation, yet every action carries a dual cost: invoking a multi-billion-parameter backbone per policy call and consuming physical time per control step."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.06021",
-      "url": "https://arxiv.org/abs/2612.06021",
-      "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
-      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.06021 · 2026-12-03<br><b>Key numbers</b>: 10 hours<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers</p>\n<blockquote>Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html\">Full radar for 2026-12-05</a></p>",
-      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2612.06021 · 2026-12-03\nKey numbers: 10 hours\nSignals: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers\n\nRobot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…\n\nFull radar for 2026-12-05: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html",
-      "summary": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…",
-      "date_published": "2026-12-04T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.06021"
-        }
-      ],
-      "tags": [
-        "Training & self-improvement (RL / post-training)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-05",
-        "id": "arxiv:2612.06021",
-        "url": "https://arxiv.org/abs/2612.06021",
-        "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
-        "publisher": "arXiv 2612.06021",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "training",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-04T23:40:00Z",
-        "numbers": [
-          "10 hours"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "open_release",
-          "latency"
-        ],
-        "excerpt": "Robot-use agents (RUAs) have demonstrated strong capabilities in robotic manipulation, yet two major barriers hinder their practical deployment: strong performance often relies on frontier proprietary models, and high inference latency…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:80433656c00d",
-      "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-      "title": "Video Friday: The Robot You’ll Want to Hug",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: IEEE Spectrum Robotics · 2026-12-04<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html\">Full radar for 2026-12-05</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: IEEE Spectrum Robotics · 2026-12-04\nSignals: real-robot experiments\n\nVerne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots.\n\nFull radar for 2026-12-05: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html",
-      "summary": "Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots.",
-      "date_published": "2026-12-04T23:40:00Z",
-      "authors": [
-        {
-          "name": "IEEE Spectrum Robotics"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-05",
-        "id": "ieee-spectrum-robotics:80433656c00d",
-        "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-        "title": "Video Friday: The Robot You’ll Want to Hug",
-        "publisher": "IEEE Spectrum Robotics",
-        "source_id": "ieee-spectrum-robotics",
-        "evidence": "M",
-        "lane": "hardware",
-        "published": "2026-12-04",
-        "radar_published": "2026-12-04T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "real_robot"
-        ],
-        "excerpt": "Verne Robotics is unveiling Ardan, a general-purpose robot designed to make automation practical for everyday businesses, without the expense, complexity, or intimidating appearance of conventional industrial robots."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:cfb06eb4f701",
-      "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
-      "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-12-03<br><b>Signals</b>: latency or control-rate numbers</p>\n<blockquote>The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html\">Full radar for 2026-12-05</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [M]\nSource: The Robot Report · 2026-12-03\nSignals: latency or control-rate numbers\n\nThe Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.\n\nFull radar for 2026-12-05: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html",
-      "summary": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications.",
-      "date_published": "2026-12-04T23:40:00Z",
-      "authors": [
-        {
-          "name": "The Robot Report"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-05",
-        "id": "the-robot-report:cfb06eb4f701",
-        "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
-        "title": "e-con Systems launches the Darsi Ultra edge AI compute platform",
-        "publisher": "The Robot Report",
-        "source_id": "the-robot-report",
-        "evidence": "M",
-        "lane": "edge",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-04T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "latency"
-        ],
-        "excerpt": "The Darsi Ultra addresses the higher AI computing and multi-camera processing requirements of real-time AI vision applications."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:12a08c458b1b",
-      "url": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
-      "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-04</p>\n<blockquote>中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html\">Full radar for 2026-12-05</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-04\n\n中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。\n\nFull radar for 2026-12-05: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-05.en.html",
-      "summary": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。",
-      "date_published": "2026-12-04T23:40:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-05",
-        "id": "leiphone:12a08c458b1b",
-        "url": "https://www.leiphone.com/category/industrynews/tD38xnj1fq2KTMom.html",
-        "title": "IFA聚焦实用型AI、机器人与互联生活，中国消费科技市场多品类实现增长",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "data",
-        "published": "2026-12-04",
-        "radar_published": "2026-12-04T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "中国品牌携AI创新成果亮相IFA 2026。2026年前三季度，中国科技及耐用消费品市场规模达2143亿美元。"
       }
     }
   ]
