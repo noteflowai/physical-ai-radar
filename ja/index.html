@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26459" rel="noopener" target="_blank">Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies</a></h3>
 <p class="figure"><strong>87.5%</strong><span class="context">“At 87.5% pruning on LIBERO”</span></p><p class="chips"><span class="chip">96.55%</span><span class="chip">95.75%</span><span class="chip">97.00%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> アクションチャンクごとの視覚トークン処理がVLA推論の重さの原因なら試す価値がある。著者はLIBEROで87.5%を剪定しても成功率96.55%と95.75%（剪定なしは97.00%と96.90%）と報告するが、プレプリントのベンチマーク値で、実機での差は原文で確かめたい。</p>
 <p class="excerpt">Vision-language-action policies process long visual sequences each time they predict a new action chunk. Many tokens describe the same surface and add to prediction cost, while a few patches carry distinct cues about the end effector or…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -114,7 +114,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26488" rel="noopener" target="_blank">CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models</a></h3>
-<p class="why">査読前のプレプリント。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 世界行動モデルを制御ループに組み込むか検討中なら、判断はまだ早い。実機と閉ループの実験があるとされるが、ページには遅延も成功率も数値がなく、リアルタイム性は現時点で著者の主張にとどまる。</p>
 <p class="excerpt">World action models (WAMs) improve robotic action generation by jointly modeling future observations and actions, enabling policies to anticipate the consequences of their actions and act more robustly.</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -130,7 +130,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26675" rel="noopener" target="_blank">Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation</a></h3>
 <p class="figure"><strong>2.1x</strong><span class="context">“student policies achieve a 2.1x inference speedup over”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 疎な報酬によるVLAのRL事後学習で序盤の収束が遅いなら参考になる。失敗軌道の中の妥当な途中行動まで罰してしまう点を著者は問題視し、生徒方策で2.1倍の推論高速化を報告している。ただしプレプリントの自己申告だ。</p>
 <p class="excerpt">In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence.</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.25745" rel="noopener" target="_blank">Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos</a></h3>
 <p class="figure"><strong>76.22%</strong><span class="context">“Web-VLA achieves a 76.22% mean success rate”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 遠隔操作やハンドヘルド機器によるデータ量がVLA事前学習の上限になっているなら、ネット動画の活用を検討する材料になる。著者は平均成功率76.22%とコード・重みの公開を示すが、その値がシミュレーションか実機かはページから読み取れない。</p>
 <p class="excerpt">Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>コードまたは重み公開</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html" rel="noopener" target="_blank">OpenAI Skydive 引爆具身圈，VLA、WAM 要完？</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 二次報道で、抜粋はリアルタイムのマルチモーダル対話やゼロショットのロボット操作といった方向性を挙げるだけでデータがない。VLAやWAMの方針を変える根拠にはならず、まずOpenAIの一次資料を確認すべきだ。</p>
 <p class="excerpt">顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。</p>
 <ul class="signals"><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener" target="_blank">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> アセットの組み立て、物理とレンダリングの接続、シーンの挙動確認にシミュレーション工数の多くを取られているなら、NVIDIAの手法は見ておきたい。ただし削減効果の数値はなく、自社のパイプラインで測る必要がある。</p>
 <p class="excerpt">Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.</p>
 <footer>
 <span class="source">NVIDIA Blog · 2026-12-17</span>
@@ -190,7 +190,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html" rel="noopener" target="_blank">SuperMimic作者廖洽源开源roto，让动作重定向不再穿模</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 人間のモーションを捉えてもロボットがそのまま再現できるわけではない。リターゲティングをデータ基盤に組み込むチームは、オープンソース化されたとされるrotoを候補に加えられるが、数値のない二次報道なので自社の機体で検証したい。</p>
 <p class="excerpt">顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-17</span>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html" rel="noopener" target="_blank">深圳让全球先见未来：一场 AI 硬件的 “提前上映”</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 深圳で開かれたAIハードウェア展示会PULSE 2026の二次報道で、抜粋には具体的な製品、価格、供給条件が出てこない。現時点では機体選定や調達の判断材料にはならない。</p>
 <p class="excerpt">12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-17</span>

@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26459" rel="noopener" target="_blank">Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies</a></h3>
 <p class="figure"><strong>87.5%</strong><span class="context">“At 87.5% pruning on LIBERO”</span></p><p class="chips"><span class="chip">96.55%</span><span class="chip">95.75%</span><span class="chip">97.00%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果视觉 token 拖慢了 VLA 每次预测动作块的速度，可以试这种剪枝：作者自报在 LIBERO 上剪掉 87.5% 后成功率为 96.55% 和 95.75%，未剪枝为 97.00% 和 96.90%；这些是基准成绩，真机表现需看原文。</p>
 <p class="excerpt">Vision-language-action policies process long visual sequences each time they predict a new action chunk. Many tokens describe the same surface and add to prediction cost, while a few patches carry distinct cues about the end effector or…</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -114,7 +114,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26488" rel="noopener" target="_blank">CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 考虑把世界动作模型放进控制回路的团队先别急着定方案：页面标出了真机和闭环实验，但没有给出任何延迟或成功率数字，实时性目前只是作者的说法。</p>
 <p class="excerpt">World action models (WAMs) improve robotic action generation by jointly modeling future observations and actions, enabling policies to anticipate the consequences of their actions and act more robustly.</p>
 <ul class="signals"><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -130,7 +130,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26675" rel="noopener" target="_blank">Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation</a></h3>
 <p class="figure"><strong>2.1x</strong><span class="context">“student policies achieve a 2.1x inference speedup over”</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 用稀疏奖励做 VLA 强化学习后训练、早期收敛慢的团队值得一看：作者指出失败轨迹里的有效中间动作会被误罚，并自报学生策略推理提速 2.1 倍；属预印本自报结果。</p>
 <p class="excerpt">In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence.</p>
 <ul class="signals"><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.25745" rel="noopener" target="_blank">Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos</a></h3>
 <p class="figure"><strong>76.22%</strong><span class="context">“Web-VLA achieves a 76.22% mean success rate”</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 受限于遥操作、手持设备等机器人数据规模的团队，可以评估用网络视频做 VLA 预训练这条路；作者自报平均成功率 76.22%，并标注开放代码或权重，但页面没写明该数字来自仿真还是真机。</p>
 <p class="excerpt">Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but…</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>有开放代码或权重</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html" rel="noopener" target="_blank">OpenAI Skydive 引爆具身圈，VLA、WAM 要完？</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 这是一篇二手报道，摘录只点到实时多模态交互、零样本机器人操作等方向，没有数据，不足以据此调整 VLA 或 WAM 路线，要判断请回到 OpenAI 的一手材料。</p>
 <p class="excerpt">顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。</p>
 <ul class="signals"><li>含延迟或控制频率</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" rel="noopener" target="_blank">Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果搭仿真场景的主要成本在于拼装资产、接通物理与渲染、再检查场景是否符合预期，可以看看 NVIDIA 的做法；文中没有给出节省时间的数字，需在自己的流水线上验证。</p>
 <p class="excerpt">Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.</p>
 <footer>
 <span class="source">NVIDIA Blog · 2026-12-17</span>
@@ -190,7 +190,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html" rel="noopener" target="_blank">SuperMimic作者廖洽源开源roto，让动作重定向不再穿模</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 把人体动捕转成机器人训练数据时，重定向常是瓶颈，报道称 roto 已开源，可以纳入评估；但这是二手报道、没有数字，效果要在自己的本体上实测。</p>
 <p class="excerpt">顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-17</span>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html" rel="noopener" target="_blank">深圳让全球先见未来：一场 AI 硬件的 “提前上映”</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 这是一篇关于深圳 PULSE 2026 AI 硬件展的二手报道，摘录没有提到具体产品、价格或供货，暂不足以影响选型或采购判断。</p>
 <p class="excerpt">12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-17</span>

@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Lang…** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-2. **CoLa-WAM** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-3. **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Roboti…** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
-4. **Web-VLA** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-5. **OpenAI Skydive 引爆具身圈，VLA、WAM 要完？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-6. **Into the Omniverse** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-7. **SuperMimic作者廖洽源开源roto，让动作重定向不再穿模** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-8. **深圳让全球先见未来：一场 AI 硬件的 “提前上映”** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+1. **Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Lang…** — `AI draft` If visual tokens are what slows each action-chunk prediction in your VLA, this pruning is worth a trial: the authors report 96.55% and 95.75% success at 87.5% pruning on LIBERO against 97.00% and 96.90% unpruned, benchmark figures from a preprint.
+2. **CoLa-WAM** — `AI draft` Teams considering a world action model inside the control loop should hold off on a decision: the page flags real-robot and closed-loop experiments but shows no latency or success figure, so the real-time claim is the authors' word for now.
+3. **Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Roboti…** — `AI draft` Teams whose sparse-reward RL post-training of a VLA converges slowly early on should look here: the authors argue failed trajectories penalize valid intermediate actions, and report a 2.1x inference speedup for the student policies, a self-reported preprint result.
+4. **Web-VLA** — `AI draft` If teleoperation and handheld-interface data cap how far your VLA pretraining can scale, internet video is an option to evaluate; the authors report a 76.22% mean success rate and an open release, but the page does not say whether that figure is simulated or real.
+5. **OpenAI Skydive 引爆具身圈，VLA、WAM 要完？** — `AI draft` This secondary report's excerpt only names directions such as real-time multimodal interaction and zero-shot robot manipulation, with no data, which is not enough to revise a VLA or WAM roadmap; go to OpenAI's own material first.
+6. **Into the Omniverse** — `AI draft` Where most simulation effort goes into assembling assets, wiring physics to rendering and checking the scene behaves, NVIDIA's approach is worth a look, though the post gives no figure for time saved, so measure it on your own pipeline.
+7. **SuperMimic作者廖洽源开源roto，让动作重定向不再穿模** — `AI draft` Captured human motion does not translate directly into robot motion, so teams building retargeting into their data pipeline can add roto to the shortlist; this is a secondary report with no figures, so test it on your own embodiment.
+8. **深圳让全球先见未来：一场 AI 硬件的 “提前上映”** — `AI draft` This is a secondary report on the PULSE 2026 AI hardware show in Shenzhen, and its excerpt names no product, price or supply terms, so it does not yet bear on hardware selection or procurement.
 
 </details>
 
