@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -11978,6 +11978,136 @@
       "signals": [],
       "numbers": [],
       "excerpt": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!"
+    },
+    {
+      "id": "arxiv:2612.28250",
+      "date": "2026-12-20",
+      "published": "2026-12-17",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.28250",
+      "title": "PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation",
+      "url": "https://arxiv.org/abs/2612.28250",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…"
+    },
+    {
+      "id": "arxiv:2612.29441",
+      "date": "2026-12-20",
+      "published": "2026-12-17",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.29441",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "url": "https://arxiv.org/abs/2612.29441",
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "6x",
+        "2x"
+      ],
+      "excerpt": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training."
+    },
+    {
+      "id": "arxiv:2612.26425",
+      "date": "2026-12-20",
+      "published": "2026-12-16",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.26425",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "url": "https://arxiv.org/abs/2612.26425",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "97.1%",
+        "46%",
+        "61%",
+        "52%"
+      ],
+      "excerpt": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates."
+    },
+    {
+      "id": "arxiv:2612.29141",
+      "date": "2026-12-20",
+      "published": "2026-12-17",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.29141",
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "url": "https://arxiv.org/abs/2612.29141",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "93.2%",
+        "147 ms"
+      ],
+      "excerpt": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation."
+    },
+    {
+      "id": "leiphone:77525df5ec22",
+      "date": "2026-12-20",
+      "published": "2026-12-19",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。"
+    },
+    {
+      "id": "leiphone:6ed22424ad6b",
+      "date": "2026-12-20",
+      "published": "2026-12-19",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "基座模型时代，地平线筑起技术底座",
+      "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+      "signals": [
+        "numbers",
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。"
+    },
+    {
+      "id": "github-isaaclab:6342f6478142",
+      "date": "2026-12-20",
+      "published": "2026-12-19",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "github-isaaclab",
+      "publisher": "Isaac Lab releases (GitHub)",
+      "title": "Isaac Lab v3.1.0",
+      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+      "signals": [],
+      "numbers": [],
+      "excerpt": ""
     }
   ]
 }

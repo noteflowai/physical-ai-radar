@@ -1,71 +1,91 @@
 {
-  "date": "2026-12-19",
-  "generated": "2026-12-18 23:40 UTC",
-  "window": "papers 2026-12-15 → 2026-12-19 · posts 2026-11-19 → 2026-12-19 (UTC)",
+  "date": "2026-12-20",
+  "generated": "2026-12-19 23:40 UTC",
+  "window": "papers 2026-12-16 → 2026-12-20 · posts 2026-11-20 → 2026-12-20 (UTC)",
   "window_detail": {
-    "day": "2026-12-19",
-    "papers_from": "2026-12-15",
-    "posts_from": "2026-11-19",
+    "day": "2026-12-20",
+    "papers_from": "2026-12-16",
+    "posts_from": "2026-11-20",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.29337",
-      "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
-      "url": "https://arxiv.org/abs/2612.29337",
-      "publisher": "arXiv 2612.29337",
+      "id": "arxiv:2612.28250",
+      "title": "PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation",
+      "url": "https://arxiv.org/abs/2612.28250",
+      "publisher": "arXiv 2612.28250",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-17",
       "lane": "simeval",
-      "score": 4.06,
-      "numbers": [
-        "15.0x",
-        "20.3x",
-        "10.2x",
-        "35.4%"
-      ],
-      "signals": [
-        "numbers",
-        "real_robot",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer. It combines Bullet 4, the next generation of Bullet Physics, with articulated dynamics from the Tiny Differentiable Simulator and supports analytical and neural solvers. MMP runs a calibrated digital twin alongside a real robot. The twin tracks the robot and objects online, comparing observed and predicted motion to reveal gaps between simulation and reality. The robot can preview policies and select camera views to recover the pose of an occluded part. Under simulated occlusion, active viewing reduced median translation error from 21.9 to 1.08 mm. From one snapshot of an AgileX Piper cell with NIST Task Board 1, we ran 4,096 parallel rollouts of a gear-lifting policy. In a half-speed open-loop replay, the arm reproduced a regrasp predicted in an earlier preview. A prototype bridge connects the Piper simulation to RoboSimStudio. By replacing PyTorch PPO with custom CUDA PPO, we capture the CUDA physics engine, CUDA environment and PPO updates in a single CUDA graph. On one RTX 5090, training throughput increased by at least an order of magnitude on three tasks. The speedup over MuJoCo Warp + PyTorch PPO was 15.0x for Unitree Go2 locomotion. Against Isaac Lab + PyTorch PPO, speedups were 20.3x for NVIDIA Dex lifting with matched network widths and 10.2x for Wuji Hand 2 cube reorientation. In MMP, simulations can morph along a continuum of cost and fidelity during training and inference. A physics curriculum can vary the level of detail, tune solver iteration counts, switch solvers or combine analytical and neural models. In single-seed trials, our curricula cut training-loop time by 35.4% on MicroDuck and 11.1% on Wuji Hand 2 compared with using the final physics throughout. We also compare direct state prediction with iterative learned optimization using NeDO."
-    },
-    {
-      "id": "arxiv:2612.29037",
-      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "url": "https://arxiv.org/abs/2612.29037",
-      "publisher": "arXiv 2612.29037",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-17",
-      "lane": "foundation",
-      "score": 3.975,
+      "score": 3.29,
       "numbers": [],
       "signals": [
         "closed_loop",
         "real_robot"
       ],
-      "heat": 0.157,
-      "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a $π$-style VLA based on $π_{0.5}$. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On $π$-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by $7.74$ to $9.47\\times$ and the full policy by $1.19$ to $1.98\\times$ at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising."
+      "heat": 0.0,
+      "summary": "Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot practically be trained this way. Distillation needs far fewer: the self-play teacher can be distilled into an image-based student with DAgger on rendered states; the open problem is to make the resulting skill survive the move from schematic renders to photographs. The closest prior work keeps the planner trained on renders frozen and aligns the image encoder to it, so that at deployment the teacher's skill reaches photographs only through a mapping fitted on logged pairs. We instead move the mapping out of the deployed model and into training: PhotoDAgger adapts the planner itself to the photo domain by DAgger on photo-domain features. A feature translator, fitted on logged states where a photograph and a render are paired, maps the rendered features of the student's own states into the photo domain, so that the planner learns the teacher's labels there alongside photographs of logged states. A source token tells the planner whether a label comes from the teacher or from a human; deployed with the human token, the policy gains the teacher's closed-loop skill while keeping the human driving style. In a controlled comparison, PhotoDAgger improves over behaviour cloning and alignment-based transfer on the HUGSIM closed-loop benchmark while matching them on NAVSIM navhard."
     },
     {
-      "id": "arxiv:2612.29342",
-      "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-      "url": "https://arxiv.org/abs/2612.29342",
-      "publisher": "arXiv 2612.29342",
+      "id": "arxiv:2612.29441",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "url": "https://arxiv.org/abs/2612.29441",
+      "publisher": "arXiv 2612.29441",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-17",
       "lane": "edge",
-      "score": 3.457,
+      "score": 3.157,
       "numbers": [
-        "78.7%",
-        "80.7%",
+        "6x",
+        "2x"
+      ],
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical planning. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation."
+    },
+    {
+      "id": "arxiv:2612.26425",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "url": "https://arxiv.org/abs/2612.26425",
+      "publisher": "arXiv 2612.26425",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-16",
+      "lane": "data",
+      "score": 3.017,
+      "numbers": [
         "97.1%",
-        "66.4%"
+        "46%",
+        "61%",
+        "52%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.143,
+      "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order ($τ=1$) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model."
+    },
+    {
+      "id": "arxiv:2612.29141",
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "url": "https://arxiv.org/abs/2612.29141",
+      "publisher": "arXiv 2612.29141",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-17",
+      "lane": "foundation",
+      "score": 2.95,
+      "numbers": [
+        "93.2%",
+        "147 ms"
       ],
       "signals": [
         "numbers",
@@ -74,118 +94,81 @@
         "latency"
       ],
       "heat": 0.0,
-      "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including $π_{0.5}$ fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks."
+      "summary": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive. We introduce Spec-WAM, a training-free speculative inference framework in which the pretrained WAM verifies video and action states drafted before they are needed. Across control decisions, the same pretrained WAM drafts the next video-action trajectory while the robot executes its current action chunk; when the real observation arrives, drafts that pass verification are reused, and rejected ones fall back to a recovery pass that runs in parallel. Within each decision, Spec-WAM extrapolates the model's clean-action estimates to draft upcoming denoising states and verifies them in a single batched query, so several denoising steps advance per sequential call. On RoboTwin 2.0 with unseen instructions, Spec-WAM preserves the task success of native inference across three WAMs; with Next Forcing, it reaches 93.2% success at a mean feedback-to-action latency of 147 ms, about half that of Faster-WAM, which retrains its model to generate less future video. On a real-world Franka-FR3 arm, Spec-WAM reduces OpenWAM's mean latency by $1.78\\times$."
     },
     {
-      "id": "arxiv:2612.28606",
-      "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
-      "url": "https://arxiv.org/abs/2612.28606",
-      "publisher": "arXiv 2612.28606",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-17",
-      "lane": "foundation",
-      "score": 3.45,
-      "numbers": [
-        "62.4%",
-        "73.5%"
+      "id": "leiphone:77525df5ec22",
+      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-19",
+      "lane": "hardware",
+      "score": 1.915,
+      "numbers": [],
+      "signals": [
+        "industry_event"
       ],
+      "heat": 0.0,
+      "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在主旨演讲中，余凯系统发布了面向智能汽车与具身智能的一系列技术进展与产业成果：星空6P和咖咖虾正式量产上车、面向L4级自动驾驶的超级计算平台征程7P、HSD下一代基座模型以及面向具身智能的HoloWorld开源模型框架。从智能驾驶的规模化普及，到面向物理AI计算底座的前瞻布局，余凯进一步阐明了地平线的发展方向：以产品技术筑牢根基，以开放协同拓宽征途，地平线将持续携手全球产业伙伴，把物理AI的技术蓝图，铺展为真实世界的规模化图景，共赴智能时代的新远征。 星空6P量产启程，征程与HSD持续攀高，地平线生态已成为中国最大智驾生态 演讲开篇，余凯直面当下汽车产业周期起伏、供应链震荡等多重现实变局，阐释了地平线从产品技术到生态模式的破局思路，他坦言： …"
+    },
+    {
+      "id": "leiphone:6ed22424ad6b",
+      "title": "基座模型时代，地平线筑起技术底座",
+      "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-19",
+      "lane": "hardware",
+      "score": 1.882,
+      "numbers": [],
       "signals": [
         "numbers",
-        "closed_loop",
-        "real_robot"
+        "industry_event"
       ],
       "heat": 0.0,
-      "summary": "Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation. However, existing representations face a fundamental trade-off: semantic subtasks provide concise task descriptions but lack explicit object-state and spatial constraints at the subgoal stage, whereas subgoal images capture complete target object configurations but introduce task-irrelevant background information. To address these limitations, we propose Graph2Act-VLA, a VLA model that learns object-centric stage goals to guide coarse-to-fine action generation. Specifically, we represent each stage goal as a Subgoal Object-State Graph, where nodes encode target object positions and edges capture pairwise spatial relations, providing a compact representation of desired object configurations without reconstructing entire target scenes. An Object-Slot Goal Prediction (OSGP) module encodes these structured goals into intermediate tokens for VLA policy conditioning. To translate object-level goals into actionable motion guidance, a Coarse Motion Guidance (CMG) module in the action expert predicts coarse 3D waypoints towards the stage goal, which guide fine-grained action chunk generation. Extensive experiments across seven simulation tasks and four long-horizon real-world tasks demonstrate that Graph2Act-VLA achieves mean manipulation success rates of 62.4% and 73.5%, respectively, outperforming the strongest baselines by 9.7 and 22.5 percentage points. Ablation studies further validate the benefits of structured subgoal representations and coarse-to-fine action generation."
+      "summary": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向模型能力，如何在无需驾驶员接管的情况下行驶更长的距离，成为新的竞争点。 但模型能力不断提升，行业也面临新的挑战，如何提高训练效率、突破车端计算瓶颈，并在控制成本的前提下实现规模化应用？ 12月18日至19日，地平线在深圳举办“2026技术生态大会“，发布下一代HSD基座模型的技术进展、第四代BPU黎曼架构，首次亮相面向L4级自动驾驶的征程7P计算平台，并公布舱驾融合芯片星空6P的最新量产进展。 过去一年，地平线HSD的城区平均关键接管里程（MPCI）提升了6倍。此次大会上，地平线为下一代HSD基座模型提出了一个更具挑战性的目标：下一代HSD达到1200公里。 从百公里接管迈向千公里接管，背后涉及模型训练、计算架构、车端部署乃至产业分工的一系列变化。而作为一家服务中国车企的Tier 2，地平线在这些底层技术上的突破，有望进一步加快整个智驾产业的技术演进。 在智驾大模型驱动行业发展的新阶段，地平线正在成为中国智驾的底座。 智驾大模型的千公里挑战 …"
     },
     {
-      "id": "aws-physical-ai:b815ef73b091",
-      "title": "Fine-Tuning Vision-Language Models to Power Physical AI Perception",
-      "url": "https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/",
-      "publisher": "AWS Physical AI Blog",
-      "source_id": "aws-physical-ai",
+      "id": "github-isaaclab:6342f6478142",
+      "title": "Isaac Lab v3.1.0",
+      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+      "publisher": "Isaac Lab releases (GitHub)",
+      "source_id": "github-isaaclab",
       "evidence": "O",
-      "published": "2026-12-18",
-      "lane": "training",
-      "score": 2.3,
-      "numbers": [],
-      "signals": [
-        "numbers"
-      ],
-      "heat": 0.0,
-      "summary": "Fine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain. In Scaling data annotation using vision-language models to power physical AI systems, we showed how off-the-shelf VLMs bootstrapped the annotation of Bedrock Robotics’ construction footage, improving tool-identification accuracy from 34–70 percent. 70 percent accuracy […]"
-    },
-    {
-      "id": "github-mujoco:4b7a9ff5f5cf",
-      "title": "MuJoCo 4.2.0",
-      "url": "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0",
-      "publisher": "MuJoCo releases (GitHub)",
-      "source_id": "github-mujoco",
-      "evidence": "O",
-      "published": "2026-12-16",
+      "published": "2026-12-19",
       "lane": "simeval",
-      "score": 1.554,
+      "score": 1.826,
       "numbers": [],
       "signals": [],
-      "heat": 0.086,
+      "heat": 0.051,
       "summary": ""
-    },
-    {
-      "id": "the-robot-report:75f6a1d90d3a",
-      "title": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-      "url": "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/",
-      "publisher": "The Robot Report",
-      "source_id": "the-robot-report",
-      "evidence": "M",
-      "published": "2026-12-18",
-      "lane": "hardware",
-      "score": 1.482,
-      "numbers": [
-        "2x",
-        "98%"
-      ],
-      "signals": [
-        "numbers"
-      ],
-      "heat": 0.0,
-      "summary": "Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help."
-    },
-    {
-      "id": "robohub:3cea1fa227ab",
-      "title": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
-      "url": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
-      "publisher": "Robohub",
-      "source_id": "robohub",
-      "evidence": "M",
-      "published": "2026-12-18",
-      "lane": "hardware",
-      "score": 1.083,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026! It’s always inspiring to see the creativity and rigor of the robotics community, and this year’s winners are no exception. Mike Stilman Award Foundational Study on a Planar Tensegrity Mechanism with […]"
     }
   ],
   "lane_counts": {
     "foundation": 10,
-    "data": 4,
-    "training": 6,
+    "data": 5,
+    "training": 5,
     "simeval": 14,
     "edge": 7,
     "safety": 1,
     "systems": 2,
-    "hardware": 7
+    "hardware": 9
   },
   "evidence_mix": {
     "O": 6,
     "R": 29,
-    "M": 16
+    "M": 18
   },
   "fetch": {
-    "items": 674,
+    "items": 559,
     "attempted": 25,
-    "answered": 25,
-    "failed": [],
+    "answered": 24,
+    "failed": [
+      "deepmind"
+    ],
     "fallback": [],
     "unavailable": [],
     "robots_skipped": [],
@@ -211,15 +194,14 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 28,
+      "hn_stories": 25,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 90,
+      "arxiv": 78,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
-      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "the-robot-report": 15,
@@ -231,12 +213,11 @@
       "nature-machine-intelligence": 1,
       "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 3,
+      "qbitai": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
       "github-mujoco": 1,
-      "1x": 1,
       "unitree": 1
     },
     "page_watch": {
@@ -254,7 +235,7 @@
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 2
+      "items": 1
     }
   },
   "baseline_count": 29,

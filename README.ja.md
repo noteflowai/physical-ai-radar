@@ -60,37 +60,35 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-19
+### 本日のレーダー · 2026-12-20
 
-`生成時刻: 2026-12-18 23:40 UTC` ｜ `対象期間: 論文 2026-12-15 → 2026-12-19 · ブログ・報道 2026-11-19 → 2026-12-19 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-19 23:40 UTC` ｜ `対象期間: 論文 2026-12-16 → 2026-12-20 · ブログ・報道 2026-11-20 → 2026-12-20 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337)**<br>`15.0x`&nbsp; `20.3x`&nbsp; `10.2x`<br><sub>シミュレーションと評価 · arXiv 2612.29337 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)**<br><sub>基盤モデル · arXiv 2612.29037 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342)**<br>`78.7%`&nbsp; `80.7%`&nbsp; `97.1%`<br><sub>エッジとリアルタイム · arXiv 2612.29342 · 2026‑12‑17</sub> |
-| 04<br>🔵&nbsp;`R` | **[Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606)**<br>`62.4%`&nbsp; `73.5%`<br><sub>基盤モデル · arXiv 2612.28606 · 2026‑12‑17</sub> |
-| 05<br>🟢&nbsp;`O` | **[Fine-Tuning Vision-Language Models to Power Physical AI Perception](https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/)**<br><sub>学習と自己改善 · AWS Physical AI Blog · 2026‑12‑18</sub> |
-| 06<br>🟢&nbsp;`O` | **[MuJoCo 4.2.0](https://github.com/google-deepmind/mujoco/releases/tag/4.2.0)**<br><sub>シミュレーションと評価 · MuJoCo releases (GitHub) · 2026‑12‑16</sub> |
-| 07<br>🟡&nbsp;`M` | **[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**<br>`2x`&nbsp; `98%`<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑18</sub> |
-| 08<br>🟡&nbsp;`M` | **[Congratulations to the IEEE RAS Humanoids 2026 award winners](https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/)**<br><sub>ハードウェアとサプライチェーン · Robohub · 2026‑12‑18</sub> |
+| 01<br>🔵&nbsp;`R` | **[PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation](https://arxiv.org/abs/2612.28250)**<br><sub>シミュレーションと評価 · arXiv 2612.28250 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)**<br>`6x`&nbsp; `2x`<br><sub>エッジとリアルタイム · arXiv 2612.29441 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)**<br>`97.1%`&nbsp; `46%`&nbsp; `61%`<br><sub>データエンジン · arXiv 2612.26425 · 2026‑12‑16</sub> |
+| 04<br>🔵&nbsp;`R` | **[Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141)**<br>`93.2%`&nbsp; `147 ms`<br><sub>基盤モデル · arXiv 2612.29141 · 2026‑12‑17</sub> |
+| 05<br>🟡&nbsp;`M` | **[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑19</sub> |
+| 06<br>🟡&nbsp;`M` | **[基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑19</sub> |
+| 07<br>🟢&nbsp;`O` | **[Isaac Lab v3.1.0](https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0)**<br><sub>シミュレーションと評価 · Isaac Lab releases (GitHub) · 2026‑12‑19</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–08</summary>
+<details><summary><b>重要な理由</b> · 01–07</summary>
 
-1. **Metamorphysics** — `AI 下書き` sim-to-real の学習ループが計算で詰まっているなら候補になる。著者報告では NVIDIA Dex で 20.3x、Wuji Hand で 10.2x の高速化、MicroDuck で学習ループ時間 35.4% 短縮だが、比較対象は抜粋からは読み取れない。
-2. **DirectAct** — `AI 下書き` フローマッチング型のアクションエキスパートを使うチームは、反復デノイズをやめてチャンクを直接予測する設計を試す価値がある。閉ループ・実機実験の表示はあるが数値がなく、効果の大きさは不明。
-3. **SwiftWAM** — `AI 下書き` 汎化に強いが遅いロボット利用エージェントと、領域特化で速い世界行動モデルを使い分ける構成を後押しする。見える根拠は著者報告のベンチマーク値で、LIBERO-Para 97.1%、55M-WM 版は MIKASA-Robo-VLA hidden-cue で 66.4%。
-4. **Graph2Act-VLA** — `AI 下書き` 長期マニピュレーションで VLA にどんな中間サブゴールを与えるかについて、物体中心のグラフという選択肢を示す。著者報告の成功率は 62.4% と 73.5% だが、それぞれどの条件の値かはページから分からない。
-5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — `AI 下書き` 特定の視覚ドメインでの認識には VLM のファインチューニングが最も直接的な手段の一つ、というのが AWS の立場。定量結果の表示はあるが数値の引用はなく、学習ドメイン外での性能は自分で確かめたい。
-6. **MuJoCo 4.2.0** — `AI 下書き` MuJoCo を固定して使う学習・評価パイプラインは、更新前にこのリリースノートを確認したい。ページには版番号しかなく、変更内容は書かれていない。
-7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — `AI 下書き` ヒューマノイドのライン導入を見積もるなら完了率より速度と人手介入を見るべき。二次報道によれば、Atlas は現代のジョージア工場で部品シーケンシング完了率 98% だったが、速度は半分で人の補助も要った。
-8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — `AI 下書き` ヒューマノイド分野の読むべき論文を探すなら、12 月 6〜9 日にサンタクララで開かれた IEEE RAS Humanoids 2026 の受賞作が手がかりになる。抜粋に受賞者名はないので原文で確認を。
+1. **PhotoDAgger** — 査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **MEO-WM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+3. **Correlation Is Not Agreement** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。
+4. **Spec-WAM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+6. **基座模型时代，地平线筑起技术底座** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。
+7. **Isaac Lab v3.1.0** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-19.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-20.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

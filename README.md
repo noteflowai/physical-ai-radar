@@ -62,37 +62,35 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-19
+### 今日雷达 · 2026-12-20
 
-`生成时间: 2026-12-18 23:40 UTC` ｜ `统计窗口: 论文 2026-12-15 → 2026-12-19 · 博客与报道 2026-11-19 → 2026-12-19 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-19 23:40 UTC` ｜ `统计窗口: 论文 2026-12-16 → 2026-12-20 · 博客与报道 2026-11-20 → 2026-12-20 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337)**<br>`15.0x`&nbsp; `20.3x`&nbsp; `10.2x`<br><sub>仿真与评测 · arXiv 2612.29337 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)**<br><sub>基座模型 · arXiv 2612.29037 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342)**<br>`78.7%`&nbsp; `80.7%`&nbsp; `97.1%`<br><sub>边缘与实时性 · arXiv 2612.29342 · 2026‑12‑17</sub> |
-| 04<br>🔵&nbsp;`R` | **[Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606)**<br>`62.4%`&nbsp; `73.5%`<br><sub>基座模型 · arXiv 2612.28606 · 2026‑12‑17</sub> |
-| 05<br>🟢&nbsp;`O` | **[Fine-Tuning Vision-Language Models to Power Physical AI Perception](https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/)**<br><sub>训练与自我改进 · AWS Physical AI Blog · 2026‑12‑18</sub> |
-| 06<br>🟢&nbsp;`O` | **[MuJoCo 4.2.0](https://github.com/google-deepmind/mujoco/releases/tag/4.2.0)**<br><sub>仿真与评测 · MuJoCo releases (GitHub) · 2026‑12‑16</sub> |
-| 07<br>🟡&nbsp;`M` | **[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**<br>`2x`&nbsp; `98%`<br><sub>本体与供应链 · The Robot Report · 2026‑12‑18</sub> |
-| 08<br>🟡&nbsp;`M` | **[Congratulations to the IEEE RAS Humanoids 2026 award winners](https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/)**<br><sub>本体与供应链 · Robohub · 2026‑12‑18</sub> |
+| 01<br>🔵&nbsp;`R` | **[PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation](https://arxiv.org/abs/2612.28250)**<br><sub>仿真与评测 · arXiv 2612.28250 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)**<br>`6x`&nbsp; `2x`<br><sub>边缘与实时性 · arXiv 2612.29441 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)**<br>`97.1%`&nbsp; `46%`&nbsp; `61%`<br><sub>数据引擎 · arXiv 2612.26425 · 2026‑12‑16</sub> |
+| 04<br>🔵&nbsp;`R` | **[Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141)**<br>`93.2%`&nbsp; `147 ms`<br><sub>基座模型 · arXiv 2612.29141 · 2026‑12‑17</sub> |
+| 05<br>🟡&nbsp;`M` | **[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑19</sub> |
+| 06<br>🟡&nbsp;`M` | **[基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑19</sub> |
+| 07<br>🟢&nbsp;`O` | **[Isaac Lab v3.1.0](https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0)**<br><sub>仿真与评测 · Isaac Lab releases (GitHub) · 2026‑12‑19</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–08</summary>
+<details><summary><b>为什么重要</b> · 01–07</summary>
 
-1. **Metamorphysics** — `AI 起草` 如果训练循环是你做 sim-to-real 的瓶颈，这个引擎值得评估：作者自报 NVIDIA Dex 提速 20.3x、Wuji Hand 10.2x，MicroDuck 训练循环耗时减少 35.4%；页面摘录没写清比较基线，也没有闭环结果。
-2. **DirectAct** — `AI 起草` 用流匹配动作专家的团队可以考虑直接输出动作块、省掉迭代去噪；页面标注有闭环和真机实验，但没有给出任何数字，收益大小目前无从判断。
-3. **SwiftWAM** — `AI 起草` 支持一种分工：泛化强但慢的机器人使用 agent 管通用任务，快速的领域专用执行交给世界动作模型；作者自报 LIBERO-Para 97.1%，55M-WM 版本在 MIKASA-Robo-VLA hidden-cue 上 66.4%，均为基准成绩。
-4. **Graph2Act-VLA** — `AI 起草` 长程操作里给 VLA 什么样的中间子目标，这篇给出一个选项：以物体为中心的图；作者自报操作成功率 62.4% 和 73.5%，页面没说明两个数分别对应哪种设置。
-5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — `AI 起草` 感知要落在某个特定视觉场景时，AWS 把微调 VLM 列为最直接的路径之一；页面标记含量化数据但没有引用具体数字，换到训练场景之外的效果要自己验证。
-6. **MuJoCo 4.2.0** — `AI 起草` 依赖 MuJoCo 的训练或评测流水线，升级前先读这一版的发布说明；页面只有版本号，没有任何变更内容。
-7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — `AI 起草` 评估人形机器人上产线时，别只看完成率：据二手报道，Atlas 在现代佐治亚工厂零件排序完成率达 98%，但速度慢一倍且需要人工协助，波士顿动力目标提速 2x。
-8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — `AI 起草` 想补人形方向的阅读清单，可以从 12 月 6–9 日圣克拉拉 IEEE RAS Humanoids 2026 的获奖工作找起；这里的摘录没列出获奖者，需打开原文。
+1. **PhotoDAgger** — 预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+2. **MEO-WM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+3. **Correlation Is Not Agreement** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。
+4. **Spec-WAM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+6. **基座模型时代，地平线筑起技术底座** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。
+7. **Isaac Lab v3.1.0** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-19.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-20.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

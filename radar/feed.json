@@ -13,6 +13,276 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.28250",
+      "url": "https://arxiv.org/abs/2612.28250",
+      "title": "PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.28250 · 2026-12-17<br><b>Signals</b>: closed-loop success reported · real-robot experiments</p>\n<blockquote>Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html\">Full radar for 2026-12-20</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.28250 · 2026-12-17\nSignals: closed-loop success reported · real-robot experiments\n\nSelf-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…\n\nFull radar for 2026-12-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html",
+      "summary": "Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…",
+      "date_published": "2026-12-19T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.28250"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-20",
+        "id": "arxiv:2612.28250",
+        "url": "https://arxiv.org/abs/2612.28250",
+        "title": "PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation",
+        "publisher": "arXiv 2612.28250",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-17",
+        "radar_published": "2026-12-19T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.29441",
+      "url": "https://arxiv.org/abs/2612.29441",
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.29441 · 2026-12-17<br><b>Key numbers</b>: 6x · 2x<br><b>Signals</b>: closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html\">Full radar for 2026-12-20</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.29441 · 2026-12-17\nKey numbers: 6x · 2x\nSignals: closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nZero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training.\n\nFull radar for 2026-12-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html",
+      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training.",
+      "date_published": "2026-12-19T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.29441"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-20",
+        "id": "arxiv:2612.29441",
+        "url": "https://arxiv.org/abs/2612.29441",
+        "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+        "publisher": "arXiv 2612.29441",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-12-17",
+        "radar_published": "2026-12-19T23:40:00Z",
+        "numbers": [
+          "6x",
+          "2x"
+        ],
+        "signals": [
+          "closed_loop",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.26425",
+      "url": "https://arxiv.org/abs/2612.26425",
+      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.26425 · 2026-12-16<br><b>Key numbers</b>: 97.1% · 46% · 61% · 52%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html\">Full radar for 2026-12-20</a></p>",
+      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2612.26425 · 2026-12-16\nKey numbers: 97.1% · 46% · 61% · 52%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nAction-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.\n\nFull radar for 2026-12-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html",
+      "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.",
+      "date_published": "2026-12-19T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.26425"
+        }
+      ],
+      "tags": [
+        "Data engine (collection / curation / scaling)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-20",
+        "id": "arxiv:2612.26425",
+        "url": "https://arxiv.org/abs/2612.26425",
+        "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+        "publisher": "arXiv 2612.26425",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "data",
+        "published": "2026-12-16",
+        "radar_published": "2026-12-19T23:40:00Z",
+        "numbers": [
+          "97.1%",
+          "46%",
+          "61%",
+          "52%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.29141",
+      "url": "https://arxiv.org/abs/2612.29141",
+      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.29141 · 2026-12-17<br><b>Key numbers</b>: 93.2% · 147 ms<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html\">Full radar for 2026-12-20</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.29141 · 2026-12-17\nKey numbers: 93.2% · 147 ms\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nWorld-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation.\n\nFull radar for 2026-12-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html",
+      "summary": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation.",
+      "date_published": "2026-12-19T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.29141"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-20",
+        "id": "arxiv:2612.29141",
+        "url": "https://arxiv.org/abs/2612.29141",
+        "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
+        "publisher": "arXiv 2612.29141",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-17",
+        "radar_published": "2026-12-19T23:40:00Z",
+        "numbers": [
+          "93.2%",
+          "147 ms"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:77525df5ec22",
+      "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-19<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html\">Full radar for 2026-12-20</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-19\nSignals: industry event (funding, M&A, listing, production, policy)\n\n12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。\n\nFull radar for 2026-12-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html",
+      "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。",
+      "date_published": "2026-12-19T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-20",
+        "id": "leiphone:77525df5ec22",
+        "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+        "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-19",
+        "radar_published": "2026-12-19T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "industry_event"
+        ],
+        "excerpt": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:6ed22424ad6b",
+      "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+      "title": "基座模型时代，地平线筑起技术底座",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-19<br><b>Signals</b>: quantitative results · industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html\">Full radar for 2026-12-20</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-19\nSignals: quantitative results · industry event (funding, M&A, listing, production, policy)\n\n近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。\n\nFull radar for 2026-12-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html",
+      "summary": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。",
+      "date_published": "2026-12-19T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-20",
+        "id": "leiphone:6ed22424ad6b",
+        "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+        "title": "基座模型时代，地平线筑起技术底座",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-19",
+        "radar_published": "2026-12-19T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "numbers",
+          "industry_event"
+        ],
+        "excerpt": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:github-isaaclab:6342f6478142",
+      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+      "title": "Isaac Lab v3.1.0",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [O]<br><b>Source</b>: Isaac Lab releases (GitHub) · 2026-12-19</p>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html\">Full radar for 2026-12-20</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [O]\nSource: Isaac Lab releases (GitHub) · 2026-12-19\n\nFull radar for 2026-12-20: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html",
+      "summary": "Isaac Lab v3.1.0",
+      "date_published": "2026-12-19T23:40:00Z",
+      "authors": [
+        {
+          "name": "Isaac Lab releases (GitHub)"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-20",
+        "id": "github-isaaclab:6342f6478142",
+        "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
+        "title": "Isaac Lab v3.1.0",
+        "publisher": "Isaac Lab releases (GitHub)",
+        "source_id": "github-isaaclab",
+        "evidence": "O",
+        "lane": "simeval",
+        "published": "2026-12-19",
+        "radar_published": "2026-12-19T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": ""
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.29337",
       "url": "https://arxiv.org/abs/2612.29337",
       "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
@@ -3589,286 +3859,6 @@
           "real_robot"
         ],
         "excerpt": "World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05733",
-      "url": "https://arxiv.org/abs/2612.05733",
-      "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05733 · 2026-12-03<br><b>Key numbers</b>: 30% · 40.85% · 88% · 46%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-07.en.html\">Full radar for 2026-12-07</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.05733 · 2026-12-03\nKey numbers: 30% · 40.85% · 88% · 46%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nRobot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions.\n\nFull radar for 2026-12-07: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-07.en.html",
-      "summary": "Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions.",
-      "date_published": "2026-12-06T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05733"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-07",
-        "id": "arxiv:2612.05733",
-        "url": "https://arxiv.org/abs/2612.05733",
-        "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
-        "publisher": "arXiv 2612.05733",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "edge",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-06T23:40:00Z",
-        "numbers": [
-          "30%",
-          "40.85%",
-          "88%",
-          "46%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "latency"
-        ],
-        "excerpt": "Robot chain-of-thought (CoT) reasoning can improve the performance and generalization of Vision-Language-Action (VLA) policies by generating intermediate reasoning before predicting actions."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05163",
-      "url": "https://arxiv.org/abs/2612.05163",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05163 · 2026-12-03<br><b>Signals</b>: closed-loop success reported</p>\n<blockquote>Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-07.en.html\">Full radar for 2026-12-07</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.05163 · 2026-12-03\nSignals: closed-loop success reported\n\nEmbodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their…\n\nFull radar for 2026-12-07: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-07.en.html",
-      "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their…",
-      "date_published": "2026-12-06T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05163"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-07",
-        "id": "arxiv:2612.05163",
-        "url": "https://arxiv.org/abs/2612.05163",
-        "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-        "publisher": "arXiv 2612.05163",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-06T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "closed_loop"
-        ],
-        "excerpt": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05650",
-      "url": "https://arxiv.org/abs/2612.05650",
-      "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05650 · 2026-12-03<br><b>Key numbers</b>: 450M parameters · 42% · 10% · 68%<br><b>Signals</b>: quantitative results · open code or weights · latency or control-rate numbers</p>\n<blockquote>Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html\">Full radar for 2026-12-06</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.05650 · 2026-12-03\nKey numbers: 450M parameters · 42% · 10% · 68%\nSignals: quantitative results · open code or weights · latency or control-rate numbers\n\nVision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks.\n\nFull radar for 2026-12-06: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html",
-      "summary": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks.",
-      "date_published": "2026-12-05T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05650"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-06",
-        "id": "arxiv:2612.05650",
-        "url": "https://arxiv.org/abs/2612.05650",
-        "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
-        "publisher": "arXiv 2612.05650",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-05T23:40:00Z",
-        "numbers": [
-          "450M parameters",
-          "42%",
-          "10%",
-          "68%"
-        ],
-        "signals": [
-          "numbers",
-          "open_release",
-          "latency"
-        ],
-        "excerpt": "Vision-language-action (VLA) models promise general robot policies built on pretrained vision-language models, but most results come from large GPUs, large datasets and multi-task benchmarks."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05666",
-      "url": "https://arxiv.org/abs/2612.05666",
-      "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05666 · 2026-12-03<br><b>Key numbers</b>: 85.3%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html\">Full radar for 2026-12-06</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [R]\nSource: arXiv 2612.05666 · 2026-12-03\nKey numbers: 85.3%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights\n\nHumanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads.\n\nFull radar for 2026-12-06: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html",
-      "summary": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads.",
-      "date_published": "2026-12-05T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05666"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-06",
-        "id": "arxiv:2612.05666",
-        "url": "https://arxiv.org/abs/2612.05666",
-        "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
-        "publisher": "arXiv 2612.05666",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "hardware",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-05T23:40:00Z",
-        "numbers": [
-          "85.3%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.06043",
-      "url": "https://arxiv.org/abs/2612.06043",
-      "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.06043 · 2026-12-03<br><b>Key numbers</b>: 40%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html\">Full radar for 2026-12-06</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.06043 · 2026-12-03\nKey numbers: 40%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nWe propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video.\n\nFull radar for 2026-12-06: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html",
-      "summary": "We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video.",
-      "date_published": "2026-12-05T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.06043"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-06",
-        "id": "arxiv:2612.06043",
-        "url": "https://arxiv.org/abs/2612.06043",
-        "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
-        "publisher": "arXiv 2612.06043",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-05T23:40:00Z",
-        "numbers": [
-          "40%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "We propose DemoPrior, a one-shot video-to-action approach that learns a vision-language-action (VLA) policy to imitate unseen manipulation tasks from a single demonstration video."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.05971",
-      "url": "https://arxiv.org/abs/2612.05971",
-      "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.05971 · 2026-12-03<br><b>Signals</b>: open code or weights</p>\n<blockquote>Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html\">Full radar for 2026-12-06</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.05971 · 2026-12-03\nSignals: open code or weights\n\nVision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively.\n\nFull radar for 2026-12-06: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html",
-      "summary": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively.",
-      "date_published": "2026-12-05T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.05971"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-06",
-        "id": "arxiv:2612.05971",
-        "url": "https://arxiv.org/abs/2612.05971",
-        "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
-        "publisher": "arXiv 2612.05971",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-12-03",
-        "radar_published": "2026-12-05T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "open_release"
-        ],
-        "excerpt": "Vision-Language-Action (VLA) models and World-Action Models (WAMs) have advanced robot manipulation by leveraging multimodal understanding and predictive modeling, respectively."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:bair:f60278455815",
-      "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-      "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: Berkeley AI Research (BAIR) Blog · 2026-12-02<br><b>Key numbers</b>: 90%<br><b>Signals</b>: quantitative results · closed-loop success reported · industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html\">Full radar for 2026-12-06</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: Berkeley AI Research (BAIR) Blog · 2026-12-02\nKey numbers: 90%\nSignals: quantitative results · closed-loop success reported · industry event (funding, M&A, listing, production, policy)\n\nMany essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems.\n\nFull radar for 2026-12-06: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-06.en.html",
-      "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems.",
-      "date_published": "2026-12-05T23:40:00Z",
-      "authors": [
-        {
-          "name": "Berkeley AI Research (BAIR) Blog"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-06",
-        "id": "bair:f60278455815",
-        "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
-        "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-        "publisher": "Berkeley AI Research (BAIR) Blog",
-        "source_id": "bair",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-12-02",
-        "radar_published": "2026-12-05T23:40:00Z",
-        "numbers": [
-          "90%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "industry_event"
-        ],
-        "excerpt": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems."
       }
     }
   ]

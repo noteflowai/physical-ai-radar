@@ -60,37 +60,35 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-19
+### Today's radar · 2026-12-20
 
-`Generated: 2026-12-18 23:40 UTC` ｜ `Window: papers 2026-12-15 → 2026-12-19 · posts 2026-11-19 → 2026-12-19 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-19 23:40 UTC` ｜ `Window: papers 2026-12-16 → 2026-12-20 · posts 2026-11-20 → 2026-12-20 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics](https://arxiv.org/abs/2612.29337)**<br>`15.0x`&nbsp; `20.3x`&nbsp; `10.2x`<br><sub>Simulation & evaluation · arXiv 2612.29337 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising](https://arxiv.org/abs/2612.29037)**<br><sub>Foundation models · arXiv 2612.29037 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation](https://arxiv.org/abs/2612.29342)**<br>`78.7%`&nbsp; `80.7%`&nbsp; `97.1%`<br><sub>Edge & real-time · arXiv 2612.29342 · 2026‑12‑17</sub> |
-| 04<br>🔵&nbsp;`R` | **[Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals](https://arxiv.org/abs/2612.28606)**<br>`62.4%`&nbsp; `73.5%`<br><sub>Foundation models · arXiv 2612.28606 · 2026‑12‑17</sub> |
-| 05<br>🟢&nbsp;`O` | **[Fine-Tuning Vision-Language Models to Power Physical AI Perception](https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/)**<br><sub>Training & self-improvement · AWS Physical AI Blog · 2026‑12‑18</sub> |
-| 06<br>🟢&nbsp;`O` | **[MuJoCo 4.2.0](https://github.com/google-deepmind/mujoco/releases/tag/4.2.0)**<br><sub>Simulation & evaluation · MuJoCo releases (GitHub) · 2026‑12‑16</sub> |
-| 07<br>🟡&nbsp;`M` | **[Boston Dynamics targets 2x speed improvement after Atlas pilot](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/)**<br>`2x`&nbsp; `98%`<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑18</sub> |
-| 08<br>🟡&nbsp;`M` | **[Congratulations to the IEEE RAS Humanoids 2026 award winners](https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/)**<br><sub>Embodiment & supply chain · Robohub · 2026‑12‑18</sub> |
+| 01<br>🔵&nbsp;`R` | **[PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation](https://arxiv.org/abs/2612.28250)**<br><sub>Simulation & evaluation · arXiv 2612.28250 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)**<br>`6x`&nbsp; `2x`<br><sub>Edge & real-time · arXiv 2612.29441 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)**<br>`97.1%`&nbsp; `46%`&nbsp; `61%`<br><sub>Data engine · arXiv 2612.26425 · 2026‑12‑16</sub> |
+| 04<br>🔵&nbsp;`R` | **[Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141)**<br>`93.2%`&nbsp; `147 ms`<br><sub>Foundation models · arXiv 2612.29141 · 2026‑12‑17</sub> |
+| 05<br>🟡&nbsp;`M` | **[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑19</sub> |
+| 06<br>🟡&nbsp;`M` | **[基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑19</sub> |
+| 07<br>🟢&nbsp;`O` | **[Isaac Lab v3.1.0](https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0)**<br><sub>Simulation & evaluation · Isaac Lab releases (GitHub) · 2026‑12‑19</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–08</summary>
+<details><summary><b>Why it matters</b> · 01–07</summary>
 
-1. **Metamorphysics** — `AI draft` Worth benchmarking as a training backend if your sim-to-real loop is compute-bound: the authors report speedups of 20.3x on NVIDIA Dex and 10.2x on Wuji Hand and a 35.4% shorter training loop on MicroDuck, though the excerpt leaves the baselines unclear.
-2. **DirectAct** — `AI draft` Teams running flow-matching action experts can test predicting the action chunk directly instead of denoising iteratively; the page flags closed-loop and real-robot experiments but quotes no figures, so the size of any gain is still unknown.
-3. **SwiftWAM** — `AI draft` Argues for splitting work between slow, general robot-use agents and fast, domain-specific world-action models; the visible evidence is self-reported benchmark scores, 97.1% on LIBERO-Para and 66.4% on MIKASA-Robo-VLA hidden-cue for a 55M-WM model.
-4. **Graph2Act-VLA** — `AI draft` Offers object-centric graphs as one answer to what intermediate subgoal a long-horizon VLA should condition on; the authors report manipulation success of 62.4% and 73.5%, and the page does not say which setting each figure belongs to.
-5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — `AI draft` For perception in one specific visual domain, AWS presents VLM fine-tuning as one of the most direct routes; the page flags figures but quotes none, so check how the tuned model does outside the domain you trained it on.
-6. **MuJoCo 4.2.0** — `AI draft` If a training or evaluation pipeline pins MuJoCo, read these release notes before upgrading; the radar page carries only the version number and says nothing about what changed.
-7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — `AI draft` When scoping a humanoid line deployment, completion rate is not the bottleneck to plan around: per this secondary report, Atlas hit 98% parts-sequencing completion at Hyundai's Georgia plant but ran twice too slowly and needed human help.
-8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — `AI draft` A starting point for a humanoid reading list is the award winners of IEEE RAS Humanoids 2026, held in Santa Clara on 6-9 December; the excerpt names none of them, so open the post.
+1. **PhotoDAgger** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+2. **MEO-WM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
+3. **Correlation Is Not Agreement** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
+4. **Spec-WAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+6. **基座模型时代，地平线筑起技术底座** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
+7. **Isaac Lab v3.1.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-19.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-20.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
