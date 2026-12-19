@@ -81,14 +81,14 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **Metamorphysics** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。
-2. **DirectAct** — 预印本，尚未经过同行评审；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
-3. **SwiftWAM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
-4. **Graph2Act-VLA** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
-5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — 一手官方发布；原文给出了量化数据。关注提升在训练任务之外是否依然成立。
-6. **MuJoCo 4.2.0** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
-7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — 二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。
-8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+1. **Metamorphysics** — `AI 起草` 如果训练循环是你做 sim-to-real 的瓶颈，这个引擎值得评估：作者自报 NVIDIA Dex 提速 20.3x、Wuji Hand 10.2x，MicroDuck 训练循环耗时减少 35.4%；页面摘录没写清比较基线，也没有闭环结果。
+2. **DirectAct** — `AI 起草` 用流匹配动作专家的团队可以考虑直接输出动作块、省掉迭代去噪；页面标注有闭环和真机实验，但没有给出任何数字，收益大小目前无从判断。
+3. **SwiftWAM** — `AI 起草` 支持一种分工：泛化强但慢的机器人使用 agent 管通用任务，快速的领域专用执行交给世界动作模型；作者自报 LIBERO-Para 97.1%，55M-WM 版本在 MIKASA-Robo-VLA hidden-cue 上 66.4%，均为基准成绩。
+4. **Graph2Act-VLA** — `AI 起草` 长程操作里给 VLA 什么样的中间子目标，这篇给出一个选项：以物体为中心的图；作者自报操作成功率 62.4% 和 73.5%，页面没说明两个数分别对应哪种设置。
+5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — `AI 起草` 感知要落在某个特定视觉场景时，AWS 把微调 VLM 列为最直接的路径之一；页面标记含量化数据但没有引用具体数字，换到训练场景之外的效果要自己验证。
+6. **MuJoCo 4.2.0** — `AI 起草` 依赖 MuJoCo 的训练或评测流水线，升级前先读这一版的发布说明；页面只有版本号，没有任何变更内容。
+7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — `AI 起草` 评估人形机器人上产线时，别只看完成率：据二手报道，Atlas 在现代佐治亚工厂零件排序完成率达 98%，但速度慢一倍且需要人工协助，波士顿动力目标提速 2x。
+8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — `AI 起草` 想补人形方向的阅读清单，可以从 12 月 6–9 日圣克拉拉 IEEE RAS Humanoids 2026 的获奖工作找起；这里的摘录没列出获奖者，需打开原文。
 
 </details>
 

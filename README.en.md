@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Metamorphysics** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
-2. **DirectAct** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-3. **SwiftWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
-4. **Graph2Act-VLA** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — First-party release; the text gives figures. Watch whether the gain holds outside the training tasks.
-6. **MuJoCo 4.2.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
-8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+1. **Metamorphysics** — `AI draft` Worth benchmarking as a training backend if your sim-to-real loop is compute-bound: the authors report speedups of 20.3x on NVIDIA Dex and 10.2x on Wuji Hand and a 35.4% shorter training loop on MicroDuck, though the excerpt leaves the baselines unclear.
+2. **DirectAct** — `AI draft` Teams running flow-matching action experts can test predicting the action chunk directly instead of denoising iteratively; the page flags closed-loop and real-robot experiments but quotes no figures, so the size of any gain is still unknown.
+3. **SwiftWAM** — `AI draft` Argues for splitting work between slow, general robot-use agents and fast, domain-specific world-action models; the visible evidence is self-reported benchmark scores, 97.1% on LIBERO-Para and 66.4% on MIKASA-Robo-VLA hidden-cue for a 55M-WM model.
+4. **Graph2Act-VLA** — `AI draft` Offers object-centric graphs as one answer to what intermediate subgoal a long-horizon VLA should condition on; the authors report manipulation success of 62.4% and 73.5%, and the page does not say which setting each figure belongs to.
+5. **Fine-Tuning Vision-Language Models to Power Physical AI Perception** — `AI draft` For perception in one specific visual domain, AWS presents VLM fine-tuning as one of the most direct routes; the page flags figures but quotes none, so check how the tuned model does outside the domain you trained it on.
+6. **MuJoCo 4.2.0** — `AI draft` If a training or evaluation pipeline pins MuJoCo, read these release notes before upgrading; the radar page carries only the version number and says nothing about what changed.
+7. **Boston Dynamics targets 2x speed improvement after Atlas pilot** — `AI draft` When scoping a humanoid line deployment, completion rate is not the bottleneck to plan around: per this secondary report, Atlas hit 98% parts-sequencing completion at Hyundai's Georgia plant but ran twice too slowly and needed human help.
+8. **Congratulations to the IEEE RAS Humanoids 2026 award winners** — `AI draft` A starting point for a humanoid reading list is the award winners of IEEE RAS Humanoids 2026, held in Santa Clara on 6-9 December; the excerpt names none of them, so open the post.
 
 </details>
 
