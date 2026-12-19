@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29337" rel="noopener" target="_blank">Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics</a></h3>
 <p class="figure"><strong>15.0x</strong><span class="context">“+ PyTorch PPO was 15.0x for Unitree Go2”</span></p><p class="chips"><span class="chip">20.3x</span><span class="chip">10.2x</span><span class="chip">35.4%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> sim-to-real の学習ループが計算で詰まっているなら候補になる。著者報告では NVIDIA Dex で 20.3x、Wuji Hand で 10.2x の高速化、MicroDuck で学習ループ時間 35.4% 短縮だが、比較対象は抜粋からは読み取れない。</p>
 <p class="excerpt">Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -114,7 +114,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29037" rel="noopener" target="_blank">DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</a></h3>
-<p class="why">査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> フローマッチング型のアクションエキスパートを使うチームは、反復デノイズをやめてチャンクを直接予測する設計を試す価値がある。閉ループ・実機実験の表示はあるが数値がなく、効果の大きさは不明。</p>
 <p class="excerpt">Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -130,7 +130,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29342" rel="noopener" target="_blank">SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation</a></h3>
 <p class="figure"><strong>78.7%</strong><span class="context">“reaching 78.7% average and surpassing”</span></p><p class="chips"><span class="chip">80.7%</span><span class="chip">97.1%</span><span class="chip">66.4%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 汎化に強いが遅いロボット利用エージェントと、領域特化で速い世界行動モデルを使い分ける構成を後押しする。見える根拠は著者報告のベンチマーク値で、LIBERO-Para 97.1%、55M-WM 版は MIKASA-Robo-VLA hidden-cue で 66.4%。</p>
 <p class="excerpt">While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28606" rel="noopener" target="_blank">Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals</a></h3>
 <p class="figure"><strong>62.4%</strong><span class="context">“manipulation success rates of 62.4% and 73.5%”</span></p><p class="chips"><span class="chip">73.5%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 長期マニピュレーションで VLA にどんな中間サブゴールを与えるかについて、物体中心のグラフという選択肢を示す。著者報告の成功率は 62.4% と 73.5% だが、それぞれどの条件の値かはページから分からない。</p>
 <p class="excerpt">Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/" rel="noopener" target="_blank">Fine-Tuning Vision-Language Models to Power Physical AI Perception</a></h3>
-<p class="why">当事者による一次発表。本文に定量データあり。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 特定の視覚ドメインでの認識には VLM のファインチューニングが最も直接的な手段の一つ、というのが AWS の立場。定量結果の表示はあるが数値の引用はなく、学習ドメイン外での性能は自分で確かめたい。</p>
 <p class="excerpt">Fine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain.</p>
 <ul class="signals"><li>定量結果あり</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://github.com/google-deepmind/mujoco/releases/tag/4.2.0" rel="noopener" target="_blank">MuJoCo 4.2.0</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> MuJoCo を固定して使う学習・評価パイプラインは、更新前にこのリリースノートを確認したい。ページには版番号しかなく、変更内容は書かれていない。</p>
 <footer>
 <span class="source">MuJoCo releases (GitHub) · 2026-12-16</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.ja.html" data-text="Physical AI レーダー 2026-12-19：MuJoCo 4.2.0" data-done="リンクをコピーしました">共有</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC+2026-12-19%EF%BC%9AMuJoCo+4.2.0&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-19.ja.html" rel="noopener" target="_blank">X に投稿</a></span>
@@ -190,7 +190,7 @@
 </header>
 <h3><a href="https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/" rel="noopener" target="_blank">Boston Dynamics targets 2x speed improvement after Atlas pilot</a></h3>
 <p class="figure"><strong>2x</strong><span class="context">“Boston Dynamics targets 2x speed improvement after”</span></p><p class="chips"><span class="chip">98%</span></p>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ヒューマノイドのライン導入を見積もるなら完了率より速度と人手介入を見るべき。二次報道によれば、Atlas は現代のジョージア工場で部品シーケンシング完了率 98% だったが、速度は半分で人の補助も要った。</p>
 <p class="excerpt">Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.</p>
 <ul class="signals"><li>定量結果あり</li></ul>
 <footer>
@@ -205,7 +205,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/" rel="noopener" target="_blank">Congratulations to the IEEE RAS Humanoids 2026 award winners</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ヒューマノイド分野の読むべき論文を探すなら、12 月 6〜9 日にサンタクララで開かれた IEEE RAS Humanoids 2026 の受賞作が手がかりになる。抜粋に受賞者名はないので原文で確認を。</p>
 <p class="excerpt">The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!</p>
 <footer>
 <span class="source">Robohub · 2026-12-18</span>

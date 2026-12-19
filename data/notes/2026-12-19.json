@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-19",
+  "generated": "2026-12-19 13:45 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.29337": {
+      "zh": "如果训练循环是你做 sim-to-real 的瓶颈，这个引擎值得评估：作者自报 NVIDIA Dex 提速 20.3x、Wuji Hand 10.2x，MicroDuck 训练循环耗时减少 35.4%；页面摘录没写清比较基线，也没有闭环结果。",
+      "en": "Worth benchmarking as a training backend if your sim-to-real loop is compute-bound: the authors report speedups of 20.3x on NVIDIA Dex and 10.2x on Wuji Hand and a 35.4% shorter training loop on MicroDuck, though the excerpt leaves the baselines unclear.",
+      "ja": "sim-to-real の学習ループが計算で詰まっているなら候補になる。著者報告では NVIDIA Dex で 20.3x、Wuji Hand で 10.2x の高速化、MicroDuck で学習ループ時間 35.4% 短縮だが、比較対象は抜粋からは読み取れない。"
+    },
+    "https://arxiv.org/abs/2612.29037": {
+      "zh": "用流匹配动作专家的团队可以考虑直接输出动作块、省掉迭代去噪；页面标注有闭环和真机实验，但没有给出任何数字，收益大小目前无从判断。",
+      "en": "Teams running flow-matching action experts can test predicting the action chunk directly instead of denoising iteratively; the page flags closed-loop and real-robot experiments but quotes no figures, so the size of any gain is still unknown.",
+      "ja": "フローマッチング型のアクションエキスパートを使うチームは、反復デノイズをやめてチャンクを直接予測する設計を試す価値がある。閉ループ・実機実験の表示はあるが数値がなく、効果の大きさは不明。"
+    },
+    "https://arxiv.org/abs/2612.29342": {
+      "zh": "支持一种分工：泛化强但慢的机器人使用 agent 管通用任务，快速的领域专用执行交给世界动作模型；作者自报 LIBERO-Para 97.1%，55M-WM 版本在 MIKASA-Robo-VLA hidden-cue 上 66.4%，均为基准成绩。",
+      "en": "Argues for splitting work between slow, general robot-use agents and fast, domain-specific world-action models; the visible evidence is self-reported benchmark scores, 97.1% on LIBERO-Para and 66.4% on MIKASA-Robo-VLA hidden-cue for a 55M-WM model.",
+      "ja": "汎化に強いが遅いロボット利用エージェントと、領域特化で速い世界行動モデルを使い分ける構成を後押しする。見える根拠は著者報告のベンチマーク値で、LIBERO-Para 97.1%、55M-WM 版は MIKASA-Robo-VLA hidden-cue で 66.4%。"
+    },
+    "https://arxiv.org/abs/2612.28606": {
+      "zh": "长程操作里给 VLA 什么样的中间子目标，这篇给出一个选项：以物体为中心的图；作者自报操作成功率 62.4% 和 73.5%，页面没说明两个数分别对应哪种设置。",
+      "en": "Offers object-centric graphs as one answer to what intermediate subgoal a long-horizon VLA should condition on; the authors report manipulation success of 62.4% and 73.5%, and the page does not say which setting each figure belongs to.",
+      "ja": "長期マニピュレーションで VLA にどんな中間サブゴールを与えるかについて、物体中心のグラフという選択肢を示す。著者報告の成功率は 62.4% と 73.5% だが、それぞれどの条件の値かはページから分からない。"
+    },
+    "https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/": {
+      "zh": "感知要落在某个特定视觉场景时，AWS 把微调 VLM 列为最直接的路径之一；页面标记含量化数据但没有引用具体数字，换到训练场景之外的效果要自己验证。",
+      "en": "For perception in one specific visual domain, AWS presents VLM fine-tuning as one of the most direct routes; the page flags figures but quotes none, so check how the tuned model does outside the domain you trained it on.",
+      "ja": "特定の視覚ドメインでの認識には VLM のファインチューニングが最も直接的な手段の一つ、というのが AWS の立場。定量結果の表示はあるが数値の引用はなく、学習ドメイン外での性能は自分で確かめたい。"
+    },
+    "https://github.com/google-deepmind/mujoco/releases/tag/4.2.0": {
+      "zh": "依赖 MuJoCo 的训练或评测流水线，升级前先读这一版的发布说明；页面只有版本号，没有任何变更内容。",
+      "en": "If a training or evaluation pipeline pins MuJoCo, read these release notes before upgrading; the radar page carries only the version number and says nothing about what changed.",
+      "ja": "MuJoCo を固定して使う学習・評価パイプラインは、更新前にこのリリースノートを確認したい。ページには版番号しかなく、変更内容は書かれていない。"
+    },
+    "https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/": {
+      "zh": "评估人形机器人上产线时，别只看完成率：据二手报道，Atlas 在现代佐治亚工厂零件排序完成率达 98%，但速度慢一倍且需要人工协助，波士顿动力目标提速 2x。",
+      "en": "When scoping a humanoid line deployment, completion rate is not the bottleneck to plan around: per this secondary report, Atlas hit 98% parts-sequencing completion at Hyundai's Georgia plant but ran twice too slowly and needed human help.",
+      "ja": "ヒューマノイドのライン導入を見積もるなら完了率より速度と人手介入を見るべき。二次報道によれば、Atlas は現代のジョージア工場で部品シーケンシング完了率 98% だったが、速度は半分で人の補助も要った。"
+    },
+    "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/": {
+      "zh": "想补人形方向的阅读清单，可以从 12 月 6–9 日圣克拉拉 IEEE RAS Humanoids 2026 的获奖工作找起；这里的摘录没列出获奖者，需打开原文。",
+      "en": "A starting point for a humanoid reading list is the award winners of IEEE RAS Humanoids 2026, held in Santa Clara on 6-9 December; the excerpt names none of them, so open the post.",
+      "ja": "ヒューマノイド分野の読むべき論文を探すなら、12 月 6〜9 日にサンタクララで開かれた IEEE RAS Humanoids 2026 の受賞作が手がかりになる。抜粋に受賞者名はないので原文で確認を。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

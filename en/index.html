@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29337" rel="noopener" target="_blank">Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics</a></h3>
 <p class="figure"><strong>15.0x</strong><span class="context">“+ PyTorch PPO was 15.0x for Unitree Go2”</span></p><p class="chips"><span class="chip">20.3x</span><span class="chip">10.2x</span><span class="chip">35.4%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Worth benchmarking as a training backend if your sim-to-real loop is compute-bound: the authors report speedups of 20.3x on NVIDIA Dex and 10.2x on Wuji Hand and a 35.4% shorter training loop on MicroDuck, though the excerpt leaves the baselines unclear.</p>
 <p class="excerpt">Metamorphysics (MMP) is a GPU physics engine for real-to-sim modeling, policy training in simulation and sim-to-real transfer.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -114,7 +114,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29037" rel="noopener" target="_blank">DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> Teams running flow-matching action experts can test predicting the action chunk directly instead of denoising iteratively; the page flags closed-loop and real-robot experiments but quotes no figures, so the size of any gain is still unknown.</p>
 <p class="excerpt">Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising.</p>
 <ul class="signals"><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -130,7 +130,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29342" rel="noopener" target="_blank">SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation</a></h3>
 <p class="figure"><strong>78.7%</strong><span class="context">“reaching 78.7% average and surpassing”</span></p><p class="chips"><span class="chip">80.7%</span><span class="chip">97.1%</span><span class="chip">66.4%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Argues for splitting work between slow, general robot-use agents and fast, domain-specific world-action models; the visible evidence is self-reported benchmark scores, 97.1% on LIBERO-Para and 66.4% on MIKASA-Robo-VLA hidden-cue for a 55M-WM model.</p>
 <p class="excerpt">While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28606" rel="noopener" target="_blank">Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals</a></h3>
 <p class="figure"><strong>62.4%</strong><span class="context">“manipulation success rates of 62.4% and 73.5%”</span></p><p class="chips"><span class="chip">73.5%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> Offers object-centric graphs as one answer to what intermediate subgoal a long-horizon VLA should condition on; the authors report manipulation success of 62.4% and 73.5%, and the page does not say which setting each figure belongs to.</p>
 <p class="excerpt">Recent Vision-Language-Action (VLA) models have explored intermediate subgoal representations to guide action generation in long-horizon manipulation.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://aws.amazon.com/blogs/physical-ai/fine-tuning-vision-language-models-to-power-physical-ai-perception/" rel="noopener" target="_blank">Fine-Tuning Vision-Language Models to Power Physical AI Perception</a></h3>
-<p class="why">First-party release; the text gives figures. Watch whether the gain holds outside the training tasks.</p>
+<p class="why"><span class="draft">AI draft</span> For perception in one specific visual domain, AWS presents VLM fine-tuning as one of the most direct routes; the page flags figures but quotes none, so check how the tuned model does outside the domain you trained it on.</p>
 <p class="excerpt">Fine-tuning vision-language models (VLMs) is one of the most direct ways to power physical AI perception in a specific visual domain.</p>
 <ul class="signals"><li>quantitative results</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://github.com/google-deepmind/mujoco/releases/tag/4.2.0" rel="noopener" target="_blank">MuJoCo 4.2.0</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If a training or evaluation pipeline pins MuJoCo, read these release notes before upgrading; the radar page carries only the version number and says nothing about what changed.</p>
 <footer>
 <span class="source">MuJoCo releases (GitHub) · 2026-12-16</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-19.en.html" data-text="Physical AI Radar 2026-12-19: MuJoCo 4.2.0" data-done="Link copied">Share</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+Radar+2026-12-19%3A+MuJoCo+4.2.0&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-19.en.html" rel="noopener" target="_blank">Post on X</a></span>
@@ -190,7 +190,7 @@
 </header>
 <h3><a href="https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/" rel="noopener" target="_blank">Boston Dynamics targets 2x speed improvement after Atlas pilot</a></h3>
 <p class="figure"><strong>2x</strong><span class="context">“Boston Dynamics targets 2x speed improvement after”</span></p><p class="chips"><span class="chip">98%</span></p>
-<p class="why">Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> When scoping a humanoid line deployment, completion rate is not the bottleneck to plan around: per this secondary report, Atlas hit 98% parts-sequencing completion at Hyundai&#x27;s Georgia plant but ran twice too slowly and needed human help.</p>
 <p class="excerpt">Boston Dynamics’ Atlas reached 98% parts-sequencing completion at Hyundai’s Georgia plant, though it ran twice too slowly and needed human help.</p>
 <ul class="signals"><li>quantitative results</li></ul>
 <footer>
@@ -205,7 +205,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/" rel="noopener" target="_blank">Congratulations to the IEEE RAS Humanoids 2026 award winners</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> A starting point for a humanoid reading list is the award winners of IEEE RAS Humanoids 2026, held in Santa Clara on 6-9 December; the excerpt names none of them, so open the post.</p>
 <p class="excerpt">The main hall at IEEE RAS Humanoids 2026, held in Santa Clara from 6-9 December. Congratulations to the award winners at IEEE-RAS Humanoids 2026!</p>
 <footer>
 <span class="source">Robohub · 2026-12-18</span>
