@@ -5,6 +5,13 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when an Inspect log's results.scores[i].metrics is not an object instead of crashing</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.11/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.11/</guid>
+      <description>evalarc diff and load_results now stop with a named error when an Inspect log's results.scores[i].metrics value is not an object and the headline cannot be read from it. Before the fix, these cases surfaced raw Python errors. The controller ran the new test against the pre-fix loader, and 7 of its 16 tests failed. The CLI printed 'evalarc: list indices must be integers or slices, not str'. Direct loads raised TypeError for 5, true and "accuracy", IndexError for [5], including from a .eval archive, and AttributeError for [0]. After the fix, loading raises the standard message, for example: 'Inspect log field results.scores[0].metrics must be an object (got array): the headline score cannot be read. Re-export the log from Inspect (inspect log dump) instead of editing it.' The CLI prints it as 'evalarc: &lt;message&gt;' to stderr, exits 2 and writes no report folder. The check runs only where reading a non-object metrics value used to raise. Object metrics take the old code path, and non-object values that loaded before still load the same way. On candidate commit ea802d9 the controller ran the new test file, the full pytest suite, ruff check, ruff format --check, scripts/build_site.py and scripts/check_site.cjs, and all exited 0. docs/results-diff-inspect-scores.md gains a 'Malformed results.scores metrics' section.</description>
+      <pubDate>Sat, 19 Dec 2026 13:39:19 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when a promptfoo output's results.stats is not an object or holds a non-integer count instead of crashing</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.10/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.10/</guid>
