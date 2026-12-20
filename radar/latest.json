@@ -1,109 +1,122 @@
 {
-  "date": "2026-12-20",
-  "generated": "2026-12-19 23:40 UTC",
-  "window": "papers 2026-12-16 → 2026-12-20 · posts 2026-11-20 → 2026-12-20 (UTC)",
+  "date": "2026-12-21",
+  "generated": "2026-12-20 23:40 UTC",
+  "window": "papers 2026-12-17 → 2026-12-21 · posts 2026-11-21 → 2026-12-21 (UTC)",
   "window_detail": {
-    "day": "2026-12-20",
-    "papers_from": "2026-12-16",
-    "posts_from": "2026-11-20",
+    "day": "2026-12-21",
+    "papers_from": "2026-12-17",
+    "posts_from": "2026-11-21",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.28250",
-      "title": "PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation",
-      "url": "https://arxiv.org/abs/2612.28250",
-      "publisher": "arXiv 2612.28250",
+      "id": "arxiv:2612.29351",
+      "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+      "url": "https://arxiv.org/abs/2612.29351",
+      "publisher": "arXiv 2612.29351",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-17",
       "lane": "simeval",
-      "score": 3.29,
+      "score": 2.955,
+      "numbers": [
+        "100,000 hours",
+        "58.56%",
+        "87.08%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw recordings into a comprehensive training corpus spanning multiple dimensions of supervision: visual sequences capturing environmental dynamics, diverse visual question answering (VQA) pairs supporting semantic understanding and embodied grounding, and reliable action trajectories representing manipulation behaviors. Building on this pipeline, we introduce EgoCraft, a vision-language-action (VLA) model pre-trained on over 100,000 hours of egocentric human videos. A unified architecture is designed to enable joint, end-to-end learning of visual dynamics, language grounding, and manipulation from these heterogeneous data sources. Then, we perform extensive simulation and real-world evaluations, covering zero-shot transfer, few-shot adaptation, long-horizon execution, and dexterous manipulation. EgoCraft achieves 58.56% average success rate on RoboCasa365 and 87.08% on RoboCasa GR1 Tabletop, demonstrating the effectiveness of our approach. Moreover, detailed ablation studies are conducted to further evaluate the contributions of visual prediction and embodied grounding, as well as the effects of action supervision quality and representation granularity. These findings provide empirical guidance, from supervision design to training strategy, for effective use of egocentric data."
+    },
+    {
+      "id": "arxiv:2612.28140",
+      "title": "DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators",
+      "url": "https://arxiv.org/abs/2612.28140",
+      "publisher": "arXiv 2612.28140",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-17",
+      "lane": "simeval",
+      "score": 2.755,
+      "numbers": [
+        "2.63%",
+        "156 ms"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "Reinforcement learning has significantly improved the locomotion capability of legged robots, but Sim2Real transfer remains challenging for robots equipped with low-stiffness series elastic actuators (SEAs), where large spring deformation causes substantial discrepancies between actuator- and joint-side motions. In this paper, we propose DAS-Sim2Real, a decoupled actuator--spring Sim2Real framework for low-stiffness SEAs that integrates high-gain actuator-space control, decoupled actuator--spring modeling, and corresponding policy action and observation design. In the decoupled representation, the closed-loop actuator dynamics are modeled as a second-order system with time delay, while the spring torque is computed from spring deflection using Hooke's law. An applicability assessment across all three SEAs showed normalized RMS differences of 0.76--2.63% between the actuator responses under the foot-contact and foot-suspended conditions, and a model identified from a single SEA was reused unchanged across all three identical SEA units. A policy trained entirely in simulation maintained continuous hopping throughout all three 5-s hardware trials on a 3-DoF single-legged robot, with mean flight times of 151, 153, and 156 ms. In contrast, an ideal-actuator ablation that neglected the identified closed-loop actuator dynamics failed to maintain continuous hopping throughout any of the three 5-s hardware trials. These results demonstrate zero-shot Sim2Real transfer with DAS-Sim2Real on the tested low-stiffness SEA platform."
+    },
+    {
+      "id": "arxiv:2612.28160",
+      "title": "GoWAM: World Action Models with Subgoal Imagination",
+      "url": "https://arxiv.org/abs/2612.28160",
+      "publisher": "arXiv 2612.28160",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-17",
+      "lane": "systems",
+      "score": 2.5,
+      "numbers": [
+        "90%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "World Action Models (WAMs) jointly predict future visual dynamics and robot actions, offering a promising paradigm for robotic manipulation. However, predicting how the environment evolves does not necessarily indicate what state the robot should reach to complete its current subtask, limiting progress awareness in long-horizon tasks. We propose GoWAM, a goal-aware World Action Model that introduces subgoal imagination to guide long-horizon action learning. By jointly predicting short-horizon future frames and subtask completion states, GoWAM complements local dynamics prediction with goal-directed visual supervision. We further incorporate subtask-structured historical memory to capture task progress and joint video--action self-distillation to transfer memory-conditioned knowledge to a memory-free student, enabling efficient action prediction without historical memory or video rollout at inference. Experiments on LIBERO-Plus and RoboDojo demonstrate competitive performance without prior robot-data pretraining, including an average score of 10.64 on RoboDojo. Across three real-world manipulation tasks, GoWAM achieves 90% overall success. Notably, on a challenging 20-subtask handbag-packing task involving deformable objects, GoWAM outperforms the robot-data-pretrained $π_{0.5}$ by 50 percentage points in success rate."
+    },
+    {
+      "id": "arxiv:2612.28005",
+      "title": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL",
+      "url": "https://arxiv.org/abs/2612.28005",
+      "publisher": "arXiv 2612.28005",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-17",
+      "lane": "training",
+      "score": 2.4,
       "numbers": [],
       "signals": [
-        "closed_loop",
         "real_robot"
       ],
       "heat": 0.0,
-      "summary": "Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot practically be trained this way. Distillation needs far fewer: the self-play teacher can be distilled into an image-based student with DAgger on rendered states; the open problem is to make the resulting skill survive the move from schematic renders to photographs. The closest prior work keeps the planner trained on renders frozen and aligns the image encoder to it, so that at deployment the teacher's skill reaches photographs only through a mapping fitted on logged pairs. We instead move the mapping out of the deployed model and into training: PhotoDAgger adapts the planner itself to the photo domain by DAgger on photo-domain features. A feature translator, fitted on logged states where a photograph and a render are paired, maps the rendered features of the student's own states into the photo domain, so that the planner learns the teacher's labels there alongside photographs of logged states. A source token tells the planner whether a label comes from the teacher or from a human; deployed with the human token, the policy gains the teacher's closed-loop skill while keeping the human driving style. In a controlled comparison, PhotoDAgger improves over behaviour cloning and alignment-based transfer on the HUGSIM closed-loop benchmark while matching them on NAVSIM navhard."
+      "summary": "Pretrained robot policies typically acquire their competence from demonstrations, so adapting such policies to specific tasks by supervised fine-tuning remains bounded in performance by demonstration data, which is expensive to collect. Reinforcement learning (RL) from task rewards removes such dependence on demonstrations, but training robot policies with RL is computationally expensive and unstable, particularly for those based on generative models. Recent approaches circumvent this difficulty by keeping a given policy frozen and training a separate module with RL. However, the current methods are restricted to the distribution the base policy has learned, yielding limited performance improvement. In this paper, we propose Steer, Refine, and Select (SRS), a new online RL framework for robot policies, which leaves the base policy intact and improves it with supporting modules. SRS adopts not only steering, as in previous methods, but also refinement and selection to further enhance performance, where refinement generates an action beyond those that the base policy can produce, and selection chooses the more suitable action from two candidate actions: the action the base policy proposes and a refined action built from it. We demonstrate that SRS consistently outperforms prior RL methods for improving a pretrained policy across standard simulation benchmarks and real-world manipulation tasks."
     },
     {
-      "id": "arxiv:2612.29441",
-      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
-      "url": "https://arxiv.org/abs/2612.29441",
-      "publisher": "arXiv 2612.29441",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-17",
-      "lane": "edge",
-      "score": 3.157,
-      "numbers": [
-        "6x",
-        "2x"
-      ],
-      "signals": [
-        "closed_loop",
-        "real_robot",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost, making repeated world-model inference prohibitively expensive. In this work, we introduce Multi-view Efficiency-Oriented World Model (MEO-WM), an efficient action-conditioned V-JEPA-based world model that jointly predicts future representations of multiple camera views using a computationally efficient predictor architecture. MEO-WM achieves approximately 6x lower predictor FLOPs than a naive three-view extension of V-JEPA-AC baseline, while requiring 2x less predictor computation than the original single-view V-JEPA-AC. Extensive experiments on both simulated and real-world robotic environments demonstrate that MEO-WM maintains strong planning accuracy and task success rates while reducing inference latency. Furthermore, we introduce Dynamic View Weighting (DVW), which adaptively adjusts the relative contributions of individual views to the planning objective to enable non-greedy, U-shaped manipulation trajectories without explicitly specified intermediate subgoals or hierarchical planning. Together, our results demonstrate that MEO-WM can simultaneously improve planning accuracy, computational efficiency, and task-solving capabilities for zero-shot robotic manipulation."
-    },
-    {
-      "id": "arxiv:2612.26425",
-      "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
-      "url": "https://arxiv.org/abs/2612.26425",
-      "publisher": "arXiv 2612.26425",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-16",
-      "lane": "data",
-      "score": 3.017,
-      "numbers": [
-        "97.1%",
-        "46%",
-        "61%",
-        "52%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.143,
-      "summary": "Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates. Yet prior work scores open-loop replay by video fidelity and closed-loop rollouts by aggregate correlation, leaving unclear whether individual verdicts agree with the real robot and which imagined rollouts can be trusted. We introduce TwinTrial, a paired protocol on a Franka DROID setup in which open-loop replay and closed-loop rollouts start from the initial frames of the same 419 real trials of three policies and are scored by one judge calibrated on real video (97.1% agreement with human labels). To study what makes such an evaluator reliable, we design Ego-100k, a world model pretrained on egocentric human video that needs no camera calibration. With its controlled variants and Ctrl-World as an external reference, it separates the effects of human-video pretraining, post-training length, and real policy rollouts. We find that correlation is not agreement: a world model can rank policies in the exact real order ($τ=1$) while getting 46% of its verdicts wrong and underestimating success rates by 43 points. Even on measured motion, world models reproduce only 39-61% of real verdicts, and almost all errors are real successes rendered as clean failures, contrary to the optimism reported in prior work. In closed loop, agreement is only 48-52%, well below the 71% between repeated real trials. Human-video pretraining and longer post-training reduce these false failures, and real policy rollouts improve agreement in the setting they come from. Finally, single-rollout trust signals catch degraded videos and hesitant verdicts but miss the clean false failures on which the judge is most confident, so they must be validated against real outcomes for each world model."
-    },
-    {
-      "id": "arxiv:2612.29141",
-      "title": "Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference",
-      "url": "https://arxiv.org/abs/2612.29141",
-      "publisher": "arXiv 2612.29141",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-17",
-      "lane": "foundation",
-      "score": 2.95,
-      "numbers": [
-        "93.2%",
-        "147 ms"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation. Computing ahead during action execution can reduce this delay, yet the predicted video and actions may become inconsistent with the observations that actually arrive. We introduce Spec-WAM, a training-free speculative inference framework in which the pretrained WAM verifies video and action states drafted before they are needed. Across control decisions, the same pretrained WAM drafts the next video-action trajectory while the robot executes its current action chunk; when the real observation arrives, drafts that pass verification are reused, and rejected ones fall back to a recovery pass that runs in parallel. Within each decision, Spec-WAM extrapolates the model's clean-action estimates to draft upcoming denoising states and verifies them in a single batched query, so several denoising steps advance per sequential call. On RoboTwin 2.0 with unseen instructions, Spec-WAM preserves the task success of native inference across three WAMs; with Next Forcing, it reaches 93.2% success at a mean feedback-to-action latency of 147 ms, about half that of Faster-WAM, which retrains its model to generate less future video. On a real-world Franka-FR3 arm, Spec-WAM reduces OpenWAM's mean latency by $1.78\\times$."
-    },
-    {
-      "id": "leiphone:77525df5ec22",
-      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
-      "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
+      "id": "leiphone:41e4e3b9d6c1",
+      "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
+      "url": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-19",
+      "published": "2026-12-20",
+      "lane": "foundation",
+      "score": 1.95,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。长程任务跨度暴涨 10 倍，来到 7 分钟，却依旧被网友调侃 \"最后一舞\"。 这个调侃针对的其实不是 π₁ 本身，是它发布的时机。 两天前，12 月 14 日，OpenAI 推出 Skydive。这本来是个操作电脑的实时多模态 AI，结果发布不到 48 小时，就被开发者接上了机械臂：有人临时搭了个网页面板，左边放四路摄像头画面，右边摆一排位移和夹爪按钮，Skydive 看着实时画面、听着语音指令、自己点按钮，就把机器人开了起来。没有针对机器人任务做过专门训练，也不是传统意义上的 VLA。 搭这套面板的，是美国工业机器人公司 Tutor Intelligence 的团队。CEO Josh Gruenstein 演示完直接放话：\"Skydive 就是一个机器人基础模型。\" 一个本来不碰机器人的通用模型，零样本就能把机械臂使唤起来。这件事直接戳中了具身智能行业过去几年心照不宣的共识：当通用基础模型具备足够强的空间理解、实时交互和推理能力之后，还有必要花大量时间和资金，训一个独立的机器人基础模型吗？ 12 月 16 日，PI 用 π₁ 给出了自己的回答。 这是 PI 自 2024 年发布 π₀ 以来最重要的一次路线调整。过去两年，PI 相继推出 …"
+    },
+    {
+      "id": "leiphone:51062476a7f2",
+      "title": "地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就",
+      "url": "https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-20",
       "lane": "hardware",
       "score": 1.915,
       "numbers": [],
@@ -111,59 +124,58 @@
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展的焦点推向更高阶的计算效率与端侧智能。物理AI如何跨越技术验证，走向规模化、产业化应用，已成为全行业共同面对的时代命题。在主旨演讲中，余凯系统发布了面向智能汽车与具身智能的一系列技术进展与产业成果：星空6P和咖咖虾正式量产上车、面向L4级自动驾驶的超级计算平台征程7P、HSD下一代基座模型以及面向具身智能的HoloWorld开源模型框架。从智能驾驶的规模化普及，到面向物理AI计算底座的前瞻布局，余凯进一步阐明了地平线的发展方向：以产品技术筑牢根基，以开放协同拓宽征途，地平线将持续携手全球产业伙伴，把物理AI的技术蓝图，铺展为真实世界的规模化图景，共赴智能时代的新远征。 星空6P量产启程，征程与HSD持续攀高，地平线生态已成为中国最大智驾生态 演讲开篇，余凯直面当下汽车产业周期起伏、供应链震荡等多重现实变局，阐释了地平线从产品技术到生态模式的破局思路，他坦言： …"
+      "summary": "各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。 年终岁尾，大家聚在一起，既是回顾共同走过的这一年，也是一起眺望远方，共话下一程的方向。 我们今天大会的主题是“新征程，共远征”，其实自动驾驶发展到今天早已不是一个企业要攻克的技术难题，而是一场供应链、产业链共同的远征。它既需要仰望星空的理想，也需要脚踏实地的坚守，更需要产业链伙伴在漫长岁月中彼此信任、彼此成就。我们希望地平线能够成为这场远征中最值得信赖的伙伴。 11年前，我们只有一间办公室和一支初创团队，那个时候很少有人相信，一家中国初创公司能够把车规级芯片做出来，还能够真正量产上车。今天，地平线车规级芯片累计出货超过1700万套，服务上千万车主，对地平线而言，这1700万套不是一家企业的勋章，而是200多家生态伙伴、近200家供应链伙伴与我们共同留下的足迹。 一辆车有上千颗芯片，上万个零件，背后是一套环环相扣的产业链体系，任何一环都不可或缺，地平线只是其中的一环，我们每一步的成长都离不开整条产业链的支撑和托举，在此，要向每一位与地平线同行的伙伴真诚的说一声：感谢你们！ …"
     },
     {
-      "id": "leiphone:6ed22424ad6b",
-      "title": "基座模型时代，地平线筑起技术底座",
-      "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+      "id": "leiphone:d898daa695b7",
+      "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+      "url": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-19",
-      "lane": "hardware",
-      "score": 1.882,
+      "published": "2026-12-20",
+      "lane": "data",
+      "score": 1.618,
       "numbers": [],
       "signals": [
-        "numbers",
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差异不断缩小。在智驾大模型的推动下，行业竞争逐渐从功能覆盖转向模型能力，如何在无需驾驶员接管的情况下行驶更长的距离，成为新的竞争点。 但模型能力不断提升，行业也面临新的挑战，如何提高训练效率、突破车端计算瓶颈，并在控制成本的前提下实现规模化应用？ 12月18日至19日，地平线在深圳举办“2026技术生态大会“，发布下一代HSD基座模型的技术进展、第四代BPU黎曼架构，首次亮相面向L4级自动驾驶的征程7P计算平台，并公布舱驾融合芯片星空6P的最新量产进展。 过去一年，地平线HSD的城区平均关键接管里程（MPCI）提升了6倍。此次大会上，地平线为下一代HSD基座模型提出了一个更具挑战性的目标：下一代HSD达到1200公里。 从百公里接管迈向千公里接管，背后涉及模型训练、计算架构、车端部署乃至产业分工的一系列变化。而作为一家服务中国车企的Tier 2，地平线在这些底层技术上的突破，有望进一步加快整个智驾产业的技术演进。 在智驾大模型驱动行业发展的新阶段，地平线正在成为中国智驾的底座。 智驾大模型的千公里挑战 …"
+      "summary": "十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。 模型从数据中学习，但真实世界的经验并不会自动成为训练数据。从数据采集到模型训练，背后是一整套人工智能基础设施（AI Infra）。白宇利过去十年的职业生涯，几乎都在这个不大为外界所熟悉的领域度过。 2016年5月，曹旭东、夏炎离开商汤筹备Momenta，白宇利以远程顾问的身份参与其中，并于同年9月正式加入公司。 彼时，自动驾驶的数据采集还要靠行车记录仪和司机手动换卡。团队从这里起步，逐步打通数据采集、回传、处理和训练的链路。此后，Momenta的业务扩展至高精地图、L4、前装量产和后装，支撑这些业务的，是白宇利一手搭建的数据基础设施。 2020年8月，白宇利加入蔚来，担任人工智能平台负责人，2023年3月起兼任云端工程部负责人。如果说早期Momenta的挑战是从零建立研发体系，那么蔚来的挑战便是让研发体系跟上量产的规模和模型迭代的速度。 更多的车辆带来更多的数据，如何利用这些数据持续改进模型，成为新的工程课题。 白宇利带领团队建设新一代AI Infra，积累了大规模计算集群的管理与调度经验，并逐步支撑多代车型的研发与量产。 从Momenta到蔚来，白宇利逐渐认识到，模型有生命周期，产品有迭代周期，而数据与工程能力可以跨越这些周期不断积累。 …"
     },
     {
-      "id": "github-isaaclab:6342f6478142",
-      "title": "Isaac Lab v3.1.0",
-      "url": "https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0",
-      "publisher": "Isaac Lab releases (GitHub)",
-      "source_id": "github-isaaclab",
-      "evidence": "O",
-      "published": "2026-12-19",
-      "lane": "simeval",
-      "score": 1.826,
+      "id": "qbitai:725d67044b60",
+      "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+      "url": "https://www.qbitai.com/2026/12/518015.html",
+      "publisher": "量子位 QbitAI",
+      "source_id": "qbitai",
+      "evidence": "M",
+      "published": "2026-12-20",
+      "lane": "training",
+      "score": 1.1,
       "numbers": [],
       "signals": [],
-      "heat": 0.051,
-      "summary": ""
+      "heat": 0.0,
+      "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。"
     }
   ],
   "lane_counts": {
     "foundation": 10,
-    "data": 5,
-    "training": 5,
+    "data": 6,
+    "training": 7,
     "simeval": 14,
     "edge": 7,
-    "safety": 1,
-    "systems": 2,
-    "hardware": 9
+    "safety": 0,
+    "systems": 3,
+    "hardware": 8
   },
   "evidence_mix": {
     "O": 6,
     "R": 29,
-    "M": 18
+    "M": 20
   },
   "fetch": {
-    "items": 559,
+    "items": 535,
     "attempted": 25,
     "answered": 24,
     "failed": [
@@ -194,11 +206,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 25,
+      "hn_stories": 19,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 78,
+      "arxiv": 53,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -213,7 +225,7 @@
       "nature-machine-intelligence": 1,
       "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 1,
+      "qbitai": 2,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,

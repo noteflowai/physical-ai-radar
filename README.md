@@ -62,35 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-20
+### 今日雷达 · 2026-12-21
 
-`生成时间: 2026-12-19 23:40 UTC` ｜ `统计窗口: 论文 2026-12-16 → 2026-12-20 · 博客与报道 2026-11-20 → 2026-12-20 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-20 23:40 UTC` ｜ `统计窗口: 论文 2026-12-17 → 2026-12-21 · 博客与报道 2026-11-21 → 2026-12-21 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation](https://arxiv.org/abs/2612.28250)**<br><sub>仿真与评测 · arXiv 2612.28250 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)**<br>`6x`&nbsp; `2x`<br><sub>边缘与实时性 · arXiv 2612.29441 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)**<br>`97.1%`&nbsp; `46%`&nbsp; `61%`<br><sub>数据引擎 · arXiv 2612.26425 · 2026‑12‑16</sub> |
-| 04<br>🔵&nbsp;`R` | **[Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141)**<br>`93.2%`&nbsp; `147 ms`<br><sub>基座模型 · arXiv 2612.29141 · 2026‑12‑17</sub> |
-| 05<br>🟡&nbsp;`M` | **[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑19</sub> |
-| 06<br>🟡&nbsp;`M` | **[基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑19</sub> |
-| 07<br>🟢&nbsp;`O` | **[Isaac Lab v3.1.0](https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0)**<br><sub>仿真与评测 · Isaac Lab releases (GitHub) · 2026‑12‑19</sub> |
+| 01<br>🔵&nbsp;`R` | **[EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)**<br>`100,000 hours`&nbsp; `58.56%`&nbsp; `87.08%`<br><sub>仿真与评测 · arXiv 2612.29351 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140)**<br>`2.63%`&nbsp; `156 ms`<br><sub>仿真与评测 · arXiv 2612.28140 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160)**<br>`90%`<br><sub>系统与编排 · arXiv 2612.28160 · 2026‑12‑17</sub> |
+| 04<br>🔵&nbsp;`R` | **[Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005)**<br><sub>训练与自我改进 · arXiv 2612.28005 · 2026‑12‑17</sub> |
+| 05<br>🟡&nbsp;`M` | **[大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」](https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 06<br>🟡&nbsp;`M` | **[地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就](https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 07<br>🟡&nbsp;`M` | **[对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人](https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 08<br>🟡&nbsp;`M` | **[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)**<br><sub>训练与自我改进 · 量子位 QbitAI · 2026‑12‑20</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–07</summary>
+<details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **PhotoDAgger** — `AI 起草` 如果你的端到端相机规划器卡在“自博弈要的仿真步数远超可渲染规模”上，这篇值得跟进；但页面摘录在结果之前就截断了，也没有任何数字，暂时只能当作思路，不能当作证据。
-2. **MEO-WM** — `AI 起草` 若潜空间世界模型做零样本操作规划时算力是瓶颈，作者自报预测器 FLOPs 降低约 6x、计算量减半（2x），值得试；但 FLOPs 不等于你目标硬件上的实际延迟，摘录也没写比较对象。
-3. **Correlation Is Not Agreement** — `AI 起草` 用世界模型代替真机 rollout 来筛策略的团队，别只看成功率相关性：作者自报世界模型只复现了 39-61% 的真实判定，一致率仅 48-52%；上线前应按单个策略逐条对照真机结果。
-4. **Spec-WAM** — `AI 起草` 世界动作模型因迭代去噪而对新观测反应慢，若这是你不敢把它放进反应式控制回路的原因，可以关注：作者自报成功率 93.2%、平均反馈到动作延迟 147 ms，摘录未写任务与硬件。
-5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — `AI 起草` 二手会议报道：摘录只说地平线生态大会请来了整车与具身智能领域的决策者，讨论量产与生态，没有产品、价格或出货信息；选型时把它当作地平线面向机器人的信号，等一手公告再定。
-6. **基座模型时代，地平线筑起技术底座** — `AI 起草` 页面上的数字（L2 级及以上智驾乘用车渗透率 72.39%）讲的是汽车市场，不是机器人；对机器人硬件选型，它最多说明地平线在车端有量，具身方向的产品与交付这里看不到。
-7. **Isaac Lab v3.1.0** — `AI 起草` 页面只有版本号和发布链接，看不到变更内容；把 Isaac Lab 固定在训练或评测流水线里的团队，升级前先读发布说明，并重跑现有任务确认结果不变。
+1. **EgoCraft** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+2. **DAS-Sim2Real** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
+3. **GoWAM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在没有人工重置的长程任务中是否可靠。
+4. **Steer, Refine, and Select** — 预印本，尚未经过同行评审；原文未提及闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
+5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注提升在训练任务之外是否依然成立。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-20.zh.md)** · [每周汇总 ›](radar/weekly/2026-W51.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-21.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

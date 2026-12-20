@@ -60,35 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-20
+### Today's radar · 2026-12-21
 
-`Generated: 2026-12-19 23:40 UTC` ｜ `Window: papers 2026-12-16 → 2026-12-20 · posts 2026-11-20 → 2026-12-20 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-20 23:40 UTC` ｜ `Window: papers 2026-12-17 → 2026-12-21 · posts 2026-11-21 → 2026-12-21 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation](https://arxiv.org/abs/2612.28250)**<br><sub>Simulation & evaluation · arXiv 2612.28250 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)**<br>`6x`&nbsp; `2x`<br><sub>Edge & real-time · arXiv 2612.29441 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)**<br>`97.1%`&nbsp; `46%`&nbsp; `61%`<br><sub>Data engine · arXiv 2612.26425 · 2026‑12‑16</sub> |
-| 04<br>🔵&nbsp;`R` | **[Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141)**<br>`93.2%`&nbsp; `147 ms`<br><sub>Foundation models · arXiv 2612.29141 · 2026‑12‑17</sub> |
-| 05<br>🟡&nbsp;`M` | **[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑19</sub> |
-| 06<br>🟡&nbsp;`M` | **[基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑19</sub> |
-| 07<br>🟢&nbsp;`O` | **[Isaac Lab v3.1.0](https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0)**<br><sub>Simulation & evaluation · Isaac Lab releases (GitHub) · 2026‑12‑19</sub> |
+| 01<br>🔵&nbsp;`R` | **[EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)**<br>`100,000 hours`&nbsp; `58.56%`&nbsp; `87.08%`<br><sub>Simulation & evaluation · arXiv 2612.29351 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140)**<br>`2.63%`&nbsp; `156 ms`<br><sub>Simulation & evaluation · arXiv 2612.28140 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160)**<br>`90%`<br><sub>Systems & orchestration · arXiv 2612.28160 · 2026‑12‑17</sub> |
+| 04<br>🔵&nbsp;`R` | **[Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005)**<br><sub>Training & self-improvement · arXiv 2612.28005 · 2026‑12‑17</sub> |
+| 05<br>🟡&nbsp;`M` | **[大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」](https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 06<br>🟡&nbsp;`M` | **[地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就](https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 07<br>🟡&nbsp;`M` | **[对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人](https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 08<br>🟡&nbsp;`M` | **[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)**<br><sub>Training & self-improvement · 量子位 QbitAI · 2026‑12‑20</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–07</summary>
+<details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **PhotoDAgger** — `AI draft` Relevant if your camera-based planner cannot use self-play because rendering cannot keep up with the simulator steps it needs; the excerpt stops before any result and the page shows no figures, so treat it as an approach to watch, not evidence.
-2. **MEO-WM** — `AI draft` If predictor compute is what keeps latent world-model planning off your manipulation stack, the authors' claim of about 6x lower predictor FLOPs and 2x less predictor computation justifies a trial, but FLOPs are not latency on your hardware and the baseline isn't shown.
-3. **Correlation Is Not Agreement** — `AI draft` Before letting a world model replace real rollouts in policy selection, check verdict-by-verdict agreement, not success-rate correlation: the authors report world models reproduce only 39-61% of real verdicts, with agreement of only 48-52%, in a self-reported preprint.
-4. **Spec-WAM** — `AI draft` For teams keeping world-action models out of reactive control because iterative denoising delays each response, the authors report 93.2% success with a mean feedback-to-action latency of 147 ms; the excerpt names neither task nor hardware, so measure on your own loop.
-5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — `AI draft` A secondary conference report: the excerpt says Horizon's ecosystem conference drew carmakers and embodied-AI decision-makers to discuss mass production, but names no product, price or shipment, so for sourcing decisions wait for Horizon's own announcement.
-6. **基座模型时代，地平线筑起技术底座** — `AI draft` The figure on the page, a 72.39% penetration of L2-and-above driver assistance in Chinese passenger cars, describes the car market, not robots; for robot hardware choices it shows Horizon's automotive volume base at most, and nothing about embodied products or deliveries.
-7. **Isaac Lab v3.1.0** — `AI draft` The page carries only the tag and a link, no change notes, so if Isaac Lab is pinned in your training or evaluation pipeline, read the release notes and rerun your existing tasks before upgrading.
+1. **EgoCraft** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+2. **DAS-Sim2Real** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+3. **GoWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it holds up over long tasks without human resets.
+4. **Steer, Refine, and Select** — Preprint, not yet peer-reviewed; the text gives no closed-loop results or figures. Watch whether the gain holds outside the training tasks.
+5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the gain holds outside the training tasks.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-20.en.md)** · [Weekly roundup ›](radar/weekly/2026-W51.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-21.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

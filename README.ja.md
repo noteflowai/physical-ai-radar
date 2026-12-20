@@ -60,35 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-20
+### 本日のレーダー · 2026-12-21
 
-`生成時刻: 2026-12-19 23:40 UTC` ｜ `対象期間: 論文 2026-12-16 → 2026-12-20 · ブログ・報道 2026-11-20 → 2026-12-20 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-20 23:40 UTC` ｜ `対象期間: 論文 2026-12-17 → 2026-12-21 · ブログ・報道 2026-11-21 → 2026-12-21 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation](https://arxiv.org/abs/2612.28250)**<br><sub>シミュレーションと評価 · arXiv 2612.28250 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning](https://arxiv.org/abs/2612.29441)**<br>`6x`&nbsp; `2x`<br><sub>エッジとリアルタイム · arXiv 2612.29441 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators](https://arxiv.org/abs/2612.26425)**<br>`97.1%`&nbsp; `46%`&nbsp; `61%`<br><sub>データエンジン · arXiv 2612.26425 · 2026‑12‑16</sub> |
-| 04<br>🔵&nbsp;`R` | **[Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference](https://arxiv.org/abs/2612.29141)**<br>`93.2%`&nbsp; `147 ms`<br><sub>基盤モデル · arXiv 2612.29141 · 2026‑12‑17</sub> |
-| 05<br>🟡&nbsp;`M` | **[地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程](https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑19</sub> |
-| 06<br>🟡&nbsp;`M` | **[基座模型时代，地平线筑起技术底座](https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑19</sub> |
-| 07<br>🟢&nbsp;`O` | **[Isaac Lab v3.1.0](https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0)**<br><sub>シミュレーションと評価 · Isaac Lab releases (GitHub) · 2026‑12‑19</sub> |
+| 01<br>🔵&nbsp;`R` | **[EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)**<br>`100,000 hours`&nbsp; `58.56%`&nbsp; `87.08%`<br><sub>シミュレーションと評価 · arXiv 2612.29351 · 2026‑12‑17</sub> |
+| 02<br>🔵&nbsp;`R` | **[DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140)**<br>`2.63%`&nbsp; `156 ms`<br><sub>シミュレーションと評価 · arXiv 2612.28140 · 2026‑12‑17</sub> |
+| 03<br>🔵&nbsp;`R` | **[GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160)**<br>`90%`<br><sub>システムとオーケストレーション · arXiv 2612.28160 · 2026‑12‑17</sub> |
+| 04<br>🔵&nbsp;`R` | **[Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005)**<br><sub>学習と自己改善 · arXiv 2612.28005 · 2026‑12‑17</sub> |
+| 05<br>🟡&nbsp;`M` | **[大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」](https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 06<br>🟡&nbsp;`M` | **[地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就](https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 07<br>🟡&nbsp;`M` | **[对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人](https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑20</sub> |
+| 08<br>🟡&nbsp;`M` | **[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)**<br><sub>学習と自己改善 · 量子位 QbitAI · 2026‑12‑20</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–07</summary>
+<details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **PhotoDAgger** — `AI 下書き` 自己対戦に必要なシミュレータのステップ数を描画が賄えず、カメラ入力の End-to-End プランナーに活かせないチームには追う価値がある。ただし抜粋は結果の手前で切れ、数値もないため、現時点では手法の候補にとどまる。
-2. **MEO-WM** — `AI 下書き` 潜在世界モデルによるゼロショット操作計画で予測器の計算量がネックなら試す価値がある。著者は予測器 FLOPs 約 6x 削減、計算量 2x 減を自己申告しているが、FLOPs は実機上の遅延とは別物で、比較対象も抜粋にない。
-3. **Correlation Is Not Agreement** — `AI 下書き` 方策評価を実機ロールアウトから世界モデルに置き換えるなら、成功率の相関ではなく判定ごとの一致を確かめるべきだ。著者報告では世界モデルが再現できた実際の判定は 39-61%、一致率は 48-52% にとどまる。
-4. **Spec-WAM** — `AI 下書き` 反復デノイズによる応答遅れが WAM を反応的な制御ループに入れられない理由なら注目に値する。著者報告は成功率 93.2%、フィードバックから行動までの平均遅延 147 ms だが、タスクとハードウェアは抜粋に書かれていない。
-5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — `AI 下書き` 二次報道の会議記事。抜粋は地平線の技術エコシステム大会に車両と具身知能の意思決定者が集まり量産や協業を議論したと伝えるのみで、製品・価格・出荷の情報はない。調達判断は一次発表を待つべき。
-6. **基座模型时代，地平线筑起技术底座** — `AI 下書き` ページ上の数値（L2 以上の運転支援搭載乗用車の普及率 72.39%）は自動車市場の話でロボットではない。ロボット向けの機体選定には、地平線が車載で規模を持つことを示すにとどまり、具身分野の製品や出荷は読み取れない。
-7. **Isaac Lab v3.1.0** — `AI 下書き` ページにはタグとリンクしかなく、変更内容は読めない。Isaac Lab を学習・評価パイプラインに固定しているなら、更新前にリリースノートを読み、既存タスクを再実行して結果が変わらないか確かめたい。
+1. **EgoCraft** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **DAS-Sim2Real** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **GoWAM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。人手のリセットなしで長時間タスクを維持できるかに注目。
+4. **Steer, Refine, and Select** — 査読前のプレプリント。本文に閉ループ評価の結果、定量データの記載なし。学習タスクの外でも改善が保たれるかに注目。
+5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。学習タスクの外でも改善が保たれるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-20.ja.md)** · [週間まとめ ›](radar/weekly/2026-W51.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-21.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">
