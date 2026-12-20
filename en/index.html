@@ -97,7 +97,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28250" rel="noopener" target="_blank">PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Relevant if your camera-based planner cannot use self-play because rendering cannot keep up with the simulator steps it needs; the excerpt stops before any result and the page shows no figures, so treat it as an approach to watch, not evidence.</p>
 <p class="excerpt">Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…</p>
 <ul class="signals"><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29441" rel="noopener" target="_blank">MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning</a></h3>
 <p class="figure"><strong>6x</strong><span class="context">“MEO-WM achieves approximately 6x lower predictor FLOPs”</span></p><p class="chips"><span class="chip">2x</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> If predictor compute is what keeps latent world-model planning off your manipulation stack, the authors&#x27; claim of about 6x lower predictor FLOPs and 2x less predictor computation justifies a trial, but FLOPs are not latency on your hardware and the baseline isn&#x27;t shown.</p>
 <p class="excerpt">Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training.</p>
 <ul class="signals"><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26425" rel="noopener" target="_blank">Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</a></h3>
 <p class="figure"><strong>97.1%</strong><span class="context">“on real video ( 97.1% agreement with human”</span></p><p class="chips"><span class="chip">46%</span><span class="chip">61%</span><span class="chip">52%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> Before letting a world model replace real rollouts in policy selection, check verdict-by-verdict agreement, not success-rate correlation: the authors report world models reproduce only 39-61% of real verdicts, with agreement of only 48-52%, in a self-reported preprint.</p>
 <p class="excerpt">Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -145,7 +145,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29141" rel="noopener" target="_blank">Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference</a></h3>
 <p class="figure"><strong>93.2%</strong><span class="context">“it reaches 93.2% success at a”</span></p><p class="chips"><span class="chip">147 ms</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> For teams keeping world-action models out of reactive control because iterative denoising delays each response, the authors report 93.2% success with a mean feedback-to-action latency of 147 ms; the excerpt names neither task nor hardware, so measure on your own loop.</p>
 <p class="excerpt">World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -160,7 +160,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html" rel="noopener" target="_blank">地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> A secondary conference report: the excerpt says Horizon&#x27;s ecosystem conference drew carmakers and embodied-AI decision-makers to discuss mass production, but names no product, price or shipment, so for sourcing decisions wait for Horizon&#x27;s own announcement.</p>
 <p class="excerpt">12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -175,7 +175,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html" rel="noopener" target="_blank">基座模型时代，地平线筑起技术底座</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> The figure on the page, a 72.39% penetration of L2-and-above driver assistance in Chinese passenger cars, describes the car market, not robots; for robot hardware choices it shows Horizon&#x27;s automotive volume base at most, and nothing about embodied products or deliveries.</p>
 <p class="excerpt">近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。</p>
 <ul class="signals"><li>quantitative results</li><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -190,7 +190,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0" rel="noopener" target="_blank">Isaac Lab v3.1.0</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> The page carries only the tag and a link, no change notes, so if Isaac Lab is pinned in your training or evaluation pipeline, read the release notes and rerun your existing tasks before upgrading.</p>
 <footer>
 <span class="source">Isaac Lab releases (GitHub) · 2026-12-19</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.en.html" data-text="Physical AI Radar 2026-12-20: Isaac Lab v3.1.0" data-done="Link copied">Share</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+Radar+2026-12-20%3A+Isaac+Lab+v3.1.0&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-20.en.html" rel="noopener" target="_blank">Post on X</a></span>

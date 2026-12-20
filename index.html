@@ -97,7 +97,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28250" rel="noopener" target="_blank">PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果你的端到端相机规划器卡在“自博弈要的仿真步数远超可渲染规模”上，这篇值得跟进；但页面摘录在结果之前就截断了，也没有任何数字，暂时只能当作思路，不能当作证据。</p>
 <p class="excerpt">Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…</p>
 <ul class="signals"><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29441" rel="noopener" target="_blank">MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning</a></h3>
 <p class="figure"><strong>6x</strong><span class="context">“MEO-WM achieves approximately 6x lower predictor FLOPs”</span></p><p class="chips"><span class="chip">2x</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 若潜空间世界模型做零样本操作规划时算力是瓶颈，作者自报预测器 FLOPs 降低约 6x、计算量减半（2x），值得试；但 FLOPs 不等于你目标硬件上的实际延迟，摘录也没写比较对象。</p>
 <p class="excerpt">Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training.</p>
 <ul class="signals"><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26425" rel="noopener" target="_blank">Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</a></h3>
 <p class="figure"><strong>97.1%</strong><span class="context">“on real video ( 97.1% agreement with human”</span></p><p class="chips"><span class="chip">46%</span><span class="chip">61%</span><span class="chip">52%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 用世界模型代替真机 rollout 来筛策略的团队，别只看成功率相关性：作者自报世界模型只复现了 39-61% 的真实判定，一致率仅 48-52%；上线前应按单个策略逐条对照真机结果。</p>
 <p class="excerpt">Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -145,7 +145,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29141" rel="noopener" target="_blank">Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference</a></h3>
 <p class="figure"><strong>93.2%</strong><span class="context">“it reaches 93.2% success at a”</span></p><p class="chips"><span class="chip">147 ms</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 世界动作模型因迭代去噪而对新观测反应慢，若这是你不敢把它放进反应式控制回路的原因，可以关注：作者自报成功率 93.2%、平均反馈到动作延迟 147 ms，摘录未写任务与硬件。</p>
 <p class="excerpt">World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -160,7 +160,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html" rel="noopener" target="_blank">地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 二手会议报道：摘录只说地平线生态大会请来了整车与具身智能领域的决策者，讨论量产与生态，没有产品、价格或出货信息；选型时把它当作地平线面向机器人的信号，等一手公告再定。</p>
 <p class="excerpt">12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -175,7 +175,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html" rel="noopener" target="_blank">基座模型时代，地平线筑起技术底座</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文给出了量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 页面上的数字（L2 级及以上智驾乘用车渗透率 72.39%）讲的是汽车市场，不是机器人；对机器人硬件选型，它最多说明地平线在车端有量，具身方向的产品与交付这里看不到。</p>
 <p class="excerpt">近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。</p>
 <ul class="signals"><li>含量化指标</li><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -190,7 +190,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0" rel="noopener" target="_blank">Isaac Lab v3.1.0</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 页面只有版本号和发布链接，看不到变更内容；把 Isaac Lab 固定在训练或评测流水线里的团队，升级前先读发布说明，并重跑现有任务确认结果不变。</p>
 <footer>
 <span class="source">Isaac Lab releases (GitHub) · 2026-12-19</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.zh.html" data-text="Physical AI 前沿雷达 2026-12-20：Isaac Lab v3.1.0" data-done="链接已复制">分享</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+%E5%89%8D%E6%B2%BF%E9%9B%B7%E8%BE%BE+2026-12-20%EF%BC%9AIsaac+Lab+v3.1.0&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-20.zh.html" rel="noopener" target="_blank">发到 X</a></span>

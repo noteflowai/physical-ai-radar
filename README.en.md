@@ -78,13 +78,13 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–07</summary>
 
-1. **PhotoDAgger** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-2. **MEO-WM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
-3. **Correlation Is Not Agreement** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors' own robot.
-4. **Spec-WAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-6. **基座模型时代，地平线筑起技术底座** — Secondary report, so check the primary source before citing; the text gives figures. Watch price, availability and who is shipping it in volume.
-7. **Isaac Lab v3.1.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+1. **PhotoDAgger** — `AI draft` Relevant if your camera-based planner cannot use self-play because rendering cannot keep up with the simulator steps it needs; the excerpt stops before any result and the page shows no figures, so treat it as an approach to watch, not evidence.
+2. **MEO-WM** — `AI draft` If predictor compute is what keeps latent world-model planning off your manipulation stack, the authors' claim of about 6x lower predictor FLOPs and 2x less predictor computation justifies a trial, but FLOPs are not latency on your hardware and the baseline isn't shown.
+3. **Correlation Is Not Agreement** — `AI draft` Before letting a world model replace real rollouts in policy selection, check verdict-by-verdict agreement, not success-rate correlation: the authors report world models reproduce only 39-61% of real verdicts, with agreement of only 48-52%, in a self-reported preprint.
+4. **Spec-WAM** — `AI draft` For teams keeping world-action models out of reactive control because iterative denoising delays each response, the authors report 93.2% success with a mean feedback-to-action latency of 147 ms; the excerpt names neither task nor hardware, so measure on your own loop.
+5. **地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程** — `AI draft` A secondary conference report: the excerpt says Horizon's ecosystem conference drew carmakers and embodied-AI decision-makers to discuss mass production, but names no product, price or shipment, so for sourcing decisions wait for Horizon's own announcement.
+6. **基座模型时代，地平线筑起技术底座** — `AI draft` The figure on the page, a 72.39% penetration of L2-and-above driver assistance in Chinese passenger cars, describes the car market, not robots; for robot hardware choices it shows Horizon's automotive volume base at most, and nothing about embodied products or deliveries.
+7. **Isaac Lab v3.1.0** — `AI draft` The page carries only the tag and a link, no change notes, so if Isaac Lab is pinned in your training or evaluation pipeline, read the release notes and rerun your existing tasks before upgrading.
 
 </details>
 

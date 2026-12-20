@@ -97,7 +97,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28250" rel="noopener" target="_blank">PhotoDAgger: On-Policy Distillation of Self-Play Driving Policies into End-to-End Planners via Render-to-Photo Feature Translation</a></h3>
-<p class="why">査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 自己対戦に必要なシミュレータのステップ数を描画が賄えず、カメラ入力の End-to-End プランナーに活かせないチームには追う価値がある。ただし抜粋は結果の手前で切れ、数値もないため、現時点では手法の候補にとどまる。</p>
 <p class="excerpt">Self-play reinforcement learning on vectorised state yields driving policies that are robust in closed loop, but it needs far more simulator steps than can be rendered at scale, so end-to-end models that drive from camera images cannot…</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29441" rel="noopener" target="_blank">MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning</a></h3>
 <p class="figure"><strong>6x</strong><span class="context">“MEO-WM achieves approximately 6x lower predictor FLOPs”</span></p><p class="chips"><span class="chip">2x</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 潜在世界モデルによるゼロショット操作計画で予測器の計算量がネックなら試す価値がある。著者は予測器 FLOPs 約 6x 削減、計算量 2x 減を自己申告しているが、FLOPs は実機上の遅延とは別物で、比較対象も抜粋にない。</p>
 <p class="excerpt">Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training.</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.26425" rel="noopener" target="_blank">Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators</a></h3>
 <p class="figure"><strong>97.1%</strong><span class="context">“on real video ( 97.1% agreement with human”</span></p><p class="chips"><span class="chip">46%</span><span class="chip">61%</span><span class="chip">52%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 方策評価を実機ロールアウトから世界モデルに置き換えるなら、成功率の相関ではなく判定ごとの一致を確かめるべきだ。著者報告では世界モデルが再現できた実際の判定は 39-61%、一致率は 48-52% にとどまる。</p>
 <p class="excerpt">Action-conditioned world models are increasingly used to evaluate robot policies without real rollouts, and recent systems report near-perfect correlation between imagined and real success rates.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -145,7 +145,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29141" rel="noopener" target="_blank">Spec-WAM: Efficient World-Action Models with Feedback-Grounded Speculative Inference</a></h3>
 <p class="figure"><strong>93.2%</strong><span class="context">“it reaches 93.2% success at a”</span></p><p class="chips"><span class="chip">147 ms</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 反復デノイズによる応答遅れが WAM を反応的な制御ループに入れられない理由なら注目に値する。著者報告は成功率 93.2%、フィードバックから行動までの平均遅延 147 ms だが、タスクとハードウェアは抜粋に書かれていない。</p>
 <p class="excerpt">World-action models (WAMs) generate robot actions from video-generation priors, but their iterative denoising delays every response to a new observation.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -160,7 +160,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html" rel="noopener" target="_blank">地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 二次報道の会議記事。抜粋は地平線の技術エコシステム大会に車両と具身知能の意思決定者が集まり量産や協業を議論したと伝えるのみで、製品・価格・出荷の情報はない。調達判断は一次発表を待つべき。</p>
 <p class="excerpt">12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -175,7 +175,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html" rel="noopener" target="_blank">基座模型时代，地平线筑起技术底座</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データあり。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ページ上の数値（L2 以上の運転支援搭載乗用車の普及率 72.39%）は自動車市場の話でロボットではない。ロボット向けの機体選定には、地平線が車載で規模を持つことを示すにとどまり、具身分野の製品や出荷は読み取れない。</p>
 <p class="excerpt">近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。</p>
 <ul class="signals"><li>定量結果あり</li><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -190,7 +190,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://github.com/isaac-sim/IsaacLab/releases/tag/v3.1.0" rel="noopener" target="_blank">Isaac Lab v3.1.0</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ページにはタグとリンクしかなく、変更内容は読めない。Isaac Lab を学習・評価パイプラインに固定しているなら、更新前にリリースノートを読み、既存タスクを再実行して結果が変わらないか確かめたい。</p>
 <footer>
 <span class="source">Isaac Lab releases (GitHub) · 2026-12-19</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-20.ja.html" data-text="Physical AI レーダー 2026-12-20：Isaac Lab v3.1.0" data-done="リンクをコピーしました">共有</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC+2026-12-20%EF%BC%9AIsaac+Lab+v3.1.0&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-20.ja.html" rel="noopener" target="_blank">X に投稿</a></span>
