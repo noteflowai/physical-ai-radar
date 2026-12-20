@@ -1,0 +1,53 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-20",
+  "generated": "2026-12-20 13:39 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.28250": {
+      "zh": "如果你的端到端相机规划器卡在“自博弈要的仿真步数远超可渲染规模”上，这篇值得跟进；但页面摘录在结果之前就截断了，也没有任何数字，暂时只能当作思路，不能当作证据。",
+      "en": "Relevant if your camera-based planner cannot use self-play because rendering cannot keep up with the simulator steps it needs; the excerpt stops before any result and the page shows no figures, so treat it as an approach to watch, not evidence.",
+      "ja": "自己対戦に必要なシミュレータのステップ数を描画が賄えず、カメラ入力の End-to-End プランナーに活かせないチームには追う価値がある。ただし抜粋は結果の手前で切れ、数値もないため、現時点では手法の候補にとどまる。"
+    },
+    "https://arxiv.org/abs/2612.29441": {
+      "zh": "若潜空间世界模型做零样本操作规划时算力是瓶颈，作者自报预测器 FLOPs 降低约 6x、计算量减半（2x），值得试；但 FLOPs 不等于你目标硬件上的实际延迟，摘录也没写比较对象。",
+      "en": "If predictor compute is what keeps latent world-model planning off your manipulation stack, the authors' claim of about 6x lower predictor FLOPs and 2x less predictor computation justifies a trial, but FLOPs are not latency on your hardware and the baseline isn't shown.",
+      "ja": "潜在世界モデルによるゼロショット操作計画で予測器の計算量がネックなら試す価値がある。著者は予測器 FLOPs 約 6x 削減、計算量 2x 減を自己申告しているが、FLOPs は実機上の遅延とは別物で、比較対象も抜粋にない。"
+    },
+    "https://arxiv.org/abs/2612.26425": {
+      "zh": "用世界模型代替真机 rollout 来筛策略的团队，别只看成功率相关性：作者自报世界模型只复现了 39-61% 的真实判定，一致率仅 48-52%；上线前应按单个策略逐条对照真机结果。",
+      "en": "Before letting a world model replace real rollouts in policy selection, check verdict-by-verdict agreement, not success-rate correlation: the authors report world models reproduce only 39-61% of real verdicts, with agreement of only 48-52%, in a self-reported preprint.",
+      "ja": "方策評価を実機ロールアウトから世界モデルに置き換えるなら、成功率の相関ではなく判定ごとの一致を確かめるべきだ。著者報告では世界モデルが再現できた実際の判定は 39-61%、一致率は 48-52% にとどまる。"
+    },
+    "https://arxiv.org/abs/2612.29141": {
+      "zh": "世界动作模型因迭代去噪而对新观测反应慢，若这是你不敢把它放进反应式控制回路的原因，可以关注：作者自报成功率 93.2%、平均反馈到动作延迟 147 ms，摘录未写任务与硬件。",
+      "en": "For teams keeping world-action models out of reactive control because iterative denoising delays each response, the authors report 93.2% success with a mean feedback-to-action latency of 147 ms; the excerpt names neither task nor hardware, so measure on your own loop.",
+      "ja": "反復デノイズによる応答遅れが WAM を反応的な制御ループに入れられない理由なら注目に値する。著者報告は成功率 93.2%、フィードバックから行動までの平均遅延 147 ms だが、タスクとハードウェアは抜粋に書かれていない。"
+    },
+    "https://www.leiphone.com/category/industrynews/3p4rbvy9wxtnn28z.html": {
+      "zh": "二手会议报道：摘录只说地平线生态大会请来了整车与具身智能领域的决策者，讨论量产与生态，没有产品、价格或出货信息；选型时把它当作地平线面向机器人的信号，等一手公告再定。",
+      "en": "A secondary conference report: the excerpt says Horizon's ecosystem conference drew carmakers and embodied-AI decision-makers to discuss mass production, but names no product, price or shipment, so for sourcing decisions wait for Horizon's own announcement.",
+      "ja": "二次報道の会議記事。抜粋は地平線の技術エコシステム大会に車両と具身知能の意思決定者が集まり量産や協業を議論したと伝えるのみで、製品・価格・出荷の情報はない。調達判断は一次発表を待つべき。"
+    },
+    "https://www.leiphone.com/category/transportation/8mi5vftnh6qashqj.html": {
+      "zh": "页面上的数字（L2 级及以上智驾乘用车渗透率 72.39%）讲的是汽车市场，不是机器人；对机器人硬件选型，它最多说明地平线在车端有量，具身方向的产品与交付这里看不到。",
+      "en": "The figure on the page, a 72.39% penetration of L2-and-above driver assistance in Chinese passenger cars, describes the car market, not robots; for robot hardware choices it shows Horizon's automotive volume base at most, and nothing about embodied products or deliveries.",
+      "ja": "ページ上の数値（L2 以上の運転支援搭載乗用車の普及率 72.39%）は自動車市場の話でロボットではない。ロボット向けの機体選定には、地平線が車載で規模を持つことを示すにとどまり、具身分野の製品や出荷は読み取れない。"
+    },
+    "https://github.com/isaac-sim/isaaclab/releases/tag/v3.1.0": {
+      "zh": "页面只有版本号和发布链接，看不到变更内容；把 Isaac Lab 固定在训练或评测流水线里的团队，升级前先读发布说明，并重跑现有任务确认结果不变。",
+      "en": "The page carries only the tag and a link, no change notes, so if Isaac Lab is pinned in your training or evaluation pipeline, read the release notes and rerun your existing tasks before upgrading.",
+      "ja": "ページにはタグとリンクしかなく、変更内容は読めない。Isaac Lab を学習・評価パイプラインに固定しているなら、更新前にリリースノートを読み、既存タスクを再実行して結果が変わらないか確かめたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
