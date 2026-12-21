@@ -5,6 +5,17 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when a promptfoo output's top-level config is not an object instead of crashing</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.12/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.12/</guid>
+      <description>For promptfoo outputs, evalarc diff and load_results now reject a top-level config that is truthy but not a JSON object, such as a non-empty string, a non-empty array or a non-zero number. load_results raises ValueError with a message that names the field and its JSON type: "promptfoo output field config must be an object (got string): the run description cannot be read. Re-export with promptfoo eval --output instead of editing results." The type word is string, array, number or boolean. The CLI prints this message with the evalarc: prefix and exits 2.
+
+A falsy config (missing, null, {}, [], "", 0, false) still means no config, and identity.description is None. An object config still supplies identity.description. The new check runs after the row, promptIdx, duplicate and stats checks, so a row-level defect such as a malformed vars is still reported first. The change also adds a paragraph to docs/ci-gate.md and a focused test, tests/test_feature_e41f7eb4f9db.py.
+
+The controller ran the checks; I ran nothing. Against base b69fd84, the new test had 6 failures and 10 passes. The 3 load_results cases raised AttributeError at results_diff.py:904. The 3 CLI cases already exited 2 but printed only an internal message, for example "evalarc: 'str' object has no attribute 'get'". On candidate 9230974, every check exited 0: the focused test, the full pytest suite, ruff check, ruff format --check, scripts/build_site.py and scripts/check_site.cjs.</description>
+      <pubDate>Mon, 21 Dec 2026 18:34:36 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when an Inspect log's results.scores[i].metrics is not an object instead of crashing</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.11/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.11/</guid>
