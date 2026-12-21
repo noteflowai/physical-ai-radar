@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -12249,6 +12249,148 @@
       "signals": [],
       "numbers": [],
       "excerpt": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。"
+    },
+    {
+      "id": "arxiv:2612.30179",
+      "date": "2026-12-22",
+      "published": "2026-12-18",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.30179",
+      "title": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
+      "url": "https://arxiv.org/abs/2612.30179",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "200 Hz"
+      ],
+      "excerpt": "CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence."
+    },
+    {
+      "id": "arxiv:2612.30630",
+      "date": "2026-12-22",
+      "published": "2026-12-18",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.30630",
+      "title": "Solis: Streaming Unified World Models for Robotic Interaction",
+      "url": "https://arxiv.org/abs/2612.30630",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "98.4%",
+        "2.0 tasks",
+        "88.94%",
+        "87.60%"
+      ],
+      "excerpt": "Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…"
+    },
+    {
+      "id": "arxiv:2612.30215",
+      "date": "2026-12-22",
+      "published": "2026-12-18",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "url": "https://arxiv.org/abs/2612.30215",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "83.4%",
+        "42.7%",
+        "79.2%",
+        "81.7%"
+      ],
+      "excerpt": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…"
+    },
+    {
+      "id": "huggingface-blog:d7185ea5b9e1",
+      "date": "2026-12-22",
+      "published": "2026-12-21",
+      "lane": "edge",
+      "evidence": "O",
+      "source_id": "huggingface-blog",
+      "publisher": "Hugging Face Blog",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "signals": [],
+      "numbers": [],
+      "excerpt": ""
+    },
+    {
+      "id": "leiphone:e98f6c7b5f60",
+      "date": "2026-12-22",
+      "published": "2026-12-21",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
+      "url": "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。"
+    },
+    {
+      "id": "ieee-spectrum-robotics:494bdafcab5c",
+      "date": "2026-12-22",
+      "published": "2026-12-18",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "ieee-spectrum-robotics",
+      "publisher": "IEEE Spectrum Robotics",
+      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "signals": [
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis."
+    },
+    {
+      "id": "leiphone:e4a512b8661d",
+      "date": "2026-12-22",
+      "published": "2026-12-21",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "智驾再不收费，这个行业就快撑不住了",
+      "url": "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html",
+      "signals": [
+        "industry_event",
+        "press_release"
+      ],
+      "numbers": [],
+      "excerpt": "特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。"
+    },
+    {
+      "id": "leiphone:f3534a59484e",
+      "date": "2026-12-22",
+      "published": "2026-12-21",
+      "lane": "data",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+      "url": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。"
     }
   ]
 }

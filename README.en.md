@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-21
+### Today's radar · 2026-12-22
 
-`Generated: 2026-12-20 23:40 UTC` ｜ `Window: papers 2026-12-17 → 2026-12-21 · posts 2026-11-21 → 2026-12-21 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-21 23:40 UTC` ｜ `Window: papers 2026-12-18 → 2026-12-22 · posts 2026-11-22 → 2026-12-22 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)**<br>`100,000 hours`&nbsp; `58.56%`&nbsp; `87.08%`<br><sub>Simulation & evaluation · arXiv 2612.29351 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140)**<br>`2.63%`&nbsp; `156 ms`<br><sub>Simulation & evaluation · arXiv 2612.28140 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160)**<br>`90%`<br><sub>Systems & orchestration · arXiv 2612.28160 · 2026‑12‑17</sub> |
-| 04<br>🔵&nbsp;`R` | **[Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005)**<br><sub>Training & self-improvement · arXiv 2612.28005 · 2026‑12‑17</sub> |
-| 05<br>🟡&nbsp;`M` | **[大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」](https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 06<br>🟡&nbsp;`M` | **[地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就](https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 07<br>🟡&nbsp;`M` | **[对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人](https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 08<br>🟡&nbsp;`M` | **[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)**<br><sub>Training & self-improvement · 量子位 QbitAI · 2026‑12‑20</sub> |
+| 01<br>🔵&nbsp;`R` | **[CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](https://arxiv.org/abs/2612.30179)**<br>`200 Hz`<br><sub>Simulation & evaluation · arXiv 2612.30179 · 2026‑12‑18</sub> |
+| 02<br>🔵&nbsp;`R` | **[Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630)**<br>`98.4%`&nbsp; `2.0 tasks`&nbsp; `88.94%`<br><sub>Simulation & evaluation · arXiv 2612.30630 · 2026‑12‑18</sub> |
+| 03<br>🔵&nbsp;`R` | **[WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://arxiv.org/abs/2612.30215)**<br>`83.4%`&nbsp; `42.7%`&nbsp; `79.2%`<br><sub>Training & self-improvement · arXiv 2612.30215 · 2026‑12‑18</sub> |
+| 04<br>🟢&nbsp;`O` | **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)**<br><sub>Edge & real-time · Hugging Face Blog · 2026‑12‑21</sub> |
+| 05<br>🟡&nbsp;`M` | **[对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？](https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 06<br>🟡&nbsp;`M` | **[Video Friday: All Terrain Quadruped Rocks Arms](https://spectrum.ieee.org/video-friday-quadruped-robot-arms)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑18</sub> |
+| 07<br>🟡&nbsp;`M` | **[智驾再不收费，这个行业就快撑不住了](https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 08<br>🟡&nbsp;`M` | **[全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业](https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑21</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **EgoCraft** — `AI draft` Worth weighing if you are deciding whether egocentric human video can replace some teleoperation: the authors report 58.56% average success on RoboCasa365 and 87.08% on RoboCasa GR1, while the page flags real-robot experiments without showing a real-robot figure.
-2. **DAS-Sim2Real** — `AI draft` For legged-robot teams training RL on low-stiffness series elastic actuators, decoupled actuator and spring modelling may be worth testing; the authors report normalized RMS differences of 0.76–2.63%, but the excerpt cuts off what is compared and mentions no real-robot result.
-3. **GoWAM** — `AI draft` Teams evaluating world action models, which predict future frames and actions together, should track this; the authors report 90% overall success with real-robot and closed-loop experiments flagged, but the page names neither the tasks nor a baseline, so don't switch architectures on it.
-4. **Steer, Refine, and Select** — `AI draft` If supervised fine-tuning is capped by how many demonstrations you can afford, adapting a pretrained generative policy with online RL is a direction to schedule; the page flags real-robot experiments but shows no figures or closed-loop results, so treat it as an idea for now.
-5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — `AI draft` Teams building on Physical Intelligence's models should note the π₁ release, but this is a secondary report with no technical detail or evaluation figures on the page; wait for PI's own release material before changing your base-model choice.
-6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — `AI draft` This is a speech from 地平线's partner ecosystem conference, and the visible excerpt is only the opening greeting, with no product, price or supply detail, so it does not yet justify changing any sourcing decision.
-7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — `AI draft` The interview frames self-driving and household robots as one problem, how a model keeps learning in the physical world; with no figures or data-pipeline detail on the page, read it for 补天石's positioning rather than as technical evidence.
-8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — `AI draft` Humanoid teams working on whole-body control should watch UBTech applying recursive self-improvement at that layer, but this is a secondary report with no figures or test conditions on the page; decide on following it from the primary technical material.
+1. **CyberStudio** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+2. **Solis** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+3. **WorldWalker** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the gain holds outside the training tasks.
+4. **From Prompt to Action** — First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+5. **对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+6. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+7. **智驾再不收费，这个行业就快撑不住了** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+8. **全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-21.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-22.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

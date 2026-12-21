@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-21
+### 本日のレーダー · 2026-12-22
 
-`生成時刻: 2026-12-20 23:40 UTC` ｜ `対象期間: 論文 2026-12-17 → 2026-12-21 · ブログ・報道 2026-11-21 → 2026-12-21 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-21 23:40 UTC` ｜ `対象期間: 論文 2026-12-18 → 2026-12-22 · ブログ・報道 2026-11-22 → 2026-12-22 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)**<br>`100,000 hours`&nbsp; `58.56%`&nbsp; `87.08%`<br><sub>シミュレーションと評価 · arXiv 2612.29351 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140)**<br>`2.63%`&nbsp; `156 ms`<br><sub>シミュレーションと評価 · arXiv 2612.28140 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160)**<br>`90%`<br><sub>システムとオーケストレーション · arXiv 2612.28160 · 2026‑12‑17</sub> |
-| 04<br>🔵&nbsp;`R` | **[Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005)**<br><sub>学習と自己改善 · arXiv 2612.28005 · 2026‑12‑17</sub> |
-| 05<br>🟡&nbsp;`M` | **[大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」](https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 06<br>🟡&nbsp;`M` | **[地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就](https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 07<br>🟡&nbsp;`M` | **[对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人](https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 08<br>🟡&nbsp;`M` | **[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)**<br><sub>学習と自己改善 · 量子位 QbitAI · 2026‑12‑20</sub> |
+| 01<br>🔵&nbsp;`R` | **[CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](https://arxiv.org/abs/2612.30179)**<br>`200 Hz`<br><sub>シミュレーションと評価 · arXiv 2612.30179 · 2026‑12‑18</sub> |
+| 02<br>🔵&nbsp;`R` | **[Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630)**<br>`98.4%`&nbsp; `2.0 tasks`&nbsp; `88.94%`<br><sub>シミュレーションと評価 · arXiv 2612.30630 · 2026‑12‑18</sub> |
+| 03<br>🔵&nbsp;`R` | **[WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://arxiv.org/abs/2612.30215)**<br>`83.4%`&nbsp; `42.7%`&nbsp; `79.2%`<br><sub>学習と自己改善 · arXiv 2612.30215 · 2026‑12‑18</sub> |
+| 04<br>🟢&nbsp;`O` | **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)**<br><sub>エッジとリアルタイム · Hugging Face Blog · 2026‑12‑21</sub> |
+| 05<br>🟡&nbsp;`M` | **[对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？](https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html)**<br><sub>エッジとリアルタイム · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 06<br>🟡&nbsp;`M` | **[Video Friday: All Terrain Quadruped Rocks Arms](https://spectrum.ieee.org/video-friday-quadruped-robot-arms)**<br><sub>ハードウェアとサプライチェーン · IEEE Spectrum Robotics · 2026‑12‑18</sub> |
+| 07<br>🟡&nbsp;`M` | **[智驾再不收费，这个行业就快撑不住了](https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 08<br>🟡&nbsp;`M` | **[全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业](https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html)**<br><sub>データエンジン · 雷峰网 Leiphone · 2026‑12‑21</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **EgoCraft** — `AI 下書き` 遠隔操作データの一部を一人称人間動画の事前学習で置き換えるか検討中なら参考になる。著者申告で RoboCasa365 平均 58.56%、RoboCasa GR1 で 87.08%。実機実験ありとされるが、実機の数値はページにない。
-2. **DAS-Sim2Real** — `AI 下書き` 低剛性の直列弾性アクチュエータを積む脚ロボットで RL を回すなら、アクチュエータとばねを分けたモデル化は試す価値がある。正規化 RMS 差 0.76–2.63% は自己申告で、比較対象は抜粋で切れ、実機結果の記載もない。
-3. **GoWAM** — `AI 下書き` 映像の将来予測と行動を同時に出す世界行動モデルを操作方策に検討しているなら追う価値がある。著者申告の総合成功率 90%、実機・閉ループ実験ありとされるが、タスクも比較対象もページにないため、構成変更の根拠にはまだ弱い。
-4. **Steer, Refine, and Select** — `AI 下書き` 教示データの収集コストで教師ありファインチューニングが頭打ちなら、事前学習済み生成方策をオンライン RL で適応させる方向は検討に値する。実機実験ありとされるが、数値も閉ループ結果もページになく、現時点では着想どまり。
-5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — `AI 下書き` Physical Intelligence のモデルを土台にしているチームは π₁ の発表に注意すべきだが、二次報道でページには技術的な詳細も評価数値もない。基盤モデルの選定を変えるのは PI 自身の公開資料を見てからでよい。
-6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — `AI 下書き` 地平线のエコシステム大会での講演で、ページの抜粋は冒頭のあいさつのみ。製品、価格、供給に関する情報は見えず、調達や選定の判断を変える材料にはまだならない。
-7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — `AI 下書き` インタビューは自動運転と家事ロボットを「物理世界でモデルが学び続ける」という同じ課題として語る。ページに数値もデータ基盤の詳細もなく、補天石の立ち位置を知る材料であって、技術的根拠にはならない。
-8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — `AI 下書き` ヒューマノイドの全身制御に取り組むチームは、優必選が再帰的自己改善をこの層に持ち込む点に注目したい。ただし二次報道で、ページに数値も実験条件もない。追随するかは一次の技術資料を見て決めたい。
+1. **CyberStudio** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+2. **Solis** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **WorldWalker** — 査読前のプレプリント。本文に実機での結果の記載なし。学習タスクの外でも改善が保たれるかに注目。
+4. **From Prompt to Action** — 当事者による一次発表。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+5. **对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+6. **Video Friday** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+7. **智驾再不收费，这个行业就快撑不住了** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+8. **全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-21.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-22.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

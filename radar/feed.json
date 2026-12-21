@@ -13,6 +13,308 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.30179",
+      "url": "https://arxiv.org/abs/2612.30179",
+      "title": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.30179 · 2026-12-18<br><b>Key numbers</b>: 200 Hz<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.30179 · 2026-12-18\nKey numbers: 200 Hz\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nCUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence.\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence.",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.30179"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "arxiv:2612.30179",
+        "url": "https://arxiv.org/abs/2612.30179",
+        "title": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
+        "publisher": "arXiv 2612.30179",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-18",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [
+          "200 Hz"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot",
+          "latency"
+        ],
+        "excerpt": "CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.30630",
+      "url": "https://arxiv.org/abs/2612.30630",
+      "title": "Solis: Streaming Unified World Models for Robotic Interaction",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.30630 · 2026-12-18<br><b>Key numbers</b>: 98.4% · 2.0 tasks · 88.94% · 87.60%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.30630 · 2026-12-18\nKey numbers: 98.4% · 2.0 tasks · 88.94% · 87.60%\nSignals: quantitative results · closed-loop success reported\n\nRobotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.30630"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "arxiv:2612.30630",
+        "url": "https://arxiv.org/abs/2612.30630",
+        "title": "Solis: Streaming Unified World Models for Robotic Interaction",
+        "publisher": "arXiv 2612.30630",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-18",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [
+          "98.4%",
+          "2.0 tasks",
+          "88.94%",
+          "87.60%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop"
+        ],
+        "excerpt": "Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.30215",
+      "url": "https://arxiv.org/abs/2612.30215",
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.30215 · 2026-12-18<br><b>Key numbers</b>: 83.4% · 42.7% · 79.2% · 81.7%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2612.30215 · 2026-12-18\nKey numbers: 83.4% · 42.7% · 79.2% · 81.7%\nSignals: quantitative results · closed-loop success reported\n\nRecent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.30215"
+        }
+      ],
+      "tags": [
+        "Training & self-improvement (RL / post-training)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "arxiv:2612.30215",
+        "url": "https://arxiv.org/abs/2612.30215",
+        "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+        "publisher": "arXiv 2612.30215",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "training",
+        "published": "2026-12-18",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [
+          "83.4%",
+          "42.7%",
+          "79.2%",
+          "81.7%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop"
+        ],
+        "excerpt": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:huggingface-blog:d7185ea5b9e1",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [O]<br><b>Source</b>: Hugging Face Blog · 2026-12-21</p>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [O]\nSource: Hugging Face Blog · 2026-12-21\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "Hugging Face Blog"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[O]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "huggingface-blog:d7185ea5b9e1",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "publisher": "Hugging Face Blog",
+        "source_id": "huggingface-blog",
+        "evidence": "O",
+        "lane": "edge",
+        "published": "2026-12-21",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": ""
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:e98f6c7b5f60",
+      "url": "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+      "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-21<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-21\nSignals: industry event (funding, M&A, listing, production, policy)\n\n同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "leiphone:e98f6c7b5f60",
+        "url": "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+        "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "edge",
+        "published": "2026-12-21",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "industry_event"
+        ],
+        "excerpt": "同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:494bdafcab5c",
+      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: IEEE Spectrum Robotics · 2026-12-18<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: IEEE Spectrum Robotics · 2026-12-18\nSignals: real-robot experiments\n\nMeet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis.\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis.",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "IEEE Spectrum Robotics"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "ieee-spectrum-robotics:494bdafcab5c",
+        "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+        "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+        "publisher": "IEEE Spectrum Robotics",
+        "source_id": "ieee-spectrum-robotics",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-18",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "real_robot"
+        ],
+        "excerpt": "Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:e4a512b8661d",
+      "url": "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html",
+      "title": "智驾再不收费，这个行业就快撑不住了",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-21<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy) · press release</p>\n<blockquote>特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-21\nSignals: industry event (funding, M&A, listing, production, policy) · press release\n\n特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "leiphone:e4a512b8661d",
+        "url": "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html",
+        "title": "智驾再不收费，这个行业就快撑不住了",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-21",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "industry_event",
+          "press_release"
+        ],
+        "excerpt": "特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:f3534a59484e",
+      "url": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+      "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-21</p>\n<blockquote>当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html\">Full radar for 2026-12-22</a></p>",
+      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-21\n\n当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。\n\nFull radar for 2026-12-22: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html",
+      "summary": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。",
+      "date_published": "2026-12-21T23:40:00Z",
+      "authors": [
+        {
+          "name": "雷峰网 Leiphone"
+        }
+      ],
+      "tags": [
+        "Data engine (collection / curation / scaling)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-22",
+        "id": "leiphone:f3534a59484e",
+        "url": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
+        "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
+        "publisher": "雷峰网 Leiphone",
+        "source_id": "leiphone",
+        "evidence": "M",
+        "lane": "data",
+        "published": "2026-12-21",
+        "radar_published": "2026-12-21T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。"
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.29351",
       "url": "https://arxiv.org/abs/2612.29351",
       "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
@@ -3559,316 +3861,6 @@
           "latency"
         ],
         "excerpt": "Generalist manipulation policies -- vision-language-action models (VLAs), world action models (WAMs) and, increasingly, vision-language models (VLMs) acting as policies -- are now ranked on purely simulated benchmarks."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.09895",
-      "url": "https://arxiv.org/abs/2612.09895",
-      "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
-      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.09895 · 2026-12-06<br><b>Key numbers</b>: 76.6% · 8.1% · 76.7% · 70.8%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html\">Full radar for 2026-12-09</a></p>",
-      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2612.09895 · 2026-12-06\nKey numbers: 76.6% · 8.1% · 76.7% · 70.8%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights\n\nSingle-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity.\n\nFull radar for 2026-12-09: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html",
-      "summary": "Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity.",
-      "date_published": "2026-12-08T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.09895"
-        }
-      ],
-      "tags": [
-        "Data engine (collection / curation / scaling)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-09",
-        "id": "arxiv:2612.09895",
-        "url": "https://arxiv.org/abs/2612.09895",
-        "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
-        "publisher": "arXiv 2612.09895",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "data",
-        "published": "2026-12-06",
-        "radar_published": "2026-12-08T23:40:00Z",
-        "numbers": [
-          "76.6%",
-          "8.1%",
-          "76.7%",
-          "70.8%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:8b982d5c8890",
-      "url": "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html",
-      "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-08<br><b>Key numbers</b>: 40% · 60%<br><b>Signals</b>: quantitative results · industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html\">Full radar for 2026-12-09</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-08\nKey numbers: 40% · 60%\nSignals: quantitative results · industry event (funding, M&A, listing, production, policy)\n\n人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。\n\nFull radar for 2026-12-09: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html",
-      "summary": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。",
-      "date_published": "2026-12-08T23:40:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-09",
-        "id": "leiphone:8b982d5c8890",
-        "url": "https://www.leiphone.com/category/industrynews/IKCJ5MArr0i1YTw0.html",
-        "title": "钛虎高性能关节模组 Core-1 系列：整机降本，从关节开始",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "hardware",
-        "published": "2026-12-08",
-        "radar_published": "2026-12-08T23:40:00Z",
-        "numbers": [
-          "40%",
-          "60%"
-        ],
-        "signals": [
-          "numbers",
-          "industry_event"
-        ],
-        "excerpt": "人形机器人正在从“造得出来”走向“用得起来”。全球出货量快速增长，行业进入量产爬坡期；但出货增长并不等于持续有效运营——中国信通院、清华大学等机构 10 月发布的《具身智能发展报告（2026 年）》中指出，多数落地项目仍停留在试点示范与样机验证阶段。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:8310804d165d",
-      "url": "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
-      "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-08<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html\">Full radar for 2026-12-09</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-08\nSignals: industry event (funding, M&A, listing, production, policy)\n\n近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。\n\nFull radar for 2026-12-09: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html",
-      "summary": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。",
-      "date_published": "2026-12-08T23:40:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-09",
-        "id": "leiphone:8310804d165d",
-        "url": "https://www.leiphone.com/category/industrynews/ITX8o0hU5bt0w9Ep.html",
-        "title": "马斯克说人形量产难十倍，场景原生玩家却用5个月跑完批量交付",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "hardware",
-        "published": "2026-12-08",
-        "radar_published": "2026-12-08T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "industry_event"
-        ],
-        "excerpt": "近日，马斯克在特斯拉2026年度股东大会上表示，特斯拉正在启动弗里蒙特工厂的Optimus生产线，预计2027年第四季度能够规模化生产具有较高实用价值的人形机器人，并坦言规模化制造Optimus的难度至少是设计的10倍。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:d51a89cb3688",
-      "url": "https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/",
-      "title": "Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring",
-      "content_html": "<p><b>Lane</b>: Safety, permissions &amp; compliance<br><b>Evidence</b>: [O]<br><b>Source</b>: AWS Physical AI Blog · 2026-12-08</p>\n<blockquote>In today’s competitive industrial landscape, providers of industrial machines, such as construction and mining equipment, or robots and factory machinery, look for new ways to maximize the service quality for their customers while…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html\">Full radar for 2026-12-09</a></p>",
-      "content_text": "Lane: Safety, permissions & compliance\nEvidence: [O]\nSource: AWS Physical AI Blog · 2026-12-08\n\nIn today’s competitive industrial landscape, providers of industrial machines, such as construction and mining equipment, or robots and factory machinery, look for new ways to maximize the service quality for their customers while…\n\nFull radar for 2026-12-09: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html",
-      "summary": "In today’s competitive industrial landscape, providers of industrial machines, such as construction and mining equipment, or robots and factory machinery, look for new ways to maximize the service quality for their customers while…",
-      "date_published": "2026-12-08T23:40:00Z",
-      "authors": [
-        {
-          "name": "AWS Physical AI Blog"
-        }
-      ],
-      "tags": [
-        "Safety, permissions & compliance",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-09",
-        "id": "aws-physical-ai:d51a89cb3688",
-        "url": "https://aws.amazon.com/blogs/physical-ai/aws-smart-machines-autonomous-diagnosis-for-industrial-fleets/",
-        "title": "Multimodal Physical Intelligence for AWS Smart Machines: Autonomous Diagnosis and Safety Monitoring",
-        "publisher": "AWS Physical AI Blog",
-        "source_id": "aws-physical-ai",
-        "evidence": "O",
-        "lane": "safety",
-        "published": "2026-12-08",
-        "radar_published": "2026-12-08T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "In today’s competitive industrial landscape, providers of industrial machines, such as construction and mining equipment, or robots and factory machinery, look for new ways to maximize the service quality for their customers while…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:32fe396b7239",
-      "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
-      "title": "Physical AI at AWS re:Invent 2026: the recap",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [O]<br><b>Source</b>: AWS Physical AI Blog · 2026-12-08</p>\n<blockquote>AWS re:Invent 2026 ran from November 30 to December 4 in Las Vegas, and Physical AI was on the keynote stage. Odyssey showed a world model trained on AWS Trainium3 that adapts to robot arms, humanoids and cars.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html\">Full radar for 2026-12-09</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [O]\nSource: AWS Physical AI Blog · 2026-12-08\n\nAWS re:Invent 2026 ran from November 30 to December 4 in Las Vegas, and Physical AI was on the keynote stage. Odyssey showed a world model trained on AWS Trainium3 that adapts to robot arms, humanoids and cars.\n\nFull radar for 2026-12-09: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html",
-      "summary": "AWS re:Invent 2026 ran from November 30 to December 4 in Las Vegas, and Physical AI was on the keynote stage. Odyssey showed a world model trained on AWS Trainium3 that adapts to robot arms, humanoids and cars.",
-      "date_published": "2026-12-08T23:40:00Z",
-      "authors": [
-        {
-          "name": "AWS Physical AI Blog"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-09",
-        "id": "aws-physical-ai:32fe396b7239",
-        "url": "https://aws.amazon.com/blogs/physical-ai/physical-ai-at-aws-reinvent-2026-the-recap/",
-        "title": "Physical AI at AWS re:Invent 2026: the recap",
-        "publisher": "AWS Physical AI Blog",
-        "source_id": "aws-physical-ai",
-        "evidence": "O",
-        "lane": "foundation",
-        "published": "2026-12-08",
-        "radar_published": "2026-12-08T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "AWS re:Invent 2026 ran from November 30 to December 4 in Las Vegas, and Physical AI was on the keynote stage. Odyssey showed a world model trained on AWS Trainium3 that adapts to robot arms, humanoids and cars."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:qbitai:e0a193af4ecb",
-      "url": "https://www.qbitai.com/2026/12/515914.html",
-      "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [M]<br><b>Source</b>: 量子位 QbitAI · 2026-12-08</p>\n<blockquote>OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html\">Full radar for 2026-12-09</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [M]\nSource: 量子位 QbitAI · 2026-12-08\n\nOmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide\n\nFull radar for 2026-12-09: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-09.en.html",
-      "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
-      "date_published": "2026-12-08T23:40:00Z",
-      "authors": [
-        {
-          "name": "量子位 QbitAI"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-09",
-        "id": "qbitai:e0a193af4ecb",
-        "url": "https://www.qbitai.com/2026/12/515914.html",
-        "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
-        "publisher": "量子位 QbitAI",
-        "source_id": "qbitai",
-        "evidence": "M",
-        "lane": "edge",
-        "published": "2026-12-08",
-        "radar_published": "2026-12-08T23:40:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.07734",
-      "url": "https://arxiv.org/abs/2612.07734",
-      "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.07734 · 2026-12-04<br><b>Key numbers</b>: 78.5% · 30.3% · 14.2 ms · 113.9 ms<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers</p>\n<blockquote>Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-08.en.html\">Full radar for 2026-12-08</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.07734 · 2026-12-04\nKey numbers: 78.5% · 30.3% · 14.2 ms · 113.9 ms\nSignals: quantitative results · real-robot experiments · open code or weights · latency or control-rate numbers\n\nGeneralist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer.\n\nFull radar for 2026-12-08: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-08.en.html",
-      "summary": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer.",
-      "date_published": "2026-12-07T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.07734"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-08",
-        "id": "arxiv:2612.07734",
-        "url": "https://arxiv.org/abs/2612.07734",
-        "title": "LiteVA: A Compact Task-Conditioned Vision-Action Policy for Real-Time Industrial Manipulation",
-        "publisher": "arXiv 2612.07734",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "edge",
-        "published": "2026-12-04",
-        "radar_published": "2026-12-07T23:40:00Z",
-        "numbers": [
-          "78.5%",
-          "30.3%",
-          "14.2 ms",
-          "113.9 ms"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "open_release",
-          "latency"
-        ],
-        "excerpt": "Generalist vision-language-action (VLA) models scale to billions of parameters to support open-ended language grounding and cross-task transfer."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.07204",
-      "url": "https://arxiv.org/abs/2612.07204",
-      "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
-      "content_html": "<p><b>Lane</b>: Safety, permissions &amp; compliance<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.07204 · 2026-12-04<br><b>Key numbers</b>: 89.8% · 90.5% · 42.5% · 51.4%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-08.en.html\">Full radar for 2026-12-08</a></p>",
-      "content_text": "Lane: Safety, permissions & compliance\nEvidence: [R]\nSource: arXiv 2612.07204 · 2026-12-04\nKey numbers: 89.8% · 90.5% · 42.5% · 51.4%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · latency or control-rate numbers\n\nEnd-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor…\n\nFull radar for 2026-12-08: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-08.en.html",
-      "summary": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor…",
-      "date_published": "2026-12-07T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.07204"
-        }
-      ],
-      "tags": [
-        "Safety, permissions & compliance",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-08",
-        "id": "arxiv:2612.07204",
-        "url": "https://arxiv.org/abs/2612.07204",
-        "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
-        "publisher": "arXiv 2612.07204",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "safety",
-        "published": "2026-12-04",
-        "radar_published": "2026-12-07T23:40:00Z",
-        "numbers": [
-          "89.8%",
-          "90.5%",
-          "42.5%",
-          "51.4%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "latency"
-        ],
-        "excerpt": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor…"
       }
     }
   ]

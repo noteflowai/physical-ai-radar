@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-21
+### 今日雷达 · 2026-12-22
 
-`生成时间: 2026-12-20 23:40 UTC` ｜ `统计窗口: 论文 2026-12-17 → 2026-12-21 · 博客与报道 2026-11-21 → 2026-12-21 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-21 23:40 UTC` ｜ `统计窗口: 论文 2026-12-18 → 2026-12-22 · 博客与报道 2026-11-22 → 2026-12-22 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)**<br>`100,000 hours`&nbsp; `58.56%`&nbsp; `87.08%`<br><sub>仿真与评测 · arXiv 2612.29351 · 2026‑12‑17</sub> |
-| 02<br>🔵&nbsp;`R` | **[DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators](https://arxiv.org/abs/2612.28140)**<br>`2.63%`&nbsp; `156 ms`<br><sub>仿真与评测 · arXiv 2612.28140 · 2026‑12‑17</sub> |
-| 03<br>🔵&nbsp;`R` | **[GoWAM: World Action Models with Subgoal Imagination](https://arxiv.org/abs/2612.28160)**<br>`90%`<br><sub>系统与编排 · arXiv 2612.28160 · 2026‑12‑17</sub> |
-| 04<br>🔵&nbsp;`R` | **[Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL](https://arxiv.org/abs/2612.28005)**<br><sub>训练与自我改进 · arXiv 2612.28005 · 2026‑12‑17</sub> |
-| 05<br>🟡&nbsp;`M` | **[大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」](https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 06<br>🟡&nbsp;`M` | **[地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就](https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 07<br>🟡&nbsp;`M` | **[对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人](https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑20</sub> |
-| 08<br>🟡&nbsp;`M` | **[从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)**<br><sub>训练与自我改进 · 量子位 QbitAI · 2026‑12‑20</sub> |
+| 01<br>🔵&nbsp;`R` | **[CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](https://arxiv.org/abs/2612.30179)**<br>`200 Hz`<br><sub>仿真与评测 · arXiv 2612.30179 · 2026‑12‑18</sub> |
+| 02<br>🔵&nbsp;`R` | **[Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630)**<br>`98.4%`&nbsp; `2.0 tasks`&nbsp; `88.94%`<br><sub>仿真与评测 · arXiv 2612.30630 · 2026‑12‑18</sub> |
+| 03<br>🔵&nbsp;`R` | **[WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://arxiv.org/abs/2612.30215)**<br>`83.4%`&nbsp; `42.7%`&nbsp; `79.2%`<br><sub>训练与自我改进 · arXiv 2612.30215 · 2026‑12‑18</sub> |
+| 04<br>🟢&nbsp;`O` | **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)**<br><sub>边缘与实时性 · Hugging Face Blog · 2026‑12‑21</sub> |
+| 05<br>🟡&nbsp;`M` | **[对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？](https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html)**<br><sub>边缘与实时性 · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 06<br>🟡&nbsp;`M` | **[Video Friday: All Terrain Quadruped Rocks Arms](https://spectrum.ieee.org/video-friday-quadruped-robot-arms)**<br><sub>本体与供应链 · IEEE Spectrum Robotics · 2026‑12‑18</sub> |
+| 07<br>🟡&nbsp;`M` | **[智驾再不收费，这个行业就快撑不住了](https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 08<br>🟡&nbsp;`M` | **[全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业](https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑21</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **EgoCraft** — `AI 起草` 若在考虑用第一人称人类视频预训练替代部分遥操作采集，可以参考：作者自报 RoboCasa365 平均成功率 58.56%、RoboCasa GR1 为 87.08%；页面标有真机实验，但没有给出真机数字。
-2. **DAS-Sim2Real** — `AI 起草` 用低刚度串联弹性执行器做足式 RL 的团队，可以看看把执行器与弹簧拆开建模能否缩小仿真差距；作者自报归一化 RMS 差异 0.76–2.63%，但摘录里比较对象被截断，页面也未提真机结果。
-3. **GoWAM** — `AI 起草` 在评估世界动作模型（同时预测未来画面与动作）做操作策略的团队可以关注；作者自报总体成功率 90%，页面标有真机与闭环实验，但没说是哪些任务、和什么基线比，先别据此换架构。
-4. **Steer, Refine, and Select** — `AI 起草` 如果监督微调已经被示教数据的采集成本卡住，用在线 RL 适配预训练生成式策略是一个可以排进计划的方向；页面标有真机实验，但没有任何数字或闭环结果，目前只能当思路。
-5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — `AI 起草` 基于 PI 系列模型做开发的团队应留意 π₁ 的发布，但这是二手报道，页面没有任何技术细节或评测数字；是否调整基座选型，等 PI 自己的发布材料再定。
-6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — `AI 起草` 这是地平线生态大会上的致辞，页面摘录只有开场寒暄，看不到产品、价格或供货信息，暂时不足以改变任何选型或采购判断。
-7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — `AI 起草` 访谈把自动驾驶与家务机器人归为同一个问题：模型如何在物理世界中持续学习；页面没有数字，也没有数据管线细节，适合了解补天石的定位，不宜当作技术依据。
-8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — `AI 起草` 做人形全身控制的团队可以关注优必选把递归自我改进用到这一层的做法，但这是二手报道，页面没有数字或实验条件，是否跟进要看原始技术材料。
+1. **CyberStudio** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+2. **Solis** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
+3. **WorldWalker** — 预印本，尚未经过同行评审；原文未提及真机结果。关注提升在训练任务之外是否依然成立。
+4. **From Prompt to Action** — 一手官方发布；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+5. **对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+6. **Video Friday** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+7. **智驾再不收费，这个行业就快撑不住了** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+8. **全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-21.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-22.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
