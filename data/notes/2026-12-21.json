@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-21",
+  "generated": "2026-12-21 13:45 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.29351": {
+      "zh": "若在考虑用第一人称人类视频预训练替代部分遥操作采集，可以参考：作者自报 RoboCasa365 平均成功率 58.56%、RoboCasa GR1 为 87.08%；页面标有真机实验，但没有给出真机数字。",
+      "en": "Worth weighing if you are deciding whether egocentric human video can replace some teleoperation: the authors report 58.56% average success on RoboCasa365 and 87.08% on RoboCasa GR1, while the page flags real-robot experiments without showing a real-robot figure.",
+      "ja": "遠隔操作データの一部を一人称人間動画の事前学習で置き換えるか検討中なら参考になる。著者申告で RoboCasa365 平均 58.56%、RoboCasa GR1 で 87.08%。実機実験ありとされるが、実機の数値はページにない。"
+    },
+    "https://arxiv.org/abs/2612.28140": {
+      "zh": "用低刚度串联弹性执行器做足式 RL 的团队，可以看看把执行器与弹簧拆开建模能否缩小仿真差距；作者自报归一化 RMS 差异 0.76–2.63%，但摘录里比较对象被截断，页面也未提真机结果。",
+      "en": "For legged-robot teams training RL on low-stiffness series elastic actuators, decoupled actuator and spring modelling may be worth testing; the authors report normalized RMS differences of 0.76–2.63%, but the excerpt cuts off what is compared and mentions no real-robot result.",
+      "ja": "低剛性の直列弾性アクチュエータを積む脚ロボットで RL を回すなら、アクチュエータとばねを分けたモデル化は試す価値がある。正規化 RMS 差 0.76–2.63% は自己申告で、比較対象は抜粋で切れ、実機結果の記載もない。"
+    },
+    "https://arxiv.org/abs/2612.28160": {
+      "zh": "在评估世界动作模型（同时预测未来画面与动作）做操作策略的团队可以关注；作者自报总体成功率 90%，页面标有真机与闭环实验，但没说是哪些任务、和什么基线比，先别据此换架构。",
+      "en": "Teams evaluating world action models, which predict future frames and actions together, should track this; the authors report 90% overall success with real-robot and closed-loop experiments flagged, but the page names neither the tasks nor a baseline, so don't switch architectures on it.",
+      "ja": "映像の将来予測と行動を同時に出す世界行動モデルを操作方策に検討しているなら追う価値がある。著者申告の総合成功率 90%、実機・閉ループ実験ありとされるが、タスクも比較対象もページにないため、構成変更の根拠にはまだ弱い。"
+    },
+    "https://arxiv.org/abs/2612.28005": {
+      "zh": "如果监督微调已经被示教数据的采集成本卡住，用在线 RL 适配预训练生成式策略是一个可以排进计划的方向；页面标有真机实验，但没有任何数字或闭环结果，目前只能当思路。",
+      "en": "If supervised fine-tuning is capped by how many demonstrations you can afford, adapting a pretrained generative policy with online RL is a direction to schedule; the page flags real-robot experiments but shows no figures or closed-loop results, so treat it as an idea for now.",
+      "ja": "教示データの収集コストで教師ありファインチューニングが頭打ちなら、事前学習済み生成方策をオンライン RL で適応させる方向は検討に値する。実機実験ありとされるが、数値も閉ループ結果もページになく、現時点では着想どまり。"
+    },
+    "https://www.leiphone.com/category/robot/jzexfsb2xkyr1n40.html": {
+      "zh": "基于 PI 系列模型做开发的团队应留意 π₁ 的发布，但这是二手报道，页面没有任何技术细节或评测数字；是否调整基座选型，等 PI 自己的发布材料再定。",
+      "en": "Teams building on Physical Intelligence's models should note the π₁ release, but this is a secondary report with no technical detail or evaluation figures on the page; wait for PI's own release material before changing your base-model choice.",
+      "ja": "Physical Intelligence のモデルを土台にしているチームは π₁ の発表に注意すべきだが、二次報道でページには技術的な詳細も評価数値もない。基盤モデルの選定を変えるのは PI 自身の公開資料を見てからでよい。"
+    },
+    "https://www.leiphone.com/category/transportation/e80tiq0dc4mtodl7.html": {
+      "zh": "这是地平线生态大会上的致辞，页面摘录只有开场寒暄，看不到产品、价格或供货信息，暂时不足以改变任何选型或采购判断。",
+      "en": "This is a speech from 地平线's partner ecosystem conference, and the visible excerpt is only the opening greeting, with no product, price or supply detail, so it does not yet justify changing any sourcing decision.",
+      "ja": "地平线のエコシステム大会での講演で、ページの抜粋は冒頭のあいさつのみ。製品、価格、供給に関する情報は見えず、調達や選定の判断を変える材料にはまだならない。"
+    },
+    "https://www.leiphone.com/category/industrynews/4byu7bi4t2n79tzg.html": {
+      "zh": "访谈把自动驾驶与家务机器人归为同一个问题：模型如何在物理世界中持续学习；页面没有数字，也没有数据管线细节，适合了解补天石的定位，不宜当作技术依据。",
+      "en": "The interview frames self-driving and household robots as one problem, how a model keeps learning in the physical world; with no figures or data-pipeline detail on the page, read it for 补天石's positioning rather than as technical evidence.",
+      "ja": "インタビューは自動運転と家事ロボットを「物理世界でモデルが学び続ける」という同じ課題として語る。ページに数値もデータ基盤の詳細もなく、補天石の立ち位置を知る材料であって、技術的根拠にはならない。"
+    },
+    "https://www.qbitai.com/2026/12/518015.html": {
+      "zh": "做人形全身控制的团队可以关注优必选把递归自我改进用到这一层的做法，但这是二手报道，页面没有数字或实验条件，是否跟进要看原始技术材料。",
+      "en": "Humanoid teams working on whole-body control should watch UBTech applying recursive self-improvement at that layer, but this is a secondary report with no figures or test conditions on the page; decide on following it from the primary technical material.",
+      "ja": "ヒューマノイドの全身制御に取り組むチームは、優必選が再帰的自己改善をこの層に持ち込む点に注目したい。ただし二次報道で、ページに数値も実験条件もない。追随するかは一次の技術資料を見て決めたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **EgoCraft** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-2. **DAS-Sim2Real** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-3. **GoWAM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it holds up over long tasks without human resets.
-4. **Steer, Refine, and Select** — Preprint, not yet peer-reviewed; the text gives no closed-loop results or figures. Watch whether the gain holds outside the training tasks.
-5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the gain holds outside the training tasks.
+1. **EgoCraft** — `AI draft` Worth weighing if you are deciding whether egocentric human video can replace some teleoperation: the authors report 58.56% average success on RoboCasa365 and 87.08% on RoboCasa GR1, while the page flags real-robot experiments without showing a real-robot figure.
+2. **DAS-Sim2Real** — `AI draft` For legged-robot teams training RL on low-stiffness series elastic actuators, decoupled actuator and spring modelling may be worth testing; the authors report normalized RMS differences of 0.76–2.63%, but the excerpt cuts off what is compared and mentions no real-robot result.
+3. **GoWAM** — `AI draft` Teams evaluating world action models, which predict future frames and actions together, should track this; the authors report 90% overall success with real-robot and closed-loop experiments flagged, but the page names neither the tasks nor a baseline, so don't switch architectures on it.
+4. **Steer, Refine, and Select** — `AI draft` If supervised fine-tuning is capped by how many demonstrations you can afford, adapting a pretrained generative policy with online RL is a direction to schedule; the page flags real-robot experiments but shows no figures or closed-loop results, so treat it as an idea for now.
+5. **大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」** — `AI draft` Teams building on Physical Intelligence's models should note the π₁ release, but this is a secondary report with no technical detail or evaluation figures on the page; wait for PI's own release material before changing your base-model choice.
+6. **地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就** — `AI draft` This is a speech from 地平线's partner ecosystem conference, and the visible excerpt is only the opening greeting, with no product, price or supply detail, so it does not yet justify changing any sourcing decision.
+7. **对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 A…** — `AI draft` The interview frames self-driving and household robots as one problem, how a model keeps learning in the physical world; with no figures or data-pipeline detail on the page, read it for 补天石's positioning rather than as technical evidence.
+8. **从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式** — `AI draft` Humanoid teams working on whole-body control should watch UBTech applying recursive self-improvement at that layer, but this is a secondary report with no figures or test conditions on the page; decide on following it from the primary technical material.
 
 </details>
 

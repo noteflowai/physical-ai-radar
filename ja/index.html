@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.29351" rel="noopener" target="_blank">EgoCraft: A Recipe for Turning Human Experience into Robot Skills</a></h3>
 <p class="figure"><strong>100,000 hours</strong><span class="context">“model pre-trained on over 100,000 hours of egocentric human”</span></p><p class="chips"><span class="chip">58.56%</span><span class="chip">87.08%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 遠隔操作データの一部を一人称人間動画の事前学習で置き換えるか検討中なら参考になる。著者申告で RoboCasa365 平均 58.56%、RoboCasa GR1 で 87.08%。実機実験ありとされるが、実機の数値はページにない。</p>
 <p class="excerpt">Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28140" rel="noopener" target="_blank">DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators</a></h3>
 <p class="figure"><strong>2.63%</strong><span class="context">“normalized RMS differences of 0.76--2.63% between the actuator”</span></p><p class="chips"><span class="chip">156 ms</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 低剛性の直列弾性アクチュエータを積む脚ロボットで RL を回すなら、アクチュエータとばねを分けたモデル化は試す価値がある。正規化 RMS 差 0.76–2.63% は自己申告で、比較対象は抜粋で切れ、実機結果の記載もない。</p>
 <p class="excerpt">Reinforcement learning has significantly improved the locomotion capability of legged robots, but Sim2Real transfer remains challenging for robots equipped with low-stiffness series elastic actuators (SEAs), where large spring deformation…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28160" rel="noopener" target="_blank">GoWAM: World Action Models with Subgoal Imagination</a></h3>
 <p class="figure"><strong>90%</strong><span class="context">“GoWAM achieves 90% overall success”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 映像の将来予測と行動を同時に出す世界行動モデルを操作方策に検討しているなら追う価値がある。著者申告の総合成功率 90%、実機・閉ループ実験ありとされるが、タスクも比較対象もページにないため、構成変更の根拠にはまだ弱い。</p>
 <p class="excerpt">World Action Models (WAMs) jointly predict future visual dynamics and robot actions, offering a promising paradigm for robotic manipulation.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.28005" rel="noopener" target="_blank">Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL</a></h3>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果、定量データの記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 教示データの収集コストで教師ありファインチューニングが頭打ちなら、事前学習済み生成方策をオンライン RL で適応させる方向は検討に値する。実機実験ありとされるが、数値も閉ループ結果もページになく、現時点では着想どまり。</p>
 <p class="excerpt">Pretrained robot policies typically acquire their competence from demonstrations, so adapting such policies to specific tasks by supervised fine-tuning remains bounded in performance by demonstration data, which is expensive to collect.</p>
 <ul class="signals"><li>実機実験あり</li></ul>
 <footer>
@@ -161,7 +161,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html" rel="noopener" target="_blank">大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> Physical Intelligence のモデルを土台にしているチームは π₁ の発表に注意すべきだが、二次報道でページには技術的な詳細も評価数値もない。基盤モデルの選定を変えるのは PI 自身の公開資料を見てからでよい。</p>
 <p class="excerpt">大模型冲击下，不降反升的VLA 的老祖，亲手给 VLA 动了刀。就在刚刚，Physical Intelligence（以下简称 PI）发布新一代机器人基础模型 π₁。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/e80TIQ0dC4MtodL7.html" rel="noopener" target="_blank">地平线陈黎明：新征程，共远征——与产业链伙伴彼此成就</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 地平线のエコシステム大会での講演で、ページの抜粋は冒頭のあいさつのみ。製品、価格、供給に関する情報は見えず、調達や選定の判断を変える材料にはまだならない。</p>
 <p class="excerpt">各位伙伴朋友，大家上午好！这是我们今天第二次举办生态大会，在这里再次见到许多老朋友，也迎来许多新朋友，非常开心。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -191,7 +191,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html" rel="noopener" target="_blank">对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> インタビューは自動運転と家事ロボットを「物理世界でモデルが学び続ける」という同じ課題として語る。ページに数値もデータ基盤の詳細もなく、補天石の立ち位置を知る材料であって、技術的根拠にはならない。</p>
 <p class="excerpt">十年前，人们想把方向盘交给机器；今天，人们想把家务也交给机器。两种愿望背后，有一个相通的难题：如何让模型在物理世界中不断学习。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -206,7 +206,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.qbitai.com/2026/12/518015.html" rel="noopener" target="_blank">从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ヒューマノイドの全身制御に取り組むチームは、優必選が再帰的自己改善をこの層に持ち込む点に注目したい。ただし二次報道で、ページに数値も実験条件もない。追随するかは一次の技術資料を見て決めたい。</p>
 <p class="excerpt">优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。</p>
 <footer>
 <span class="source">量子位 QbitAI · 2026-12-20</span>
