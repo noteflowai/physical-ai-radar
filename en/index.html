@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30179" rel="noopener" target="_blank">CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence</a></h3>
 <p class="figure"><strong>200 Hz</strong><span class="context">“and 200 Hz bilateral tactile streams)”</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Relevant if you are planning robot data and control infrastructure: the authors argue for a CUDA-like common way to specify physical work and cite 200 Hz bilateral tactile streams, but beyond that the page shows no figure, so treat it as an architecture proposal to test.</p>
 <p class="excerpt">CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30630" rel="noopener" target="_blank">Solis: Streaming Unified World Models for Robotic Interaction</a></h3>
 <p class="figure"><strong>98.4%</strong><span class="context">“closed-loop success rate of 98.4% across the four”</span></p><p class="chips"><span class="chip">2.0 tasks</span><span class="chip">88.94%</span><span class="chip">87.60%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If you are weighing one model that both generates actions and anticipates their consequences, the authors report 88.94% and 87.60% average success across all 50 RoboTwin 2.0 tasks in clean and a second setting; these are self-reported benchmark numbers, with no real-robot result shown.</p>
 <p class="excerpt">Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30215" rel="noopener" target="_blank">WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</a></h3>
 <p class="figure"><strong>83.4%</strong><span class="context">“success rate (SR) of 83.4%”</span></p><p class="chips"><span class="chip">42.7%</span><span class="chip">79.2%</span><span class="chip">81.7%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the gain holds outside the training tasks.</p>
+<p class="why"><span class="draft">AI draft</span> Teams running vision-and-language navigation on fixed, task-specific loops should track this agent-based framing: the authors report 83.4% success, up from 42.7% for its Qwen3.5-122B-A10B and above GPT-6 Astra&#x27;s 79.2%, though these are self-reported benchmark figures with no real-robot result shown.</p>
 <p class="excerpt">Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" rel="noopener" target="_blank">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> A first-party starting point if you want to prototype prompt-driven control of a small robot from Isaac Sim to a Jetson Orin Nano; the page shows no latency or control-rate figures, so measure the on-device loop yourself before adopting it.</p>
 <footer>
 <span class="source">Hugging Face Blog · 2026-12-21</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.en.html" data-text="Physical AI Radar 2026-12-22: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" data-done="Link copied">Share</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+Radar+2026-12-22%3A+From+Prompt+to+Action%3A+Agentic+Control+of+Microduck+in+Isaac+Sim+and+Jetson+Orin+Nano&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-22.en.html" rel="noopener" target="_blank">Post on X</a></span>
@@ -159,7 +159,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html" rel="noopener" target="_blank">对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> A reminder to check the platform before retuning the policy: in this secondary interview, the same driving stack that stalls on a U-turn in one car can be helped by letting the rear wheels turn further, not only by changing the algorithm; no figures are given.</p>
 <p class="excerpt">同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -174,7 +174,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-quadruped-robot-arms" rel="noopener" target="_blank">Video Friday: All Terrain Quadruped Rocks Arms</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> One more reference design for teams choosing a legged mobile manipulator: IIT&#x27;s HHCM lab presents Kyon, a modular quadruped carrying two arms; this is a secondary video roundup with no specifications or performance figures on the page, so go to the lab&#x27;s own material first.</p>
 <p class="excerpt">Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis.</p>
 <ul class="signals"><li>real-robot experiments</li></ul>
 <footer>
@@ -189,7 +189,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html" rel="noopener" target="_blank">智驾再不收费，这个行业就快撑不住了</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Anyone planning revenue around charging for autonomy software should read this cautiously: the secondary report says Tesla can help carmakers price driver assistance but not persuade users to pay, and cites unpaid September wages at a well-known autonomy company, all anecdotal.</p>
 <p class="excerpt">特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li><li>press release</li></ul>
 <footer>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html" rel="noopener" target="_blank">全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> If skills that worked in demos fall short in factories, warehouses or stores, this report places part of the cause outside the model, in data; it is secondary, and the excerpt does not say what data the store offers or on what terms, so verify with the operator.</p>
 <p class="excerpt">当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-21</span>

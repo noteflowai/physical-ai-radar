@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-22",
+  "generated": "2026-12-22 13:40 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.30179": {
+      "zh": "在规划机器人数据与控制基础设施的团队可以留意：作者主张为物理任务建立类似 CUDA 的统一描述方式，并提到 200 Hz 双向触觉数据流；页面标有真机与闭环实验，但除此之外没有给出数字，目前只能当作待验证的架构提案。",
+      "en": "Relevant if you are planning robot data and control infrastructure: the authors argue for a CUDA-like common way to specify physical work and cite 200 Hz bilateral tactile streams, but beyond that the page shows no figure, so treat it as an architecture proposal to test.",
+      "ja": "ロボットのデータ・制御基盤を設計しているなら一読の価値がある。著者は CUDA のような共通の記述方式を物理タスクにも持ち込むと主張し、200 Hz の双方向触覚ストリームに触れる。実機・閉ループ実験ありとされるが他の数値はページになく、検証前の設計提案として扱うべきだ。"
+    },
+    "https://arxiv.org/abs/2612.30630": {
+      "zh": "若在权衡是否让同一个模型同时生成动作并预判后果，可以参考：作者自报在全部 50 个 RoboTwin 2.0 任务上平均成功率 88.94% 和 87.60%（clean 及另一设置）；这是基准结果，页面未给出真机数据。",
+      "en": "If you are weighing one model that both generates actions and anticipates their consequences, the authors report 88.94% and 87.60% average success across all 50 RoboTwin 2.0 tasks in clean and a second setting; these are self-reported benchmark numbers, with no real-robot result shown.",
+      "ja": "行動の生成と結果の予測を一つのモデルに任せるか検討中なら参考になる。著者申告で RoboTwin 2.0 の全 50 タスク平均成功率は clean ともう一つの条件で 88.94% と 87.60%。ベンチマーク上の自己申告値で、実機結果はページに示されていない。"
+    },
+    "https://arxiv.org/abs/2612.30215": {
+      "zh": "仍在用固定、任务专用交互流程做视觉语言导航的团队，可以关注把导航交给通用 VLM 智能体的做法：作者自报成功率 83.4%，其 Qwen3.5-122B-A10B 为 42.7%，GPT-6 Astra 为 79.2%；仅为基准数字，未见真机结果。",
+      "en": "Teams running vision-and-language navigation on fixed, task-specific loops should track this agent-based framing: the authors report 83.4% success, up from 42.7% for its Qwen3.5-122B-A10B and above GPT-6 Astra's 79.2%, though these are self-reported benchmark figures with no real-robot result shown.",
+      "ja": "固定のタスク専用ループで視覚言語ナビゲーションを組んでいるなら、汎用 VLM エージェントに航法を任せる発想は追う価値がある。著者申告で成功率 83.4%（その Qwen3.5-122B-A10B は 42.7%、GPT-6 Astra は 79.2%）。ベンチマーク値のみで、実機結果は示されていない。"
+    },
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+      "zh": "想用 Isaac Sim 加 Jetson Orin Nano 搭一套由提示词驱动的小型机器人控制原型时，这篇一手教程可作参考；页面没有给出延迟或控制频率，端侧回路能否跑得够快需要自己实测。",
+      "en": "A first-party starting point if you want to prototype prompt-driven control of a small robot from Isaac Sim to a Jetson Orin Nano; the page shows no latency or control-rate figures, so measure the on-device loop yourself before adopting it.",
+      "ja": "Isaac Sim から Jetson Orin Nano までプロンプト駆動で小型ロボットを動かす試作を考えているなら、当事者による手順として参考になる。遅延や制御周期の数値はページにないため、オンデバイスのループ速度は自分で測る必要がある。"
+    },
+    "https://www.leiphone.com/category/transportation/0mm5mlbmweuz4kvs.html": {
+      "zh": "做自主系统的团队值得一读：报道举例说，同一套智驾在一辆车上掉不了头，除了改算法，让后轮多转几度也能解决；这是二手访谈、没有数据，但提醒我们先看本体能力再决定改不改算法。",
+      "en": "A reminder to check the platform before retuning the policy: in this secondary interview, the same driving stack that stalls on a U-turn in one car can be helped by letting the rear wheels turn further, not only by changing the algorithm; no figures are given.",
+      "ja": "アルゴリズムを直す前に機体側の能力を確かめよ、という示唆がある。同じ運転支援系でも一台は U ターンできず、算法の修正以外に後輪をもう少し切る手もあるという二次報道のインタビューで、数値は示されていない。"
+    },
+    "https://spectrum.ieee.org/video-friday-quadruped-robot-arms": {
+      "zh": "在选型足式移动操作平台的团队又多了一个参考：IIT HHCM 实验室的模块化四足机器人 Kyon 配有双臂；这是视频周报的二手介绍，页面没有规格或性能数字，评估前请看实验室的一手资料。",
+      "en": "One more reference design for teams choosing a legged mobile manipulator: IIT's HHCM lab presents Kyon, a modular quadruped carrying two arms; this is a secondary video roundup with no specifications or performance figures on the page, so go to the lab's own material first.",
+      "ja": "脚式モバイルマニピュレータを選定中なら参照例が一つ増える。IIT の HHCM ラボによるモジュール式四足ロボット Kyon は双腕を備える。動画まとめの二次情報で仕様や性能値はページになく、評価にはラボの一次資料が要る。"
+    },
+    "https://www.leiphone.com/category/transportation/jnnhudwhe0c1hqyd.html": {
+      "zh": "靠自主软件收费来规划营收的团队需要警惕：报道称特斯拉能帮车企给智驾定价，却难以说服用户付费，还提到一家明星自动驾驶公司员工仍在等 9 月工资；属二手、带新闻稿色彩的个案叙述，没有数据支撑。",
+      "en": "Anyone planning revenue around charging for autonomy software should read this cautiously: the secondary report says Tesla can help carmakers price driver assistance but not persuade users to pay, and cites unpaid September wages at a well-known autonomy company, all anecdotal.",
+      "ja": "自律ソフトの課金を収益の柱に置く計画には警告になる。テスラは運転支援に値段を付ける手助けはできても利用者に払わせるのは難しく、有名な自動運転企業で 9 月分の給与が未払いだという。二次報道の逸話で、裏付けの数値はない。"
+    },
+    "https://www.leiphone.com/category/robot/wkose37rgxksfafp.html": {
+      "zh": "演示中学会的技能到工厂、仓库、门店现场却不好用时，这篇报道把原因部分指向模型之外的数据；它是二手报道，摘录没有说明商店提供什么数据、以什么条件授权，采购前需向运营方核实。",
+      "en": "If skills that worked in demos fall short in factories, warehouses or stores, this report places part of the cause outside the model, in data; it is secondary, and the excerpt does not say what data the store offers or on what terms, so verify with the operator.",
+      "ja": "デモで覚えた技能が工場・倉庫・店舗の現場で使えないとき、記事は原因の一部をモデルの外、つまりデータに求める。二次報道で、店が何のデータをどんな条件で扱うかは抜粋にないため、調達前に運営者へ確認したい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
