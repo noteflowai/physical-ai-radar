@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30179" rel="noopener" target="_blank">CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence</a></h3>
 <p class="figure"><strong>200 Hz</strong><span class="context">“and 200 Hz bilateral tactile streams)”</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 在规划机器人数据与控制基础设施的团队可以留意：作者主张为物理任务建立类似 CUDA 的统一描述方式，并提到 200 Hz 双向触觉数据流；页面标有真机与闭环实验，但除此之外没有给出数字，目前只能当作待验证的架构提案。</p>
 <p class="excerpt">CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30630" rel="noopener" target="_blank">Solis: Streaming Unified World Models for Robotic Interaction</a></h3>
 <p class="figure"><strong>98.4%</strong><span class="context">“closed-loop success rate of 98.4% across the four”</span></p><p class="chips"><span class="chip">2.0 tasks</span><span class="chip">88.94%</span><span class="chip">87.60%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 若在权衡是否让同一个模型同时生成动作并预判后果，可以参考：作者自报在全部 50 个 RoboTwin 2.0 任务上平均成功率 88.94% 和 87.60%（clean 及另一设置）；这是基准结果，页面未给出真机数据。</p>
 <p class="excerpt">Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30215" rel="noopener" target="_blank">WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</a></h3>
 <p class="figure"><strong>83.4%</strong><span class="context">“success rate (SR) of 83.4%”</span></p><p class="chips"><span class="chip">42.7%</span><span class="chip">79.2%</span><span class="chip">81.7%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注提升在训练任务之外是否依然成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 仍在用固定、任务专用交互流程做视觉语言导航的团队，可以关注把导航交给通用 VLM 智能体的做法：作者自报成功率 83.4%，其 Qwen3.5-122B-A10B 为 42.7%，GPT-6 Astra 为 79.2%；仅为基准数字，未见真机结果。</p>
 <p class="excerpt">Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-O" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">O · 官方一手</span>
 </header>
 <h3><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" rel="noopener" target="_blank">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></h3>
-<p class="why">一手官方发布；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 想用 Isaac Sim 加 Jetson Orin Nano 搭一套由提示词驱动的小型机器人控制原型时，这篇一手教程可作参考；页面没有给出延迟或控制频率，端侧回路能否跑得够快需要自己实测。</p>
 <footer>
 <span class="source">Hugging Face Blog · 2026-12-21</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.zh.html" data-text="Physical AI 前沿雷达 2026-12-22：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" data-done="链接已复制">分享</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+%E5%89%8D%E6%B2%BF%E9%9B%B7%E8%BE%BE+2026-12-22%EF%BC%9AFrom+Prompt+to+Action%3A+Agentic+Control+of+Microduck+in+Isaac+Sim+and+Jetson+Orin+Nano&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-22.zh.html" rel="noopener" target="_blank">发到 X</a></span>
@@ -159,7 +159,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html" rel="noopener" target="_blank">对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 做自主系统的团队值得一读：报道举例说，同一套智驾在一辆车上掉不了头，除了改算法，让后轮多转几度也能解决；这是二手访谈、没有数据，但提醒我们先看本体能力再决定改不改算法。</p>
 <p class="excerpt">同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>
@@ -174,7 +174,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-quadruped-robot-arms" rel="noopener" target="_blank">Video Friday: All Terrain Quadruped Rocks Arms</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 在选型足式移动操作平台的团队又多了一个参考：IIT HHCM 实验室的模块化四足机器人 Kyon 配有双臂；这是视频周报的二手介绍，页面没有规格或性能数字，评估前请看实验室的一手资料。</p>
 <p class="excerpt">Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis.</p>
 <ul class="signals"><li>含真机实验</li></ul>
 <footer>
@@ -189,7 +189,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html" rel="noopener" target="_blank">智驾再不收费，这个行业就快撑不住了</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 靠自主软件收费来规划营收的团队需要警惕：报道称特斯拉能帮车企给智驾定价，却难以说服用户付费，还提到一家明星自动驾驶公司员工仍在等 9 月工资；属二手、带新闻稿色彩的个案叙述，没有数据支撑。</p>
 <p class="excerpt">特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li><li>新闻稿</li></ul>
 <footer>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html" rel="noopener" target="_blank">全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。</p>
+<p class="why"><span class="draft">AI 起草</span> 演示中学会的技能到工厂、仓库、门店现场却不好用时，这篇报道把原因部分指向模型之外的数据；它是二手报道，摘录没有说明商店提供什么数据、以什么条件授权，采购前需向运营方核实。</p>
 <p class="excerpt">当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-21</span>

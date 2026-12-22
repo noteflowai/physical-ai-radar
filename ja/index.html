@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30179" rel="noopener" target="_blank">CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence</a></h3>
 <p class="figure"><strong>200 Hz</strong><span class="context">“and 200 Hz bilateral tactile streams)”</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ロボットのデータ・制御基盤を設計しているなら一読の価値がある。著者は CUDA のような共通の記述方式を物理タスクにも持ち込むと主張し、200 Hz の双方向触覚ストリームに触れる。実機・閉ループ実験ありとされるが他の数値はページになく、検証前の設計提案として扱うべきだ。</p>
 <p class="excerpt">CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30630" rel="noopener" target="_blank">Solis: Streaming Unified World Models for Robotic Interaction</a></h3>
 <p class="figure"><strong>98.4%</strong><span class="context">“closed-loop success rate of 98.4% across the four”</span></p><p class="chips"><span class="chip">2.0 tasks</span><span class="chip">88.94%</span><span class="chip">87.60%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 行動の生成と結果の予測を一つのモデルに任せるか検討中なら参考になる。著者申告で RoboTwin 2.0 の全 50 タスク平均成功率は clean ともう一つの条件で 88.94% と 87.60%。ベンチマーク上の自己申告値で、実機結果はページに示されていない。</p>
 <p class="excerpt">Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.30215" rel="noopener" target="_blank">WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents</a></h3>
 <p class="figure"><strong>83.4%</strong><span class="context">“success rate (SR) of 83.4%”</span></p><p class="chips"><span class="chip">42.7%</span><span class="chip">79.2%</span><span class="chip">81.7%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 固定のタスク専用ループで視覚言語ナビゲーションを組んでいるなら、汎用 VLM エージェントに航法を任せる発想は追う価値がある。著者申告で成功率 83.4%（その Qwen3.5-122B-A10B は 42.7%、GPT-6 Astra は 79.2%）。ベンチマーク値のみで、実機結果は示されていない。</p>
 <p class="excerpt">Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" rel="noopener" target="_blank">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> Isaac Sim から Jetson Orin Nano までプロンプト駆動で小型ロボットを動かす試作を考えているなら、当事者による手順として参考になる。遅延や制御周期の数値はページにないため、オンデバイスのループ速度は自分で測る必要がある。</p>
 <footer>
 <span class="source">Hugging Face Blog · 2026-12-21</span>
 <span class="actions"><button type="button" class="share" data-url="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-22.ja.html" data-text="Physical AI レーダー 2026-12-22：From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano" data-done="リンクをコピーしました">共有</button><a class="x" href="https://twitter.com/intent/tweet?text=Physical+AI+%E3%83%AC%E3%83%BC%E3%83%80%E3%83%BC+2026-12-22%EF%BC%9AFrom+Prompt+to+Action%3A+Agentic+Control+of+Microduck+in+Isaac+Sim+and+Jetson+Orin+Nano&amp;url=https%3A%2F%2Fnoteflowai.github.io%2Fphysical-ai-radar%2Fradar%2Fdaily%2F2026-12-22.ja.html" rel="noopener" target="_blank">X に投稿</a></span>
@@ -159,7 +159,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html" rel="noopener" target="_blank">对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> アルゴリズムを直す前に機体側の能力を確かめよ、という示唆がある。同じ運転支援系でも一台は U ターンできず、算法の修正以外に後輪をもう少し切る手もあるという二次報道のインタビューで、数値は示されていない。</p>
 <p class="excerpt">同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -174,7 +174,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-quadruped-robot-arms" rel="noopener" target="_blank">Video Friday: All Terrain Quadruped Rocks Arms</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 脚式モバイルマニピュレータを選定中なら参照例が一つ増える。IIT の HHCM ラボによるモジュール式四足ロボット Kyon は双腕を備える。動画まとめの二次情報で仕様や性能値はページになく、評価にはラボの一次資料が要る。</p>
 <p class="excerpt">Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis.</p>
 <ul class="signals"><li>実機実験あり</li></ul>
 <footer>
@@ -189,7 +189,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html" rel="noopener" target="_blank">智驾再不收费，这个行业就快撑不住了</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 自律ソフトの課金を収益の柱に置く計画には警告になる。テスラは運転支援に値段を付ける手助けはできても利用者に払わせるのは難しく、有名な自動運転企業で 9 月分の給与が未払いだという。二次報道の逸話で、裏付けの数値はない。</p>
 <p class="excerpt">特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li><li>プレスリリース</li></ul>
 <footer>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html" rel="noopener" target="_blank">全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> デモで覚えた技能が工場・倉庫・店舗の現場で使えないとき、記事は原因の一部をモデルの外、つまりデータに求める。二次報道で、店が何のデータをどんな条件で扱うかは抜粋にないため、調達前に運営者へ確認したい。</p>
 <p class="excerpt">当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。</p>
 <footer>
 <span class="source">雷峰网 Leiphone · 2026-12-21</span>

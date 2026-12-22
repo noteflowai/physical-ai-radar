@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **CyberStudio** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-2. **Solis** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-3. **WorldWalker** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the gain holds outside the training tasks.
-4. **From Prompt to Action** — First-party release; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-5. **对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
-6. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-7. **智驾再不收费，这个行业就快撑不住了** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-8. **全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+1. **CyberStudio** — `AI draft` Relevant if you are planning robot data and control infrastructure: the authors argue for a CUDA-like common way to specify physical work and cite 200 Hz bilateral tactile streams, but beyond that the page shows no figure, so treat it as an architecture proposal to test.
+2. **Solis** — `AI draft` If you are weighing one model that both generates actions and anticipates their consequences, the authors report 88.94% and 87.60% average success across all 50 RoboTwin 2.0 tasks in clean and a second setting; these are self-reported benchmark numbers, with no real-robot result shown.
+3. **WorldWalker** — `AI draft` Teams running vision-and-language navigation on fixed, task-specific loops should track this agent-based framing: the authors report 83.4% success, up from 42.7% for its Qwen3.5-122B-A10B and above GPT-6 Astra's 79.2%, though these are self-reported benchmark figures with no real-robot result shown.
+4. **From Prompt to Action** — `AI draft` A first-party starting point if you want to prototype prompt-driven control of a small robot from Isaac Sim to a Jetson Orin Nano; the page shows no latency or control-rate figures, so measure the on-device loop yourself before adopting it.
+5. **对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？** — `AI draft` A reminder to check the platform before retuning the policy: in this secondary interview, the same driving stack that stalls on a U-turn in one car can be helped by letting the rear wheels turn further, not only by changing the algorithm; no figures are given.
+6. **Video Friday** — `AI draft` One more reference design for teams choosing a legged mobile manipulator: IIT's HHCM lab presents Kyon, a modular quadruped carrying two arms; this is a secondary video roundup with no specifications or performance figures on the page, so go to the lab's own material first.
+7. **智驾再不收费，这个行业就快撑不住了** — `AI draft` Anyone planning revenue around charging for autonomy software should read this cautiously: the secondary report says Tesla can help carmakers price driver assistance but not persuade users to pay, and cites unpaid September wages at a well-known autonomy company, all anecdotal.
+8. **全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业** — `AI draft` If skills that worked in demos fall short in factories, warehouses or stores, this report places part of the cause outside the model, in data; it is secondary, and the excerpt does not say what data the store offers or on what terms, so verify with the operator.
 
 </details>
 
