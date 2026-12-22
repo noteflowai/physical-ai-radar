@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-22
+### 今日雷达 · 2026-12-23
 
-`生成时间: 2026-12-21 23:40 UTC` ｜ `统计窗口: 论文 2026-12-18 → 2026-12-22 · 博客与报道 2026-11-22 → 2026-12-22 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-22 23:40 UTC` ｜ `统计窗口: 论文 2026-12-19 → 2026-12-23 · 博客与报道 2026-11-23 → 2026-12-23 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](https://arxiv.org/abs/2612.30179)**<br>`200 Hz`<br><sub>仿真与评测 · arXiv 2612.30179 · 2026‑12‑18</sub> |
-| 02<br>🔵&nbsp;`R` | **[Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630)**<br>`98.4%`&nbsp; `2.0 tasks`&nbsp; `88.94%`<br><sub>仿真与评测 · arXiv 2612.30630 · 2026‑12‑18</sub> |
-| 03<br>🔵&nbsp;`R` | **[WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://arxiv.org/abs/2612.30215)**<br>`83.4%`&nbsp; `42.7%`&nbsp; `79.2%`<br><sub>训练与自我改进 · arXiv 2612.30215 · 2026‑12‑18</sub> |
-| 04<br>🟢&nbsp;`O` | **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)**<br><sub>边缘与实时性 · Hugging Face Blog · 2026‑12‑21</sub> |
-| 05<br>🟡&nbsp;`M` | **[对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？](https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html)**<br><sub>边缘与实时性 · 雷峰网 Leiphone · 2026‑12‑21</sub> |
-| 06<br>🟡&nbsp;`M` | **[Video Friday: All Terrain Quadruped Rocks Arms](https://spectrum.ieee.org/video-friday-quadruped-robot-arms)**<br><sub>本体与供应链 · IEEE Spectrum Robotics · 2026‑12‑18</sub> |
-| 07<br>🟡&nbsp;`M` | **[智驾再不收费，这个行业就快撑不住了](https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑21</sub> |
-| 08<br>🟡&nbsp;`M` | **[全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业](https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html)**<br><sub>数据引擎 · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 01<br>🔵&nbsp;`R` | **[Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation](https://arxiv.org/abs/2612.33436)**<br>`32%`<br><sub>仿真与评测 · arXiv 2612.33436 · 2026‑12‑20</sub> |
+| 02<br>🔵&nbsp;`R` | **[RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies](https://arxiv.org/abs/2612.34831)**<br><sub>仿真与评测 · arXiv 2612.34831 · 2026‑12‑21</sub> |
+| 03<br>🔵&nbsp;`R` | **[ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](https://arxiv.org/abs/2612.34907)**<br>`63.3%`&nbsp; `76.0%`&nbsp; `75.8%`<br><sub>训练与自我改进 · arXiv 2612.34907 · 2026‑12‑21</sub> |
+| 04<br>🔵&nbsp;`R` | **[CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](https://arxiv.org/abs/2612.35237)**<br><sub>基座模型 · arXiv 2612.35237 · 2026‑12‑21</sub> |
+| 05<br>🟢&nbsp;`O` | **[December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**<br><sub>训练与自我改进 · Figure AI News · 2026‑12‑23</sub> |
+| 06<br>🟡&nbsp;`M` | **[专题圆桌：产业生态携手，共探具身量产路径](https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 07<br>🟡&nbsp;`M` | **[专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇](https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 08<br>🟡&nbsp;`M` | **[地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单](https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html)**<br><sub>边缘与实时性 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **CyberStudio** — `AI 起草` 在规划机器人数据与控制基础设施的团队可以留意：作者主张为物理任务建立类似 CUDA 的统一描述方式，并提到 200 Hz 双向触觉数据流；页面标有真机与闭环实验，但除此之外没有给出数字，目前只能当作待验证的架构提案。
-2. **Solis** — `AI 起草` 若在权衡是否让同一个模型同时生成动作并预判后果，可以参考：作者自报在全部 50 个 RoboTwin 2.0 任务上平均成功率 88.94% 和 87.60%（clean 及另一设置）；这是基准结果，页面未给出真机数据。
-3. **WorldWalker** — `AI 起草` 仍在用固定、任务专用交互流程做视觉语言导航的团队，可以关注把导航交给通用 VLM 智能体的做法：作者自报成功率 83.4%，其 Qwen3.5-122B-A10B 为 42.7%，GPT-6 Astra 为 79.2%；仅为基准数字，未见真机结果。
-4. **From Prompt to Action** — `AI 起草` 想用 Isaac Sim 加 Jetson Orin Nano 搭一套由提示词驱动的小型机器人控制原型时，这篇一手教程可作参考；页面没有给出延迟或控制频率，端侧回路能否跑得够快需要自己实测。
-5. **对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？** — `AI 起草` 做自主系统的团队值得一读：报道举例说，同一套智驾在一辆车上掉不了头，除了改算法，让后轮多转几度也能解决；这是二手访谈、没有数据，但提醒我们先看本体能力再决定改不改算法。
-6. **Video Friday** — `AI 起草` 在选型足式移动操作平台的团队又多了一个参考：IIT HHCM 实验室的模块化四足机器人 Kyon 配有双臂；这是视频周报的二手介绍，页面没有规格或性能数字，评估前请看实验室的一手资料。
-7. **智驾再不收费，这个行业就快撑不住了** — `AI 起草` 靠自主软件收费来规划营收的团队需要警惕：报道称特斯拉能帮车企给智驾定价，却难以说服用户付费，还提到一家明星自动驾驶公司员工仍在等 9 月工资；属二手、带新闻稿色彩的个案叙述，没有数据支撑。
-8. **全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业** — `AI 起草` 演示中学会的技能到工厂、仓库、门店现场却不好用时，这篇报道把原因部分指向模型之外的数据；它是二手报道，摘录没有说明商店提供什么数据、以什么条件授权，采购前需向运营方核实。
+1. **Demo2Eval** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+2. **RF-DROPO** — 预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+3. **ConfluxNav** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
+4. **CPAR** — 预印本，尚未经过同行评审；原文未提及真机结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+5. **December 22, 2026Introducing The Loop** — 一手官方发布；原文未提及量化数据。关注提升在训练任务之外是否依然成立。
+6. **专题圆桌：产业生态携手，共探具身量产路径** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+7. **专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+8. **地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-22.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-23.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

@@ -63,7 +63,7 @@
         {
           "url": "https://www.unitree.com/news/50",
           "first_seen": "2026-12-10",
-          "offered": "2026-12-22"
+          "offered": "2026-12-23"
         },
         {
           "url": "https://www.unitree.com/news/44",
@@ -120,10 +120,15 @@
       "link_count": 12
     },
     "figure": {
-      "digest": "e1a6e417b95a5fd1550715b4d12fa8b3c943c7be509273129d2924886331b918",
+      "digest": "51a586bf59dc8e00358873035bfe0032d3b762a22dd0f2755bc8949e69907d3b",
       "since": "2026-11-15",
-      "changed": "2026-11-15",
+      "changed": "2026-12-23",
       "links": [
+        {
+          "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+          "first_seen": "2026-12-23",
+          "offered": "2026-12-23"
+        },
         {
           "url": "https://www.figure.ai/news/f-02-decommission",
           "first_seen": "2026-11-15",
@@ -131,11 +136,6 @@
         },
         {
           "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
-          "first_seen": "2026-11-15",
-          "seeded": true
-        },
-        {
-          "url": "https://www.figure.ai/news/introducing-figure-03",
           "first_seen": "2026-11-15",
           "seeded": true
         },
@@ -186,6 +186,11 @@
         },
         {
           "url": "https://www.figure.ai/news/production-at-bmw",
+          "first_seen": "2026-11-15",
+          "seeded": true
+        },
+        {
+          "url": "https://www.figure.ai/news/introducing-figure-03",
           "first_seen": "2026-11-15",
           "seeded": true
         },

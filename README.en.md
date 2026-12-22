@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-22
+### Today's radar · 2026-12-23
 
-`Generated: 2026-12-21 23:40 UTC` ｜ `Window: papers 2026-12-18 → 2026-12-22 · posts 2026-11-22 → 2026-12-22 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-22 23:40 UTC` ｜ `Window: papers 2026-12-19 → 2026-12-23 · posts 2026-11-23 → 2026-12-23 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence](https://arxiv.org/abs/2612.30179)**<br>`200 Hz`<br><sub>Simulation & evaluation · arXiv 2612.30179 · 2026‑12‑18</sub> |
-| 02<br>🔵&nbsp;`R` | **[Solis: Streaming Unified World Models for Robotic Interaction](https://arxiv.org/abs/2612.30630)**<br>`98.4%`&nbsp; `2.0 tasks`&nbsp; `88.94%`<br><sub>Simulation & evaluation · arXiv 2612.30630 · 2026‑12‑18</sub> |
-| 03<br>🔵&nbsp;`R` | **[WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents](https://arxiv.org/abs/2612.30215)**<br>`83.4%`&nbsp; `42.7%`&nbsp; `79.2%`<br><sub>Training & self-improvement · arXiv 2612.30215 · 2026‑12‑18</sub> |
-| 04<br>🟢&nbsp;`O` | **[From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)**<br><sub>Edge & real-time · Hugging Face Blog · 2026‑12‑21</sub> |
-| 05<br>🟡&nbsp;`M` | **[对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？](https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑21</sub> |
-| 06<br>🟡&nbsp;`M` | **[Video Friday: All Terrain Quadruped Rocks Arms](https://spectrum.ieee.org/video-friday-quadruped-robot-arms)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑18</sub> |
-| 07<br>🟡&nbsp;`M` | **[智驾再不收费，这个行业就快撑不住了](https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑21</sub> |
-| 08<br>🟡&nbsp;`M` | **[全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业](https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html)**<br><sub>Data engine · 雷峰网 Leiphone · 2026‑12‑21</sub> |
+| 01<br>🔵&nbsp;`R` | **[Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation](https://arxiv.org/abs/2612.33436)**<br>`32%`<br><sub>Simulation & evaluation · arXiv 2612.33436 · 2026‑12‑20</sub> |
+| 02<br>🔵&nbsp;`R` | **[RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies](https://arxiv.org/abs/2612.34831)**<br><sub>Simulation & evaluation · arXiv 2612.34831 · 2026‑12‑21</sub> |
+| 03<br>🔵&nbsp;`R` | **[ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](https://arxiv.org/abs/2612.34907)**<br>`63.3%`&nbsp; `76.0%`&nbsp; `75.8%`<br><sub>Training & self-improvement · arXiv 2612.34907 · 2026‑12‑21</sub> |
+| 04<br>🔵&nbsp;`R` | **[CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](https://arxiv.org/abs/2612.35237)**<br><sub>Foundation models · arXiv 2612.35237 · 2026‑12‑21</sub> |
+| 05<br>🟢&nbsp;`O` | **[December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**<br><sub>Training & self-improvement · Figure AI News · 2026‑12‑23</sub> |
+| 06<br>🟡&nbsp;`M` | **[专题圆桌：产业生态携手，共探具身量产路径](https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 07<br>🟡&nbsp;`M` | **[专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇](https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 08<br>🟡&nbsp;`M` | **[地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单](https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑22</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **CyberStudio** — `AI draft` Relevant if you are planning robot data and control infrastructure: the authors argue for a CUDA-like common way to specify physical work and cite 200 Hz bilateral tactile streams, but beyond that the page shows no figure, so treat it as an architecture proposal to test.
-2. **Solis** — `AI draft` If you are weighing one model that both generates actions and anticipates their consequences, the authors report 88.94% and 87.60% average success across all 50 RoboTwin 2.0 tasks in clean and a second setting; these are self-reported benchmark numbers, with no real-robot result shown.
-3. **WorldWalker** — `AI draft` Teams running vision-and-language navigation on fixed, task-specific loops should track this agent-based framing: the authors report 83.4% success, up from 42.7% for its Qwen3.5-122B-A10B and above GPT-6 Astra's 79.2%, though these are self-reported benchmark figures with no real-robot result shown.
-4. **From Prompt to Action** — `AI draft` A first-party starting point if you want to prototype prompt-driven control of a small robot from Isaac Sim to a Jetson Orin Nano; the page shows no latency or control-rate figures, so measure the on-device loop yourself before adopting it.
-5. **对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？** — `AI draft` A reminder to check the platform before retuning the policy: in this secondary interview, the same driving stack that stalls on a U-turn in one car can be helped by letting the rear wheels turn further, not only by changing the algorithm; no figures are given.
-6. **Video Friday** — `AI draft` One more reference design for teams choosing a legged mobile manipulator: IIT's HHCM lab presents Kyon, a modular quadruped carrying two arms; this is a secondary video roundup with no specifications or performance figures on the page, so go to the lab's own material first.
-7. **智驾再不收费，这个行业就快撑不住了** — `AI draft` Anyone planning revenue around charging for autonomy software should read this cautiously: the secondary report says Tesla can help carmakers price driver assistance but not persuade users to pay, and cites unpaid September wages at a well-known autonomy company, all anecdotal.
-8. **全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业** — `AI draft` If skills that worked in demos fall short in factories, warehouses or stores, this report places part of the cause outside the model, in data; it is secondary, and the excerpt does not say what data the store offers or on what terms, so verify with the operator.
+1. **Demo2Eval** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+2. **RF-DROPO** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+3. **ConfluxNav** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
+4. **CPAR** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch whether it cuts the data a new task or embodiment needs.
+5. **December 22, 2026Introducing The Loop** — First-party release; the text gives no figures. Watch whether the gain holds outside the training tasks.
+6. **专题圆桌：产业生态携手，共探具身量产路径** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+7. **专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+8. **地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-22.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-23.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

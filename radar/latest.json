@@ -1,26 +1,26 @@
 {
-  "date": "2026-12-22",
-  "generated": "2026-12-21 23:40 UTC",
-  "window": "papers 2026-12-18 → 2026-12-22 · posts 2026-11-22 → 2026-12-22 (UTC)",
+  "date": "2026-12-23",
+  "generated": "2026-12-22 23:40 UTC",
+  "window": "papers 2026-12-19 → 2026-12-23 · posts 2026-11-23 → 2026-12-23 (UTC)",
   "window_detail": {
-    "day": "2026-12-22",
-    "papers_from": "2026-12-18",
-    "posts_from": "2026-11-22",
+    "day": "2026-12-23",
+    "papers_from": "2026-12-19",
+    "posts_from": "2026-11-23",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.30179",
-      "title": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
-      "url": "https://arxiv.org/abs/2612.30179",
-      "publisher": "arXiv 2612.30179",
+      "id": "arxiv:2612.33436",
+      "title": "Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation",
+      "url": "https://arxiv.org/abs/2612.33436",
+      "publisher": "arXiv 2612.33436",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-18",
+      "published": "2026-12-20",
       "lane": "simeval",
-      "score": 3.925,
+      "score": 3.79,
       "numbers": [
-        "200 Hz"
+        "32%"
       ],
       "signals": [
         "numbers",
@@ -29,77 +29,123 @@
         "latency"
       ],
       "heat": 0.0,
-      "summary": "CUDA gave researchers a common way to specify work on a GPU, unlocking predictable scaling laws for digital intelligence. Robotics uses that infrastructure to train models, yet deploying intelligence into factories and laboratories stalls on a deeper bottleneck: generating, verifying, and governing physical evidence. Whereas digital compute runs on uniform silicon, physical intelligence depends on three non-interchangeable sources of reality: human interaction, physics and neural simulation, and robotic execution. We define the Physical Processing Unit (PPU) as the GPU of the physical AI era and the fundamental execution unit of future physical intelligence. CyberStudio turns this abstraction into a programmable software and cluster architecture. Alongside GPU workers inside a Physical Compute Cluster, it unifies Human, Virtual, and Robotic PPUs under one typed workload contract, pairs them with the CyberPhysics measurement plane for simulator auditing and isolated hardware qualification, and grounds the stack in wearable tactile sensing via CyberGlove and tendon-driven dexterity via CyberDex. Taken together, CyberStudio delivers a full-stack closed loop for embodied AI: large-scale multimodal real-world data (egocentric stereo video, 3D body-hand trajectories, IMU, and 200 Hz bilateral tactile streams); CyberScribe for 4D digital twins with contact-grounded annotations and robot references; CyberMimic combining analytical physics and predictive world models for policy training and sim-to-real transfer; and CyberAgent for controlled-variable diagnostics and recursive self-improvement. By lowering the barrier from bespoke million-dollar labs to an open PPU stack, CyberStudio invites researchers, builders, and practitioners everywhere to engage in changing the world."
+      "summary": "The high cost of real-world robot evaluation motivates simulation as a scalable proxy for assessing policy performance. While recent advances in real-to-sim reconstruction have narrowed visual and physical gaps between simulation and reality, faithfully reproducing how robots sense, compute, and act as the physical world continues to evolve remains a major challenge. Guided by three core principles -- visual, physical, and execution fidelity -- we present Demo2Eval, an automated framework that transforms a single robot demonstration into a faithful simulation environment for real-world policy evaluation. Demo2Eval couples a self-evolving agentic real-to-sim pipeline, which autonomously reconstructs and refines interactive physical scenes while accumulating reusable construction skills, with an asynchronous execution runtime that reproduces real-world sensing latency, ongoing world evolution during inference, and deployment-matched low-level control. On DROID-10, Demo2Eval achieves state-of-the-art visual and physical reconstruction quality through replay-driven self-evolution. Through systematic studies on RoboDojo across $π_{0.5}$ and OpenWAM, we uncover pronounced task- and policy-dependent discrepancies between synchronous and asynchronous evaluation, with absolute success-rate shifts of up to 32%. Across five reconstructed real-world tasks and two real-trained policies ($π_{0.5}$ and XR1), Demo2Eval improves Pearson correlation with physical success rates from 0.885 to 0.932, raises Spearman rank correlation from 0.804 to 0.957, and reduces MMRV from 0.133 to 0.040 over synchronous rollouts. These findings underscore the necessity of jointly modeling physical scenes and real-world execution dynamics for reliable robot policy evaluation."
     },
     {
-      "id": "arxiv:2612.30630",
-      "title": "Solis: Streaming Unified World Models for Robotic Interaction",
-      "url": "https://arxiv.org/abs/2612.30630",
-      "publisher": "arXiv 2612.30630",
+      "id": "arxiv:2612.34831",
+      "title": "RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies",
+      "url": "https://arxiv.org/abs/2612.34831",
+      "publisher": "arXiv 2612.34831",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-18",
-      "lane": "simeval",
-      "score": 3.71,
-      "numbers": [
-        "98.4%",
-        "2.0 tasks",
-        "88.94%",
-        "87.60%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop"
-      ],
-      "heat": 0.0,
-      "summary": "Robotic interaction couples actions, changes in the environment, and progress toward a task. Modeling these modalities jointly offers a foundation for both generating actions toward desired outcomes and anticipating the consequences of actions. We present Solis, a streaming unified world model that learns a joint distribution over observations, actions, and progress-derived values using a single video diffusion transformer. Using different inputs as conditions, the same model can be used for simulation, planning, or evaluation. For practical deployment, closed-loop feedback is important for adapting to changes in the environment, yet restarting diffusion sampling after every observation makes frequent feedback costly. To address this, we employ temporal block-causal attention and natively pretrain our model with independently sampled chunk noise levels. At inference, we adopt a rolling diffusion schedule to maintain future video, action, and value chunks at progressively increasing noise levels: the leading chunk becomes executable while later chunks remain partially denoised. After execution, the horizon shifts with a new observation and a fresh noise chunk enters. This design raises feedback frequency without extra computational cost. With cross-embodiment pretraining and per-benchmark post-training, Solis achieves an average closed-loop success rate of 98.4% across the four LIBERO suites. Across all 50 RoboTwin 2.0 tasks, its average success rates are 88.94% and 87.60% in clean and randomized scenes, respectively. Furthermore, Solis shows strong future prediction and accurate value estimation for task evaluation."
-    },
-    {
-      "id": "arxiv:2612.30215",
-      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-      "url": "https://arxiv.org/abs/2612.30215",
-      "publisher": "arXiv 2612.30215",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-18",
-      "lane": "training",
-      "score": 2.848,
-      "numbers": [
-        "83.4%",
-        "42.7%",
-        "79.2%",
-        "81.7%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop"
-      ],
-      "heat": 0.059,
-      "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capabilities to support interaction with both the physical and digital worlds. We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation. Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%). The more efficient WorldWalker-35B achieves 81.7% mean SR after on-policy distillation (OPD) from WorldWalker-122B followed by closed-loop RL."
-    },
-    {
-      "id": "huggingface-blog:d7185ea5b9e1",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "publisher": "Hugging Face Blog",
-      "source_id": "huggingface-blog",
-      "evidence": "O",
       "published": "2026-12-21",
-      "lane": "edge",
-      "score": 2.205,
+      "lane": "simeval",
+      "score": 3.675,
       "numbers": [],
-      "signals": [],
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
       "heat": 0.0,
-      "summary": ""
+      "summary": "Soft robots offer many advantages over their rigid counterparts, including safer interaction, better adaptability to the environment, and greater resilience to deformation. However, a major challenge limiting their wide applicability is the difficulty of providing accurate modeling of their infinite-DoFs dynamics. This is a problem not only for purely model-based control, which suffers from the lack of explicit closed-form representations, but also for learning-based approaches, which need to learn from experience using accurate simulators. This challenge makes Reinforcement Learning (RL) particularly ineffective when used to train policies for soft robot control, because of the large domain gap between what can be simulated during training and the real world. This paper proposes RF-DROPO, the first Adaptive Domain Randomization technique specifically designed for Sim-to-Real transfer in soft robotics under partial observability. RF-DROPO employs a significantly small amount of data collected in the real world (as few as a single trajectory) to infer a posterior distribution over the robot's dynamics parameters then used as Domain Randomization distribution for RL policy training in simulation. We demonstrate its effectiveness through extensive evaluations in simulation and the real world, including zero-shot transfer of policies to a physical soft robot. Results show that RF-DROPO is accurate, data-efficient, and robust to real-world deployment with high reliability, opening interesting perspectives for future research on RL for closed-loop soft robot control. With this paper, we also fully release our code, as well as the first soft robotics simulator interface supporting Domain Randomization. Project page available at https://andreaprotopapa.github.io/rfdropo."
     },
     {
-      "id": "leiphone:e98f6c7b5f60",
-      "title": "对话智己技术高管团：下一轮智驾竞争，为什么会落到底盘上？",
-      "url": "https://www.leiphone.com/category/transportation/0Mm5MLbMweuZ4Kvs.html",
+      "id": "arxiv:2612.34907",
+      "title": "ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation",
+      "url": "https://arxiv.org/abs/2612.34907",
+      "publisher": "arXiv 2612.34907",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-21",
+      "lane": "training",
+      "score": 3.45,
+      "numbers": [
+        "63.3%",
+        "76.0%",
+        "75.8%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "Online reinforcement learning (RL) has emerged as an effective approach to improving vision-and-language navigation beyond imitation learning. However, extending RL to multiple navigation tasks can undermine the performance of individual tasks. Empirically, a policy trained jointly on instruction following, object goal navigation and embodied visual tracking underperforms its single-task counterparts. To address this, we present ConfluxNav, a framework that decouples task specialization from policy unification. We first train a dedicated RL specialist for each task family and subsequently distill their expertise into a single generalist through multi-teacher on-policy distillation (MOPD). Each specialist provides supervision on trajectories generated by the student itself. Across three representative benchmarks (R2R, MP3D, and EVT-Bench DT), RL lifts mean success rate from 63.3% under supervised fine-tuning to 76.0% for the specialists, and the 4B generalist retains 75.8%, 1.6 points above multi-task RL. With panoramic RGB input, it achieves state-of-the-art success rates on eight of ten public benchmarks. The 2B and 0.8B students gain 13.6 and 11.7 points over supervised fine-tuning and 1.1 and 3.1 points over multi-task RL. Real-world experiments demonstrate transfer across quadruped and humanoid robots. These results highlight specialization followed by distillation as an effective strategy for learning generalist navigation policies across model scales."
+    },
+    {
+      "id": "arxiv:2612.35237",
+      "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+      "url": "https://arxiv.org/abs/2612.35237",
+      "publisher": "arXiv 2612.35237",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-21",
+      "lane": "foundation",
+      "score": 3.1,
+      "numbers": [],
+      "signals": [
+        "closed_loop"
+      ],
+      "heat": 0.0,
+      "summary": "World Action Models (WAMs) have emerged as a promising alternative to Vision--Language--Action (VLA) models by leveraging future evolution information for action generation. However, existing WAMs typically couple the iterative video generation models with a deep action expert, incurring prohibitive denoising costs during inference despite improving action robustness. In this paper, we revisit this design paradigm and propose \\textbf{CPAR} (\\textbf{C}urrent-Anchored Future \\textbf{P}rediction with Progressive \\textbf{A}ction \\textbf{R}efinement), a simple yet efficient WAM framework that preserves future dynamics while accelerating inference. Specifically, for future prediction, we use the current state with temporally increasing noise levels as the starting point, rather than pure Gaussian noise as in flow matching. This design exploits the spatio-temporal continuity of robotic manipulation, replacing expensive iterative denoising with single-step prediction of essential future dynamics. Furthermore, for action generation, we reduce both video-action feature interaction density and action expert depth. Sparse intrinsic evolution features from the video model are progressively injected into a lightweight action decoder, enabling efficient and robust action generation through a two-step coarse-to-fine refinement process. Experiments demonstrate that CPAR achieves competitive performance and efficiency compared to existing WAMs, reaching success rates of 98.1\\% on LIBERO and 78.2\\% on LIBERO-Plus, while yielding more than $5\\times$ and $9\\times$ speedups over FastWAM and FastWAM-IDM, respectively."
+    },
+    {
+      "id": "figure:24b680a3ad17",
+      "title": "December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "publisher": "Figure AI News",
+      "source_id": "figure",
+      "evidence": "O",
+      "published": "2026-12-23",
+      "lane": "training",
+      "score": 2.45,
+      "numbers": [],
+      "signals": [
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "September 30, 2026F.02 Decommission September 17, 2026Helix 2.5: Zero-Shot 30-Home Generalization"
+    },
+    {
+      "id": "leiphone:ca3ba1c37acb",
+      "title": "专题圆桌：产业生态携手，共探具身量产路径",
+      "url": "https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
+      "lane": "hardware",
+      "score": 1.915,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "骆轶航：这场圆桌谈量产。两天前我在深圳的一家手机公司，他们最近也在探讨要拥抱 AI，包括推出了一些很有意思的、类似于“机器人手机”的功能。 这家公司开了个内部研讨会，聊到他们的一些尝试，也聊到了现在的机器人公司。显而易见，他们有一个抱怨或看法：我们搞手机制造业这么多年了，在你们看来，机器人的制造根本就不叫“造东西”。而且他们平等地认为，所有的具身公司、所有的机器人公司都是这个样子。 今天我没有立场去评判他们说得对还是不对，但我觉得我们今天的讨论，就是试图给这件事一个答案、一个回应：到底具身量产应该做什么？ 我们还是每个人用一句话介绍一下自己和自己在做的事情，以及最关键的点是什么。 本末科技联合创始人兼总裁 刘许洋 刘许洋：大家好，我是本末科技刘许洋。本末科技是一家以直驱技术为核心、具备三大机器人技术平台的科技企业。我们过去一直以直驱技术立身，过程中逐步研发拓展了机器人关节、轮足机器人，以及可拼接模块化机器人。谢谢大家。 众擎机器人生态负责人 赵飞宇 赵飞宇：大家好，我是众擎机器人生态负责人赵飞宇。众擎机器人是一家从关节到本体，从小脑运动智能到大脑交互智能、操作智能全栈自研的具身智能与人形机器人公司。我们生态团队主要为开发者、科研团队、教育机构以及商业合作伙伴提供更好用的开放能力与开发工具链，从而推动对众擎机器人的平台采用和成果复用，加速更多的场景应用落地。 无界动力合伙人兼解决方案总经理 沈明达 …"
+    },
+    {
+      "id": "leiphone:04f74582603b",
+      "title": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+      "url": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-22",
+      "lane": "foundation",
+      "score": 1.8,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "赵云峰：谢谢主持人的介绍，也感谢本次活动的邀请。我非常荣幸能和五位技术大牛坐在一起，这是非常难得的学习机会。我是机器之心创始人赵云峰。 我们本场圆桌的主题叫“大模型巨头躬身入局：具身基座的挑战与机遇”。各位都是一线的技术负责人，我们有请各位先做一个简短的自我介绍，并讲一下我们最近在关注什么样的技术问题。那我们先从文总这边开始。 文石磊：我来自章鱼动力，主要负责公司 AI 平台相关的开发工作。在章鱼动力，我们主要关注两个方向：第一是灵巧手硬件，目前业内既有直驱方案，也有绳驱方案，我们主要关注绳驱方向；第二是灵巧操作的模型能力。 朱政：我是来自极佳视界的朱政。极佳世界成立于2023年，是国内最早一批开始做世界模型的创业公司之一。 过去3年时间里，我们发布了一系列世界模型产品，覆盖了自动驾驶、具身智能以及内容创作领域。 最近大家应该也关注到了，语言模型跟物理模型有越来越融合的趋势。包括一些语言模型的原生公司、大厂，还有物理AI的创业公司，现在都在探讨这种融合路线。我觉得这对行业来讲是一件好事。 随着资源投入越来越集中，未来一到两年，物理AI，也包括我们的具身智能基座模型，可能会迎来一个质的突变。 甘如饴：大家好，我叫甘如饴，来自自变量机器人，在公司主要负责基础模型的研发。自变量从2023年成立开始，就一直致力于做基于具身大模型的通用操作机器人。 …"
+    },
+    {
+      "id": "leiphone:a7afb51c4603",
+      "title": "地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单",
+      "url": "https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-22",
       "lane": "edge",
       "score": 1.652,
       "numbers": [],
@@ -107,76 +153,26 @@
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "同一套智驾系统，装在两辆车上，到了同一个路口，一辆能干脆利落地掉头，另一辆却迟迟没有动作。 如果要让第二辆车也顺利掉头，除了改算法，还有一个办法，让后轮多转几度。 12月17日，全新智己LS9 2.0正式上市，起售价31.98万元，较一周前公布的预售权益价低了2万元。 雷峰网了解到，在这款大六座增程SUV上，全线控底盘、三颗激光雷达、英伟达Thor辅助驾驶芯片和高通骁龙SA8797座舱芯片，从入门版开始就全部配齐。 从理想L9、问界M9，到领克900、极氪9X、蔚来ES9和智己LS9，过去几年，中国车企不约而同地把一辆大尺寸SUV放到了各自产品序列的顶端。 大六座的走红，给做智驾的工程师出了一道难题。车企每多给第三排乘客争取一点空间，都得想办法让这辆越来越大的车，照样能在老小区的窄路上掉头，拐进地库里靠墙的车位。 过去几年，行业讨论智驾能力的差距，话题从激光雷达的数量、芯片的算力，一路聊到端到端大模型。到了大六座上，还有一个变量值得单独拿出来谈。智驾系统能规划出多少条走得通的路线，取决于这辆车的前后轮能怎么转、车身能怎么动。 在12月17日的沟通会上，智己汽车CTO项娇、整车运动控制部技术总监裴亦辰和联合自动驾驶中心项目管理与开发质量总监王康，谈到了智己两支研发团队的工作如何交汇。早年为了让人把车开得更顺手而开发的底盘技术，如今也在帮智驾系统解决难题。 从左至右为智己汽车裴亦辰、项娇、王康 从四五十万到三十万，旗舰配置如何成为标配？ 一周前，智己汽车副总经理徐崟在LS9 …"
-    },
-    {
-      "id": "ieee-spectrum-robotics:494bdafcab5c",
-      "title": "Video Friday: All Terrain Quadruped Rocks Arms",
-      "url": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-      "publisher": "IEEE Spectrum Robotics",
-      "source_id": "ieee-spectrum-robotics",
-      "evidence": "M",
-      "published": "2026-12-18",
-      "lane": "hardware",
-      "score": 1.647,
-      "numbers": [],
-      "signals": [
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Meet Kyon, IIT’s new modular quadruped robot equipped with two arms developed by our Humanoids and Human Centered Mechatronics (HHCM) Lab, led by Nikos Tsagarakis. It is a research platform designed for real-world scenarios such as emergencies and hard-to-reach environments, and both its hardware and software are developed entirely at IIT. [ Istituto Italiano di Tecnologia ] Mini Pupper 4 is now live on Kickstarter! Shame on you for already missing some of the early birds, but plenty of Puppers are still available. [ Kickstarter ] Thanks, Afreez! GENE.01 is now a product: a base, plus applications. The base is the robot, now in batch production. The applications are what each robot can do, like the apps a smartphone ships with. The video follows the first three in one sequence: GENE.01 maps the lab, plans its way out, walks it, then goes outside and runs. [ Generative Bionics ] General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. Our experiments show that the proposed method enables a single policy to track highly agile human motions on a physical humanoid robot while maintaining safety in dynamic environments. [ Hybrid Robotics ] Okay fine I’m impressed. [ DEEP Robotics ] Over the course of several weeks in October and November 2026, a multi-institutional team of engineers and technicians performed critical SkyFall rotorcraft wind‑tunnel testing inside the …"
-    },
-    {
-      "id": "leiphone:e4a512b8661d",
-      "title": "智驾再不收费，这个行业就快撑不住了",
-      "url": "https://www.leiphone.com/category/transportation/JnnhUDWHe0C1Hqyd.html",
-      "publisher": "雷峰网 Leiphone",
-      "source_id": "leiphone",
-      "evidence": "M",
-      "published": "2026-12-21",
-      "lane": "hardware",
-      "score": 1.183,
-      "numbers": [],
-      "signals": [
-        "industry_event",
-        "press_release"
-      ],
-      "heat": 0.0,
-      "summary": "特斯拉能帮国内车企给智驾标上价格，却很难替它们说服用户掏钱。北京下雪这天，一家明星自动驾驶公司的员工，还在等着发9月份的工资。 据报道，这家公司近日宣布停工待产。数百名员工9月、10月的工资尚未发放，社保、公积金断缴， 部分员工的差旅 费也没能报销。 另一家智驾公司也在 裁员。据雷峰网 了解 ，某智驾公司从11月底开始拟定裁员名单，部分业务组的裁员比例在三成左右。一个120人左右的感知团队，裁掉了约30人。留给部分员工的交接时间，只有三四天。 十年前，国内第一批智驾公司相继成立。彼时，困扰这批创业者的一个问题是，自动驾驶到底什么时候才能量产？ 十年后，国内车企已经把高阶智驾装上了十几万元的车，做智驾的公司却依旧很难赚到钱。 成立于2016年的知行科技，2025年营收10亿元，全年毛利仅1524万元，研发开支却高达3.23亿元，全年亏损4.16亿元。早两年成立的佑驾创新，去年营收7.6亿元，研发开支3.33亿元，年内亏损约4亿元。 一位投资人给雷峰网 举了个颇为扎心的例子。一家做了十多年的智驾公司，员工两千多人，估值一百多亿元。换到具身智能赛道，有的创业公司才三四十人，估值也到了百亿元。 十年时间，智驾行业逐渐跑通了从技术研发到规模量产的路，却迟迟没能跑通从量产到盈利的最后一公里。 智驾再不收费，这个行业就要快撑不住了。 12月4日，特斯拉开始在国内向部分符合条件的车主推送FSD V14。跳票七年后，这张迟到的支票终于开始兑现。 …"
-    },
-    {
-      "id": "leiphone:f3534a59484e",
-      "title": "全球首个面向物理AI（Physical AI）实体数据商店在北京亦庄开业",
-      "url": "https://www.leiphone.com/category/robot/wkOsE37RGxKSfafp.html",
-      "publisher": "雷峰网 Leiphone",
-      "source_id": "leiphone",
-      "evidence": "M",
-      "published": "2026-12-21",
-      "lane": "data",
-      "score": 1.118,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。任务是否被准确描述、本体差异是否被充分考虑、训练数据是否覆盖关键操作，以及现场反馈能否持续回流，都会影响物理AI的最终表现。对行业而言，数据短缺之外，另一个同样突出的挑战是：如何定义真正有用的数据。 「雷峰网消息」12月18日，恺望数据AI数据商店在北京亦庄正式启用。作为全球首个建成并面向物理AI（Physical AI）市场开放交易的实体数据商店，这里不只可以提供来自真实场景、满足供需流通的数据产品，还呈现了“数据”作为未来重要的基础设施，如何以场景应用为终极目标，连接数据采集与训练、模型迭代、本体适配、效果验证与产品流通的全链路过程。 “物理AI规模化落地，需要的不是更多数据，而是更高效的本体、模型、场景协同。让具身智能向千行百业学习，再让学有所成的机器回到千行百业“上岗”，正是恺望数据AI商店试图跑通的完整链路。”恺望数据创始人、CEO于旭表示，做好数据需求的顶层设计，才能将丰富的人类经验转化为机器的学习资源。 以终为始：先定义“上岗”任务，再定义需要的数据 物理AI的数据生产，很容易从“能够采到什么”开始。但恺望数据AI商店试图将这一顺序倒过来：先明确物理AI最终要在什么场景中完成什么任务，再决定需要采集什么数据、如何加工标注，以及如何检验训练效果。 …"
+      "summary": "胡春旭：各位嘉宾下午好，很荣幸有机会跟大家分享地瓜机器人在做的事情。其实“地瓜机器人”这个名字，大家这两天应该听过不止一次了。余凯博士常戏称地瓜机器人就是地平线的“瓜”，确实没错。但我们还有另一层含义：地瓜不仅好记，更是“末日粮食”。我们希望发扬地瓜这种深扎根于地下的精神，去支撑上方各种各样的繁荣。无论是具身智能，还是各类机器人，都能从这个生态里生长出来，这就是我们对“地瓜”的深层解读。 接下来，我会从地瓜机器人在生态孵化上的众多机器人应用展开。刚才苏治中已经讲了很多前沿的具身模型，尤其强调了端侧。那端侧接下来落地该怎么做？这就由地瓜机器人来接棒，继续展开端侧之旅。 首先，给大家宏观展示一下地瓜机器人到底在做什么。背后有很多新产品，大家能看到大量产品，甚至是生活中常见的扫地机、服务机器人、陪伴机器人等等。其中很多智能化的底层平台，用的都是地瓜机器人提供的算力设备，涵盖了从底层芯片到关键算法。在这背后，已经有超过1000万出货量的产品出现在我们身边。但我重点其实不想讲1000万这个数字本身，更多想去分享的是：在这1000万背后，我们观察到整个机器人行业正在不断演进、迭代和变化。未来可能有更多个1000万，甚至上亿、几十亿规模的机器人会出现在我们身边。 那我们怎么样通过地瓜机器人生态的力量，抓住这些未来可能长出来的新种子？生态就像是一个种地的过程，我们去提供足够肥沃的土壤、充足的阳光和新鲜的空气，让更多的机会从中生长出来。 …"
     }
   ],
   "lane_counts": {
-    "foundation": 9,
-    "data": 6,
-    "training": 6,
+    "foundation": 10,
+    "data": 4,
+    "training": 8,
     "simeval": 14,
-    "edge": 8,
+    "edge": 7,
     "safety": 0,
-    "systems": 3,
-    "hardware": 9
+    "systems": 2,
+    "hardware": 10
   },
   "evidence_mix": {
     "O": 7,
-    "R": 27,
-    "M": 21
+    "R": 26,
+    "M": 22
   },
   "fetch": {
-    "items": 514,
+    "items": 535,
     "attempted": 24,
     "answered": 23,
     "failed": [
@@ -211,11 +207,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 25,
+      "hn_stories": 36,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 50,
+      "arxiv": 69,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -228,11 +224,12 @@
       "mit-news-robotics": 50,
       "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 1,
+      "qbitai": 2,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
       "github-mujoco": 1,
+      "figure": 1,
       "unitree": 1
     },
     "page_watch": {
@@ -250,7 +247,7 @@
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 1
+      "items": 2
     }
   },
   "baseline_count": 29,

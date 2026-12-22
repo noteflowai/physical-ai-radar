@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-23",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -12391,6 +12391,144 @@
       "signals": [],
       "numbers": [],
       "excerpt": "当物理AI走进演示环境，进入工厂、仓库、门店等真实场景，一个现实问题随之而来：它已经学会的技能，为什么到了现场仍然可能“不好用”？ 问题未必只在模型。"
+    },
+    {
+      "id": "arxiv:2612.33436",
+      "date": "2026-12-23",
+      "published": "2026-12-20",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.33436",
+      "title": "Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation",
+      "url": "https://arxiv.org/abs/2612.33436",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "32%"
+      ],
+      "excerpt": "The high cost of real-world robot evaluation motivates simulation as a scalable proxy for assessing policy performance."
+    },
+    {
+      "id": "arxiv:2612.34831",
+      "date": "2026-12-23",
+      "published": "2026-12-21",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.34831",
+      "title": "RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies",
+      "url": "https://arxiv.org/abs/2612.34831",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "Soft robots offer many advantages over their rigid counterparts, including safer interaction, better adaptability to the environment, and greater resilience to deformation."
+    },
+    {
+      "id": "arxiv:2612.34907",
+      "date": "2026-12-23",
+      "published": "2026-12-21",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.34907",
+      "title": "ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation",
+      "url": "https://arxiv.org/abs/2612.34907",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "63.3%",
+        "76.0%",
+        "75.8%"
+      ],
+      "excerpt": "Online reinforcement learning (RL) has emerged as an effective approach to improving vision-and-language navigation beyond imitation learning."
+    },
+    {
+      "id": "arxiv:2612.35237",
+      "date": "2026-12-23",
+      "published": "2026-12-21",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.35237",
+      "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+      "url": "https://arxiv.org/abs/2612.35237",
+      "signals": [
+        "closed_loop"
+      ],
+      "numbers": [],
+      "excerpt": "World Action Models (WAMs) have emerged as a promising alternative to Vision--Language--Action (VLA) models by leveraging future evolution information for action generation."
+    },
+    {
+      "id": "figure:24b680a3ad17",
+      "date": "2026-12-23",
+      "published": "2026-12-23",
+      "lane": "training",
+      "evidence": "O",
+      "source_id": "figure",
+      "publisher": "Figure AI News",
+      "title": "December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+      "signals": [
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "September 30, 2026F.02 Decommission September 17, 2026Helix 2.5: Zero-Shot 30-Home Generalization"
+    },
+    {
+      "id": "leiphone:ca3ba1c37acb",
+      "date": "2026-12-23",
+      "published": "2026-12-22",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "专题圆桌：产业生态携手，共探具身量产路径",
+      "url": "https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "骆轶航：这场圆桌谈量产。两天前我在深圳的一家手机公司，他们最近也在探讨要拥抱 AI，包括推出了一些很有意思的、类似于“机器人手机”的功能。"
+    },
+    {
+      "id": "leiphone:04f74582603b",
+      "date": "2026-12-23",
+      "published": "2026-12-22",
+      "lane": "foundation",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
+      "url": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "赵云峰：谢谢主持人的介绍，也感谢本次活动的邀请。我非常荣幸能和五位技术大牛坐在一起，这是非常难得的学习机会。"
+    },
+    {
+      "id": "leiphone:a7afb51c4603",
+      "date": "2026-12-23",
+      "published": "2026-12-22",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单",
+      "url": "https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "胡春旭：各位嘉宾下午好，很荣幸有机会跟大家分享地瓜机器人在做的事情。其实“地瓜机器人”这个名字，大家这两天应该听过不止一次了。"
     }
   ]
 }
