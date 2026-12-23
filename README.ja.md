@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-23
+### 本日のレーダー · 2026-12-24
 
-`生成時刻: 2026-12-22 23:40 UTC` ｜ `対象期間: 論文 2026-12-19 → 2026-12-23 · ブログ・報道 2026-11-23 → 2026-12-23 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-23 23:40 UTC` ｜ `対象期間: 論文 2026-12-20 → 2026-12-24 · ブログ・報道 2026-11-24 → 2026-12-24 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation](https://arxiv.org/abs/2612.33436)**<br>`32%`<br><sub>シミュレーションと評価 · arXiv 2612.33436 · 2026‑12‑20</sub> |
-| 02<br>🔵&nbsp;`R` | **[RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies](https://arxiv.org/abs/2612.34831)**<br><sub>シミュレーションと評価 · arXiv 2612.34831 · 2026‑12‑21</sub> |
-| 03<br>🔵&nbsp;`R` | **[ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](https://arxiv.org/abs/2612.34907)**<br>`63.3%`&nbsp; `76.0%`&nbsp; `75.8%`<br><sub>学習と自己改善 · arXiv 2612.34907 · 2026‑12‑21</sub> |
-| 04<br>🔵&nbsp;`R` | **[CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](https://arxiv.org/abs/2612.35237)**<br><sub>基盤モデル · arXiv 2612.35237 · 2026‑12‑21</sub> |
-| 05<br>🟢&nbsp;`O` | **[December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**<br><sub>学習と自己改善 · Figure AI News · 2026‑12‑23</sub> |
-| 06<br>🟡&nbsp;`M` | **[专题圆桌：产业生态携手，共探具身量产路径](https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 07<br>🟡&nbsp;`M` | **[专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇](https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 08<br>🟡&nbsp;`M` | **[地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单](https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html)**<br><sub>エッジとリアルタイム · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 01<br>🔵&nbsp;`R` | **[PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657)**<br>`96.45%`&nbsp; `91.06%`&nbsp; `27.9%`<br><sub>エッジとリアルタイム · arXiv 2612.37657 · 2026‑12‑22</sub> |
+| 02<br>🔵&nbsp;`R` | **[Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)**<br>`13%`&nbsp; `30%`&nbsp; `9x`<br><sub>シミュレーションと評価 · arXiv 2612.36361 · 2026‑12‑22</sub> |
+| 03<br>🔵&nbsp;`R` | **[Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)**<br>`1,024 tasks`&nbsp; `41.58%`&nbsp; `70.70%`<br><sub>学習と自己改善 · arXiv 2612.35592 · 2026‑12‑21</sub> |
+| 04<br>🔵&nbsp;`R` | **[EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004)**<br>`95 tasks`<br><sub>シミュレーションと評価 · arXiv 2612.34004 · 2026‑12‑21</sub> |
+| 05<br>🟡&nbsp;`M` | **[从拆掉减速器到争夺大模型供应链，本末科技在押注什么？](https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑23</sub> |
+| 06<br>🟡&nbsp;`M` | **[征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 07<br>🟡&nbsp;`M` | **[元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 08<br>🟡&nbsp;`M` | **[地平线苏治中：如何做好端侧具身智能](https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html)**<br><sub>システムとオーケストレーション · 雷峰网 Leiphone · 2026‑12‑22</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **Demo2Eval** — `AI 下書き` シミュレーションで方策を絞り込んでから実機評価に回しているなら目を通したい。著者は最大 32% の変動を報告するが、何が変動したのかはページにない。査読前の自己申告なので、評価予算の配分を変える前に原文で確認を。
-2. **RF-DROPO** — `AI 下書き` ソフトロボットの制御に取り組むチーム向け。実機・閉ループ実験ありと表示されるが数値は一つもなく、実機データをどれだけ減らせるかは判断できない。現時点で sim-to-real の手順を変える根拠にはならない。
-3. **ConfluxNav** — `AI 下書き` ナビゲーション用に複数の専用方策を抱えているなら注目。著者申告では専用方策の平均成功率が教師ありファインチューニングの 63.3% から 76.0% に上がり、4B の汎用モデルは 75.8% を保つ。自己申告で、評価環境はページに書かれていない。
-4. **CPAR** — `AI 下書き` VLA と世界行動モデルのどちらを採るか検討中のチームには一つの選択肢になるが、ページには数値も実機結果もなく閉ループ評価の表示だけで、アーキテクチャを切り替える根拠にはまだならない。
-5. **December 22, 2026Introducing The Loop** — `AI 下書き` Figure 自身の発表だが、ページに引かれているのはニュース一覧の別記事の見出しだけで、本文の抜粋も数値もない。フリートのデータ回収をこれに合わせて計画する前に、原文を読むべきだ。
-6. **专题圆桌：产业生态携手，共探具身量产路径** — `AI 下書き` 引用部分は司会の導入のみで、テーマが量産であることと、深圳のスマートフォンメーカーが「ロボットフォン」的な機能を検討していることに触れるだけ。数値も出荷元の名前もない二次報道で、調達や生産量の判断材料にはまだならない。
-7. **专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇** — `AI 下書き` ページに引かれているのは登壇者一人の冒頭の挨拶だけで、基盤モデルの選定や自社開発に関わる中身はまだ見えない。二次報道でもあり、発言を引用するなら全文を読んでからにしたい。
-8. **地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单** — `AI 下書き` 抜粋は講演者の挨拶だけで、製品名もハードウェアも数値も出てこない。エッジ計算基盤を選ぶ立場からは、この二次報道だけでは動けないので、原文で中身を確かめる必要がある。
+1. **PipeKV** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+2. **Raiden** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。学習タスクの外でも改善が保たれるかに注目。
+4. **EmbodiGrade** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+8. **地平线苏治中：如何做好端侧具身智能** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-23.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-24.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-23
+### Today's radar · 2026-12-24
 
-`Generated: 2026-12-22 23:40 UTC` ｜ `Window: papers 2026-12-19 → 2026-12-23 · posts 2026-11-23 → 2026-12-23 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-23 23:40 UTC` ｜ `Window: papers 2026-12-20 → 2026-12-24 · posts 2026-11-24 → 2026-12-24 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation](https://arxiv.org/abs/2612.33436)**<br>`32%`<br><sub>Simulation & evaluation · arXiv 2612.33436 · 2026‑12‑20</sub> |
-| 02<br>🔵&nbsp;`R` | **[RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies](https://arxiv.org/abs/2612.34831)**<br><sub>Simulation & evaluation · arXiv 2612.34831 · 2026‑12‑21</sub> |
-| 03<br>🔵&nbsp;`R` | **[ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](https://arxiv.org/abs/2612.34907)**<br>`63.3%`&nbsp; `76.0%`&nbsp; `75.8%`<br><sub>Training & self-improvement · arXiv 2612.34907 · 2026‑12‑21</sub> |
-| 04<br>🔵&nbsp;`R` | **[CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](https://arxiv.org/abs/2612.35237)**<br><sub>Foundation models · arXiv 2612.35237 · 2026‑12‑21</sub> |
-| 05<br>🟢&nbsp;`O` | **[December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**<br><sub>Training & self-improvement · Figure AI News · 2026‑12‑23</sub> |
-| 06<br>🟡&nbsp;`M` | **[专题圆桌：产业生态携手，共探具身量产路径](https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 07<br>🟡&nbsp;`M` | **[专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇](https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 08<br>🟡&nbsp;`M` | **[地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单](https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html)**<br><sub>Edge & real-time · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 01<br>🔵&nbsp;`R` | **[PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657)**<br>`96.45%`&nbsp; `91.06%`&nbsp; `27.9%`<br><sub>Edge & real-time · arXiv 2612.37657 · 2026‑12‑22</sub> |
+| 02<br>🔵&nbsp;`R` | **[Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)**<br>`13%`&nbsp; `30%`&nbsp; `9x`<br><sub>Simulation & evaluation · arXiv 2612.36361 · 2026‑12‑22</sub> |
+| 03<br>🔵&nbsp;`R` | **[Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)**<br>`1,024 tasks`&nbsp; `41.58%`&nbsp; `70.70%`<br><sub>Training & self-improvement · arXiv 2612.35592 · 2026‑12‑21</sub> |
+| 04<br>🔵&nbsp;`R` | **[EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004)**<br>`95 tasks`<br><sub>Simulation & evaluation · arXiv 2612.34004 · 2026‑12‑21</sub> |
+| 05<br>🟡&nbsp;`M` | **[从拆掉减速器到争夺大模型供应链，本末科技在押注什么？](https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑23</sub> |
+| 06<br>🟡&nbsp;`M` | **[征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 07<br>🟡&nbsp;`M` | **[元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 08<br>🟡&nbsp;`M` | **[地平线苏治中：如何做好端侧具身智能](https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html)**<br><sub>Systems & orchestration · 雷峰网 Leiphone · 2026‑12‑22</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Demo2Eval** — `AI draft` Worth reading if simulation decides which policies reach real-robot trials: the authors report shifts of up to 32%, but the page does not say what shifted, so check the self-reported preprint before changing how you split your evaluation budget.
-2. **RF-DROPO** — `AI draft` For soft-robot control teams, the page flags real-robot and closed-loop experiments but shows no figure, so it cannot yet tell you how much real-world data the method saves or justify changing your sim-to-real pipeline.
-3. **ConfluxNav** — `AI draft` If you maintain several navigation specialists, the authors report their mean success rate rising from 63.3% under supervised fine-tuning to 76.0%, and a single 4B generalist retaining 75.8%; these are self-reported, and the page does not name the benchmark.
-4. **CPAR** — `AI draft` Teams choosing between a VLA and a world action model can note this WAM design, but the page shows no figure and no real-robot result, only a closed-loop flag, so it is not yet a reason to switch architectures.
-5. **December 22, 2026Introducing The Loop** — `AI draft` This is Figure's own post, but the page quotes only neighbouring headlines from its news listing, with no excerpt of the post and no figure, so read the original before planning fleet data collection around it.
-6. **专题圆桌：产业生态携手，共探具身量产路径** — `AI draft` The quoted part is only the moderator's opening, framing the panel around mass production and mentioning a Shenzhen phone maker exploring 'robot phone' features; with no figure or named shipper, this secondary report gives no basis yet for supplier or volume decisions.
-7. **专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇** — `AI draft` The page quotes only one panelist's opening thanks, so nothing visible here bears on choosing or building an embodied foundation model; read the full transcript before citing any view from this secondary report.
-8. **地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单** — `AI draft` The quoted excerpt is only the speaker's greeting, with no product, hardware or figure, so an edge-compute buyer gets nothing actionable from this secondary report until the original is read.
+1. **PipeKV** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
+2. **Raiden** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
+3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
+4. **EmbodiGrade** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+8. **地平线苏治中：如何做好端侧具身智能** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-23.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-24.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

@@ -1,26 +1,29 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-22 23:40 UTC",
-  "window": "papers 2026-12-19 → 2026-12-23 · posts 2026-11-23 → 2026-12-23 (UTC)",
+  "date": "2026-12-24",
+  "generated": "2026-12-23 23:40 UTC",
+  "window": "papers 2026-12-20 → 2026-12-24 · posts 2026-11-24 → 2026-12-24 (UTC)",
   "window_detail": {
-    "day": "2026-12-23",
-    "papers_from": "2026-12-19",
-    "posts_from": "2026-11-23",
+    "day": "2026-12-24",
+    "papers_from": "2026-12-20",
+    "posts_from": "2026-11-24",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.33436",
-      "title": "Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation",
-      "url": "https://arxiv.org/abs/2612.33436",
-      "publisher": "arXiv 2612.33436",
+      "id": "arxiv:2612.37657",
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+      "url": "https://arxiv.org/abs/2612.37657",
+      "publisher": "arXiv 2612.37657",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-20",
-      "lane": "simeval",
-      "score": 3.79,
+      "published": "2026-12-22",
+      "lane": "edge",
+      "score": 3.86,
       "numbers": [
-        "32%"
+        "96.45%",
+        "91.06%",
+        "27.9%",
+        "26.6%"
       ],
       "signals": [
         "numbers",
@@ -29,40 +32,45 @@
         "latency"
       ],
       "heat": 0.0,
-      "summary": "The high cost of real-world robot evaluation motivates simulation as a scalable proxy for assessing policy performance. While recent advances in real-to-sim reconstruction have narrowed visual and physical gaps between simulation and reality, faithfully reproducing how robots sense, compute, and act as the physical world continues to evolve remains a major challenge. Guided by three core principles -- visual, physical, and execution fidelity -- we present Demo2Eval, an automated framework that transforms a single robot demonstration into a faithful simulation environment for real-world policy evaluation. Demo2Eval couples a self-evolving agentic real-to-sim pipeline, which autonomously reconstructs and refines interactive physical scenes while accumulating reusable construction skills, with an asynchronous execution runtime that reproduces real-world sensing latency, ongoing world evolution during inference, and deployment-matched low-level control. On DROID-10, Demo2Eval achieves state-of-the-art visual and physical reconstruction quality through replay-driven self-evolution. Through systematic studies on RoboDojo across $π_{0.5}$ and OpenWAM, we uncover pronounced task- and policy-dependent discrepancies between synchronous and asynchronous evaluation, with absolute success-rate shifts of up to 32%. Across five reconstructed real-world tasks and two real-trained policies ($π_{0.5}$ and XR1), Demo2Eval improves Pearson correlation with physical success rates from 0.885 to 0.932, raises Spearman rank correlation from 0.804 to 0.957, and reduces MMRV from 0.133 to 0.040 over synchronous rollouts. These findings underscore the necessity of jointly modeling physical scenes and real-world execution dynamics for reliable robot policy evaluation."
+      "summary": "Real-time robotic manipulation requires rapid action updates, yet the inference latency of vision-language-action (VLA) policies and world-action models (WAMs) constrains closed-loop responsiveness. To address this limitation, we propose PipeKV, a progressive KV refresh framework for robotic policies built on a decoupled architecture comprising a conditional backbone and an action expert, where conditioning information is conveyed through layer-wise key-value (KV) caches. PipeKV leverages historical KV caches to initiate the action expert before the current observation has been fully encoded, while progressively incorporating KV caches from the current observation, thereby overlapping observation encoding with multi-step action generation. To mitigate the conditional distribution shift between training with exclusively current-observation KV caches and inference with a mixture of historical and current-observation KV caches, we further construct temporally paired observations and generate stage-dependent mixed-KV conditioning. PipeKV achieves task success rates of 96.45% on LIBERO with $π_{0.5}$ and 91.06% on RoboTwin 2.0 with Fast-WAM, while maintaining performance comparable to the corresponding baselines. Notably, it also reduces inference time by 27.9% and 26.6%, respectively. Real-robot experiments further demonstrate the feasibility of deploying PipeKV on physical robots, its ability to adapt in closed loop to target-location changes, and its improved task success rates over the corresponding baselines in highly dynamic environments."
     },
     {
-      "id": "arxiv:2612.34831",
-      "title": "RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies",
-      "url": "https://arxiv.org/abs/2612.34831",
-      "publisher": "arXiv 2612.34831",
+      "id": "arxiv:2612.36361",
+      "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+      "url": "https://arxiv.org/abs/2612.36361",
+      "publisher": "arXiv 2612.36361",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-21",
+      "published": "2026-12-22",
       "lane": "simeval",
-      "score": 3.675,
-      "numbers": [],
+      "score": 3.825,
+      "numbers": [
+        "13%",
+        "30%",
+        "9x"
+      ],
       "signals": [
+        "numbers",
         "closed_loop",
-        "real_robot"
+        "open_release"
       ],
       "heat": 0.0,
-      "summary": "Soft robots offer many advantages over their rigid counterparts, including safer interaction, better adaptability to the environment, and greater resilience to deformation. However, a major challenge limiting their wide applicability is the difficulty of providing accurate modeling of their infinite-DoFs dynamics. This is a problem not only for purely model-based control, which suffers from the lack of explicit closed-form representations, but also for learning-based approaches, which need to learn from experience using accurate simulators. This challenge makes Reinforcement Learning (RL) particularly ineffective when used to train policies for soft robot control, because of the large domain gap between what can be simulated during training and the real world. This paper proposes RF-DROPO, the first Adaptive Domain Randomization technique specifically designed for Sim-to-Real transfer in soft robotics under partial observability. RF-DROPO employs a significantly small amount of data collected in the real world (as few as a single trajectory) to infer a posterior distribution over the robot's dynamics parameters then used as Domain Randomization distribution for RL policy training in simulation. We demonstrate its effectiveness through extensive evaluations in simulation and the real world, including zero-shot transfer of policies to a physical soft robot. Results show that RF-DROPO is accurate, data-efficient, and robust to real-world deployment with high reliability, opening interesting perspectives for future research on RL for closed-loop soft robot control. With this paper, we also fully release our code, as well as the first soft robotics simulator interface supporting Domain Randomization. Project page available at https://andreaprotopapa.github.io/rfdropo."
+      "summary": "Progress in robot learning relies on collecting demonstrations and evaluating policies, and both demand substantial engineering effort before producing results. We present Raiden, an open-source toolkit for bimanual YAM arms that lowers this cost on both sides. For data collection, it handles camera calibration, multi-modal perception, and teleoperation. For evaluation, it provides policy serving, controlled initial conditions, scoring, and statistically rigorous comparisons. We also present its counterpart, Raiden-Sim, which runs the same pipeline unchanged on a digital twin of the station, so operators can collect demonstrations without robot hardware and policies can be evaluated automatically. We release the twins already tuned to their real stations, along with a benchmark of nine bimanual tasks, each with 200 teleoperated demonstrations. We evaluate two vision-language-action models (VLAs), two world-action models (WAMs), and an agentic vision-language model (VLM) system on all nine tasks, in and out of distribution, totaling 3,150 real rollouts, each repeated in simulation from the same initial condition. Without any simulation finetuning or co-training, the twins agree strongly with real evaluation, with a mean per-task Pearson r of 0.82 for in-distribution initial conditions and 0.86 out of distribution. Pooled over all tasks, the twins also rank the five policies in the same order as the real evaluation. This suggests that Raiden-Sim can identify the most promising policies before real-robot evaluation. Beyond evaluation, the twins let slow agentic systems produce training data for fast policies. Finetuning a VLA on the agent's successful rollouts in simulation raises its real-robot success rate from 13% to 30% while running 9x faster than the agent."
     },
     {
-      "id": "arxiv:2612.34907",
-      "title": "ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation",
-      "url": "https://arxiv.org/abs/2612.34907",
-      "publisher": "arXiv 2612.34907",
+      "id": "arxiv:2612.35592",
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.35592",
+      "publisher": "arXiv 2612.35592",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-21",
       "lane": "training",
-      "score": 3.45,
+      "score": 3.8,
       "numbers": [
-        "63.3%",
-        "76.0%",
-        "75.8%"
+        "1,024 tasks",
+        "41.58%",
+        "70.70%"
       ],
       "signals": [
         "numbers",
@@ -70,114 +78,114 @@
         "real_robot"
       ],
       "heat": 0.0,
-      "summary": "Online reinforcement learning (RL) has emerged as an effective approach to improving vision-and-language navigation beyond imitation learning. However, extending RL to multiple navigation tasks can undermine the performance of individual tasks. Empirically, a policy trained jointly on instruction following, object goal navigation and embodied visual tracking underperforms its single-task counterparts. To address this, we present ConfluxNav, a framework that decouples task specialization from policy unification. We first train a dedicated RL specialist for each task family and subsequently distill their expertise into a single generalist through multi-teacher on-policy distillation (MOPD). Each specialist provides supervision on trajectories generated by the student itself. Across three representative benchmarks (R2R, MP3D, and EVT-Bench DT), RL lifts mean success rate from 63.3% under supervised fine-tuning to 76.0% for the specialists, and the 4B generalist retains 75.8%, 1.6 points above multi-task RL. With panoramic RGB input, it achieves state-of-the-art success rates on eight of ten public benchmarks. The 2B and 0.8B students gain 13.6 and 11.7 points over supervised fine-tuning and 1.1 and 3.1 points over multi-task RL. Real-world experiments demonstrate transfer across quadruped and humanoid robots. These results highlight specialization followed by distillation as an effective strategy for learning generalist navigation policies across model scales."
+      "summary": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable low-level controller for long-horizon embodied agents."
     },
     {
-      "id": "arxiv:2612.35237",
-      "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
-      "url": "https://arxiv.org/abs/2612.35237",
-      "publisher": "arXiv 2612.35237",
+      "id": "arxiv:2612.34004",
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "url": "https://arxiv.org/abs/2612.34004",
+      "publisher": "arXiv 2612.34004",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-21",
-      "lane": "foundation",
-      "score": 3.1,
-      "numbers": [],
+      "lane": "simeval",
+      "score": 3.49,
+      "numbers": [
+        "95 tasks"
+      ],
       "signals": [
-        "closed_loop"
+        "closed_loop",
+        "real_robot",
+        "latency"
       ],
       "heat": 0.0,
-      "summary": "World Action Models (WAMs) have emerged as a promising alternative to Vision--Language--Action (VLA) models by leveraging future evolution information for action generation. However, existing WAMs typically couple the iterative video generation models with a deep action expert, incurring prohibitive denoising costs during inference despite improving action robustness. In this paper, we revisit this design paradigm and propose \\textbf{CPAR} (\\textbf{C}urrent-Anchored Future \\textbf{P}rediction with Progressive \\textbf{A}ction \\textbf{R}efinement), a simple yet efficient WAM framework that preserves future dynamics while accelerating inference. Specifically, for future prediction, we use the current state with temporally increasing noise levels as the starting point, rather than pure Gaussian noise as in flow matching. This design exploits the spatio-temporal continuity of robotic manipulation, replacing expensive iterative denoising with single-step prediction of essential future dynamics. Furthermore, for action generation, we reduce both video-action feature interaction density and action expert depth. Sparse intrinsic evolution features from the video model are progressively injected into a lightweight action decoder, enabling efficient and robust action generation through a two-step coarse-to-fine refinement process. Experiments demonstrate that CPAR achieves competitive performance and efficiency compared to existing WAMs, reaching success rates of 98.1\\% on LIBERO and 78.2\\% on LIBERO-Plus, while yielding more than $5\\times$ and $9\\times$ speedups over FastWAM and FastWAM-IDM, respectively."
+      "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived from real human activities to help embodied intelligence transfer from the laboratory to the real-world works. In the few-shot track, we fine-tune models on 10 human demonstrations for each of 95 tasks. The zero-shot track provides no demonstrations. In the ICL track, the model observes one human or robot demonstration at test time without updating its parameters. Beyond success rate, EmbodiGrade measures safety score, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that matches closed-loop model rankings with a Pearson correlation of above 0.90 on both simulation and real-robot datasets. Evaluating 21 models in controlled generalization settings, EmbodiGrade-Lab identifies new object positions and actions as the most challenging dimensions, whereas background, camera, and embodiment perturbations are handled comparatively well. EmbodiGrade-Real shows that real-world tasks remain demanding for VLM agents in terms of completion, safety and efficiency. Further, we verify the validity of human-data scaling, whose gains come from visual supervision together with data curation to enlarge the data pool from lower-quality data."
     },
     {
-      "id": "figure:24b680a3ad17",
-      "title": "December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
-      "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
-      "publisher": "Figure AI News",
-      "source_id": "figure",
-      "evidence": "O",
+      "id": "leiphone:c6434db1f057",
+      "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+      "url": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
       "published": "2026-12-23",
-      "lane": "training",
-      "score": 2.45,
+      "lane": "hardware",
+      "score": 1.748,
       "numbers": [],
-      "signals": [
-        "real_robot"
-      ],
+      "signals": [],
       "heat": 0.0,
-      "summary": "September 30, 2026F.02 Decommission September 17, 2026Helix 2.5: Zero-Shot 30-Home Generalization"
+      "summary": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。 一家研发机器人核心零部件的企业，为什么开始考虑如何向智能体销售产品？ 在张笛看来，随着通用大模型能力不断增强，一个新的产业变化正在酝酿：机器人产业原有的分工体系可能被打破，通用大模型厂商与核心部件厂商之间的距离正在缩短。 过去几年，资本与市场的目光更多聚焦于机器人的“大脑”。但当机器人从舞台上的表演者变成现实世界中的劳动者，一个长期被相对低估的问题开始显现：越来越聪明的大脑，是否拥有一副足以承载其能力的身体？ 在张笛看来，答案藏在机器人底层的动力系统中。 而本末科技试图撬动这一变化的支点，是一个看似简单的技术选择——去掉减速器。 机器人走下舞台，直驱迎来新机会 一家将消灭减速器视为技术使命的企业，如今却仍在研发带有减速器的关节模组。 这并不矛盾，反而揭示了直驱技术现阶段所面临的现实困境。 传统机器人动力系统通过减速器降低电机转速、放大输出转矩，从而在有限的体积和重量下获得更大的驱动力。直驱则省去中间传动环节，让电机直接驱动负载。 结构变得简单了，但问题并没有随之消失。 在同等性能输出条件下，纯直驱方案往往需要承担更大的重量。这也是为什么在人形机器人的膝关节等部位，本末现阶段仍然选择准直驱方案。 如果机器人需要频繁奔跑、跳跃甚至完成高难度舞蹈动作，关节重量带来的影响不容忽视。 …"
     },
     {
-      "id": "leiphone:ca3ba1c37acb",
-      "title": "专题圆桌：产业生态携手，共探具身量产路径",
-      "url": "https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html",
+      "id": "leiphone:80af328efe04",
+      "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+      "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+      "publisher": "雷峰网 Leiphone",
+      "source_id": "leiphone",
+      "evidence": "M",
+      "published": "2026-12-22",
+      "lane": "foundation",
+      "score": 1.3,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。双方将结合各自在低速自动驾驶与车规级计算领域的长期积累，基于地平线征程®6系列芯片，共同推进L4级低速无人车平台升级，加快低速无人车在多类场景的规模化商业应用。 “算力底座+全栈算法”深度协同，单颗芯片实现高集成突破 当前，低速无人驾驶正从早期示范运营加快迈向多场景规模化落地阶段，行业对于高集成度、高可靠性以及跨车型复用能力的需求愈发迫切。 此次合作，双方以“算力底座+全栈算法”的方式展开深度协同：地平线输出经过大规模量产验证的车规级算力底座与开发工具链，象形机器人充分发挥低速L4全栈算法、域控硬件与整车工程能力，以单颗征程®6M实现更高集成度的智驾方案，共同完成智驾平台算力架构与感知决策能力的全面升级。 在硬件集成与整车效率方面，该方案以单颗征程®6M替代传统的复杂多芯片架构，大幅减少了域控硬件数量、系统功耗与整车空间布置压力，有效提升了整车制造与运维的综合效率。 攻克全天候复杂工况，通用平台赋能多形态运营 面对低速无人车日常运营中常见的人车混行、狭窄道路、明暗交替、雨雾天气以及坡道起伏等复杂工况，征程®6系列所搭载的地平线自研BPU纳什架构，与象形机器人自研的多传感器融合算法及世界模型深度配合，显著提升了车辆对行人、儿童及突发障碍物的识别精度与平稳绕行能力，为全天候安全运行提供了坚实保障。 …"
+    },
+    {
+      "id": "leiphone:77e081dc093c",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "url": "https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
       "published": "2026-12-22",
       "lane": "hardware",
-      "score": 1.915,
+      "score": 1.283,
       "numbers": [],
       "signals": [
         "industry_event"
       ],
       "heat": 0.0,
-      "summary": "骆轶航：这场圆桌谈量产。两天前我在深圳的一家手机公司，他们最近也在探讨要拥抱 AI，包括推出了一些很有意思的、类似于“机器人手机”的功能。 这家公司开了个内部研讨会，聊到他们的一些尝试，也聊到了现在的机器人公司。显而易见，他们有一个抱怨或看法：我们搞手机制造业这么多年了，在你们看来，机器人的制造根本就不叫“造东西”。而且他们平等地认为，所有的具身公司、所有的机器人公司都是这个样子。 今天我没有立场去评判他们说得对还是不对，但我觉得我们今天的讨论，就是试图给这件事一个答案、一个回应：到底具身量产应该做什么？ 我们还是每个人用一句话介绍一下自己和自己在做的事情，以及最关键的点是什么。 本末科技联合创始人兼总裁 刘许洋 刘许洋：大家好，我是本末科技刘许洋。本末科技是一家以直驱技术为核心、具备三大机器人技术平台的科技企业。我们过去一直以直驱技术立身，过程中逐步研发拓展了机器人关节、轮足机器人，以及可拼接模块化机器人。谢谢大家。 众擎机器人生态负责人 赵飞宇 赵飞宇：大家好，我是众擎机器人生态负责人赵飞宇。众擎机器人是一家从关节到本体，从小脑运动智能到大脑交互智能、操作智能全栈自研的具身智能与人形机器人公司。我们生态团队主要为开发者、科研团队、教育机构以及商业合作伙伴提供更好用的开放能力与开发工具链，从而推动对众擎机器人的平台采用和成果复用，加速更多的场景应用落地。 无界动力合伙人兼解决方案总经理 沈明达 …"
+      "summary": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（ Robotaxi）在深圳开启示范运营。这意味着，元戎启行正在将已形成规模的智能辅助驾驶技术与量产经验，进一步延伸至Robotaxi领域，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。 01 从规模化量产到Robotaxi 技术复用打开商业化空间 目前，元戎启行智能辅助驾驶方案累计量产搭载超 65万辆，已获得超60款车型定点，搭载于超25款量产车型。在持续深化与长城汽车、零跑汽车、吉利汽车等车企合作的同时， 备受关注的赛豆汽车AIVA ME7也将搭载元戎启行智能辅助驾驶方案 。 据了解，元戎启行近期还获得了一家国资背景汽车品牌的项目定点。此外，公司与多家海外大型车企的合作也在持续推进，量产业务的合作范围进一步扩大。从国内主流车企到海外汽车市场，元戎启行的量产业务正呈现出持续拓展的态势。 规模化量产带来的不仅是商业项目的积累，也为 Robotaxi提供了技术复用和成本优化的基础。与传统的「改装车+高精度地图」技术路线不同，元戎启行采用「量产车+轻地图」路线，Robotaxi与智能辅助驾驶方案共用同一套技术框架，直接复用量产车型的传感器及计算平台，减少对高精度地图的依赖，从而降低车辆采购、改装及维护成本。 数据积累则是另一项重要优势。规模化量产车队在真实道路环境中积累的数据及长尾场景，可以持续用于 …"
     },
     {
-      "id": "leiphone:04f74582603b",
-      "title": "专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇",
-      "url": "https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html",
+      "id": "leiphone:671a7298f251",
+      "title": "地平线苏治中：如何做好端侧具身智能",
+      "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
       "publisher": "雷峰网 Leiphone",
       "source_id": "leiphone",
       "evidence": "M",
       "published": "2026-12-22",
-      "lane": "foundation",
-      "score": 1.8,
+      "lane": "systems",
+      "score": 1.15,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "赵云峰：谢谢主持人的介绍，也感谢本次活动的邀请。我非常荣幸能和五位技术大牛坐在一起，这是非常难得的学习机会。我是机器之心创始人赵云峰。 我们本场圆桌的主题叫“大模型巨头躬身入局：具身基座的挑战与机遇”。各位都是一线的技术负责人，我们有请各位先做一个简短的自我介绍，并讲一下我们最近在关注什么样的技术问题。那我们先从文总这边开始。 文石磊：我来自章鱼动力，主要负责公司 AI 平台相关的开发工作。在章鱼动力，我们主要关注两个方向：第一是灵巧手硬件，目前业内既有直驱方案，也有绳驱方案，我们主要关注绳驱方向；第二是灵巧操作的模型能力。 朱政：我是来自极佳视界的朱政。极佳世界成立于2023年，是国内最早一批开始做世界模型的创业公司之一。 过去3年时间里，我们发布了一系列世界模型产品，覆盖了自动驾驶、具身智能以及内容创作领域。 最近大家应该也关注到了，语言模型跟物理模型有越来越融合的趋势。包括一些语言模型的原生公司、大厂，还有物理AI的创业公司，现在都在探讨这种融合路线。我觉得这对行业来讲是一件好事。 随着资源投入越来越集中，未来一到两年，物理AI，也包括我们的具身智能基座模型，可能会迎来一个质的突变。 甘如饴：大家好，我叫甘如饴，来自自变量机器人，在公司主要负责基础模型的研发。自变量从2023年成立开始，就一直致力于做基于具身大模型的通用操作机器人。 …"
-    },
-    {
-      "id": "leiphone:a7afb51c4603",
-      "title": "地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单",
-      "url": "https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html",
-      "publisher": "雷峰网 Leiphone",
-      "source_id": "leiphone",
-      "evidence": "M",
-      "published": "2026-12-22",
-      "lane": "edge",
-      "score": 1.652,
-      "numbers": [],
-      "signals": [
-        "industry_event"
-      ],
-      "heat": 0.0,
-      "summary": "胡春旭：各位嘉宾下午好，很荣幸有机会跟大家分享地瓜机器人在做的事情。其实“地瓜机器人”这个名字，大家这两天应该听过不止一次了。余凯博士常戏称地瓜机器人就是地平线的“瓜”，确实没错。但我们还有另一层含义：地瓜不仅好记，更是“末日粮食”。我们希望发扬地瓜这种深扎根于地下的精神，去支撑上方各种各样的繁荣。无论是具身智能，还是各类机器人，都能从这个生态里生长出来，这就是我们对“地瓜”的深层解读。 接下来，我会从地瓜机器人在生态孵化上的众多机器人应用展开。刚才苏治中已经讲了很多前沿的具身模型，尤其强调了端侧。那端侧接下来落地该怎么做？这就由地瓜机器人来接棒，继续展开端侧之旅。 首先，给大家宏观展示一下地瓜机器人到底在做什么。背后有很多新产品，大家能看到大量产品，甚至是生活中常见的扫地机、服务机器人、陪伴机器人等等。其中很多智能化的底层平台，用的都是地瓜机器人提供的算力设备，涵盖了从底层芯片到关键算法。在这背后，已经有超过1000万出货量的产品出现在我们身边。但我重点其实不想讲1000万这个数字本身，更多想去分享的是：在这1000万背后，我们观察到整个机器人行业正在不断演进、迭代和变化。未来可能有更多个1000万，甚至上亿、几十亿规模的机器人会出现在我们身边。 那我们怎么样通过地瓜机器人生态的力量，抓住这些未来可能长出来的新种子？生态就像是一个种地的过程，我们去提供足够肥沃的土壤、充足的阳光和新鲜的空气，让更多的机会从中生长出来。 …"
+      "summary": "苏治中： 谢谢主持人的介绍，非常欢迎大家来到地平线技术生态大会。我们已经花了一天半的时间去介绍地平线和合作伙伴在汽车领域的进展，现在让我们正式进入具身智能的世界。 我是地平线研究院副院长、机器人实验室主任，苏治中。今天我分享的题目是《如何做好具身智能》。这个话题好像有点太大了，那我们把它收敛到端侧。其实近几年以来，具身智能的技术发展已经逐渐形成了一个阶段性的共识：它会是在三种不同时间尺度上运行的三层系统，也就是大家现在都非常熟悉的系统2、系统1和系统0。 系统2重点是去做任务拆解、做长程任务规划；系统1是可以直接让机器人去执行的动作块；而系统0则用非常高频的速度去控制整个机器人全身的协调运动。 右侧展示的是美国创业公司 Figure 的 Helix 02，它是比较早完整提出这三层架构的团队之一。近来，其实有一件让具身智能从业者都非常焦虑的事情：很长时间以来，大家都默认具身智能是发生在端侧的，直到 GPT-6 Astra 发布，这里我展示了两个很有意思的结果。 首先，左边是我们让 GPT-6 去控制机器人把玩偶抓到手上，它发现这个玩偶离自己有点远，就会想到应该先把毛巾拽过来，再用夹爪去拿起这个玩偶。 而右边是有团队在RoboDojo Sim这个评测集上测试 GPT-6 Astra 的表现。在9月初，也就是 Astra 刚发布时，它的性能就超越了当时榜单上 SOTA 的、经过后训练的专用具身智能策略。要知道，左边拉毛巾够玩偶和右边的高指标，都是在GPT-6 …"
     }
   ],
   "lane_counts": {
-    "foundation": 10,
+    "foundation": 9,
     "data": 4,
     "training": 8,
     "simeval": 14,
     "edge": 7,
     "safety": 0,
     "systems": 2,
-    "hardware": 10
+    "hardware": 11
   },
   "evidence_mix": {
-    "O": 7,
-    "R": 26,
+    "O": 6,
+    "R": 27,
     "M": 22
   },
   "fetch": {
-    "items": 535,
+    "items": 648,
     "attempted": 24,
-    "answered": 23,
-    "failed": [
-      "deepmind"
-    ],
+    "answered": 24,
+    "failed": [],
     "fallback": [],
     "unavailable": [],
     "robots_skipped": [
@@ -207,14 +215,15 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 36,
+      "hn_stories": 43,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 69,
+      "arxiv": 83,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
+      "deepmind": 100,
       "huggingface-blog": 100,
       "ieee-spectrum-robotics": 30,
       "tri": 10,
@@ -224,7 +233,7 @@
       "mit-news-robotics": 50,
       "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 2,
+      "qbitai": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,

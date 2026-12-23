@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -12529,6 +12529,154 @@
       ],
       "numbers": [],
       "excerpt": "胡春旭：各位嘉宾下午好，很荣幸有机会跟大家分享地瓜机器人在做的事情。其实“地瓜机器人”这个名字，大家这两天应该听过不止一次了。"
+    },
+    {
+      "id": "arxiv:2612.37657",
+      "date": "2026-12-24",
+      "published": "2026-12-22",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.37657",
+      "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
+      "url": "https://arxiv.org/abs/2612.37657",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "96.45%",
+        "91.06%",
+        "27.9%",
+        "26.6%"
+      ],
+      "excerpt": "Real-time robotic manipulation requires rapid action updates, yet the inference latency of vision-language-action (VLA) policies and world-action models (WAMs) constrains closed-loop responsiveness."
+    },
+    {
+      "id": "arxiv:2612.36361",
+      "date": "2026-12-24",
+      "published": "2026-12-22",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.36361",
+      "title": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+      "url": "https://arxiv.org/abs/2612.36361",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "open_release"
+      ],
+      "numbers": [
+        "13%",
+        "30%",
+        "9x"
+      ],
+      "excerpt": "Progress in robot learning relies on collecting demonstrations and evaluating policies, and both demand substantial engineering effort before producing results."
+    },
+    {
+      "id": "arxiv:2612.35592",
+      "date": "2026-12-24",
+      "published": "2026-12-21",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.35592",
+      "title": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.35592",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "1,024 tasks",
+        "41.58%",
+        "70.70%"
+      ],
+      "excerpt": "We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks."
+    },
+    {
+      "id": "arxiv:2612.34004",
+      "date": "2026-12-24",
+      "published": "2026-12-21",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.34004",
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "url": "https://arxiv.org/abs/2612.34004",
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "95 tasks"
+      ],
+      "excerpt": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization."
+    },
+    {
+      "id": "leiphone:c6434db1f057",
+      "date": "2026-12-24",
+      "published": "2026-12-23",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "从拆掉减速器到争夺大模型供应链，本末科技在押注什么？",
+      "url": "https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "“本末科技未来的客户可能不止是人，也会包含一个一个跑在各家平台上的Agent。” 12月17日，本末科技创始人兼CEO张笛提出了一个颇为大胆的设想。"
+    },
+    {
+      "id": "leiphone:80af328efe04",
+      "date": "2026-12-24",
+      "published": "2026-12-22",
+      "lane": "foundation",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+      "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。双方将结合各自在低速自动驾驶与车规级计算领域的长期积累，基于地平线征程®6系列芯片，共同推进L4级低速无人车平台升级，加快低速无人车在多类场景的规模化商业应用。"
+    },
+    {
+      "id": "leiphone:77e081dc093c",
+      "date": "2026-12-24",
+      "published": "2026-12-22",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场",
+      "url": "https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "近日，元戎启行基于量产车辆打造的新一代自动驾驶出租车（ Robotaxi）在深圳开启示范运营。这意味着，元戎启行正在将已形成规模的智能辅助驾驶技术与量产经验，进一步延伸至Robotaxi领域，探索从辅助驾驶量产到自动驾驶出行服务的商业化路径。"
+    },
+    {
+      "id": "leiphone:671a7298f251",
+      "date": "2026-12-24",
+      "published": "2026-12-22",
+      "lane": "systems",
+      "evidence": "M",
+      "source_id": "leiphone",
+      "publisher": "雷峰网 Leiphone",
+      "title": "地平线苏治中：如何做好端侧具身智能",
+      "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "苏治中： 谢谢主持人的介绍，非常欢迎大家来到地平线技术生态大会。我们已经花了一天半的时间去介绍地平线和合作伙伴在汽车领域的进展，现在让我们正式进入具身智能的世界。"
     }
   ]
 }

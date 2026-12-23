@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-23
+### 今日雷达 · 2026-12-24
 
-`生成时间: 2026-12-22 23:40 UTC` ｜ `统计窗口: 论文 2026-12-19 → 2026-12-23 · 博客与报道 2026-11-23 → 2026-12-23 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-23 23:40 UTC` ｜ `统计窗口: 论文 2026-12-20 → 2026-12-24 · 博客与报道 2026-11-24 → 2026-12-24 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Demo2Eval: From a Single Demonstration to Faithful Real-World Robot Policy Evaluation](https://arxiv.org/abs/2612.33436)**<br>`32%`<br><sub>仿真与评测 · arXiv 2612.33436 · 2026‑12‑20</sub> |
-| 02<br>🔵&nbsp;`R` | **[RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies](https://arxiv.org/abs/2612.34831)**<br><sub>仿真与评测 · arXiv 2612.34831 · 2026‑12‑21</sub> |
-| 03<br>🔵&nbsp;`R` | **[ConfluxNav: Unifying RL Specialists via On-Policy Distillation for Generalist Embodied Navigation](https://arxiv.org/abs/2612.34907)**<br>`63.3%`&nbsp; `76.0%`&nbsp; `75.8%`<br><sub>训练与自我改进 · arXiv 2612.34907 · 2026‑12‑21</sub> |
-| 04<br>🔵&nbsp;`R` | **[CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models](https://arxiv.org/abs/2612.35237)**<br><sub>基座模型 · arXiv 2612.35237 · 2026‑12‑21</sub> |
-| 05<br>🟢&nbsp;`O` | **[December 22, 2026Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale](https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale)**<br><sub>训练与自我改进 · Figure AI News · 2026‑12‑23</sub> |
-| 06<br>🟡&nbsp;`M` | **[专题圆桌：产业生态携手，共探具身量产路径](https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 07<br>🟡&nbsp;`M` | **[专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇](https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 08<br>🟡&nbsp;`M` | **[地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单](https://www.leiphone.com/category/robot/ipJBS7ryYfl4LWXo.html)**<br><sub>边缘与实时性 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 01<br>🔵&nbsp;`R` | **[PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657)**<br>`96.45%`&nbsp; `91.06%`&nbsp; `27.9%`<br><sub>边缘与实时性 · arXiv 2612.37657 · 2026‑12‑22</sub> |
+| 02<br>🔵&nbsp;`R` | **[Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)**<br>`13%`&nbsp; `30%`&nbsp; `9x`<br><sub>仿真与评测 · arXiv 2612.36361 · 2026‑12‑22</sub> |
+| 03<br>🔵&nbsp;`R` | **[Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)**<br>`1,024 tasks`&nbsp; `41.58%`&nbsp; `70.70%`<br><sub>训练与自我改进 · arXiv 2612.35592 · 2026‑12‑21</sub> |
+| 04<br>🔵&nbsp;`R` | **[EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004)**<br>`95 tasks`<br><sub>仿真与评测 · arXiv 2612.34004 · 2026‑12‑21</sub> |
+| 05<br>🟡&nbsp;`M` | **[从拆掉减速器到争夺大模型供应链，本末科技在押注什么？](https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑23</sub> |
+| 06<br>🟡&nbsp;`M` | **[征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 07<br>🟡&nbsp;`M` | **[元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 08<br>🟡&nbsp;`M` | **[地平线苏治中：如何做好端侧具身智能](https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html)**<br><sub>系统与编排 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **Demo2Eval** — `AI 起草` 如果你靠仿真给策略排序、再决定上真机测哪些，这篇值得看：作者自报存在“最高 32%”的偏移，但页面没说偏移的是什么指标；作为未经评审的预印本，调整评测预算前应先读原文确认。
-2. **RF-DROPO** — `AI 起草` 做软体机器人控制的团队可以先记下：页面标注有真机和闭环实验，但没有任何数字，所以还无法判断它能省下多少真机数据，暂时不足以改变你的 sim-to-real 流程。
-3. **ConfluxNav** — `AI 起草` 如果你在为导航维护多个专用策略，作者自报专用策略的平均成功率从监督微调下的 63.3% 提到 76.0%，而合并后的 4B 通用模型保持在 75.8%；这是作者自己的结果，页面未说明测试基准。
-4. **CPAR** — `AI 起草` 在 VLA 与世界动作模型之间做选型的团队可以留意这一 WAM 方案，但页面既无数字也无真机结果，只标注了闭环评测，目前还不构成换架构的理由。
-5. **December 22, 2026Introducing The Loop** — `AI 起草` 这是 Figure 的一手发布，但页面引用的只是同一新闻页上其他文章的标题，没有正文摘录和数字；打算围绕机队数据回流做规划的人，应先读原文再判断它对部署的要求。
-6. **专题圆桌：产业生态携手，共探具身量产路径** — `AI 起草` 页面摘录只是主持人开场：说明圆桌主题是量产，并提到深圳一家手机公司在做类似“机器人手机”的功能；没有数字、没有具体出货方，作为二手报道还不足以支撑供应商或产能判断。
-7. **专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇** — `AI 起草` 页面引用的只是一位嘉宾的开场致谢，没有涉及任何具体观点；在选择或自研具身基座模型时，这篇二手报道目前提供不了依据，引用任何嘉宾观点前请先读全文。
-8. **地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单** — `AI 起草` 页面摘录只有演讲者的问候，没有产品、硬件或数字；做端侧算力选型的团队从这篇二手报道里暂时得不到可执行的信息，需要读原文看具体讲了什么。
+1. **PipeKV** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+2. **Raiden** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
+3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
+4. **EmbodiGrade** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+8. **地平线苏治中：如何做好端侧具身智能** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-23.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-24.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
