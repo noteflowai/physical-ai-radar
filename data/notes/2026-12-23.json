@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-23",
+  "generated": "2026-12-23 13:40 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.33436": {
+      "zh": "如果你靠仿真给策略排序、再决定上真机测哪些，这篇值得看：作者自报存在“最高 32%”的偏移，但页面没说偏移的是什么指标；作为未经评审的预印本，调整评测预算前应先读原文确认。",
+      "en": "Worth reading if simulation decides which policies reach real-robot trials: the authors report shifts of up to 32%, but the page does not say what shifted, so check the self-reported preprint before changing how you split your evaluation budget.",
+      "ja": "シミュレーションで方策を絞り込んでから実機評価に回しているなら目を通したい。著者は最大 32% の変動を報告するが、何が変動したのかはページにない。査読前の自己申告なので、評価予算の配分を変える前に原文で確認を。"
+    },
+    "https://arxiv.org/abs/2612.34831": {
+      "zh": "做软体机器人控制的团队可以先记下：页面标注有真机和闭环实验，但没有任何数字，所以还无法判断它能省下多少真机数据，暂时不足以改变你的 sim-to-real 流程。",
+      "en": "For soft-robot control teams, the page flags real-robot and closed-loop experiments but shows no figure, so it cannot yet tell you how much real-world data the method saves or justify changing your sim-to-real pipeline.",
+      "ja": "ソフトロボットの制御に取り組むチーム向け。実機・閉ループ実験ありと表示されるが数値は一つもなく、実機データをどれだけ減らせるかは判断できない。現時点で sim-to-real の手順を変える根拠にはならない。"
+    },
+    "https://arxiv.org/abs/2612.34907": {
+      "zh": "如果你在为导航维护多个专用策略，作者自报专用策略的平均成功率从监督微调下的 63.3% 提到 76.0%，而合并后的 4B 通用模型保持在 75.8%；这是作者自己的结果，页面未说明测试基准。",
+      "en": "If you maintain several navigation specialists, the authors report their mean success rate rising from 63.3% under supervised fine-tuning to 76.0%, and a single 4B generalist retaining 75.8%; these are self-reported, and the page does not name the benchmark.",
+      "ja": "ナビゲーション用に複数の専用方策を抱えているなら注目。著者申告では専用方策の平均成功率が教師ありファインチューニングの 63.3% から 76.0% に上がり、4B の汎用モデルは 75.8% を保つ。自己申告で、評価環境はページに書かれていない。"
+    },
+    "https://arxiv.org/abs/2612.35237": {
+      "zh": "在 VLA 与世界动作模型之间做选型的团队可以留意这一 WAM 方案，但页面既无数字也无真机结果，只标注了闭环评测，目前还不构成换架构的理由。",
+      "en": "Teams choosing between a VLA and a world action model can note this WAM design, but the page shows no figure and no real-robot result, only a closed-loop flag, so it is not yet a reason to switch architectures.",
+      "ja": "VLA と世界行動モデルのどちらを採るか検討中のチームには一つの選択肢になるが、ページには数値も実機結果もなく閉ループ評価の表示だけで、アーキテクチャを切り替える根拠にはまだならない。"
+    },
+    "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale": {
+      "zh": "这是 Figure 的一手发布，但页面引用的只是同一新闻页上其他文章的标题，没有正文摘录和数字；打算围绕机队数据回流做规划的人，应先读原文再判断它对部署的要求。",
+      "en": "This is Figure's own post, but the page quotes only neighbouring headlines from its news listing, with no excerpt of the post and no figure, so read the original before planning fleet data collection around it.",
+      "ja": "Figure 自身の発表だが、ページに引かれているのはニュース一覧の別記事の見出しだけで、本文の抜粋も数値もない。フリートのデータ回収をこれに合わせて計画する前に、原文を読むべきだ。"
+    },
+    "https://www.leiphone.com/category/transportation/ajjsgnkctfo84cnd.html": {
+      "zh": "页面摘录只是主持人开场：说明圆桌主题是量产，并提到深圳一家手机公司在做类似“机器人手机”的功能；没有数字、没有具体出货方，作为二手报道还不足以支撑供应商或产能判断。",
+      "en": "The quoted part is only the moderator's opening, framing the panel around mass production and mentioning a Shenzhen phone maker exploring 'robot phone' features; with no figure or named shipper, this secondary report gives no basis yet for supplier or volume decisions.",
+      "ja": "引用部分は司会の導入のみで、テーマが量産であることと、深圳のスマートフォンメーカーが「ロボットフォン」的な機能を検討していることに触れるだけ。数値も出荷元の名前もない二次報道で、調達や生産量の判断材料にはまだならない。"
+    },
+    "https://www.leiphone.com/category/industrynews/dulffahlwhrqpbjp.html": {
+      "zh": "页面引用的只是一位嘉宾的开场致谢，没有涉及任何具体观点；在选择或自研具身基座模型时，这篇二手报道目前提供不了依据，引用任何嘉宾观点前请先读全文。",
+      "en": "The page quotes only one panelist's opening thanks, so nothing visible here bears on choosing or building an embodied foundation model; read the full transcript before citing any view from this secondary report.",
+      "ja": "ページに引かれているのは登壇者一人の冒頭の挨拶だけで、基盤モデルの選定や自社開発に関わる中身はまだ見えない。二次報道でもあり、発言を引用するなら全文を読んでからにしたい。"
+    },
+    "https://www.leiphone.com/category/robot/ipjbs7ryyfl4lwxo.html": {
+      "zh": "页面摘录只有演讲者的问候，没有产品、硬件或数字；做端侧算力选型的团队从这篇二手报道里暂时得不到可执行的信息，需要读原文看具体讲了什么。",
+      "en": "The quoted excerpt is only the speaker's greeting, with no product, hardware or figure, so an edge-compute buyer gets nothing actionable from this secondary report until the original is read.",
+      "ja": "抜粋は講演者の挨拶だけで、製品名もハードウェアも数値も出てこない。エッジ計算基盤を選ぶ立場からは、この二次報道だけでは動けないので、原文で中身を確かめる必要がある。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

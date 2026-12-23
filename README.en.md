@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **Demo2Eval** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-2. **RF-DROPO** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-3. **ConfluxNav** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
-4. **CPAR** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch whether it cuts the data a new task or embodiment needs.
-5. **December 22, 2026Introducing The Loop** — First-party release; the text gives no figures. Watch whether the gain holds outside the training tasks.
-6. **专题圆桌：产业生态携手，共探具身量产路径** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-7. **专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-8. **地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.
+1. **Demo2Eval** — `AI draft` Worth reading if simulation decides which policies reach real-robot trials: the authors report shifts of up to 32%, but the page does not say what shifted, so check the self-reported preprint before changing how you split your evaluation budget.
+2. **RF-DROPO** — `AI draft` For soft-robot control teams, the page flags real-robot and closed-loop experiments but shows no figure, so it cannot yet tell you how much real-world data the method saves or justify changing your sim-to-real pipeline.
+3. **ConfluxNav** — `AI draft` If you maintain several navigation specialists, the authors report their mean success rate rising from 63.3% under supervised fine-tuning to 76.0%, and a single 4B generalist retaining 75.8%; these are self-reported, and the page does not name the benchmark.
+4. **CPAR** — `AI draft` Teams choosing between a VLA and a world action model can note this WAM design, but the page shows no figure and no real-robot result, only a closed-loop flag, so it is not yet a reason to switch architectures.
+5. **December 22, 2026Introducing The Loop** — `AI draft` This is Figure's own post, but the page quotes only neighbouring headlines from its news listing, with no excerpt of the post and no figure, so read the original before planning fleet data collection around it.
+6. **专题圆桌：产业生态携手，共探具身量产路径** — `AI draft` The quoted part is only the moderator's opening, framing the panel around mass production and mentioning a Shenzhen phone maker exploring 'robot phone' features; with no figure or named shipper, this secondary report gives no basis yet for supplier or volume decisions.
+7. **专题圆桌：大模型巨头躬身入局，具身基模的挑战与机遇** — `AI draft` The page quotes only one panelist's opening thanks, so nothing visible here bears on choosing or building an embodied foundation model; read the full transcript before citing any view from this secondary report.
+8. **地瓜机器人胡春旭：构建机器人“母生态”，让开发更简单** — `AI draft` The quoted excerpt is only the speaker's greeting, with no product, hardware or figure, so an edge-compute buyer gets nothing actionable from this secondary report until the original is read.
 
 </details>
 
