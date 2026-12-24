@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **PipeKV** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the speed-up holds on the target hardware at control rate.
-2. **Raiden** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.
-3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the gain holds outside the training tasks.
-4. **EmbodiGrade** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-8. **地平线苏治中：如何做好端侧具身智能** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+1. **PipeKV** — `AI draft` If VLA or world-action-model latency is what limits your closed-loop response, the authors report 27.9% and 26.6% less inference time with 96.45% success on LIBERO, but the page names no hardware, so profile it on yours first.
+2. **Raiden** — `AI draft` Bimanual teams still building their own demonstration collection and policy evaluation get a released option to try; the preprint's authors report real-robot success rising from 13% to 30% and something running 9x faster, and the page does not say what drove either.
+3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — `AI draft` Useful if you are choosing between RL inside a learned world model and more real-robot rollouts: in a study aimed at unseen real-world tasks, the authors report success rising from 41.58% before RL to 70.70%; check whether that was measured on those or its 1,024 tasks.
+4. **EmbodiGrade** — `AI draft` If you pick foundation models by benchmark scores earned after heavy task-specific fine-tuning, this preprint argues such fine-tuning can mask or even harm generalization; the page gives only its 95 tasks with demonstrations, no comparable results yet.
+5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — `AI draft` What the page shows is a founder's vision that future customers may include agents running on other platforms, relayed by a secondary outlet with no product, price or shipment detail, so it is not yet a basis for choosing a supplier.
+6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — `AI draft` For low-speed autonomous vehicle builders weighing compute platforms, this is a strategic agreement to upgrade an L4 platform on Journey 6 chips; it is a signed intent, and the page reports no deployment scale or performance data.
+7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — `AI draft` A test of whether driver-assistance experience on production cars carries over to robotaxi service, now in demonstration operation in Shenzhen; the secondary report gives no fleet size, disengagement or safety data to judge that cost path yet.
+8. **地平线苏治中：如何做好端侧具身智能** — `AI draft` The excerpt shows only Horizon turning from its automotive progress to embodied intelligence at its own conference, with no chip, model or metric, so edge-compute buyers should read the full talk before treating it as more than intent.
 
 </details>
 
