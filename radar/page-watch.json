@@ -51,9 +51,9 @@
       "link_count": 8
     },
     "unitree": {
-      "digest": "54876fd2678db6671c1a41e4bcfac8f6fabd315d384e63af77f6483b967008b8",
+      "digest": "eff56414e6d524a84f9c85de633487b244aa3abfd6a42d6eaa3ab25e0abac572",
       "since": "2026-11-08",
-      "changed": "2026-12-18",
+      "changed": "2026-12-25",
       "links": [
         {
           "url": "https://www.unitree.com/news/38",
@@ -63,7 +63,7 @@
         {
           "url": "https://www.unitree.com/news/50",
           "first_seen": "2026-12-10",
-          "offered": "2026-12-24"
+          "offered": "2026-12-25"
         },
         {
           "url": "https://www.unitree.com/news/44",
@@ -127,7 +127,7 @@
         {
           "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
           "first_seen": "2026-12-23",
-          "offered": "2026-12-24"
+          "offered": "2026-12-25"
         },
         {
           "url": "https://www.figure.ai/news/f-02-decommission",

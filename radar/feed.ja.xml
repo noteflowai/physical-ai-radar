@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:ja</id>
   <title>Physical AI フロンティア・レーダー</title>
   <subtitle>フィジカルAIの最前線を毎日更新：8つの軸、三言語の要約、追跡可能な根拠。</subtitle>
-  <updated>2026-12-23T23:40:00Z</updated>
+  <updated>2026-12-24T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/ja/" />
   <author>
@@ -11,6 +11,91 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.39048</id>
+    <title>MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.39048" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html" />
+    <published>2026-12-24T23:40:00Z</published>
+    <updated>2026-12-24T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.39048</name>
+    </author>
+    <category term="foundation" label="基盤モデル（VLA / WAM）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.39048 · 2026-12-23&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 23.1% · 46.9% · 11.1% · 27.3%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 実機実験あり&lt;/p&gt;
+&lt;blockquote&gt;Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html"&gt;2026-12-25 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.37079</id>
+    <title>Parallelizing Flows for One-Pass Action Generation</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.37079" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html" />
+    <published>2026-12-24T23:40:00Z</published>
+    <updated>2026-12-24T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.37079</name>
+    </author>
+    <category term="foundation" label="基盤モデル（VLA / WAM）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.37079 · 2026-12-22&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 9.77 ms · 16.62 ms&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 遅延・制御周期の数値あり&lt;/p&gt;
+&lt;blockquote&gt;Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html"&gt;2026-12-25 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.39232</id>
+    <title>Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.39232" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html" />
+    <published>2026-12-24T23:40:00Z</published>
+    <updated>2026-12-24T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.39232</name>
+    </author>
+    <category term="data" label="データエンジン（収集 / 精査 / スケーリング）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: データエンジン（収集 / 精査 / スケーリング）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.39232 · 2026-12-23&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 21.3% · 30.6%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 実機実験あり · 業界の動き（資金調達・買収・上場・量産・政策）&lt;/p&gt;
+&lt;blockquote&gt;Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html"&gt;2026-12-25 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.38998</id>
+    <title>DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.38998" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html" />
+    <published>2026-12-24T23:40:00Z</published>
+    <updated>2026-12-24T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.38998</name>
+    </author>
+    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
+    <category term="R" label="[R]" />
+    <summary type="text">The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that…</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.38998 · 2026-12-23&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 83.33% · 78.79% · 51.6% · 71.4%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 実機実験あり&lt;/p&gt;
+&lt;blockquote&gt;The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that…&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html"&gt;2026-12-25 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:3d47c2339fb4</id>
+    <title>Humanoid Robots Take a Step Back From Legs</title>
+    <link rel="alternate" href="https://spectrum.ieee.org/wheeled-humanoid-robot" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html" />
+    <published>2026-12-24T23:40:00Z</published>
+    <updated>2026-12-24T23:40:00Z</updated>
+    <author>
+      <name>IEEE Spectrum Robotics</name>
+    </author>
+    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
+    <category term="M" label="[M]" />
+    <summary type="text">The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: IEEE Spectrum Robotics · 2026-12-24&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 実機実験あり&lt;/p&gt;
+&lt;blockquote&gt;The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.ja.html"&gt;2026-12-25 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.37657</id>
     <title>PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh</title>
@@ -1617,88 +1702,5 @@
     <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-11&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 業界の動き（資金調達・買収・上場・量産・政策）&lt;/p&gt;
 &lt;blockquote&gt;公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html"&gt;2026-12-12 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:abc28a89986a</id>
-    <title>智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
-    <category term="M" label="[M]" />
-    <summary type="text">StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-11&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 97.5 ms · 19.0 GB · 100.9 ms · 28.3 GB&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 遅延・制御周期の数値あり&lt;/p&gt;
-&lt;blockquote&gt;StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html"&gt;2026-12-12 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:huggingface-blog:3b535143f8aa</id>
-    <title>Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations</title>
-    <link rel="alternate" href="https://huggingface.co/blog/evaleval-eu-ai-office" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>Hugging Face Blog</name>
-    </author>
-    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
-    <category term="O" label="[O]" />
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: Hugging Face Blog · 2026-12-10&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html"&gt;2026-12-12 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:robohub:dbb74ff3af57</id>
-    <title>Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian</title>
-    <link rel="alternate" href="https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>Robohub</name>
-    </author>
-    <category term="systems" label="システムとオーケストレーション（長期タスク / 複数方策）" />
-    <category term="M" label="[M]" />
-    <summary type="text">Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: システムとオーケストレーション（長期タスク / 複数方策）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: Robohub · 2026-12-11&lt;/p&gt;
-&lt;blockquote&gt;Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.ja.html"&gt;2026-12-12 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.15351</id>
-    <title>Efficient Real-World RL Post-Training in OOD Environments</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.15351" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.ja.html" />
-    <published>2026-12-10T23:40:00Z</published>
-    <updated>2026-12-10T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.15351</name>
-    </author>
-    <category term="training" label="学習と自己改善（RL / 事後学習）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 学習と自己改善（RL / 事後学習）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.15351 · 2026-12-09&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 96.7% · 73.3% · 56.7% · 13.3%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 実機実験あり&lt;/p&gt;
-&lt;blockquote&gt;Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.ja.html"&gt;2026-12-11 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.10559</id>
-    <title>LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.10559" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.ja.html" />
-    <published>2026-12-10T23:40:00Z</published>
-    <updated>2026-12-10T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.10559</name>
-    </author>
-    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.10559 · 2026-12-07&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 0.2x · 71.5% · 98.0% · 88.1%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり&lt;/p&gt;
-&lt;blockquote&gt;Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.ja.html"&gt;2026-12-11 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

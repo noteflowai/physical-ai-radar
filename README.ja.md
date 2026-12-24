@@ -60,37 +60,31 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-24
+### 本日のレーダー · 2026-12-25
 
-`生成時刻: 2026-12-23 23:40 UTC` ｜ `対象期間: 論文 2026-12-20 → 2026-12-24 · ブログ・報道 2026-11-24 → 2026-12-24 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-24 23:40 UTC` ｜ `対象期間: 論文 2026-12-21 → 2026-12-25 · ブログ・報道 2026-11-25 → 2026-12-25 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657)**<br>`96.45%`&nbsp; `91.06%`&nbsp; `27.9%`<br><sub>エッジとリアルタイム · arXiv 2612.37657 · 2026‑12‑22</sub> |
-| 02<br>🔵&nbsp;`R` | **[Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)**<br>`13%`&nbsp; `30%`&nbsp; `9x`<br><sub>シミュレーションと評価 · arXiv 2612.36361 · 2026‑12‑22</sub> |
-| 03<br>🔵&nbsp;`R` | **[Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)**<br>`1,024 tasks`&nbsp; `41.58%`&nbsp; `70.70%`<br><sub>学習と自己改善 · arXiv 2612.35592 · 2026‑12‑21</sub> |
-| 04<br>🔵&nbsp;`R` | **[EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004)**<br>`95 tasks`<br><sub>シミュレーションと評価 · arXiv 2612.34004 · 2026‑12‑21</sub> |
-| 05<br>🟡&nbsp;`M` | **[从拆掉减速器到争夺大模型供应链，本末科技在押注什么？](https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑23</sub> |
-| 06<br>🟡&nbsp;`M` | **[征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html)**<br><sub>基盤モデル · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 07<br>🟡&nbsp;`M` | **[元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html)**<br><sub>ハードウェアとサプライチェーン · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 08<br>🟡&nbsp;`M` | **[地平线苏治中：如何做好端侧具身智能](https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html)**<br><sub>システムとオーケストレーション · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 01<br>🔵&nbsp;`R` | **[MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048)**<br>`23.1%`&nbsp; `46.9%`&nbsp; `11.1%`<br><sub>基盤モデル · arXiv 2612.39048 · 2026‑12‑23</sub> |
+| 02<br>🔵&nbsp;`R` | **[Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079)**<br>`9.77 ms`&nbsp; `16.62 ms`<br><sub>基盤モデル · arXiv 2612.37079 · 2026‑12‑22</sub> |
+| 03<br>🔵&nbsp;`R` | **[Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)**<br>`21.3%`&nbsp; `30.6%`<br><sub>データエンジン · arXiv 2612.39232 · 2026‑12‑23</sub> |
+| 04<br>🔵&nbsp;`R` | **[DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics](https://arxiv.org/abs/2612.38998)**<br>`83.33%`&nbsp; `78.79%`&nbsp; `51.6%`<br><sub>シミュレーションと評価 · arXiv 2612.38998 · 2026‑12‑23</sub> |
+| 05<br>🟡&nbsp;`M` | **[Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)**<br><sub>ハードウェアとサプライチェーン · IEEE Spectrum Robotics · 2026‑12‑24</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–08</summary>
+<details><summary><b>重要な理由</b> · 01–05</summary>
 
-1. **PipeKV** — `AI 下書き` VLA や世界行動モデルの推論遅延が閉ループの応答を縛っているなら検討の価値あり。著者は推論時間 27.9%・26.6% 短縮、LIBERO で成功率 96.45% と自己申告するが、測定ハードウェアはページにないため自機で計測してから判断を。
-2. **Raiden** — `AI 下書き` デモ収集と方策評価の仕組みを自前で作っている双腕チームには、公開コードで試せる選択肢。実機成功率 13% から 30% への向上と 9x の高速化が引用されているが、何による改善かはページになく、プレプリントの原文確認が要る。
-3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — `AI 下書き` 学習済み世界モデル内での RL か、実機ロールアウトの追加かで迷うチーム向け。未見の実環境タスクへの汎化を問う研究で、著者は RL 前 41.58% から 70.70% への成功率向上を報告する。この数値が実環境タスクと 1,024 タスクのどちらでの測定かは原文で確認を。
-4. **EmbodiGrade** — `AI 下書き` タスク別に大量の微調整をしたベンチマーク成績で基盤モデルを選んでいるなら要注意。その微調整が汎化を覆い隠し、損なうことさえあるという主張だ。ページにあるのはデモ付きの 95 タスクという規模だけで、比較できる結果はまだない。
-5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — `AI 下書き` ページから読めるのは、将来の顧客に各プラットフォーム上のエージェントも含まれうるという創業者の構想のみ。二次報道で製品・価格・出荷の情報はなく、調達先選定の材料にはまだならない。
-6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — `AI 下書き` 低速無人車の計算基盤を選ぶ際の参考情報。征程6 チップによる L4 級プラットフォーム刷新に向けた戦略提携の締結だが、あくまで合意段階で、配備規模や性能のデータはページにない。
-7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — `AI 下書き` 量産車の運転支援の経験をロボタクシーに転用する道筋が、深圳での実証運行に入った。ただし二次報道で、車両規模・介入率・安全データはページになく、このコスト優位を評価するには一次データが必要。
-8. **地平线苏治中：如何做好端侧具身智能** — `AI 下書き` 抜粋は、地平線が自社カンファレンスで自動車分野から具身知能へ話を移す冒頭部分だけで、チップ・モデル・指標の記述はない。エッジ計算基盤を検討する側は、意思表明以上の中身があるか講演全文で確かめたい。
+1. **MARLIN-VLA** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+2. **Parallelizing Flows for One-Pass Action Generation** — 査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+4. **DCC-WM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+5. **Humanoid Robots Take a Step Back From Legs** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-24.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-25.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

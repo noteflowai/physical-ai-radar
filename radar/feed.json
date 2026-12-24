@@ -13,6 +13,210 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.39048",
+      "url": "https://arxiv.org/abs/2612.39048",
+      "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.39048 · 2026-12-23<br><b>Key numbers</b>: 23.1% · 46.9% · 11.1% · 27.3%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html\">Full radar for 2026-12-25</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.39048 · 2026-12-23\nKey numbers: 23.1% · 46.9% · 11.1% · 27.3%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nVision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances.\n\nFull radar for 2026-12-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html",
+      "summary": "Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances.",
+      "date_published": "2026-12-24T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.39048"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-25",
+        "id": "arxiv:2612.39048",
+        "url": "https://arxiv.org/abs/2612.39048",
+        "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
+        "publisher": "arXiv 2612.39048",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-23",
+        "radar_published": "2026-12-24T23:40:00Z",
+        "numbers": [
+          "23.1%",
+          "46.9%",
+          "11.1%",
+          "27.3%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.37079",
+      "url": "https://arxiv.org/abs/2612.37079",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.37079 · 2026-12-22<br><b>Key numbers</b>: 9.77 ms · 16.62 ms<br><b>Signals</b>: quantitative results · closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html\">Full radar for 2026-12-25</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.37079 · 2026-12-22\nKey numbers: 9.77 ms · 16.62 ms\nSignals: quantitative results · closed-loop success reported · latency or control-rate numbers\n\nFlow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.\n\nFull radar for 2026-12-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html",
+      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.",
+      "date_published": "2026-12-24T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.37079"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-25",
+        "id": "arxiv:2612.37079",
+        "url": "https://arxiv.org/abs/2612.37079",
+        "title": "Parallelizing Flows for One-Pass Action Generation",
+        "publisher": "arXiv 2612.37079",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-22",
+        "radar_published": "2026-12-24T23:40:00Z",
+        "numbers": [
+          "9.77 ms",
+          "16.62 ms"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "latency"
+        ],
+        "excerpt": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.39232",
+      "url": "https://arxiv.org/abs/2612.39232",
+      "title": "Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning",
+      "content_html": "<p><b>Lane</b>: Data engine (collection / curation / scaling)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.39232 · 2026-12-23<br><b>Key numbers</b>: 21.3% · 30.6%<br><b>Signals</b>: quantitative results · real-robot experiments · industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html\">Full radar for 2026-12-25</a></p>",
+      "content_text": "Lane: Data engine (collection / curation / scaling)\nEvidence: [R]\nSource: arXiv 2612.39232 · 2026-12-23\nKey numbers: 21.3% · 30.6%\nSignals: quantitative results · real-robot experiments · industry event (funding, M&A, listing, production, policy)\n\nEnabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation.\n\nFull radar for 2026-12-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html",
+      "summary": "Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation.",
+      "date_published": "2026-12-24T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.39232"
+        }
+      ],
+      "tags": [
+        "Data engine (collection / curation / scaling)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-25",
+        "id": "arxiv:2612.39232",
+        "url": "https://arxiv.org/abs/2612.39232",
+        "title": "Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning",
+        "publisher": "arXiv 2612.39232",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "data",
+        "published": "2026-12-23",
+        "radar_published": "2026-12-24T23:40:00Z",
+        "numbers": [
+          "21.3%",
+          "30.6%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot",
+          "industry_event"
+        ],
+        "excerpt": "Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.38998",
+      "url": "https://arxiv.org/abs/2612.38998",
+      "title": "DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.38998 · 2026-12-23<br><b>Key numbers</b>: 83.33% · 78.79% · 51.6% · 71.4%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html\">Full radar for 2026-12-25</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.38998 · 2026-12-23\nKey numbers: 83.33% · 78.79% · 51.6% · 71.4%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nThe effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that…\n\nFull radar for 2026-12-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html",
+      "summary": "The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that…",
+      "date_published": "2026-12-24T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.38998"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-25",
+        "id": "arxiv:2612.38998",
+        "url": "https://arxiv.org/abs/2612.38998",
+        "title": "DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics",
+        "publisher": "arXiv 2612.38998",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-23",
+        "radar_published": "2026-12-24T23:40:00Z",
+        "numbers": [
+          "83.33%",
+          "78.79%",
+          "51.6%",
+          "71.4%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:3d47c2339fb4",
+      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+      "title": "Humanoid Robots Take a Step Back From Legs",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: IEEE Spectrum Robotics · 2026-12-24<br><b>Signals</b>: real-robot experiments</p>\n<blockquote>The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html\">Full radar for 2026-12-25</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: IEEE Spectrum Robotics · 2026-12-24\nSignals: real-robot experiments\n\nThe promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.\n\nFull radar for 2026-12-25: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-25.en.html",
+      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.",
+      "date_published": "2026-12-24T23:40:00Z",
+      "authors": [
+        {
+          "name": "IEEE Spectrum Robotics"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-25",
+        "id": "ieee-spectrum-robotics:3d47c2339fb4",
+        "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "publisher": "IEEE Spectrum Robotics",
+        "source_id": "ieee-spectrum-robotics",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-24T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "real_robot"
+        ],
+        "excerpt": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now."
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.37657",
       "url": "https://arxiv.org/abs/2612.37657",
       "title": "PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh",
@@ -3659,201 +3863,6 @@
           "industry_event"
         ],
         "excerpt": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:abc28a89986a",
-      "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
-      "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
-      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-11<br><b>Key numbers</b>: 97.5 ms · 19.0 GB · 100.9 ms · 28.3 GB<br><b>Signals</b>: quantitative results · latency or control-rate numbers</p>\n<blockquote>StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-11\nKey numbers: 97.5 ms · 19.0 GB · 100.9 ms · 28.3 GB\nSignals: quantitative results · latency or control-rate numbers\n\nStreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Embodiment & supply chain (hardware / cost)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "leiphone:abc28a89986a",
-        "url": "https://www.leiphone.com/category/industrynews/KQJfVNKO4tbigD84.html",
-        "title": "智源、北大联合发布 StreamDLM：首个基于扩散语言的实时流式视频理解模型",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "hardware",
-        "published": "2026-12-11",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [
-          "97.5 ms",
-          "19.0 GB",
-          "100.9 ms",
-          "28.3 GB"
-        ],
-        "signals": [
-          "numbers",
-          "latency"
-        ],
-        "excerpt": "StreamDLM（4B/8B）是业内首个基于扩散语言的流式视频理解模型。模型在统一骨干网络内解耦「观测历史」与「回答历史」，通过预回答门控、块级上下文管理、共享上下文打包三项协同机制，打通主动响应、实时打断与长程记忆，在五大公开流式视频基准取得多项第一。"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:huggingface-blog:3b535143f8aa",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [O]<br><b>Source</b>: Hugging Face Blog · 2026-12-10</p>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [O]\nSource: Hugging Face Blog · 2026-12-10\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "Hugging Face Blog"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "huggingface-blog:3b535143f8aa",
-        "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-        "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-        "publisher": "Hugging Face Blog",
-        "source_id": "huggingface-blog",
-        "evidence": "O",
-        "lane": "simeval",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": ""
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:robohub:dbb74ff3af57",
-      "url": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
-      "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
-      "content_html": "<p><b>Lane</b>: Systems &amp; orchestration (long-horizon / multi-policy)<br><b>Evidence</b>: [M]<br><b>Source</b>: Robohub · 2026-12-11</p>\n<blockquote>Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Systems & orchestration (long-horizon / multi-policy)\nEvidence: [M]\nSource: Robohub · 2026-12-11\n\nClaire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions.\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions.",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "Robohub"
-        }
-      ],
-      "tags": [
-        "Systems & orchestration (long-horizon / multi-policy)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "robohub:dbb74ff3af57",
-        "url": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
-        "title": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
-        "publisher": "Robohub",
-        "source_id": "robohub",
-        "evidence": "M",
-        "lane": "systems",
-        "published": "2026-12-11",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [],
-        "signals": [],
-        "excerpt": "Claire chatted to Nina Mahmoudian from Purdue University about enhancing resilience and endurance for robots on long-term missions."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.15351",
-      "url": "https://arxiv.org/abs/2612.15351",
-      "title": "Efficient Real-World RL Post-Training in OOD Environments",
-      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.15351 · 2026-12-09<br><b>Key numbers</b>: 96.7% · 73.3% · 56.7% · 13.3%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html\">Full radar for 2026-12-11</a></p>",
-      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2612.15351 · 2026-12-09\nKey numbers: 96.7% · 73.3% · 56.7% · 13.3%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nPretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.\n\nFull radar for 2026-12-11: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html",
-      "summary": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks.",
-      "date_published": "2026-12-10T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.15351"
-        }
-      ],
-      "tags": [
-        "Training & self-improvement (RL / post-training)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-11",
-        "id": "arxiv:2612.15351",
-        "url": "https://arxiv.org/abs/2612.15351",
-        "title": "Efficient Real-World RL Post-Training in OOD Environments",
-        "publisher": "arXiv 2612.15351",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "training",
-        "published": "2026-12-09",
-        "radar_published": "2026-12-10T23:40:00Z",
-        "numbers": [
-          "96.7%",
-          "73.3%",
-          "56.7%",
-          "13.3%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Pretrained robot policies, such as Vision-Language-Action (VLA) models, can fail after supervised fine-tuning (SFT) when the task setup changes, especially on contact-rich tasks."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.10559",
-      "url": "https://arxiv.org/abs/2612.10559",
-      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.10559 · 2026-12-07<br><b>Key numbers</b>: 0.2x · 71.5% · 98.0% · 88.1%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html\">Full radar for 2026-12-11</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.10559 · 2026-12-07\nKey numbers: 0.2x · 71.5% · 98.0% · 88.1%\nSignals: quantitative results · closed-loop success reported\n\nRobot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.\n\nFull radar for 2026-12-11: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-11.en.html",
-      "summary": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.",
-      "date_published": "2026-12-10T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.10559"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-11",
-        "id": "arxiv:2612.10559",
-        "url": "https://arxiv.org/abs/2612.10559",
-        "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
-        "publisher": "arXiv 2612.10559",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-12-07",
-        "radar_published": "2026-12-10T23:40:00Z",
-        "numbers": [
-          "0.2x",
-          "71.5%",
-          "98.0%",
-          "88.1%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop"
-        ],
-        "excerpt": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks."
       }
     }
   ]

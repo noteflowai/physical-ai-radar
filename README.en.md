@@ -60,37 +60,31 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-24
+### Today's radar · 2026-12-25
 
-`Generated: 2026-12-23 23:40 UTC` ｜ `Window: papers 2026-12-20 → 2026-12-24 · posts 2026-11-24 → 2026-12-24 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-24 23:40 UTC` ｜ `Window: papers 2026-12-21 → 2026-12-25 · posts 2026-11-25 → 2026-12-25 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657)**<br>`96.45%`&nbsp; `91.06%`&nbsp; `27.9%`<br><sub>Edge & real-time · arXiv 2612.37657 · 2026‑12‑22</sub> |
-| 02<br>🔵&nbsp;`R` | **[Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)**<br>`13%`&nbsp; `30%`&nbsp; `9x`<br><sub>Simulation & evaluation · arXiv 2612.36361 · 2026‑12‑22</sub> |
-| 03<br>🔵&nbsp;`R` | **[Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)**<br>`1,024 tasks`&nbsp; `41.58%`&nbsp; `70.70%`<br><sub>Training & self-improvement · arXiv 2612.35592 · 2026‑12‑21</sub> |
-| 04<br>🔵&nbsp;`R` | **[EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004)**<br>`95 tasks`<br><sub>Simulation & evaluation · arXiv 2612.34004 · 2026‑12‑21</sub> |
-| 05<br>🟡&nbsp;`M` | **[从拆掉减速器到争夺大模型供应链，本末科技在押注什么？](https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑23</sub> |
-| 06<br>🟡&nbsp;`M` | **[征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html)**<br><sub>Foundation models · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 07<br>🟡&nbsp;`M` | **[元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html)**<br><sub>Embodiment & supply chain · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 08<br>🟡&nbsp;`M` | **[地平线苏治中：如何做好端侧具身智能](https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html)**<br><sub>Systems & orchestration · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 01<br>🔵&nbsp;`R` | **[MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048)**<br>`23.1%`&nbsp; `46.9%`&nbsp; `11.1%`<br><sub>Foundation models · arXiv 2612.39048 · 2026‑12‑23</sub> |
+| 02<br>🔵&nbsp;`R` | **[Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079)**<br>`9.77 ms`&nbsp; `16.62 ms`<br><sub>Foundation models · arXiv 2612.37079 · 2026‑12‑22</sub> |
+| 03<br>🔵&nbsp;`R` | **[Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)**<br>`21.3%`&nbsp; `30.6%`<br><sub>Data engine · arXiv 2612.39232 · 2026‑12‑23</sub> |
+| 04<br>🔵&nbsp;`R` | **[DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics](https://arxiv.org/abs/2612.38998)**<br>`83.33%`&nbsp; `78.79%`&nbsp; `51.6%`<br><sub>Simulation & evaluation · arXiv 2612.38998 · 2026‑12‑23</sub> |
+| 05<br>🟡&nbsp;`M` | **[Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑24</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–08</summary>
+<details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **PipeKV** — `AI draft` If VLA or world-action-model latency is what limits your closed-loop response, the authors report 27.9% and 26.6% less inference time with 96.45% success on LIBERO, but the page names no hardware, so profile it on yours first.
-2. **Raiden** — `AI draft` Bimanual teams still building their own demonstration collection and policy evaluation get a released option to try; the preprint's authors report real-robot success rising from 13% to 30% and something running 9x faster, and the page does not say what drove either.
-3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — `AI draft` Useful if you are choosing between RL inside a learned world model and more real-robot rollouts: in a study aimed at unseen real-world tasks, the authors report success rising from 41.58% before RL to 70.70%; check whether that was measured on those or its 1,024 tasks.
-4. **EmbodiGrade** — `AI draft` If you pick foundation models by benchmark scores earned after heavy task-specific fine-tuning, this preprint argues such fine-tuning can mask or even harm generalization; the page gives only its 95 tasks with demonstrations, no comparable results yet.
-5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — `AI draft` What the page shows is a founder's vision that future customers may include agents running on other platforms, relayed by a secondary outlet with no product, price or shipment detail, so it is not yet a basis for choosing a supplier.
-6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — `AI draft` For low-speed autonomous vehicle builders weighing compute platforms, this is a strategic agreement to upgrade an L4 platform on Journey 6 chips; it is a signed intent, and the page reports no deployment scale or performance data.
-7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — `AI draft` A test of whether driver-assistance experience on production cars carries over to robotaxi service, now in demonstration operation in Shenzhen; the secondary report gives no fleet size, disengagement or safety data to judge that cost path yet.
-8. **地平线苏治中：如何做好端侧具身智能** — `AI draft` The excerpt shows only Horizon turning from its automotive progress to embodied intelligence at its own conference, with no chip, model or metric, so edge-compute buyers should read the full talk before treating it as more than intent.
+1. **MARLIN-VLA** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+2. **Parallelizing Flows for One-Pass Action Generation** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
+3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the data is reusable beyond the authors' own robot.
+4. **DCC-WM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+5. **Humanoid Robots Take a Step Back From Legs** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-24.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-25.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

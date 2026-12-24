@@ -62,37 +62,31 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-24
+### 今日雷达 · 2026-12-25
 
-`生成时间: 2026-12-23 23:40 UTC` ｜ `统计窗口: 论文 2026-12-20 → 2026-12-24 · 博客与报道 2026-11-24 → 2026-12-24 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-24 23:40 UTC` ｜ `统计窗口: 论文 2026-12-21 → 2026-12-25 · 博客与报道 2026-11-25 → 2026-12-25 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh](https://arxiv.org/abs/2612.37657)**<br>`96.45%`&nbsp; `91.06%`&nbsp; `27.9%`<br><sub>边缘与实时性 · arXiv 2612.37657 · 2026‑12‑22</sub> |
-| 02<br>🔵&nbsp;`R` | **[Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs](https://arxiv.org/abs/2612.36361)**<br>`13%`&nbsp; `30%`&nbsp; `9x`<br><sub>仿真与评测 · arXiv 2612.36361 · 2026‑12‑22</sub> |
-| 03<br>🔵&nbsp;`R` | **[Scaling Reinforcement Learning in World Models for Generalist Embodied Agents](https://arxiv.org/abs/2612.35592)**<br>`1,024 tasks`&nbsp; `41.58%`&nbsp; `70.70%`<br><sub>训练与自我改进 · arXiv 2612.35592 · 2026‑12‑21</sub> |
-| 04<br>🔵&nbsp;`R` | **[EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works](https://arxiv.org/abs/2612.34004)**<br>`95 tasks`<br><sub>仿真与评测 · arXiv 2612.34004 · 2026‑12‑21</sub> |
-| 05<br>🟡&nbsp;`M` | **[从拆掉减速器到争夺大模型供应链，本末科技在押注什么？](https://www.leiphone.com/category/weiwu/xNSAblDJf0Jcle1g.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑23</sub> |
-| 06<br>🟡&nbsp;`M` | **[征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台](https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html)**<br><sub>基座模型 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 07<br>🟡&nbsp;`M` | **[元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场](https://www.leiphone.com/category/transportation/i5QMeo7hWn3XDLOF.html)**<br><sub>本体与供应链 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
-| 08<br>🟡&nbsp;`M` | **[地平线苏治中：如何做好端侧具身智能](https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html)**<br><sub>系统与编排 · 雷峰网 Leiphone · 2026‑12‑22</sub> |
+| 01<br>🔵&nbsp;`R` | **[MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048)**<br>`23.1%`&nbsp; `46.9%`&nbsp; `11.1%`<br><sub>基座模型 · arXiv 2612.39048 · 2026‑12‑23</sub> |
+| 02<br>🔵&nbsp;`R` | **[Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079)**<br>`9.77 ms`&nbsp; `16.62 ms`<br><sub>基座模型 · arXiv 2612.37079 · 2026‑12‑22</sub> |
+| 03<br>🔵&nbsp;`R` | **[Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)**<br>`21.3%`&nbsp; `30.6%`<br><sub>数据引擎 · arXiv 2612.39232 · 2026‑12‑23</sub> |
+| 04<br>🔵&nbsp;`R` | **[DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics](https://arxiv.org/abs/2612.38998)**<br>`83.33%`&nbsp; `78.79%`&nbsp; `51.6%`<br><sub>仿真与评测 · arXiv 2612.38998 · 2026‑12‑23</sub> |
+| 05<br>🟡&nbsp;`M` | **[Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)**<br><sub>本体与供应链 · IEEE Spectrum Robotics · 2026‑12‑24</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–08</summary>
+<details><summary><b>为什么重要</b> · 01–05</summary>
 
-1. **PipeKV** — `AI 起草` 如果 VLA 或世界动作模型的推理延迟正卡住你的闭环响应，可以看看：作者自报推理时间减少 27.9% 和 26.6%，LIBERO 成功率 96.45%；页面没说在什么硬件上测的，决定采用前先在自己的设备上实测。
-2. **Raiden** — `AI 起草` 对还在自建示教采集和策略评测流程的双臂团队，这是一个可直接试用的开源选项；页面引用了真机成功率从 13% 升到 30%、某环节快 9x，但没说明是什么带来的提升，预印本结论需读原文确认。
-3. **Scaling Reinforcement Learning in World Models for Generalist Embodied Agen…** — `AI 起草` 在“世界模型里做 RL”和“多跑真机 rollout”之间权衡的团队值得一读：研究针对未见过的真实世界任务，作者自报 RL 后成功率从 41.58% 升到 70.70%；该数字是在这些任务还是 1,024 个任务上测得，需读原文确认。
-4. **EmbodiGrade** — `AI 起草` 如果你靠针对任务大量微调后的基准分数来挑基座模型，这篇提出的担忧直接相关：此类微调可能掩盖甚至损害泛化；页面只给出 95 个任务、每个任务配有示教，尚无可比较的结果。
-5. **从拆掉减速器到争夺大模型供应链，本末科技在押注什么？** — `AI 起草` 页面上能看到的只是创始人张笛关于“客户也会包括平台上的 Agent”的设想，属于二手报道里的愿景表述，没有产品、价格或出货信息，暂不足以作为选型或供应链决策依据。
-6. **征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台** — `AI 起草` 做低速无人车的团队选算力平台时可多一个参照：双方签的是基于征程®6 的战略合作协议，目标是 L4 级平台升级和多场景规模化；目前只是协议，页面没有部署规模或性能数据。
-7. **元戎新一代Robotaxi启动示范运营，规模化量产优势加速拓展全球市场** — `AI 起草` 这说明“量产辅助驾驶车辆改做 Robotaxi”的路线已进入深圳示范运营；但这是二手报道，页面没有车队规模、接管率或安全数据，评估这条路线的成本优势前还需要一手数据。
-8. **地平线苏治中：如何做好端侧具身智能** — `AI 起草` 摘录只显示地平线在自家大会上从汽车业务转向具身智能的开场白，没有芯片、模型或指标；选端侧算力的团队可以把它当作入场信号，但要读完整个演讲才知道具体给了什么。
+1. **MARLIN-VLA** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+2. **Parallelizing Flows for One-Pass Action Generation** — 预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。
+3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注这些数据能否在作者自己的机器人之外复用。
+4. **DCC-WM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+5. **Humanoid Robots Take a Step Back From Legs** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-24.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-25.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
