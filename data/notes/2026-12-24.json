@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-24",
+  "generated": "2026-12-24 14:13 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.37657": {
+      "zh": "如果 VLA 或世界动作模型的推理延迟正卡住你的闭环响应，可以看看：作者自报推理时间减少 27.9% 和 26.6%，LIBERO 成功率 96.45%；页面没说在什么硬件上测的，决定采用前先在自己的设备上实测。",
+      "en": "If VLA or world-action-model latency is what limits your closed-loop response, the authors report 27.9% and 26.6% less inference time with 96.45% success on LIBERO, but the page names no hardware, so profile it on yours first.",
+      "ja": "VLA や世界行動モデルの推論遅延が閉ループの応答を縛っているなら検討の価値あり。著者は推論時間 27.9%・26.6% 短縮、LIBERO で成功率 96.45% と自己申告するが、測定ハードウェアはページにないため自機で計測してから判断を。"
+    },
+    "https://arxiv.org/abs/2612.36361": {
+      "zh": "对还在自建示教采集和策略评测流程的双臂团队，这是一个可直接试用的开源选项；页面引用了真机成功率从 13% 升到 30%、某环节快 9x，但没说明是什么带来的提升，预印本结论需读原文确认。",
+      "en": "Bimanual teams still building their own demonstration collection and policy evaluation get a released option to try; the preprint's authors report real-robot success rising from 13% to 30% and something running 9x faster, and the page does not say what drove either.",
+      "ja": "デモ収集と方策評価の仕組みを自前で作っている双腕チームには、公開コードで試せる選択肢。実機成功率 13% から 30% への向上と 9x の高速化が引用されているが、何による改善かはページになく、プレプリントの原文確認が要る。"
+    },
+    "https://arxiv.org/abs/2612.35592": {
+      "zh": "在“世界模型里做 RL”和“多跑真机 rollout”之间权衡的团队值得一读：研究针对未见过的真实世界任务，作者自报 RL 后成功率从 41.58% 升到 70.70%；该数字是在这些任务还是 1,024 个任务上测得，需读原文确认。",
+      "en": "Useful if you are choosing between RL inside a learned world model and more real-robot rollouts: in a study aimed at unseen real-world tasks, the authors report success rising from 41.58% before RL to 70.70%; check whether that was measured on those or its 1,024 tasks.",
+      "ja": "学習済み世界モデル内での RL か、実機ロールアウトの追加かで迷うチーム向け。未見の実環境タスクへの汎化を問う研究で、著者は RL 前 41.58% から 70.70% への成功率向上を報告する。この数値が実環境タスクと 1,024 タスクのどちらでの測定かは原文で確認を。"
+    },
+    "https://arxiv.org/abs/2612.34004": {
+      "zh": "如果你靠针对任务大量微调后的基准分数来挑基座模型，这篇提出的担忧直接相关：此类微调可能掩盖甚至损害泛化；页面只给出 95 个任务、每个任务配有示教，尚无可比较的结果。",
+      "en": "If you pick foundation models by benchmark scores earned after heavy task-specific fine-tuning, this preprint argues such fine-tuning can mask or even harm generalization; the page gives only its 95 tasks with demonstrations, no comparable results yet.",
+      "ja": "タスク別に大量の微調整をしたベンチマーク成績で基盤モデルを選んでいるなら要注意。その微調整が汎化を覆い隠し、損なうことさえあるという主張だ。ページにあるのはデモ付きの 95 タスクという規模だけで、比較できる結果はまだない。"
+    },
+    "https://www.leiphone.com/category/weiwu/xnsabldjf0jcle1g.html": {
+      "zh": "页面上能看到的只是创始人张笛关于“客户也会包括平台上的 Agent”的设想，属于二手报道里的愿景表述，没有产品、价格或出货信息，暂不足以作为选型或供应链决策依据。",
+      "en": "What the page shows is a founder's vision that future customers may include agents running on other platforms, relayed by a secondary outlet with no product, price or shipment detail, so it is not yet a basis for choosing a supplier.",
+      "ja": "ページから読めるのは、将来の顧客に各プラットフォーム上のエージェントも含まれうるという創業者の構想のみ。二次報道で製品・価格・出荷の情報はなく、調達先選定の材料にはまだならない。"
+    },
+    "https://www.leiphone.com/category/transportation/iumch0dlkheqjeeu.html": {
+      "zh": "做低速无人车的团队选算力平台时可多一个参照：双方签的是基于征程®6 的战略合作协议，目标是 L4 级平台升级和多场景规模化；目前只是协议，页面没有部署规模或性能数据。",
+      "en": "For low-speed autonomous vehicle builders weighing compute platforms, this is a strategic agreement to upgrade an L4 platform on Journey 6 chips; it is a signed intent, and the page reports no deployment scale or performance data.",
+      "ja": "低速無人車の計算基盤を選ぶ際の参考情報。征程6 チップによる L4 級プラットフォーム刷新に向けた戦略提携の締結だが、あくまで合意段階で、配備規模や性能のデータはページにない。"
+    },
+    "https://www.leiphone.com/category/transportation/i5qmeo7hwn3xdlof.html": {
+      "zh": "这说明“量产辅助驾驶车辆改做 Robotaxi”的路线已进入深圳示范运营；但这是二手报道，页面没有车队规模、接管率或安全数据，评估这条路线的成本优势前还需要一手数据。",
+      "en": "A test of whether driver-assistance experience on production cars carries over to robotaxi service, now in demonstration operation in Shenzhen; the secondary report gives no fleet size, disengagement or safety data to judge that cost path yet.",
+      "ja": "量産車の運転支援の経験をロボタクシーに転用する道筋が、深圳での実証運行に入った。ただし二次報道で、車両規模・介入率・安全データはページになく、このコスト優位を評価するには一次データが必要。"
+    },
+    "https://www.leiphone.com/category/robot/hftww84ifnxuhskg.html": {
+      "zh": "摘录只显示地平线在自家大会上从汽车业务转向具身智能的开场白，没有芯片、模型或指标；选端侧算力的团队可以把它当作入场信号，但要读完整个演讲才知道具体给了什么。",
+      "en": "The excerpt shows only Horizon turning from its automotive progress to embodied intelligence at its own conference, with no chip, model or metric, so edge-compute buyers should read the full talk before treating it as more than intent.",
+      "ja": "抜粋は、地平線が自社カンファレンスで自動車分野から具身知能へ話を移す冒頭部分だけで、チップ・モデル・指標の記述はない。エッジ計算基盤を検討する側は、意思表明以上の中身があるか講演全文で確かめたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
