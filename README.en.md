@@ -76,11 +76,11 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **MARLIN-VLA** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-2. **Parallelizing Flows for One-Pass Action Generation** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
-3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the data is reusable beyond the authors' own robot.
-4. **DCC-WM** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-5. **Humanoid Robots Take a Step Back From Legs** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+1. **MARLIN-VLA** — `AI draft` Teams whose VLA must dock onto targets moving under wind should test this: the authors report strict docking success rising from 23.1% to 46.9% on OpenVLA-OFT and 11.1% to 27.3% on SmolVLA, though the page does not say whether those runs were simulated or real.
+2. **Parallelizing Flows for One-Pass Action Generation** — `AI draft` If iterative denoising is what keeps your flow policy from responding in closed loop, the authors report latency down to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM; the page names no hardware and mentions no real-robot runs, so measure it on your own controller first.
+3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — `AI draft` For teams deciding whether human demonstrations can replace task-specific collection and retraining for new skills, note that 21.3% in simulation and 30.6% on the real setup are the strongest baseline's scores, not the method's, which the page does not show.
+4. **DCC-WM** — `AI draft` Medical-robot planners who treat unfavorable execution conditions as fixed constraints get a self-reported alternative that changes those conditions first, with success rates of 83.33% and 78.79%, though the page does not say which setting each figure belongs to.
+5. **Humanoid Robots Take a Step Back From Legs** — `AI draft` Anyone specifying a humanoid for a site can use this report to ask whether legs are actually needed, since it revisits the premise that copying the human form lets robots slot into existing jobs; it is secondary and gives no figures.
 
 </details>
 

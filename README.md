@@ -78,11 +78,11 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–05</summary>
 
-1. **MARLIN-VLA** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
-2. **Parallelizing Flows for One-Pass Action Generation** — 预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。
-3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注这些数据能否在作者自己的机器人之外复用。
-4. **DCC-WM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
-5. **Humanoid Robots Take a Step Back From Legs** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+1. **MARLIN-VLA** — `AI 起草` 如果你的 VLA 要在风扰下对接会动的目标，这篇值得一试：作者自报严格对接成功率在 OpenVLA-OFT 上从 23.1% 升到 46.9%，在 SmolVLA 上从 11.1% 升到 27.3%；页面没说这些数字来自仿真还是真机。
+2. **Parallelizing Flows for One-Pass Action Generation** — `AI 起草` 流匹配策略的迭代去噪如果拖慢了你的闭环响应，可以关注：作者自报 GR00T N1.7 延迟降到 9.77 ms、Fast-WAM 降到 16.62 ms；页面没给测试硬件，也没提真机结果，换方案前先在自己的控制器上实测。
+3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — `AI 起草` 在权衡新技能是靠人类示范还是重新采集任务数据时可以参考：页面引的 21.3%（仿真）和 30.6% 是对比中最强基线的成绩，本方法自己的数字页面上没有，作者自报，复用前请看原文。
+4. **DCC-WM** — `AI 起草` 做医疗机器人动作规划的团队可以重新考虑：与其把不利的执行条件当作固定约束，不如先改变条件再执行；作者自报成功率 83.33% 和 78.79%，但页面没说明这两个数字各对应什么设置。
+5. **Humanoid Robots Take a Step Back From Legs** — `AI 起草` 正在选型人形机器人的团队可以借这篇报道重新问一句：自己的场地真的需要腿吗？人形“复制人体就能进入现有岗位”的前提正被重新审视，但这是二手报道、没有数字，引用前请核对原始来源。
 
 </details>
 

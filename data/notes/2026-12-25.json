@@ -1,0 +1,43 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-25",
+  "generated": "2026-12-25 13:45 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.39048": {
+      "zh": "如果你的 VLA 要在风扰下对接会动的目标，这篇值得一试：作者自报严格对接成功率在 OpenVLA-OFT 上从 23.1% 升到 46.9%，在 SmolVLA 上从 11.1% 升到 27.3%；页面没说这些数字来自仿真还是真机。",
+      "en": "Teams whose VLA must dock onto targets moving under wind should test this: the authors report strict docking success rising from 23.1% to 46.9% on OpenVLA-OFT and 11.1% to 27.3% on SmolVLA, though the page does not say whether those runs were simulated or real.",
+      "ja": "風で揺れる対象へのドッキングに VLA を使うなら試す価値がある。著者は厳密なドッキング成功率が OpenVLA-OFT で 23.1% から 46.9%、SmolVLA で 11.1% から 27.3% に上がったと自己申告するが、シミュレーションか実機かはページから読み取れない。"
+    },
+    "https://arxiv.org/abs/2612.37079": {
+      "zh": "流匹配策略的迭代去噪如果拖慢了你的闭环响应，可以关注：作者自报 GR00T N1.7 延迟降到 9.77 ms、Fast-WAM 降到 16.62 ms；页面没给测试硬件，也没提真机结果，换方案前先在自己的控制器上实测。",
+      "en": "If iterative denoising is what keeps your flow policy from responding in closed loop, the authors report latency down to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM; the page names no hardware and mentions no real-robot runs, so measure it on your own controller first.",
+      "ja": "フローベース方策の反復デノイズが閉ループの応答を遅らせているなら注目したい。著者は GR00T N1.7 で 9.77 ms、Fast-WAM で 16.62 ms まで遅延を縮めたと報告するが、計測ハードウェアも実機結果もページにはないため、自分の制御系で測ってから乗り換えを判断すべきだ。"
+    },
+    "https://arxiv.org/abs/2612.39232": {
+      "zh": "在权衡新技能是靠人类示范还是重新采集任务数据时可以参考：页面引的 21.3%（仿真）和 30.6% 是对比中最强基线的成绩，本方法自己的数字页面上没有，作者自报，复用前请看原文。",
+      "en": "For teams deciding whether human demonstrations can replace task-specific collection and retraining for new skills, note that 21.3% in simulation and 30.6% on the real setup are the strongest baseline's scores, not the method's, which the page does not show.",
+      "ja": "新しいスキルを人間のデモで賄い、タスク別の収集や再学習を省けるかを検討する材料になる。ただしページにある 21.3%（シミュレーション）と 30.6%（実環境）は最強ベースラインの値で、提案手法自体の数値は示されていない。"
+    },
+    "https://arxiv.org/abs/2612.38998": {
+      "zh": "做医疗机器人动作规划的团队可以重新考虑：与其把不利的执行条件当作固定约束，不如先改变条件再执行；作者自报成功率 83.33% 和 78.79%，但页面没说明这两个数字各对应什么设置。",
+      "en": "Medical-robot planners who treat unfavorable execution conditions as fixed constraints get a self-reported alternative that changes those conditions first, with success rates of 83.33% and 78.79%, though the page does not say which setting each figure belongs to.",
+      "ja": "医療ロボットの行動計画で不利な実行条件を固定の制約として扱っているなら、条件側を変えにいく発想を検討する余地がある。成功率 83.33% と 78.79% は著者の自己申告で、それぞれどの設定の値かはページに書かれていない。"
+    },
+    "https://spectrum.ieee.org/wheeled-humanoid-robot": {
+      "zh": "正在选型人形机器人的团队可以借这篇报道重新问一句：自己的场地真的需要腿吗？人形“复制人体就能进入现有岗位”的前提正被重新审视，但这是二手报道、没有数字，引用前请核对原始来源。",
+      "en": "Anyone specifying a humanoid for a site can use this report to ask whether legs are actually needed, since it revisits the premise that copying the human form lets robots slot into existing jobs; it is secondary and gives no figures.",
+      "ja": "人型ロボットを選定中なら、自社の現場に本当に脚が必要かを問い直すきっかけになる。人の形を再現すれば既存の仕事に入れるという前提を見直す記事だが、二次報道で数値もないため、引用前に一次情報を確かめたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}

@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.39048" rel="noopener" target="_blank">MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking</a></h3>
 <p class="figure"><strong>23.1%</strong><span class="context">“strict docking success from 23.1% to 46.9% on”</span></p><p class="chips"><span class="chip">46.9%</span><span class="chip">11.1%</span><span class="chip">27.3%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 風で揺れる対象へのドッキングに VLA を使うなら試す価値がある。著者は厳密なドッキング成功率が OpenVLA-OFT で 23.1% から 46.9%、SmolVLA で 11.1% から 27.3% に上がったと自己申告するが、シミュレーションか実機かはページから読み取れない。</p>
 <p class="excerpt">Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.37079" rel="noopener" target="_blank">Parallelizing Flows for One-Pass Action Generation</a></h3>
 <p class="figure"><strong>9.77 ms</strong><span class="context">“reducing latency to 9.77 ms for GR00T N1.7”</span></p><p class="chips"><span class="chip">16.62 ms</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> フローベース方策の反復デノイズが閉ループの応答を遅らせているなら注目したい。著者は GR00T N1.7 で 9.77 ms、Fast-WAM で 16.62 ms まで遅延を縮めたと報告するが、計測ハードウェアも実機結果もページにはないため、自分の制御系で測ってから乗り換えを判断すべきだ。</p>
 <p class="excerpt">Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.39232" rel="noopener" target="_blank">Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning</a></h3>
 <p class="figure"><strong>21.3%</strong><span class="context">“the strongest baseline of 21.3% in simulation and”</span></p><p class="chips"><span class="chip">30.6%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 新しいスキルを人間のデモで賄い、タスク別の収集や再学習を省けるかを検討する材料になる。ただしページにある 21.3%（シミュレーション）と 30.6%（実環境）は最強ベースラインの値で、提案手法自体の数値は示されていない。</p>
 <p class="excerpt">Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.38998" rel="noopener" target="_blank">DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics</a></h3>
 <p class="figure"><strong>83.33%</strong><span class="context">“achieves success rates of 83.33% and 78.79%”</span></p><p class="chips"><span class="chip">78.79%</span><span class="chip">51.6%</span><span class="chip">71.4%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 医療ロボットの行動計画で不利な実行条件を固定の制約として扱っているなら、条件側を変えにいく発想を検討する余地がある。成功率 83.33% と 78.79% は著者の自己申告で、それぞれどの設定の値かはページに書かれていない。</p>
 <p class="excerpt">The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -159,7 +159,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/wheeled-humanoid-robot" rel="noopener" target="_blank">Humanoid Robots Take a Step Back From Legs</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 人型ロボットを選定中なら、自社の現場に本当に脚が必要かを問い直すきっかけになる。人の形を再現すれば既存の仕事に入れるという前提を見直す記事だが、二次報道で数値もないため、引用前に一次情報を確かめたい。</p>
 <p class="excerpt">The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now.</p>
 <ul class="signals"><li>実機実験あり</li></ul>
 <footer>
