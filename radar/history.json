@@ -1406,14 +1406,6 @@
       "date": "2026-11-25",
       "count": 6,
       "lanes": 4,
-      "urls": [
-        "https://arxiv.org/abs/2611.31002",
-        "https://arxiv.org/abs/2611.30997",
-        "https://arxiv.org/abs/2611.30898",
-        "https://arxiv.org/abs/2611.29553",
-        "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-        "https://www.qbitai.com/2026/11/512362.html"
-      ],
       "failed": [],
       "failed_reasons": {},
       "fallback": [],
@@ -3496,6 +3488,82 @@
           "training": 0,
           "simeval": 1,
           "edge": 0,
+          "safety": 0,
+          "systems": 0,
+          "hardware": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "count": 5,
+      "lanes": 4,
+      "urls": [
+        "https://arxiv.org/abs/2612.40954",
+        "https://arxiv.org/abs/2612.41209",
+        "https://arxiv.org/abs/2612.41454",
+        "https://arxiv.org/abs/2612.40699",
+        "https://spectrum.ieee.org/video-friday-christmas-robot-2026"
+      ],
+      "failed": [
+        "deepmind"
+      ],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [
+        "leiphone",
+        "nature-machine-intelligence",
+        "the-robot-report"
+      ],
+      "robots_reasons": {
+        "leiphone": "unreachable",
+        "nature-machine-intelligence": "unreachable",
+        "the-robot-report": "forbidden"
+      },
+      "robots_detail": {
+        "leiphone": "http-5xx",
+        "nature-machine-intelligence": "http-5xx"
+      },
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": null,
+          "hot": "ieee-spectrum-robotics:fe8c5547b89b",
+          "event": null,
+          "event#2": null
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "official"
+        ]
+      },
+      "pool": {
+        "live": 185,
+        "eligible": 78,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 10,
+          "data": 10,
+          "training": 5,
+          "simeval": 31,
+          "edge": 11,
+          "safety": 3,
+          "systems": 4,
+          "hardware": 4
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 0,
+          "training": 0,
+          "simeval": 2,
+          "edge": 1,
           "safety": 0,
           "systems": 0,
           "hardware": 1

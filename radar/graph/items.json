@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -12781,6 +12781,106 @@
       ],
       "numbers": [],
       "excerpt": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now."
+    },
+    {
+      "id": "arxiv:2612.40954",
+      "date": "2026-12-26",
+      "published": "2026-12-24",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "url": "https://arxiv.org/abs/2612.40954",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [
+        "11.2%",
+        "3.1%"
+      ],
+      "excerpt": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets."
+    },
+    {
+      "id": "arxiv:2612.41209",
+      "date": "2026-12-26",
+      "published": "2026-12-24",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.41209",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "url": "https://arxiv.org/abs/2612.41209",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "18 tasks"
+      ],
+      "excerpt": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…"
+    },
+    {
+      "id": "arxiv:2612.41454",
+      "date": "2026-12-26",
+      "published": "2026-12-24",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "signals": [
+        "numbers",
+        "real_robot",
+        "open_release"
+      ],
+      "numbers": [
+        "114 tasks",
+        "40 tasks",
+        "78%",
+        "72%"
+      ],
+      "excerpt": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data."
+    },
+    {
+      "id": "arxiv:2612.40699",
+      "date": "2026-12-26",
+      "published": "2026-12-24",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40699",
+      "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+      "url": "https://arxiv.org/abs/2612.40699",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "75 tasks",
+        "68%",
+        "24%"
+      ],
+      "excerpt": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved."
+    },
+    {
+      "id": "ieee-spectrum-robotics:fe8c5547b89b",
+      "date": "2026-12-26",
+      "published": "2026-12-25",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "ieee-spectrum-robotics",
+      "publisher": "IEEE Spectrum Robotics",
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "signals": [
+        "trending"
+      ],
+      "numbers": [],
+      "excerpt": "Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree."
     }
   ]
 }

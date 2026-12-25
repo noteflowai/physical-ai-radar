@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:zh</id>
   <title>Physical AI 前沿雷达</title>
   <subtitle>每日自动更新的具身智能前沿雷达：八条主线、三语精炼、证据可查。</subtitle>
-  <updated>2026-12-24T23:40:00Z</updated>
+  <updated>2026-12-25T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/" />
   <author>
@@ -11,6 +11,91 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40954</id>
+    <title>From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.40954" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html" />
+    <published>2026-12-25T23:40:00Z</published>
+    <updated>2026-12-25T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.40954</name>
+    </author>
+    <category term="edge" label="边缘与实时性（端侧推理 / 控制频率）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 边缘与实时性（端侧推理 / 控制频率）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.40954 · 2026-12-24&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 11.2% · 3.1%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含闭环成功率 · 含延迟或控制频率&lt;/p&gt;
+&lt;blockquote&gt;Embodied AI policies are increasingly capable, but their growing computational demands strain robots&amp;#x27; limited onboard compute and energy budgets.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html"&gt;2026-12-26 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41209</id>
+    <title>AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.41209" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html" />
+    <published>2026-12-25T23:40:00Z</published>
+    <updated>2026-12-25T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.41209</name>
+    </author>
+    <category term="simeval" label="仿真与评测（sim2real / 闭环）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 仿真与评测（sim2real / 闭环）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.41209 · 2026-12-24&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 18 tasks&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含闭环成功率 · 含真机实验&lt;/p&gt;
+&lt;blockquote&gt;Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html"&gt;2026-12-26 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41454</id>
+    <title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.41454" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html" />
+    <published>2026-12-25T23:40:00Z</published>
+    <updated>2026-12-25T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.41454</name>
+    </author>
+    <category term="foundation" label="基座模型（VLA / WAM）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 基座模型（VLA / WAM）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.41454 · 2026-12-24&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 114 tasks · 40 tasks · 78% · 72%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含真机实验 · 有开放代码或权重&lt;/p&gt;
+&lt;blockquote&gt;Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html"&gt;2026-12-26 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40699</id>
+    <title>LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.40699" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html" />
+    <published>2026-12-25T23:40:00Z</published>
+    <updated>2026-12-25T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.40699</name>
+    </author>
+    <category term="simeval" label="仿真与评测（sim2real / 闭环）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 仿真与评测（sim2real / 闭环）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.40699 · 2026-12-24&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 75 tasks · 68% · 24%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含真机实验&lt;/p&gt;
+&lt;blockquote&gt;Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html"&gt;2026-12-26 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:fe8c5547b89b</id>
+    <title>Video Friday: Happy Robot Holidays 2026!</title>
+    <link rel="alternate" href="https://spectrum.ieee.org/video-friday-christmas-robot-2026" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html" />
+    <published>2026-12-25T23:40:00Z</published>
+    <updated>2026-12-25T23:40:00Z</updated>
+    <author>
+      <name>IEEE Spectrum Robotics</name>
+    </author>
+    <category term="hardware" label="本体与供应链（硬件 / 成本）" />
+    <category term="M" label="[M]" />
+    <summary type="text">Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 本体与供应链（硬件 / 成本）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: IEEE Spectrum Robotics · 2026-12-25&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 多源热点&lt;/p&gt;
+&lt;blockquote&gt;Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.zh.html"&gt;2026-12-26 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.39048</id>
     <title>MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking</title>
@@ -1617,90 +1702,5 @@
     <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 边缘与实时性（端侧推理 / 控制频率）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: AWS Physical AI Blog · 2026-12-11&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含延迟或控制频率&lt;/p&gt;
 &lt;blockquote&gt;Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.zh.html"&gt;2026-12-13 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16633</id>
-    <title>PhAIL: Real-Robot Policy Benchmarking from First Principles</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.16633" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>arXiv 2612.16633</name>
-    </author>
-    <category term="simeval" label="仿真与评测（sim2real / 闭环）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 仿真与评测（sim2real / 闭环）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.16633 · 2026-12-10&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 95% · 95.6% · 68% · 52%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含闭环成功率 · 含真机实验&lt;/p&gt;
-&lt;blockquote&gt;Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html"&gt;2026-12-12 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17132</id>
-    <title>Real-Time VLAs with World Model Foresight</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.17132" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>arXiv 2612.17132</name>
-    </author>
-    <category term="edge" label="边缘与实时性（端侧推理 / 控制频率）" />
-    <category term="R" label="[R]" />
-    <summary type="text">The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 边缘与实时性（端侧推理 / 控制频率）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.17132 · 2026-12-10&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 31.3 ms&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含真机实验 · 含延迟或控制频率&lt;/p&gt;
-&lt;blockquote&gt;The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html"&gt;2026-12-12 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.14886</id>
-    <title>PRESAGE: Predictive RErouting for Safe Action GEneration</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.14886" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>arXiv 2612.14886</name>
-    </author>
-    <category term="safety" label="安全、权限与合规" />
-    <category term="R" label="[R]" />
-    <summary type="text">From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 安全、权限与合规&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.14886 · 2026-12-09&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 20.5% · 61.5% · 32.7%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含闭环成功率 · 含真机实验 · 有开放代码或权重&lt;/p&gt;
-&lt;blockquote&gt;From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html"&gt;2026-12-12 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17331</id>
-    <title>DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.17331" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>arXiv 2612.17331</name>
-    </author>
-    <category term="edge" label="边缘与实时性（端侧推理 / 控制频率）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 边缘与实时性（端侧推理 / 控制频率）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.17331 · 2026-12-10&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 0.72 ms · 24% · 182% · 10.9%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含闭环成功率 · 含延迟或控制频率&lt;/p&gt;
-&lt;blockquote&gt;Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html"&gt;2026-12-12 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:8c0eb46d8917</id>
-    <title>独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html" />
-    <published>2026-12-11T16:34:00Z</published>
-    <updated>2026-12-11T16:34:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="foundation" label="基座模型（VLA / WAM）" />
-    <category term="M" label="[M]" />
-    <summary type="text">公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 基座模型（VLA / WAM）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-11&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 产业事件（融资、并购、上市、量产、政策）&lt;/p&gt;
-&lt;blockquote&gt;公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.zh.html"&gt;2026-12-12 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

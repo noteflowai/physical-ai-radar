@@ -13,6 +13,206 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40954",
+      "url": "https://arxiv.org/abs/2612.40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.40954 · 2026-12-24<br><b>Key numbers</b>: 11.2% · 3.1%<br><b>Signals</b>: quantitative results · closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>Embodied AI policies are increasingly capable, but their growing computational demands strain robots&#x27; limited onboard compute and energy budgets.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html\">Full radar for 2026-12-26</a></p>",
+      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.40954 · 2026-12-24\nKey numbers: 11.2% · 3.1%\nSignals: quantitative results · closed-loop success reported · latency or control-rate numbers\n\nEmbodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.\n\nFull radar for 2026-12-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html",
+      "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets.",
+      "date_published": "2026-12-25T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.40954"
+        }
+      ],
+      "tags": [
+        "Edge & real-time (on-device inference / control rate)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-26",
+        "id": "arxiv:2612.40954",
+        "url": "https://arxiv.org/abs/2612.40954",
+        "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+        "publisher": "arXiv 2612.40954",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "edge",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-25T23:40:00Z",
+        "numbers": [
+          "11.2%",
+          "3.1%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "latency"
+        ],
+        "excerpt": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41209",
+      "url": "https://arxiv.org/abs/2612.41209",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.41209 · 2026-12-24<br><b>Key numbers</b>: 18 tasks<br><b>Signals</b>: closed-loop success reported · real-robot experiments</p>\n<blockquote>Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html\">Full radar for 2026-12-26</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.41209 · 2026-12-24\nKey numbers: 18 tasks\nSignals: closed-loop success reported · real-robot experiments\n\nHumanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…\n\nFull radar for 2026-12-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html",
+      "summary": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…",
+      "date_published": "2026-12-25T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.41209"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-26",
+        "id": "arxiv:2612.41209",
+        "url": "https://arxiv.org/abs/2612.41209",
+        "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+        "publisher": "arXiv 2612.41209",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-25T23:40:00Z",
+        "numbers": [
+          "18 tasks"
+        ],
+        "signals": [
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…"
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41454",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.41454 · 2026-12-24<br><b>Key numbers</b>: 114 tasks · 40 tasks · 78% · 72%<br><b>Signals</b>: quantitative results · real-robot experiments · open code or weights</p>\n<blockquote>Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html\">Full radar for 2026-12-26</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.41454 · 2026-12-24\nKey numbers: 114 tasks · 40 tasks · 78% · 72%\nSignals: quantitative results · real-robot experiments · open code or weights\n\nComparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.\n\nFull radar for 2026-12-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.",
+      "date_published": "2026-12-25T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.41454"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-26",
+        "id": "arxiv:2612.41454",
+        "url": "https://arxiv.org/abs/2612.41454",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "publisher": "arXiv 2612.41454",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-25T23:40:00Z",
+        "numbers": [
+          "114 tasks",
+          "40 tasks",
+          "78%",
+          "72%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot",
+          "open_release"
+        ],
+        "excerpt": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40699",
+      "url": "https://arxiv.org/abs/2612.40699",
+      "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.40699 · 2026-12-24<br><b>Key numbers</b>: 75 tasks · 68% · 24%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html\">Full radar for 2026-12-26</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.40699 · 2026-12-24\nKey numbers: 75 tasks · 68% · 24%\nSignals: quantitative results · real-robot experiments\n\nSimulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved.\n\nFull radar for 2026-12-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html",
+      "summary": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved.",
+      "date_published": "2026-12-25T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.40699"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-26",
+        "id": "arxiv:2612.40699",
+        "url": "https://arxiv.org/abs/2612.40699",
+        "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+        "publisher": "arXiv 2612.40699",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-25T23:40:00Z",
+        "numbers": [
+          "75 tasks",
+          "68%",
+          "24%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot"
+        ],
+        "excerpt": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:fe8c5547b89b",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: IEEE Spectrum Robotics · 2026-12-25<br><b>Signals</b>: trending</p>\n<blockquote>Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html\">Full radar for 2026-12-26</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: IEEE Spectrum Robotics · 2026-12-25\nSignals: trending\n\nOur robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree.\n\nFull radar for 2026-12-26: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-26.en.html",
+      "summary": "Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree.",
+      "date_published": "2026-12-25T23:40:00Z",
+      "authors": [
+        {
+          "name": "IEEE Spectrum Robotics"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-26",
+        "id": "ieee-spectrum-robotics:fe8c5547b89b",
+        "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+        "title": "Video Friday: Happy Robot Holidays 2026!",
+        "publisher": "IEEE Spectrum Robotics",
+        "source_id": "ieee-spectrum-robotics",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-25",
+        "radar_published": "2026-12-25T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "trending"
+        ],
+        "excerpt": "Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree."
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.39048",
       "url": "https://arxiv.org/abs/2612.39048",
       "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
@@ -3658,211 +3858,6 @@
           "latency"
         ],
         "excerpt": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16633",
-      "url": "https://arxiv.org/abs/2612.16633",
-      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.16633 · 2026-12-10<br><b>Key numbers</b>: 95% · 95.6% · 68% · 52%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.16633 · 2026-12-10\nKey numbers: 95% · 95.6% · 68% · 52%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nBenchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.16633"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "arxiv:2612.16633",
-        "url": "https://arxiv.org/abs/2612.16633",
-        "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
-        "publisher": "arXiv 2612.16633",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [
-          "95%",
-          "95.6%",
-          "68%",
-          "52%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot"
-        ],
-        "excerpt": "Benchmarking physical AI across fast reactive policies, slow-thinking language models, and human teleoperators faces a practical trilemma: fixed task suites require re-running every prior model when tasks are added, pairwise arenas…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17132",
-      "url": "https://arxiv.org/abs/2612.17132",
-      "title": "Real-Time VLAs with World Model Foresight",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17132 · 2026-12-10<br><b>Key numbers</b>: 31.3 ms<br><b>Signals</b>: quantitative results · real-robot experiments · latency or control-rate numbers</p>\n<blockquote>The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.17132 · 2026-12-10\nKey numbers: 31.3 ms\nSignals: quantitative results · real-robot experiments · latency or control-rate numbers\n\nThe high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control.",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.17132"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "arxiv:2612.17132",
-        "url": "https://arxiv.org/abs/2612.17132",
-        "title": "Real-Time VLAs with World Model Foresight",
-        "publisher": "arXiv 2612.17132",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "edge",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [
-          "31.3 ms"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot",
-          "latency"
-        ],
-        "excerpt": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.14886",
-      "url": "https://arxiv.org/abs/2612.14886",
-      "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
-      "content_html": "<p><b>Lane</b>: Safety, permissions &amp; compliance<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.14886 · 2026-12-09<br><b>Key numbers</b>: 20.5% · 61.5% · 32.7%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments · open code or weights</p>\n<blockquote>From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Safety, permissions & compliance\nEvidence: [R]\nSource: arXiv 2612.14886 · 2026-12-09\nKey numbers: 20.5% · 61.5% · 32.7%\nSignals: quantitative results · closed-loop success reported · real-robot experiments · open code or weights\n\nFrom diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations.",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.14886"
-        }
-      ],
-      "tags": [
-        "Safety, permissions & compliance",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "arxiv:2612.14886",
-        "url": "https://arxiv.org/abs/2612.14886",
-        "title": "PRESAGE: Predictive RErouting for Safe Action GEneration",
-        "publisher": "arXiv 2612.14886",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "safety",
-        "published": "2026-12-09",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [
-          "20.5%",
-          "61.5%",
-          "32.7%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "real_robot",
-          "open_release"
-        ],
-        "excerpt": "From diffusion planners to vision-language-action models, generative motion policies learn complex manipulation from demonstrations."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17331",
-      "url": "https://arxiv.org/abs/2612.17331",
-      "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17331 · 2026-12-10<br><b>Key numbers</b>: 0.72 ms · 24% · 182% · 10.9%<br><b>Signals</b>: quantitative results · closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [R]\nSource: arXiv 2612.17331 · 2026-12-10\nKey numbers: 0.72 ms · 24% · 182% · 10.9%\nSignals: quantitative results · closed-loop success reported · latency or control-rate numbers\n\nTask-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.17331"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "arxiv:2612.17331",
-        "url": "https://arxiv.org/abs/2612.17331",
-        "title": "DexReach: GPU-Accelerated, Task-Driven Whole-Body Grasp and Contact-Aware Motion Generation with Online Safety Filtering",
-        "publisher": "arXiv 2612.17331",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "edge",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [
-          "0.72 ms",
-          "24%",
-          "182%",
-          "10.9%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop",
-          "latency"
-        ],
-        "excerpt": "Task-driven multifingered manipulation requires contacts sustaining prescribed task wrenches within friction cones and effort bounds at the reached posture, alongside collision-free acquisition, waypoint transport, receptacle placement,…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:8c0eb46d8917",
-      "url": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
-      "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [M]<br><b>Source</b>: 雷峰网 Leiphone · 2026-12-11<br><b>Signals</b>: industry event (funding, M&amp;A, listing, production, policy)</p>\n<blockquote>公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html\">Full radar for 2026-12-12</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [M]\nSource: 雷峰网 Leiphone · 2026-12-11\nSignals: industry event (funding, M&A, listing, production, policy)\n\n公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。\n\nFull radar for 2026-12-12: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-12.en.html",
-      "summary": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。",
-      "date_published": "2026-12-11T16:34:00Z",
-      "authors": [
-        {
-          "name": "雷峰网 Leiphone"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[M]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-12",
-        "id": "leiphone:8c0eb46d8917",
-        "url": "https://www.leiphone.com/category/weiwu/Qayp1QGGG5GqGjQs.html",
-        "title": "独家丨AI 服装平台 CREABRA 启动新一轮融资，目标估值 1 亿",
-        "publisher": "雷峰网 Leiphone",
-        "source_id": "leiphone",
-        "evidence": "M",
-        "lane": "foundation",
-        "published": "2026-12-11",
-        "radar_published": "2026-12-11T16:34:00Z",
-        "numbers": [],
-        "signals": [
-          "industry_event"
-        ],
-        "excerpt": "公司 2026 年成立即获奇绩首轮投资，意欲将一件衣服的开发周期缩短至 3 天。GAIR 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。"
       }
     }
   ]

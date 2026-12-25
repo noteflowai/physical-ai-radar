@@ -60,31 +60,31 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-25
+### 本日のレーダー · 2026-12-26
 
-`生成時刻: 2026-12-24 23:40 UTC` ｜ `対象期間: 論文 2026-12-21 → 2026-12-25 · ブログ・報道 2026-11-25 → 2026-12-25 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-25 23:40 UTC` ｜ `対象期間: 論文 2026-12-22 → 2026-12-26 · ブログ・報道 2026-11-26 → 2026-12-26 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048)**<br>`23.1%`&nbsp; `46.9%`&nbsp; `11.1%`<br><sub>基盤モデル · arXiv 2612.39048 · 2026‑12‑23</sub> |
-| 02<br>🔵&nbsp;`R` | **[Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079)**<br>`9.77 ms`&nbsp; `16.62 ms`<br><sub>基盤モデル · arXiv 2612.37079 · 2026‑12‑22</sub> |
-| 03<br>🔵&nbsp;`R` | **[Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)**<br>`21.3%`&nbsp; `30.6%`<br><sub>データエンジン · arXiv 2612.39232 · 2026‑12‑23</sub> |
-| 04<br>🔵&nbsp;`R` | **[DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics](https://arxiv.org/abs/2612.38998)**<br>`83.33%`&nbsp; `78.79%`&nbsp; `51.6%`<br><sub>シミュレーションと評価 · arXiv 2612.38998 · 2026‑12‑23</sub> |
-| 05<br>🟡&nbsp;`M` | **[Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)**<br><sub>ハードウェアとサプライチェーン · IEEE Spectrum Robotics · 2026‑12‑24</sub> |
+| 01<br>🔵&nbsp;`R` | **[From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)**<br>`11.2%`&nbsp; `3.1%`<br><sub>エッジとリアルタイム · arXiv 2612.40954 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)**<br>`18 tasks`<br><sub>シミュレーションと評価 · arXiv 2612.41209 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)**<br>`114 tasks`&nbsp; `40 tasks`&nbsp; `78%`<br><sub>基盤モデル · arXiv 2612.41454 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)**<br>`75 tasks`&nbsp; `68%`&nbsp; `24%`<br><sub>シミュレーションと評価 · arXiv 2612.40699 · 2026‑12‑24</sub> |
+| 05<br>🟡&nbsp;`M` | **[Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**<br><sub>ハードウェアとサプライチェーン · IEEE Spectrum Robotics · 2026‑12‑25</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–05</summary>
 
-1. **MARLIN-VLA** — `AI 下書き` 風で揺れる対象へのドッキングに VLA を使うなら試す価値がある。著者は厳密なドッキング成功率が OpenVLA-OFT で 23.1% から 46.9%、SmolVLA で 11.1% から 27.3% に上がったと自己申告するが、シミュレーションか実機かはページから読み取れない。
-2. **Parallelizing Flows for One-Pass Action Generation** — `AI 下書き` フローベース方策の反復デノイズが閉ループの応答を遅らせているなら注目したい。著者は GR00T N1.7 で 9.77 ms、Fast-WAM で 16.62 ms まで遅延を縮めたと報告するが、計測ハードウェアも実機結果もページにはないため、自分の制御系で測ってから乗り換えを判断すべきだ。
-3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — `AI 下書き` 新しいスキルを人間のデモで賄い、タスク別の収集や再学習を省けるかを検討する材料になる。ただしページにある 21.3%（シミュレーション）と 30.6%（実環境）は最強ベースラインの値で、提案手法自体の数値は示されていない。
-4. **DCC-WM** — `AI 下書き` 医療ロボットの行動計画で不利な実行条件を固定の制約として扱っているなら、条件側を変えにいく発想を検討する余地がある。成功率 83.33% と 78.79% は著者の自己申告で、それぞれどの設定の値かはページに書かれていない。
-5. **Humanoid Robots Take a Step Back From Legs** — `AI 下書き` 人型ロボットを選定中なら、自社の現場に本当に脚が必要かを問い直すきっかけになる。人の形を再現すれば既存の仕事に入れるという前提を見直す記事だが、二次報道で数値もないため、引用前に一次情報を確かめたい。
+1. **From Policies to Systems** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+2. **AWKN-Mark** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+4. **LitchiCore** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+5. **Video Friday** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-25.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-26.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

@@ -60,31 +60,31 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-25
+### Today's radar · 2026-12-26
 
-`Generated: 2026-12-24 23:40 UTC` ｜ `Window: papers 2026-12-21 → 2026-12-25 · posts 2026-11-25 → 2026-12-25 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-25 23:40 UTC` ｜ `Window: papers 2026-12-22 → 2026-12-26 · posts 2026-11-26 → 2026-12-26 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048)**<br>`23.1%`&nbsp; `46.9%`&nbsp; `11.1%`<br><sub>Foundation models · arXiv 2612.39048 · 2026‑12‑23</sub> |
-| 02<br>🔵&nbsp;`R` | **[Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079)**<br>`9.77 ms`&nbsp; `16.62 ms`<br><sub>Foundation models · arXiv 2612.37079 · 2026‑12‑22</sub> |
-| 03<br>🔵&nbsp;`R` | **[Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)**<br>`21.3%`&nbsp; `30.6%`<br><sub>Data engine · arXiv 2612.39232 · 2026‑12‑23</sub> |
-| 04<br>🔵&nbsp;`R` | **[DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics](https://arxiv.org/abs/2612.38998)**<br>`83.33%`&nbsp; `78.79%`&nbsp; `51.6%`<br><sub>Simulation & evaluation · arXiv 2612.38998 · 2026‑12‑23</sub> |
-| 05<br>🟡&nbsp;`M` | **[Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑24</sub> |
+| 01<br>🔵&nbsp;`R` | **[From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)**<br>`11.2%`&nbsp; `3.1%`<br><sub>Edge & real-time · arXiv 2612.40954 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)**<br>`18 tasks`<br><sub>Simulation & evaluation · arXiv 2612.41209 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)**<br>`114 tasks`&nbsp; `40 tasks`&nbsp; `78%`<br><sub>Foundation models · arXiv 2612.41454 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)**<br>`75 tasks`&nbsp; `68%`&nbsp; `24%`<br><sub>Simulation & evaluation · arXiv 2612.40699 · 2026‑12‑24</sub> |
+| 05<br>🟡&nbsp;`M` | **[Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑25</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **MARLIN-VLA** — `AI draft` Teams whose VLA must dock onto targets moving under wind should test this: the authors report strict docking success rising from 23.1% to 46.9% on OpenVLA-OFT and 11.1% to 27.3% on SmolVLA, though the page does not say whether those runs were simulated or real.
-2. **Parallelizing Flows for One-Pass Action Generation** — `AI draft` If iterative denoising is what keeps your flow policy from responding in closed loop, the authors report latency down to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM; the page names no hardware and mentions no real-robot runs, so measure it on your own controller first.
-3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — `AI draft` For teams deciding whether human demonstrations can replace task-specific collection and retraining for new skills, note that 21.3% in simulation and 30.6% on the real setup are the strongest baseline's scores, not the method's, which the page does not show.
-4. **DCC-WM** — `AI draft` Medical-robot planners who treat unfavorable execution conditions as fixed constraints get a self-reported alternative that changes those conditions first, with success rates of 83.33% and 78.79%, though the page does not say which setting each figure belongs to.
-5. **Humanoid Robots Take a Step Back From Legs** — `AI draft` Anyone specifying a humanoid for a site can use this report to ask whether legs are actually needed, since it revisits the premise that copying the human form lets robots slot into existing jobs; it is secondary and gives no figures.
+1. **From Policies to Systems** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
+2. **AWKN-Mark** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
+4. **LitchiCore** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
+5. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-25.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-26.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

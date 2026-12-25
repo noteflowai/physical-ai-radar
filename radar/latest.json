@@ -1,141 +1,137 @@
 {
-  "date": "2026-12-25",
-  "generated": "2026-12-24 23:40 UTC",
-  "window": "papers 2026-12-21 → 2026-12-25 · posts 2026-11-25 → 2026-12-25 (UTC)",
+  "date": "2026-12-26",
+  "generated": "2026-12-25 23:40 UTC",
+  "window": "papers 2026-12-22 → 2026-12-26 · posts 2026-11-26 → 2026-12-26 (UTC)",
   "window_detail": {
-    "day": "2026-12-25",
-    "papers_from": "2026-12-21",
-    "posts_from": "2026-11-25",
+    "day": "2026-12-26",
+    "papers_from": "2026-12-22",
+    "posts_from": "2026-11-26",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.39048",
-      "title": "MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking",
-      "url": "https://arxiv.org/abs/2612.39048",
-      "publisher": "arXiv 2612.39048",
+      "id": "arxiv:2612.40954",
+      "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+      "url": "https://arxiv.org/abs/2612.40954",
+      "publisher": "arXiv 2612.40954",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-23",
-      "lane": "foundation",
-      "score": 4.15,
+      "published": "2026-12-24",
+      "lane": "edge",
+      "score": 3.923,
       "numbers": [
-        "23.1%",
-        "46.9%",
-        "11.1%",
-        "27.3%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances. Docking manipulation is a representative and challenging task. This paper introduces MARLIN-VLA to address this challenge through two complementary mechanisms. A simulated event-like motion map injects temporal motion cues from causal RGB inputs. Intermediate hidden-layer auxiliary supervision anchors physical docking geometry. In simulation, MARLIN-VLA improves strict docking success from 23.1% to 46.9% on OpenVLA-OFT, from 11.1% to 27.3% on SmolVLA, and from 34.9% to 44.7% on pi0.5. On physical robot hardware, MARLIN-VLA raises the replay success rate from 11.7% to 32.2% and successfully executes closed-loop docking under real wind loads. Ablation experiments also confirm the complementary benefits of SEMM and SEAL. To examine the effect of supervision depth, we train 19 models with different layer configurations. We evaluate them over 8,550 closed-loop simulation episodes to map supervision depth to docking performance. The best-performing configuration among those evaluated achieves a 57.5% relative improvement in docking success over conventional final-layer supervision. This work provides valuable insight into auxiliary task design and hidden-space representation learning in VLAs."
-    },
-    {
-      "id": "arxiv:2612.37079",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "url": "https://arxiv.org/abs/2612.37079",
-      "publisher": "arXiv 2612.37079",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-22",
-      "lane": "foundation",
-      "score": 3.446,
-      "numbers": [
-        "9.77 ms",
-        "16.62 ms"
+        "11.2%",
+        "3.1%"
       ],
       "signals": [
         "numbers",
         "closed_loop",
         "latency"
       ],
-      "heat": 0.245,
-      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30$\\times$ end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM."
+      "heat": 0.075,
+      "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, and server and edge platforms. Its unified contract standardizes inference- and task-level latency and energy measurements alongside task outcomes. Characterizing these workloads reveals insights that guide two applications: a performance model linking operator- and inference-level costs to task efficiency, and Policy Backbone, a runtime that coordinates policies on a shared GPU. Given measured call and action counts, the model captures the effects of four optimizations with task-latency and energy errors within 11.2% and 3.1%. Relative to uncoordinated co-execution on the same backends, Policy Backbone reduces control P99 response time by up to $5.8\\times$ on Jetson Thor, $3.0\\times$ on H100, and $2.8\\times$ on Jetson Orin, and raises a humanoid controller's landing success in closed-loop simulation from 28 to 47 of 50 trials. Together, EmbodiedPerf and its applications provide a common basis for measuring, understanding, and improving the efficiency of embodied AI systems. Project page: https://wan-research-group.github.io/EmbodiedPerf/."
     },
     {
-      "id": "arxiv:2612.39232",
-      "title": "Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning",
-      "url": "https://arxiv.org/abs/2612.39232",
-      "publisher": "arXiv 2612.39232",
+      "id": "arxiv:2612.41209",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "url": "https://arxiv.org/abs/2612.41209",
+      "publisher": "arXiv 2612.41209",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-23",
-      "lane": "data",
-      "score": 3.388,
-      "numbers": [
-        "21.3%",
-        "30.6%"
-      ],
-      "signals": [
-        "numbers",
-        "real_robot",
-        "industry_event"
-      ],
-      "heat": 0.0,
-      "summary": "Enabling robots to acquire new skills without extensive task-specific data collection and retraining is a central goal of general-purpose robotic manipulation. In-context robot learning from a single human video offers a promising approach, but inadequate human-robot correspondences and redundant demonstration context limit its effectiveness. To address these challenges, we propose Dynamic In-Context Grounding (DIG), a framework that grounds human demonstrations in robot execution. Our data generation pipeline integrates motion retargeting, reference-based progress alignment, and 4D Gaussian scene rendering to generate visually diverse human-robot demonstrations with task and progress correspondences. From self-collected 6,388 human videos, the pipeline generates 191,621 paired demonstrations that provide consistent supervision across visual variations to support robust in-context robot learning. Building on this dataset, DIG learns to predict reference positions corresponding to subsequent robot states. These predictions dynamically update a local demonstration window, providing stage-relevant context for action generation as execution progresses. We further introduce the Human-to-Robot In-Context Transfer Benchmark (HIT-Bench), unifying simulation and real-world evaluation with shared tasks, corresponding objects, and source human demonstrations. Seen and unseen task evaluations jointly assess task generalization and skill transfer across visual and embodiment differences. Experiments show absolute success-rate gains over the strongest baseline of 21.3% in simulation and 30.6% in the real world on tasks unseen during training."
-    },
-    {
-      "id": "arxiv:2612.38998",
-      "title": "DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics",
-      "url": "https://arxiv.org/abs/2612.38998",
-      "publisher": "arXiv 2612.38998",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-23",
+      "published": "2026-12-24",
       "lane": "simeval",
-      "score": 3.205,
+      "score": 3.675,
       "numbers": [
-        "83.33%",
-        "78.79%",
-        "51.6%",
-        "71.4%"
+        "18 tasks"
       ],
       "signals": [
-        "numbers",
         "closed_loop",
         "real_robot"
       ],
       "heat": 0.0,
-      "summary": "The effect of an action on task progress depends heavily on the conditions under which it is executed. Rather than treating unfavorable conditions as fixed constraints, we propose Demasking Causal Construction (DCC), a framework that actively reshapes execution conditions through preparatory actions to unlock the causal efficacy of subsequent target actions. To plan this process, DCC employs an action-conditioned world model that forecasts complete preparation-and-execution trajectories. Through paired comparisons against fixed subsequent actions and a no-execution baseline, the framework isolates the direct contribution of preparation from its downstream leverage on target action effectiveness. Under equal step or time budgets, DCC jointly optimizes preparation sequences and conditional execution policies, evaluating them directly against immediate execution. At runtime, a stage controller integrates observations, inferred action effects, and global constraints to govern the transition from preparation to execution---forming a closed loop of Active Causal Construction, verification, and timely commitment. By grounding planning in reachable interaction conditions, DCC moves beyond deciding what to do to determining how to make each action effective, yielding interpretable plans under practical constraints. On the PushT H1 and H2 benchmarks, DCC achieves success rates of 83.33% and 78.79%, respectively, surpassing the strongest external baselines by 10.41 and 3.03 percentage points. Furthermore, in offline evaluations on real-world Grasp--Lift--Touch (GLT) trajectories, DCC reduces the normalized mean absolute error of action targets by 51.6%, 71.4%, and 68.2% at horizons of 1.2 s, 4 s, and 6 s, respectively, relative to the best external baseline at each horizon."
+      "summary": "Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates obscure and reflect how policies compare on real robots. We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the EngineAI T800 Pro. It comprises 18 tasks, 62 scored stages, and 1,800 teleoperated demonstrations. The evaluator automatically advances to the next instruction when the robot meets the physical criteria for stage completion, enabling fine-grained evaluation without interrupting task execution. We evaluated six methods in 4,320 simulation trials. In 48 of 61 pairwise comparisons with identical whole-task success rates, mean stage scores revealed differences in how far the methods progressed. Under shifted initial conditions, all six methods showed larger drops in completion rates for grasp adjustment and object placement than for approach and alignment. We calibrated the simulator against real-world measurements and conducted a zero-shot real-to-sim evaluation of Awaken-HI and GR00T N1.7. Simulation preserved their real-world ranking on all four tasks. For Awaken-HI, simulated scores were within 10 percentage points of real-world scores on every task. AWKN-Mark enables researchers to evaluate humanoid loco-manipulation at scale, identify which skills need improvement, and screen policies for real-world deployment."
     },
     {
-      "id": "ieee-spectrum-robotics:3d47c2339fb4",
-      "title": "Humanoid Robots Take a Step Back From Legs",
-      "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
-      "publisher": "IEEE Spectrum Robotics",
-      "source_id": "ieee-spectrum-robotics",
-      "evidence": "M",
+      "id": "arxiv:2612.41454",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "publisher": "arXiv 2612.41454",
+      "source_id": "arxiv",
+      "evidence": "R",
       "published": "2026-12-24",
-      "lane": "hardware",
-      "score": 2.198,
-      "numbers": [],
+      "lane": "foundation",
+      "score": 3.661,
+      "numbers": [
+        "114 tasks",
+        "40 tasks",
+        "78%",
+        "72%"
+      ],
       "signals": [
+        "numbers",
+        "real_robot",
+        "open_release"
+      ],
+      "heat": 0.139,
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points across six benchmark and data-scale settings, and without it W-WAM trails Q-VLA in all six. Letting W-WAM's action expert also attend to future video tokens during both training and inference adds a further 0.50-4.67 points over standard W-WAM. Code repository: https://github.com/iPPLab/WAM-vs-VLA"
+    },
+    {
+      "id": "arxiv:2612.40699",
+      "title": "LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning",
+      "url": "https://arxiv.org/abs/2612.40699",
+      "publisher": "arXiv 2612.40699",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-24",
+      "lane": "simeval",
+      "score": 3.475,
+      "numbers": [
+        "75 tasks",
+        "68%",
+        "24%"
+      ],
+      "signals": [
+        "numbers",
         "real_robot"
       ],
       "heat": 0.0,
-      "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary. Some robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in less structured environments like homes, which are full of such things as stairs and narrow doorways, but they’re well suited for more predictable environments like factories and warehouses. The hope is that trading off some capability will yield more near-term scalability. One of the leading companies betting on wheels is Walden Robotics , which emerged from stealth in July 2026 as a spin-off of Toyota Research Institute . In 2027, Walden plans to scale the production version of its Walden 1 wheeled humanoid, and expand commercial partnerships with companies that include Toyota and Samsung. “There are many reasons to build a robot with legs,” says Walden cofounder and CEO Russ Tedrake . “But the question is, what’s the addressable market, and what percentage of it is covered by a wheeled base? I think it’s a very high percentage.” The Case for Wheeled Humanoids There are also many reasons to avoid legged humanoids. One issue is battery life. Legs have to constantly work just to hold the robot upright, whereas wheels don’t consume power when they’re not moving. What’s more, a bipedal robot that’s powerful enough to match a human in lifting capacity needs a large battery, which …"
+      "summary": "Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved. Its value depends on whether what a robot learns in simulation still works on real hardware, and that depends on whether the simulator captures the physics and sensing each task relies on. We present LitchiCore, the engine and development harness behind the Litchi simulators, built on two ideas. First, physics is task-oriented: for each task, we identify the physical mechanisms it requires, reuse the solvers that already model them, and add only what is missing. Second, every model is grounded in a real-to-sim-to-real loop: human demonstrations and sensor recordings calibrate the scene, contact, and sensor models; policies trained in simulation are tested on hardware; and the gaps they expose guide the next round of modeling. LitchiHarness records each step, so every result can be traced and reproduced. As the solver library grew across 75 tasks, the share of tasks that needed a new solver fell from 68% to 24%, and policies trained in LitchiCore succeeded in 99 of 120 held-out hardware trials across six tasks. LitchiCore is an early foundation we are opening to the community, so the physics library can grow with every new task."
+    },
+    {
+      "id": "ieee-spectrum-robotics:fe8c5547b89b",
+      "title": "Video Friday: Happy Robot Holidays 2026!",
+      "url": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+      "publisher": "IEEE Spectrum Robotics",
+      "source_id": "ieee-spectrum-robotics",
+      "evidence": "M",
+      "published": "2026-12-25",
+      "lane": "hardware",
+      "score": 1.239,
+      "numbers": [],
+      "signals": [
+        "trending"
+      ],
+      "heat": 0.133,
+      "summary": "Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree. Luckily, his humanoid colleague stepped in with a bigger present and some comforting pats. But Spot still wasn’t impressed. So we called in the heavy machinery: our autonomous wheel loader delivered exactly what Spot wanted. Lots of presents. Our robots learned an important lesson this year: when a gift is too small, scale up the hardware! [ Fraunhofer IOSB ] Thanks, Janko! It’s Christmas time at the FZI Forschungszentrum Informatik! And again, our robots almost forgot to prepare... But their newly gained skills in manipulation and urban applications make the Christmas preparations a breeze. They are ready to deliver packages around the city in no time. [ FZI ] Thanks, Georg! Merry Christmas and Happy New Year from the Robotic Systems Lab at ETH Zurich! [ ETHZ RSL ] Happy Holidays from the GRASP Lab! [ UPenn ] How will the robots save Christmas for a lonely Go1? Join the Ingenuity Labs robots in their journey to the North Pole to find Santa Claus! [ Ingenuity Labs ] This holiday video shows a Voliro T, our contact inspection drone, skating on the Dolder ice rink in Zürich, filmed early in the morning before the rink opened to the public. [ Voliro ] Thanks, Timo! We are CRIÚ, the Collective Robotic Intelligence Research Group at University College Dublin. In this holiday clip, Reachy introduces a team of robotic arms that pick and place letters to spell “Merry Christmas”. [ UCD ] Thanks, David! Merry Christmas from the Institute of Robotics and Machine Intelligence at Poznan University of Technology! [ IRIM ] Thanks, Dominik! Happy …"
     }
   ],
   "lane_counts": {
-    "foundation": 9,
+    "foundation": 8,
     "data": 4,
-    "training": 7,
+    "training": 6,
     "simeval": 13,
     "edge": 6,
     "safety": 0,
     "systems": 2,
-    "hardware": 11
+    "hardware": 10
   },
   "evidence_mix": {
-    "O": 5,
+    "O": 3,
     "R": 27,
-    "M": 20
+    "M": 19
   },
   "fetch": {
-    "items": 536,
+    "items": 538,
     "attempted": 22,
     "answered": 21,
     "failed": [
@@ -177,11 +173,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 39,
+      "hn_stories": 29,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 90,
+      "arxiv": 93,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -193,7 +189,7 @@
       "mit-news-robotics": 50,
       "techcrunch-robotics": 15,
       "robohub": 75,
-      "qbitai": 2,
+      "qbitai": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,

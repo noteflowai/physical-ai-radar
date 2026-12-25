@@ -62,31 +62,31 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-25
+### 今日雷达 · 2026-12-26
 
-`生成时间: 2026-12-24 23:40 UTC` ｜ `统计窗口: 论文 2026-12-21 → 2026-12-25 · 博客与报道 2026-11-25 → 2026-12-25 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-25 23:40 UTC` ｜ `统计窗口: 论文 2026-12-22 → 2026-12-26 · 博客与报道 2026-11-26 → 2026-12-26 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048)**<br>`23.1%`&nbsp; `46.9%`&nbsp; `11.1%`<br><sub>基座模型 · arXiv 2612.39048 · 2026‑12‑23</sub> |
-| 02<br>🔵&nbsp;`R` | **[Parallelizing Flows for One-Pass Action Generation](https://arxiv.org/abs/2612.37079)**<br>`9.77 ms`&nbsp; `16.62 ms`<br><sub>基座模型 · arXiv 2612.37079 · 2026‑12‑22</sub> |
-| 03<br>🔵&nbsp;`R` | **[Learning to Dynamically Ground Human Demonstrations for In-Context Robot Learning](https://arxiv.org/abs/2612.39232)**<br>`21.3%`&nbsp; `30.6%`<br><sub>数据引擎 · arXiv 2612.39232 · 2026‑12‑23</sub> |
-| 04<br>🔵&nbsp;`R` | **[DCC-WM: Demasking Causal Construction for Image-Guided Action Planning in Medical Robotics](https://arxiv.org/abs/2612.38998)**<br>`83.33%`&nbsp; `78.79%`&nbsp; `51.6%`<br><sub>仿真与评测 · arXiv 2612.38998 · 2026‑12‑23</sub> |
-| 05<br>🟡&nbsp;`M` | **[Humanoid Robots Take a Step Back From Legs](https://spectrum.ieee.org/wheeled-humanoid-robot)**<br><sub>本体与供应链 · IEEE Spectrum Robotics · 2026‑12‑24</sub> |
+| 01<br>🔵&nbsp;`R` | **[From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)**<br>`11.2%`&nbsp; `3.1%`<br><sub>边缘与实时性 · arXiv 2612.40954 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)**<br>`18 tasks`<br><sub>仿真与评测 · arXiv 2612.41209 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)**<br>`114 tasks`&nbsp; `40 tasks`&nbsp; `78%`<br><sub>基座模型 · arXiv 2612.41454 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)**<br>`75 tasks`&nbsp; `68%`&nbsp; `24%`<br><sub>仿真与评测 · arXiv 2612.40699 · 2026‑12‑24</sub> |
+| 05<br>🟡&nbsp;`M` | **[Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**<br><sub>本体与供应链 · IEEE Spectrum Robotics · 2026‑12‑25</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–05</summary>
 
-1. **MARLIN-VLA** — `AI 起草` 如果你的 VLA 要在风扰下对接会动的目标，这篇值得一试：作者自报严格对接成功率在 OpenVLA-OFT 上从 23.1% 升到 46.9%，在 SmolVLA 上从 11.1% 升到 27.3%；页面没说这些数字来自仿真还是真机。
-2. **Parallelizing Flows for One-Pass Action Generation** — `AI 起草` 流匹配策略的迭代去噪如果拖慢了你的闭环响应，可以关注：作者自报 GR00T N1.7 延迟降到 9.77 ms、Fast-WAM 降到 16.62 ms；页面没给测试硬件，也没提真机结果，换方案前先在自己的控制器上实测。
-3. **Learning to Dynamically Ground Human Demonstrations for In-Context Robot Le…** — `AI 起草` 在权衡新技能是靠人类示范还是重新采集任务数据时可以参考：页面引的 21.3%（仿真）和 30.6% 是对比中最强基线的成绩，本方法自己的数字页面上没有，作者自报，复用前请看原文。
-4. **DCC-WM** — `AI 起草` 做医疗机器人动作规划的团队可以重新考虑：与其把不利的执行条件当作固定约束，不如先改变条件再执行；作者自报成功率 83.33% 和 78.79%，但页面没说明这两个数字各对应什么设置。
-5. **Humanoid Robots Take a Step Back From Legs** — `AI 起草` 正在选型人形机器人的团队可以借这篇报道重新问一句：自己的场地真的需要腿吗？人形“复制人体就能进入现有岗位”的前提正被重新审视，但这是二手报道、没有数字，引用前请核对原始来源。
+1. **From Policies to Systems** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
+2. **AWKN-Mark** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。
+4. **LitchiCore** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。
+5. **Video Friday** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-25.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-26.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">
