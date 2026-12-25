@@ -5,6 +5,13 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: name the malformed field when a promptfoo result row's testCase.options is not an object instead of crashing</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.13/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.13/</guid>
+      <description>evalarc diff and load_results now reject a promptfoo result row whose testCase.options is a non-empty string, a non-zero number, true or a non-empty array. Before this change such a row crashed with AttributeError ('str' object has no attribute 'get') inside _promptfoo_graders. The new check uses the existing _promptfoo_row_error format and runs just before the grader line in the main row loop. The message names the field position (results.results[i].testCase.options), the JSON type (string, number, boolean or array) and the test label. It never prints the options value. On the CLI the command exits 2, prints the message on stderr, prints no traceback and writes no report folder. Missing, null, falsy and object options load as before, and an object's provider still appears in graders.grader_models. An export with several defects still reports the earlier error first, for example a malformed gradingResult. The controller ran tests/test_feature_b9d1e902d914.py against the unfixed code: 5 tests failed (the four malformed-type cases with AttributeError, and the CLI case with stderr "evalarc: 'str' object has no attribute 'get'") and 6 passed. On candidate commit 90c4ce3, the controller then ran that test file, the full pytest suite, ruff check, ruff format --check, scripts/build_site.py and scripts/check_site.cjs, and all of them exited 0. A new section, 'Malformed promptfoo testCase.options', in docs/results-diff-inspect-scores.md documents the message, exit code 2, recovery steps and what still loads.</description>
+      <pubDate>Fri, 25 Dec 2026 13:38:39 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when a promptfoo output's top-level config is not an object instead of crashing</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.12/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.12/</guid>
