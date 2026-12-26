@@ -76,11 +76,11 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **From Policies to Systems** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-2. **AWKN-Mark** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
-3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.
-4. **LitchiCore** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
-5. **Video Friday** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+1. **From Policies to Systems** — `AI draft` Teams sizing onboard compute and energy budgets for a policy get a self-reported characterization with errors within 11.2% and 3.1%, one of them for energy; the page names no hardware and no real-robot runs, so re-measure on your own platform before budgeting.
+2. **AWKN-Mark** — `AI draft` If you pick humanoid loco-manipulation policies by whole-task success rate alone, this 18-task benchmark argues for scoring each stage to expose differences that number hides; the page flags real-robot and closed-loop work, but it is a self-reported preprint.
+3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — `AI draft` For an architecture choice between VLA and WAM, this comparison holds backbone, action expert and training data fixed, and the self-reported margin is modest, 78% of standard trials for W-WAM versus 72% for Q-VLA, with the page not saying whether those trials were simulated or real.
+4. **LitchiCore** — `AI draft` Teams weighing a task-specific simulator against forcing tasks into a general engine can note that, as the solver library grew across 75 tasks, the authors report a new-solver figure falling from 68% to 24%; the page does not define that figure, so read it before assuming reuse.
+5. **Video Friday** — `AI draft` This is a holiday video roundup whose visible text is a Spot gift gag with no figures, prices or availability, so it should not move any hardware or procurement decision.
 
 </details>
 
