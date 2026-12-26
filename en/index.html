@@ -74,7 +74,7 @@
 <g clip-path="url(#rim)"><g class="sweep"><path d="M0,0 L0,-165.0 A165.0,165.0 0 0,1 106.1,-126.4 Z" fill="url(#sweep-fade)"/><line x1="0" y1="0" x2="106.1" y2="-126.4" class="beam"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/></g></g>
 <a href="#p1" class="blip" style="--lane:#f472b6;--delay:0.35s"><circle cx="0.0" cy="148.5" r="11" class="halo"/><circle cx="0.0" cy="148.5" r="5"/><title>From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</title></a>
 <a href="#p2" class="blip" style="--lane:#fb923c;--delay:0.70s"><circle cx="109.4" cy="91.8" r="11" class="halo"/><circle cx="109.4" cy="91.8" r="5"/><title>AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation</title></a>
-<a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="0.0" cy="-142.5" r="11" class="halo"/><circle cx="0.0" cy="-142.5" r="5"/><title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title></a>
+<a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="0.0" cy="-142.4" r="11" class="halo"/><circle cx="0.0" cy="-142.4" r="5"/><title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title></a>
 <a href="#p4" class="blip" style="--lane:#fb923c;--delay:1.40s"><circle cx="88.8" cy="105.8" r="11" class="halo"/><circle cx="88.8" cy="105.8" r="5"/><title>LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning</title></a>
 <a href="#p5" class="blip" style="--lane:#22d3ee;--delay:1.75s"><circle cx="-61.1" cy="-61.1" r="11" class="halo"/><circle cx="-61.1" cy="-61.1" r="5"/><title>Video Friday: Happy Robot Holidays 2026!</title></a>
 <circle class="core" r="3"/></svg>
@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40954" rel="noopener" target="_blank">From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</a></h3>
 <p class="figure"><strong>11.2%</strong><span class="context">“and energy errors within 11.2% and 3.1%”</span></p><p class="chips"><span class="chip">3.1%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Teams sizing onboard compute and energy budgets for a policy get a self-reported characterization with errors within 11.2% and 3.1%, one of them for energy; the page names no hardware and no real-robot runs, so re-measure on your own platform before budgeting.</p>
 <p class="excerpt">Embodied AI policies are increasingly capable, but their growing computational demands strain robots&#x27; limited onboard compute and energy budgets.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.41209" rel="noopener" target="_blank">AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation</a></h3>
 <p class="figure"><strong>18 tasks</strong><span class="context">“It comprises 18 tasks”</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If you pick humanoid loco-manipulation policies by whole-task success rate alone, this 18-task benchmark argues for scoring each stage to expose differences that number hides; the page flags real-robot and closed-loop work, but it is a self-reported preprint.</p>
 <p class="excerpt">Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…</p>
 <ul class="signals"><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.41454" rel="noopener" target="_blank">WAM Beats VLA on Most Tasks in a Controlled Comparison</a></h3>
 <p class="figure"><strong>114 tasks</strong><span class="context">“it wins 62 of 114 tasks across LIBERO”</span></p><p class="chips"><span class="chip">40 tasks</span><span class="chip">78%</span><span class="chip">72%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> For an architecture choice between VLA and WAM, this comparison holds backbone, action expert and training data fixed, and the self-reported margin is modest, 78% of standard trials for W-WAM versus 72% for Q-VLA, with the page not saying whether those trials were simulated or real.</p>
 <p class="excerpt">Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li><li>open code or weights</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40699" rel="noopener" target="_blank">LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning</a></h3>
 <p class="figure"><strong>75 tasks</strong><span class="context">“solver library grew across 75 tasks”</span></p><p class="chips"><span class="chip">68%</span><span class="chip">24%</span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> Teams weighing a task-specific simulator against forcing tasks into a general engine can note that, as the solver library grew across 75 tasks, the authors report a new-solver figure falling from 68% to 24%; the page does not define that figure, so read it before assuming reuse.</p>
 <p class="excerpt">Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved.</p>
 <ul class="signals"><li>quantitative results</li><li>real-robot experiments</li></ul>
 <footer>
@@ -159,7 +159,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-christmas-robot-2026" rel="noopener" target="_blank">Video Friday: Happy Robot Holidays 2026!</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> This is a holiday video roundup whose visible text is a Spot gift gag with no figures, prices or availability, so it should not move any hardware or procurement decision.</p>
 <p class="excerpt">Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree.</p>
 <ul class="signals"><li>trending</li></ul>
 <footer>

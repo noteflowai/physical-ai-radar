@@ -74,7 +74,7 @@
 <g clip-path="url(#rim)"><g class="sweep"><path d="M0,0 L0,-165.0 A165.0,165.0 0 0,1 106.1,-126.4 Z" fill="url(#sweep-fade)"/><line x1="0" y1="0" x2="106.1" y2="-126.4" class="beam"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/></g></g>
 <a href="#p1" class="blip" style="--lane:#f472b6;--delay:0.35s"><circle cx="0.0" cy="148.5" r="11" class="halo"/><circle cx="0.0" cy="148.5" r="5"/><title>From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</title></a>
 <a href="#p2" class="blip" style="--lane:#fb923c;--delay:0.70s"><circle cx="109.4" cy="91.8" r="11" class="halo"/><circle cx="109.4" cy="91.8" r="5"/><title>AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation</title></a>
-<a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="0.0" cy="-142.5" r="11" class="halo"/><circle cx="0.0" cy="-142.5" r="5"/><title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title></a>
+<a href="#p3" class="blip" style="--lane:#8b5cf6;--delay:1.05s"><circle cx="0.0" cy="-142.4" r="11" class="halo"/><circle cx="0.0" cy="-142.4" r="5"/><title>WAM Beats VLA on Most Tasks in a Controlled Comparison</title></a>
 <a href="#p4" class="blip" style="--lane:#fb923c;--delay:1.40s"><circle cx="88.8" cy="105.8" r="11" class="halo"/><circle cx="88.8" cy="105.8" r="5"/><title>LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning</title></a>
 <a href="#p5" class="blip" style="--lane:#22d3ee;--delay:1.75s"><circle cx="-61.1" cy="-61.1" r="11" class="halo"/><circle cx="-61.1" cy="-61.1" r="5"/><title>Video Friday: Happy Robot Holidays 2026!</title></a>
 <circle class="core" r="3"/></svg>
@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40954" rel="noopener" target="_blank">From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf</a></h3>
 <p class="figure"><strong>11.2%</strong><span class="context">“and energy errors within 11.2% and 3.1%”</span></p><p class="chips"><span class="chip">3.1%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果你在为机载算力和能耗预算选型，这篇值得先看：作者自报的误差在 11.2% 和 3.1% 以内（其中一项是能耗），但页面没说明在什么硬件上测得，也没提真机结果，定预算前先在自己的平台上复测。</p>
 <p class="excerpt">Embodied AI policies are increasingly capable, but their growing computational demands strain robots&#x27; limited onboard compute and energy budgets.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -112,7 +112,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.41209" rel="noopener" target="_blank">AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation</a></h3>
 <p class="figure"><strong>18 tasks</strong><span class="context">“It comprises 18 tasks”</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 只用整任务成功率挑选人形机器人策略的团队，可以考虑改看分阶段的得分：这个 18 个任务的基准想把整体成功率掩盖的差异暴露出来；页面标有真机和闭环信号，但仍是作者自报的预印本。</p>
 <p class="excerpt">Humanoids must coordinate locomotion, balance, and object manipulation throughout long-horizon tasks. To guide policy improvement and selection, simulation benchmarks must reveal differences in performance that whole-task success rates…</p>
 <ul class="signals"><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -128,7 +128,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.41454" rel="noopener" target="_blank">WAM Beats VLA on Most Tasks in a Controlled Comparison</a></h3>
 <p class="figure"><strong>114 tasks</strong><span class="context">“it wins 62 of 114 tasks across LIBERO”</span></p><p class="chips"><span class="chip">40 tasks</span><span class="chip">78%</span><span class="chip">72%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 在 VLA 和 WAM 之间选架构时，这是少有的控制骨干、动作专家和训练数据的对比：作者自报 W-WAM 标准试验完成率 78%，Q-VLA 为 72%，差距不大，页面也没说明这组数字来自仿真还是真机。</p>
 <p class="excerpt">Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li><li>有开放代码或权重</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40699" rel="noopener" target="_blank">LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning</a></h3>
 <p class="figure"><strong>75 tasks</strong><span class="context">“solver library grew across 75 tasks”</span></p><p class="chips"><span class="chip">68%</span><span class="chip">24%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 考虑为自己的任务搭专用仿真而不是硬套通用引擎的团队可以参考：作者自报求解器库扩展到 75 个任务时，与新求解器相关的比例从 68% 降到 24%，似乎意味着复用在增加，但页面没说明这个比例具体衡量什么。</p>
 <p class="excerpt">Simulation is to physical AI what a coding environment is to software agents: the place where ideas are run, tested, and improved.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -159,7 +159,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://spectrum.ieee.org/video-friday-christmas-robot-2026" rel="noopener" target="_blank">Video Friday: Happy Robot Holidays 2026!</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。</p>
+<p class="why"><span class="draft">AI 起草</span> 这是一期节日视频合集，页面只提到 Spot 收到一份小礼物，没有任何数字或供货信息，不足以改变硬件选型或采购判断。</p>
 <p class="excerpt">Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree.</p>
 <ul class="signals"><li>多源热点</li></ul>
 <footer>
