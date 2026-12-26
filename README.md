@@ -62,31 +62,29 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-26
+### 今日雷达 · 2026-12-27
 
-`生成时间: 2026-12-25 23:40 UTC` ｜ `统计窗口: 论文 2026-12-22 → 2026-12-26 · 博客与报道 2026-11-26 → 2026-12-26 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-26 23:40 UTC` ｜ `统计窗口: 论文 2026-12-23 → 2026-12-27 · 博客与报道 2026-11-27 → 2026-12-27 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)**<br>`11.2%`&nbsp; `3.1%`<br><sub>边缘与实时性 · arXiv 2612.40954 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)**<br>`18 tasks`<br><sub>仿真与评测 · arXiv 2612.41209 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)**<br>`114 tasks`&nbsp; `40 tasks`&nbsp; `78%`<br><sub>基座模型 · arXiv 2612.41454 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)**<br>`75 tasks`&nbsp; `68%`&nbsp; `24%`<br><sub>仿真与评测 · arXiv 2612.40699 · 2026‑12‑24</sub> |
-| 05<br>🟡&nbsp;`M` | **[Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**<br><sub>本体与供应链 · IEEE Spectrum Robotics · 2026‑12‑25</sub> |
+| 01<br>🔵&nbsp;`R` | **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)**<br>`82.7%`&nbsp; `72.4%`&nbsp; `72.2%`<br><sub>基座模型 · arXiv 2612.40948 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879)**<br><sub>仿真与评测 · arXiv 2612.40879 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**<br>`20x`&nbsp; `80.0%`&nbsp; `89.0%`<br><sub>仿真与评测 · arXiv 2612.41437 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558)**<br>`72.0%`&nbsp; `69.0%`&nbsp; `62.7%`<br><sub>基座模型 · arXiv 2612.40558 · 2026‑12‑24</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–05</summary>
+<details><summary><b>为什么重要</b> · 01–04</summary>
 
-1. **From Policies to Systems** — `AI 起草` 如果你在为机载算力和能耗预算选型，这篇值得先看：作者自报的误差在 11.2% 和 3.1% 以内（其中一项是能耗），但页面没说明在什么硬件上测得，也没提真机结果，定预算前先在自己的平台上复测。
-2. **AWKN-Mark** — `AI 起草` 只用整任务成功率挑选人形机器人策略的团队，可以考虑改看分阶段的得分：这个 18 个任务的基准想把整体成功率掩盖的差异暴露出来；页面标有真机和闭环信号，但仍是作者自报的预印本。
-3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — `AI 起草` 在 VLA 和 WAM 之间选架构时，这是少有的控制骨干、动作专家和训练数据的对比：作者自报 W-WAM 标准试验完成率 78%，Q-VLA 为 72%，差距不大，页面也没说明这组数字来自仿真还是真机。
-4. **LitchiCore** — `AI 起草` 考虑为自己的任务搭专用仿真而不是硬套通用引擎的团队可以参考：作者自报求解器库扩展到 75 个任务时，与新求解器相关的比例从 68% 降到 24%，似乎意味着复用在增加，但页面没说明这个比例具体衡量什么。
-5. **Video Friday** — `AI 起草` 这是一期节日视频合集，页面只提到 Spot 收到一份小礼物，没有任何数字或供货信息，不足以改变硬件选型或采购判断。
+1. **SplatWorlds** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+2. **Applications of world models in autonomous driving** — 预印本，尚未经过同行评审；原文未提及真机结果、量化数据。关注仿真结果对真机表现的预测有多准。
+3. **RUA-R1** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。
+4. **SuTaR** — 预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-26.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-27.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

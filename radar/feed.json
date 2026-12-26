@@ -13,6 +13,170 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40948",
+      "url": "https://arxiv.org/abs/2612.40948",
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.40948 · 2026-12-24<br><b>Key numbers</b>: 82.7% · 72.4% · 72.2% · 91.1%<br><b>Signals</b>: quantitative results · closed-loop success reported · real-robot experiments</p>\n<blockquote>Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html\">Full radar for 2026-12-27</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.40948 · 2026-12-24\nKey numbers: 82.7% · 72.4% · 72.2% · 91.1%\nSignals: quantitative results · closed-loop success reported · real-robot experiments\n\nVision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data.\n\nFull radar for 2026-12-27: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html",
+      "summary": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data.",
+      "date_published": "2026-12-26T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.40948"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-27",
+        "id": "arxiv:2612.40948",
+        "url": "https://arxiv.org/abs/2612.40948",
+        "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+        "publisher": "arXiv 2612.40948",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-26T23:40:00Z",
+        "numbers": [
+          "82.7%",
+          "72.4%",
+          "72.2%",
+          "91.1%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop",
+          "real_robot"
+        ],
+        "excerpt": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40879",
+      "url": "https://arxiv.org/abs/2612.40879",
+      "title": "Applications of world models in autonomous driving",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.40879 · 2026-12-24<br><b>Signals</b>: closed-loop success reported · latency or control-rate numbers</p>\n<blockquote>World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html\">Full radar for 2026-12-27</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.40879 · 2026-12-24\nSignals: closed-loop success reported · latency or control-rate numbers\n\nWorld models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning.\n\nFull radar for 2026-12-27: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html",
+      "summary": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning.",
+      "date_published": "2026-12-26T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.40879"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-27",
+        "id": "arxiv:2612.40879",
+        "url": "https://arxiv.org/abs/2612.40879",
+        "title": "Applications of world models in autonomous driving",
+        "publisher": "arXiv 2612.40879",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-26T23:40:00Z",
+        "numbers": [],
+        "signals": [
+          "closed_loop",
+          "latency"
+        ],
+        "excerpt": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41437",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.41437 · 2026-12-24<br><b>Key numbers</b>: 20x · 80.0% · 89.0% · 88.3%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html\">Full radar for 2026-12-27</a></p>",
+      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.41437 · 2026-12-24\nKey numbers: 20x · 80.0% · 89.0% · 88.3%\nSignals: quantitative results · real-robot experiments\n\nRecent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.\n\nFull radar for 2026-12-27: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.",
+      "date_published": "2026-12-26T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.41437"
+        }
+      ],
+      "tags": [
+        "Simulation & evaluation (sim2real / closed-loop)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-27",
+        "id": "arxiv:2612.41437",
+        "url": "https://arxiv.org/abs/2612.41437",
+        "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "publisher": "arXiv 2612.41437",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "simeval",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-26T23:40:00Z",
+        "numbers": [
+          "20x",
+          "80.0%",
+          "89.0%",
+          "88.3%"
+        ],
+        "signals": [
+          "numbers",
+          "real_robot"
+        ],
+        "excerpt": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations."
+      }
+    },
+    {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40558",
+      "url": "https://arxiv.org/abs/2612.40558",
+      "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.40558 · 2026-12-24<br><b>Key numbers</b>: 72.0% · 69.0% · 62.7% · 49.3%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html\">Full radar for 2026-12-27</a></p>",
+      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.40558 · 2026-12-24\nKey numbers: 72.0% · 69.0% · 62.7% · 49.3%\nSignals: quantitative results · closed-loop success reported\n\nAdapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging.\n\nFull radar for 2026-12-27: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-27.en.html",
+      "summary": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging.",
+      "date_published": "2026-12-26T23:40:00Z",
+      "authors": [
+        {
+          "name": "arXiv 2612.40558"
+        }
+      ],
+      "tags": [
+        "Foundation models (VLA / WAM)",
+        "[R]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-27",
+        "id": "arxiv:2612.40558",
+        "url": "https://arxiv.org/abs/2612.40558",
+        "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+        "publisher": "arXiv 2612.40558",
+        "source_id": "arxiv",
+        "evidence": "R",
+        "lane": "foundation",
+        "published": "2026-12-24",
+        "radar_published": "2026-12-26T23:40:00Z",
+        "numbers": [
+          "72.0%",
+          "69.0%",
+          "62.7%",
+          "49.3%"
+        ],
+        "signals": [
+          "numbers",
+          "closed_loop"
+        ],
+        "excerpt": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging."
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40954",
       "url": "https://arxiv.org/abs/2612.40954",
       "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
@@ -3701,163 +3865,6 @@
           "latency"
         ],
         "excerpt": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17071",
-      "url": "https://arxiv.org/abs/2612.17071",
-      "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-      "content_html": "<p><b>Lane</b>: Simulation &amp; evaluation (sim2real / closed-loop)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17071 · 2026-12-10<br><b>Key numbers</b>: 50%<br><b>Signals</b>: quantitative results · closed-loop success reported</p>\n<blockquote>Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
-      "content_text": "Lane: Simulation & evaluation (sim2real / closed-loop)\nEvidence: [R]\nSource: arXiv 2612.17071 · 2026-12-10\nKey numbers: 50%\nSignals: quantitative results · closed-loop success reported\n\nControllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
-      "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation.",
-      "date_published": "2026-12-12T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.17071"
-        }
-      ],
-      "tags": [
-        "Simulation & evaluation (sim2real / closed-loop)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-13",
-        "id": "arxiv:2612.17071",
-        "url": "https://arxiv.org/abs/2612.17071",
-        "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
-        "publisher": "arXiv 2612.17071",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "simeval",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-12T23:40:00Z",
-        "numbers": [
-          "50%"
-        ],
-        "signals": [
-          "numbers",
-          "closed_loop"
-        ],
-        "excerpt": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16256",
-      "url": "https://arxiv.org/abs/2612.16256",
-      "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.16256 · 2026-12-10<br><b>Key numbers</b>: 97.4% · 81.0% · 83.1% · 84.0%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.16256 · 2026-12-10\nKey numbers: 97.4% · 81.0% · 83.1% · 84.0%\nSignals: quantitative results · real-robot experiments\n\nVideo foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
-      "summary": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control.",
-      "date_published": "2026-12-12T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.16256"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-13",
-        "id": "arxiv:2612.16256",
-        "url": "https://arxiv.org/abs/2612.16256",
-        "title": "GeoAlign-WAM: A 4D World Action Model for Generalizable and Robust Robot Manipulation Using Video Foundation Prior",
-        "publisher": "arXiv 2612.16256",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-12T23:40:00Z",
-        "numbers": [
-          "97.4%",
-          "81.0%",
-          "83.1%",
-          "84.0%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot"
-        ],
-        "excerpt": "Video foundation models provide temporal priors for robot manipulation, but plausible image prediction does not explicitly constrain the relationship between scene geometry and Cartesian control."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16126",
-      "url": "https://arxiv.org/abs/2612.16126",
-      "title": "Live Imitation: Robot Learning in Minutes",
-      "content_html": "<p><b>Lane</b>: Training &amp; self-improvement (RL / post-training)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.16126 · 2026-12-10<br><b>Key numbers</b>: 100% · 69%<br><b>Signals</b>: quantitative results · real-robot experiments</p>\n<blockquote>Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
-      "content_text": "Lane: Training & self-improvement (RL / post-training)\nEvidence: [R]\nSource: arXiv 2612.16126 · 2026-12-10\nKey numbers: 100% · 69%\nSignals: quantitative results · real-robot experiments\n\nLearning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
-      "summary": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…",
-      "date_published": "2026-12-12T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.16126"
-        }
-      ],
-      "tags": [
-        "Training & self-improvement (RL / post-training)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-13",
-        "id": "arxiv:2612.16126",
-        "url": "https://arxiv.org/abs/2612.16126",
-        "title": "Live Imitation: Robot Learning in Minutes",
-        "publisher": "arXiv 2612.16126",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "training",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-12T23:40:00Z",
-        "numbers": [
-          "100%",
-          "69%"
-        ],
-        "signals": [
-          "numbers",
-          "real_robot"
-        ],
-        "excerpt": "Learning a reliable policy for a new manipulation task still takes hours or days of wall-clock time. Prior research has made significant progress optimizing for sample-efficient rather than time-efficient learning, often by collecting…"
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:9f8c335f6873",
-      "url": "https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/",
-      "title": "Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS",
-      "content_html": "<p><b>Lane</b>: Edge &amp; real-time (on-device inference / control rate)<br><b>Evidence</b>: [O]<br><b>Source</b>: AWS Physical AI Blog · 2026-12-11<br><b>Signals</b>: latency or control-rate numbers</p>\n<blockquote>Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html\">Full radar for 2026-12-13</a></p>",
-      "content_text": "Lane: Edge & real-time (on-device inference / control rate)\nEvidence: [O]\nSource: AWS Physical AI Blog · 2026-12-11\nSignals: latency or control-rate numbers\n\nIntroduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.\n\nFull radar for 2026-12-13: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.en.html",
-      "summary": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it.",
-      "date_published": "2026-12-12T23:40:00Z",
-      "authors": [
-        {
-          "name": "AWS Physical AI Blog"
-        }
-      ],
-      "tags": [
-        "Edge & real-time (on-device inference / control rate)",
-        "[O]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-13",
-        "id": "aws-physical-ai:9f8c335f6873",
-        "url": "https://aws.amazon.com/blogs/physical-ai/edge-to-cloud-ai-for-the-autonomous-lab-with-nvidia-daqiri-and-aws/",
-        "title": "Edge-to-cloud AI for the autonomous lab with NVIDIA DAQIRI and AWS",
-        "publisher": "AWS Physical AI Blog",
-        "source_id": "aws-physical-ai",
-        "evidence": "O",
-        "lane": "edge",
-        "published": "2026-12-11",
-        "radar_published": "2026-12-12T23:40:00Z",
-        "numbers": [],
-        "signals": [
-          "latency"
-        ],
-        "excerpt": "Introduction Scientific instruments commonly produce data faster than anyone can collect, store, or analyze it."
       }
     }
   ]

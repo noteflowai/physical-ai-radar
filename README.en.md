@@ -60,31 +60,29 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-26
+### Today's radar · 2026-12-27
 
-`Generated: 2026-12-25 23:40 UTC` ｜ `Window: papers 2026-12-22 → 2026-12-26 · posts 2026-11-26 → 2026-12-26 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-26 23:40 UTC` ｜ `Window: papers 2026-12-23 → 2026-12-27 · posts 2026-11-27 → 2026-12-27 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)**<br>`11.2%`&nbsp; `3.1%`<br><sub>Edge & real-time · arXiv 2612.40954 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)**<br>`18 tasks`<br><sub>Simulation & evaluation · arXiv 2612.41209 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)**<br>`114 tasks`&nbsp; `40 tasks`&nbsp; `78%`<br><sub>Foundation models · arXiv 2612.41454 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)**<br>`75 tasks`&nbsp; `68%`&nbsp; `24%`<br><sub>Simulation & evaluation · arXiv 2612.40699 · 2026‑12‑24</sub> |
-| 05<br>🟡&nbsp;`M` | **[Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**<br><sub>Embodiment & supply chain · IEEE Spectrum Robotics · 2026‑12‑25</sub> |
+| 01<br>🔵&nbsp;`R` | **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)**<br>`82.7%`&nbsp; `72.4%`&nbsp; `72.2%`<br><sub>Foundation models · arXiv 2612.40948 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879)**<br><sub>Simulation & evaluation · arXiv 2612.40879 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**<br>`20x`&nbsp; `80.0%`&nbsp; `89.0%`<br><sub>Simulation & evaluation · arXiv 2612.41437 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558)**<br>`72.0%`&nbsp; `69.0%`&nbsp; `62.7%`<br><sub>Foundation models · arXiv 2612.40558 · 2026‑12‑24</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–05</summary>
+<details><summary><b>Why it matters</b> · 01–04</summary>
 
-1. **From Policies to Systems** — `AI draft` Teams sizing onboard compute and energy budgets for a policy get a self-reported characterization with errors within 11.2% and 3.1%, one of them for energy; the page names no hardware and no real-robot runs, so re-measure on your own platform before budgeting.
-2. **AWKN-Mark** — `AI draft` If you pick humanoid loco-manipulation policies by whole-task success rate alone, this 18-task benchmark argues for scoring each stage to expose differences that number hides; the page flags real-robot and closed-loop work, but it is a self-reported preprint.
-3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — `AI draft` For an architecture choice between VLA and WAM, this comparison holds backbone, action expert and training data fixed, and the self-reported margin is modest, 78% of standard trials for W-WAM versus 72% for Q-VLA, with the page not saying whether those trials were simulated or real.
-4. **LitchiCore** — `AI draft` Teams weighing a task-specific simulator against forcing tasks into a general engine can note that, as the solver library grew across 75 tasks, the authors report a new-solver figure falling from 68% to 24%; the page does not define that figure, so read it before assuming reuse.
-5. **Video Friday** — `AI draft` This is a holiday video roundup whose visible text is a Spot gift gag with no figures, prices or availability, so it should not move any hardware or procurement decision.
+1. **SplatWorlds** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+2. **Applications of world models in autonomous driving** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch how well the simulated result predicts real-robot performance.
+3. **RUA-R1** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
+4. **SuTaR** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-26.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-27.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

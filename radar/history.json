@@ -1462,14 +1462,6 @@
       "date": "2026-11-26",
       "count": 6,
       "lanes": 4,
-      "urls": [
-        "https://arxiv.org/abs/2611.32654",
-        "https://arxiv.org/abs/2611.31577",
-        "https://arxiv.org/abs/2611.31822",
-        "https://arxiv.org/abs/2611.32260",
-        "https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin",
-        "https://www.leiphone.com/category/industrynews/kngzlsg6xlu9nnpk.html"
-      ],
       "failed": [],
       "failed_reasons": {},
       "fallback": [],
@@ -3567,6 +3559,84 @@
           "safety": 0,
           "systems": 0,
           "hardware": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-27",
+      "count": 4,
+      "lanes": 2,
+      "urls": [
+        "https://arxiv.org/abs/2612.40948",
+        "https://arxiv.org/abs/2612.40879",
+        "https://arxiv.org/abs/2612.41437",
+        "https://arxiv.org/abs/2612.40558"
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [
+        "deepmind",
+        "leiphone",
+        "nature-machine-intelligence",
+        "the-robot-report"
+      ],
+      "robots_reasons": {
+        "deepmind": "unreachable",
+        "leiphone": "forbidden",
+        "nature-machine-intelligence": "unreachable",
+        "the-robot-report": "forbidden"
+      },
+      "robots_detail": {
+        "deepmind": "unjudgeable",
+        "nature-machine-intelligence": "http-5xx"
+      },
+      "robots_newly_denied": {
+        "deepmind": "unreachable"
+      },
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 4,
+        "max_arxiv": 4,
+        "reserved": {
+          "official": null,
+          "hot": null,
+          "event": null,
+          "event#2": null
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "hot",
+          "official"
+        ]
+      },
+      "pool": {
+        "live": 165,
+        "eligible": 58,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 9,
+          "data": 8,
+          "training": 4,
+          "simeval": 22,
+          "edge": 8,
+          "safety": 1,
+          "systems": 3,
+          "hardware": 3
+        },
+        "picked_by_lane": {
+          "foundation": 2,
+          "data": 0,
+          "training": 0,
+          "simeval": 2,
+          "edge": 0,
+          "safety": 0,
+          "systems": 0,
+          "hardware": 0
         }
       }
     }

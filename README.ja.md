@@ -60,31 +60,29 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-26
+### 本日のレーダー · 2026-12-27
 
-`生成時刻: 2026-12-25 23:40 UTC` ｜ `対象期間: 論文 2026-12-22 → 2026-12-26 · ブログ・報道 2026-11-26 → 2026-12-26 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-26 23:40 UTC` ｜ `対象期間: 論文 2026-12-23 → 2026-12-27 · ブログ・報道 2026-11-27 → 2026-12-27 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf](https://arxiv.org/abs/2612.40954)**<br>`11.2%`&nbsp; `3.1%`<br><sub>エッジとリアルタイム · arXiv 2612.40954 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation](https://arxiv.org/abs/2612.41209)**<br>`18 tasks`<br><sub>シミュレーションと評価 · arXiv 2612.41209 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454)**<br>`114 tasks`&nbsp; `40 tasks`&nbsp; `78%`<br><sub>基盤モデル · arXiv 2612.41454 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[LitchiCore: A Task-Oriented Physics Engine for Real-to-Sim-to-Real Robot Learning](https://arxiv.org/abs/2612.40699)**<br>`75 tasks`&nbsp; `68%`&nbsp; `24%`<br><sub>シミュレーションと評価 · arXiv 2612.40699 · 2026‑12‑24</sub> |
-| 05<br>🟡&nbsp;`M` | **[Video Friday: Happy Robot Holidays 2026!](https://spectrum.ieee.org/video-friday-christmas-robot-2026)**<br><sub>ハードウェアとサプライチェーン · IEEE Spectrum Robotics · 2026‑12‑25</sub> |
+| 01<br>🔵&nbsp;`R` | **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)**<br>`82.7%`&nbsp; `72.4%`&nbsp; `72.2%`<br><sub>基盤モデル · arXiv 2612.40948 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879)**<br><sub>シミュレーションと評価 · arXiv 2612.40879 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**<br>`20x`&nbsp; `80.0%`&nbsp; `89.0%`<br><sub>シミュレーションと評価 · arXiv 2612.41437 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558)**<br>`72.0%`&nbsp; `69.0%`&nbsp; `62.7%`<br><sub>基盤モデル · arXiv 2612.40558 · 2026‑12‑24</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–05</summary>
+<details><summary><b>重要な理由</b> · 01–04</summary>
 
-1. **From Policies to Systems** — `AI 下書き` 方策を載せる機体の演算資源と電力の予算を見積もるなら参考になる。著者は誤差が 11.2% と 3.1% 以内（一方はエネルギー）と自己申告するが、計測ハードウェアも実機結果もページにはなく、予算化の前に自機で測り直したい。
-2. **AWKN-Mark** — `AI 下書き` 人型ロボットの移動・操作方策をタスク全体の成功率だけで選んでいるなら、その数字に隠れる差を段階ごとの評価で見る 18 タスクのベンチマークは検討に値する。実機と閉ループの記載はあるが、著者自己申告のプレプリントである。
-3. **WAM Beats VLA on Most Tasks in a Controlled Comparison** — `AI 下書き` VLA と WAM のどちらを採るか迷うチームには、バックボーン・行動エキスパート・学習データをそろえた比較として読む価値がある。ただし著者申告の差は標準試行で W-WAM 78% 対 Q-VLA 72% と小さく、シミュレーションか実機かはページから分からない。
-4. **LitchiCore** — `AI 下書き` 汎用エンジンに無理に合わせず、タスク専用のシミュレーションを組むかを考えるなら参考になる。ソルバーライブラリが 75 タスクに広がる中で新規ソルバーに関わる割合が 68% から 24% に下がったと著者は報告するが、その割合の定義はページになく、再利用が進んだと読む前に原文を確認したい。
-5. **Video Friday** — `AI 下書き` 年末恒例の動画まとめで、ページに見えるのは Spot が小さな贈り物を見つける話だけ。数値も価格も供給情報もなく、機体選定や調達の判断材料にはならない。
+1. **SplatWorlds** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+2. **Applications of world models in autonomous driving** — 査読前のプレプリント。本文に実機での結果、定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **RUA-R1** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+4. **SuTaR** — 査読前のプレプリント。本文に実機での結果の記載なし。新しいタスクや機体に必要なデータが減るかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-26.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-27.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

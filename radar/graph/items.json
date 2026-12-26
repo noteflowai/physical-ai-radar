@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-26",
+  "as_of": "2026-12-27",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -12881,6 +12881,90 @@
       ],
       "numbers": [],
       "excerpt": "Our robot dog Spot had big expectations for Christmas. Then he found only a tiny gift under the tree."
+    },
+    {
+      "id": "arxiv:2612.40948",
+      "date": "2026-12-27",
+      "published": "2026-12-24",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40948",
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.40948",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "82.7%",
+        "72.4%",
+        "72.2%",
+        "91.1%"
+      ],
+      "excerpt": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data."
+    },
+    {
+      "id": "arxiv:2612.40879",
+      "date": "2026-12-27",
+      "published": "2026-12-24",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40879",
+      "title": "Applications of world models in autonomous driving",
+      "url": "https://arxiv.org/abs/2612.40879",
+      "signals": [
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning."
+    },
+    {
+      "id": "arxiv:2612.41437",
+      "date": "2026-12-27",
+      "published": "2026-12-24",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.41437",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "20x",
+        "80.0%",
+        "89.0%",
+        "88.3%"
+      ],
+      "excerpt": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations."
+    },
+    {
+      "id": "arxiv:2612.40558",
+      "date": "2026-12-27",
+      "published": "2026-12-24",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40558",
+      "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.40558",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "72.0%",
+        "69.0%",
+        "62.7%",
+        "49.3%"
+      ],
+      "excerpt": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging."
     }
   ]
 }
