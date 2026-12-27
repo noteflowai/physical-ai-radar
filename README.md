@@ -62,29 +62,31 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-27
+### 今日雷达 · 2026-12-28
 
-`生成时间: 2026-12-26 23:40 UTC` ｜ `统计窗口: 论文 2026-12-23 → 2026-12-27 · 博客与报道 2026-11-27 → 2026-12-27 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-27 23:40 UTC` ｜ `统计窗口: 论文 2026-12-24 → 2026-12-28 · 博客与报道 2026-11-28 → 2026-12-28 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)**<br>`82.7%`&nbsp; `72.4%`&nbsp; `72.2%`<br><sub>基座模型 · arXiv 2612.40948 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879)**<br><sub>仿真与评测 · arXiv 2612.40879 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**<br>`20x`&nbsp; `80.0%`&nbsp; `89.0%`<br><sub>仿真与评测 · arXiv 2612.41437 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558)**<br>`72.0%`&nbsp; `69.0%`&nbsp; `62.7%`<br><sub>基座模型 · arXiv 2612.40558 · 2026‑12‑24</sub> |
+| 01<br>🔵&nbsp;`R` | **[MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128)**<br>`19.3%`&nbsp; `36.7%`<br><sub>训练与自我改进 · arXiv 2612.41128 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](https://arxiv.org/abs/2612.40741)**<br><sub>基座模型 · arXiv 2612.40741 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587)**<br>`77.1%`&nbsp; `76.9%`&nbsp; `42.5%`<br><sub>基座模型 · arXiv 2612.40587 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[$η\_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976)**<br>`25.0%`&nbsp; `50.4%`&nbsp; `85.5%`<br><sub>仿真与评测 · arXiv 2612.40976 · 2026‑12‑24</sub> |
+| 05<br>🟡&nbsp;`M` | **[从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价](https://www.huxiu.com/article/4917468.html?f=rss)**<br><sub>仿真与评测 · 虎嗅 Huxiu · 2026‑12‑27</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–04</summary>
+<details><summary><b>为什么重要</b> · 01–05</summary>
 
-1. **SplatWorlds** — `AI 起草` 如果策略在没见过的环境里掉链子、根源是训练场景太单一，可以看看这篇：作者自报平均成功率 82.7%，最佳对比方法为 72.4%，并把 π0.5 从 72.2% 提到 91.1%；页面标有真机信号，但没说明这些数字是否来自真机。
-2. **Applications of world models in autonomous driving** — `AI 起草` 在决定把驾驶世界模型用在数据生成、表征学习、仿真还是规划上的团队，可以把它当作梳理用途的入门材料；页面没有给出任何数字，不足以支撑其中某一种选择。
-3. **RUA-R1** — `AI 起草` 想用在线强化学习代替示教数据来训练操作的团队可以留意：作者称在回合时长相差 20 倍的多个仿真器间仍能异步采样，并自报 LIBERO 89.0%、零样本 LIBERO-PRO 88.3%；这些是基准成绩，属作者自报。
-4. **SuTaR** — `AI 起草` 触觉示教数据不多、又想让预训练 VLA 胜任接触密集操作的团队可以参考：作者自报在 GR00T 上平均成功率 72.0%、在 SmolVLA 上 69.0%，看起来不绑定单一骨干；页面没有展示真机结果。
+1. **MF-OPD** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注提升在训练任务之外是否依然成立。
+2. **R3M-WAM** — 预印本，尚未经过同行评审；原文未提及闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+3. **EquiKey** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。
+4. **$η\_0$** — 预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。
+5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-27.zh.md)** · [每周汇总 ›](radar/weekly/2026-W52.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-28.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

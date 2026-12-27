@@ -6,6 +6,7 @@ Subscribe · 订阅 · 購読: Atom [en](feed.xml) · [zh](feed.zh.xml) · [ja](
 
 | Week | ZH | EN | JA |
 | --- | --- | --- | --- |
+| 2026-W53 | [zh](weekly/2026-W53.zh.md) | [en](weekly/2026-W53.en.md) | [ja](weekly/2026-W53.ja.md) |
 | 2026-W52 | [zh](weekly/2026-W52.zh.md) | [en](weekly/2026-W52.en.md) | [ja](weekly/2026-W52.ja.md) |
 | 2026-W51 | [zh](weekly/2026-W51.zh.md) | [en](weekly/2026-W51.en.md) | [ja](weekly/2026-W51.ja.md) |
 | 2026-W50 | [zh](weekly/2026-W50.zh.md) | [en](weekly/2026-W50.en.md) | [ja](weekly/2026-W50.ja.md) |
@@ -26,6 +27,7 @@ Subscribe · 订阅 · 購読: Atom [en](feed.xml) · [zh](feed.zh.xml) · [ja](
 
 | Date | Items | Lanes touched | ZH | EN | JA |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | 5 | 3 | [zh](daily/2026-12-28.zh.md) | [en](daily/2026-12-28.en.md) | [ja](daily/2026-12-28.ja.md) |
 | 2026-12-27 | 4 | 2 | [zh](daily/2026-12-27.zh.md) | [en](daily/2026-12-27.en.md) | [ja](daily/2026-12-27.ja.md) |
 | 2026-12-26 | 5 | 4 | [zh](daily/2026-12-26.zh.md) | [en](daily/2026-12-26.en.md) | [ja](daily/2026-12-26.ja.md) |
 | 2026-12-25 | 5 | 4 | [zh](daily/2026-12-25.zh.md) | [en](daily/2026-12-25.en.md) | [ja](daily/2026-12-25.ja.md) |

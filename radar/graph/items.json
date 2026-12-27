@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -12965,6 +12965,104 @@
         "49.3%"
       ],
       "excerpt": "Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging."
+    },
+    {
+      "id": "arxiv:2612.41128",
+      "date": "2026-12-28",
+      "published": "2026-12-24",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.41128",
+      "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+      "url": "https://arxiv.org/abs/2612.41128",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "19.3%",
+        "36.7%"
+      ],
+      "excerpt": "Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies."
+    },
+    {
+      "id": "arxiv:2612.40741",
+      "date": "2026-12-28",
+      "published": "2026-12-24",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40741",
+      "title": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.40741",
+      "signals": [
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history."
+    },
+    {
+      "id": "arxiv:2612.40587",
+      "date": "2026-12-28",
+      "published": "2026-12-24",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40587",
+      "title": "EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",
+      "url": "https://arxiv.org/abs/2612.40587",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [
+        "77.1%",
+        "76.9%",
+        "42.5%",
+        "44.6%"
+      ],
+      "excerpt": "Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available."
+    },
+    {
+      "id": "arxiv:2612.40976",
+      "date": "2026-12-28",
+      "published": "2026-12-24",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.40976",
+      "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+      "url": "https://arxiv.org/abs/2612.40976",
+      "signals": [
+        "numbers",
+        "real_robot"
+      ],
+      "numbers": [
+        "25.0%",
+        "50.4%",
+        "85.5%",
+        "88.5%"
+      ],
+      "excerpt": "We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA."
+    },
+    {
+      "id": "huxiu:224f8efb3ba0",
+      "date": "2026-12-28",
+      "published": "2026-12-27",
+      "lane": "simeval",
+      "evidence": "M",
+      "source_id": "huxiu",
+      "publisher": "虎嗅 Huxiu",
+      "title": "从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价",
+      "url": "https://www.huxiu.com/article/4917468.html?f=rss",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。"
     }
   ]
 }

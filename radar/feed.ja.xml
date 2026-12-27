@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:ja</id>
   <title>Physical AI フロンティア・レーダー</title>
   <subtitle>フィジカルAIの最前線を毎日更新：8つの軸、三言語の要約、追跡可能な根拠。</subtitle>
-  <updated>2026-12-26T23:40:00Z</updated>
+  <updated>2026-12-27T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/ja/" />
   <author>
@@ -11,6 +11,91 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41128</id>
+    <title>MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.41128" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html" />
+    <published>2026-12-27T23:40:00Z</published>
+    <updated>2026-12-27T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.41128</name>
+    </author>
+    <category term="training" label="学習と自己改善（RL / 事後学習）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 学習と自己改善（RL / 事後学習）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.41128 · 2026-12-24&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 19.3% · 36.7%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 実機実験あり&lt;/p&gt;
+&lt;blockquote&gt;Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html"&gt;2026-12-28 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40741</id>
+    <title>R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.40741" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html" />
+    <published>2026-12-27T23:40:00Z</published>
+    <updated>2026-12-27T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.40741</name>
+    </author>
+    <category term="foundation" label="基盤モデル（VLA / WAM）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.40741 · 2026-12-24&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 実機実験あり · 遅延・制御周期の数値あり&lt;/p&gt;
+&lt;blockquote&gt;Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html"&gt;2026-12-28 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40587</id>
+    <title>EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.40587" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html" />
+    <published>2026-12-27T23:40:00Z</published>
+    <updated>2026-12-27T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.40587</name>
+    </author>
+    <category term="foundation" label="基盤モデル（VLA / WAM）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.40587 · 2026-12-24&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 77.1% · 76.9% · 42.5% · 44.6%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 実機実験あり&lt;/p&gt;
+&lt;blockquote&gt;Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html"&gt;2026-12-28 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40976</id>
+    <title>$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.40976" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html" />
+    <published>2026-12-27T23:40:00Z</published>
+    <updated>2026-12-27T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.40976</name>
+    </author>
+    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
+    <category term="R" label="[R]" />
+    <summary type="text">We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.40976 · 2026-12-24&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 25.0% · 50.4% · 85.5% · 88.5%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 実機実験あり&lt;/p&gt;
+&lt;blockquote&gt;We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html"&gt;2026-12-28 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:huxiu:224f8efb3ba0</id>
+    <title>从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价</title>
+    <link rel="alternate" href="https://www.huxiu.com/article/4917468.html?f=rss" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html" />
+    <published>2026-12-27T23:40:00Z</published>
+    <updated>2026-12-27T23:40:00Z</updated>
+    <author>
+      <name>虎嗅 Huxiu</name>
+    </author>
+    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
+    <category term="M" label="[M]" />
+    <summary type="text">本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 虎嗅 Huxiu · 2026-12-27&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 業界の動き（資金調達・買収・上場・量産・政策）&lt;/p&gt;
+&lt;blockquote&gt;本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-28.ja.html"&gt;2026-12-28 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.40948</id>
     <title>SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation</title>
@@ -1617,90 +1702,5 @@
     <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.17206 · 2026-12-10&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 83.88% · 82.34% · 61.13% · 21.28%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり&lt;/p&gt;
 &lt;blockquote&gt;Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html"&gt;2026-12-14 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.16392</id>
-    <title>TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.16392" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html" />
-    <published>2026-12-13T23:40:00Z</published>
-    <updated>2026-12-13T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.16392</name>
-    </author>
-    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.16392 · 2026-12-10&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 閉ループ成功率あり · 実機実験あり · 遅延・制御周期の数値あり&lt;/p&gt;
-&lt;blockquote&gt;Recovering physically executable humanoid motions from monocular video offers a scalable path toward robot skill acquisition.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html"&gt;2026-12-14 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17024</id>
-    <title>DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.17024" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html" />
-    <published>2026-12-13T23:40:00Z</published>
-    <updated>2026-12-13T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.17024</name>
-    </author>
-    <category term="safety" label="安全・権限・コンプライアンス" />
-    <category term="R" label="[R]" />
-    <summary type="text">Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 安全・権限・コンプライアンス&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.17024 · 2026-12-10&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 閉ループ成功率あり&lt;/p&gt;
-&lt;blockquote&gt;Vision-Language-Action (VLA) models have demonstrated strong capabilities in robotic manipulation, but ensuring safety while maintaining task performance remains challenging.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html"&gt;2026-12-14 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:aea2d053e401</id>
-    <title>IDC数据：追觅扫地机2026年前三季度获欧洲出货量与销额双第一</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/dmgQ6kGAg1zNXJxS.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html" />
-    <published>2026-12-13T23:40:00Z</published>
-    <updated>2026-12-13T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
-    <category term="M" label="[M]" />
-    <summary type="text">近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-13&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 業界の動き（資金調達・買収・上場・量産・政策）&lt;/p&gt;
-&lt;blockquote&gt;近日，国际数据公司（IDC）发布最新调研报告显示，2026年Q1-Q3，追觅科技扫地机在欧洲市场拿下出货量与销售额“双第一”，其中出货量份额达34.1%，销售额份额达35.8%。 追觅扫地机始终坚持以用户需求为导向，持续加码底层技术研发。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html"&gt;2026-12-14 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:0439ec624e62</id>
-    <title>2026年前三季度，追觅扫地机销额出货量位居欧洲第一</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/industrynews/J1XZOalGgOc7iA98.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html" />
-    <published>2026-12-13T23:40:00Z</published>
-    <updated>2026-12-13T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
-    <category term="M" label="[M]" />
-    <summary type="text">近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-13&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 業界の動き（資金調達・買収・上場・量産・政策）&lt;/p&gt;
-&lt;blockquote&gt;近日，国际数据公司IDC发布了《全球家用智能扫地机器人市场季度跟踪报告》（2026年第三季度）。 数据显示，2026年前三季度，追觅扫地机欧洲市场的出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html"&gt;2026-12-14 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17172</id>
-    <title>PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.17172" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.ja.html" />
-    <published>2026-12-12T23:40:00Z</published>
-    <updated>2026-12-12T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.17172</name>
-    </author>
-    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.17172 · 2026-12-10&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 45x · 57.1% · 3.8x&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 遅延・制御周期の数値あり&lt;/p&gt;
-&lt;blockquote&gt;Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-13.ja.html"&gt;2026-12-13 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

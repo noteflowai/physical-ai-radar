@@ -60,29 +60,31 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-27
+### Today's radar · 2026-12-28
 
-`Generated: 2026-12-26 23:40 UTC` ｜ `Window: papers 2026-12-23 → 2026-12-27 · posts 2026-11-27 → 2026-12-27 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-27 23:40 UTC` ｜ `Window: papers 2026-12-24 → 2026-12-28 · posts 2026-11-28 → 2026-12-28 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)**<br>`82.7%`&nbsp; `72.4%`&nbsp; `72.2%`<br><sub>Foundation models · arXiv 2612.40948 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879)**<br><sub>Simulation & evaluation · arXiv 2612.40879 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**<br>`20x`&nbsp; `80.0%`&nbsp; `89.0%`<br><sub>Simulation & evaluation · arXiv 2612.41437 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558)**<br>`72.0%`&nbsp; `69.0%`&nbsp; `62.7%`<br><sub>Foundation models · arXiv 2612.40558 · 2026‑12‑24</sub> |
+| 01<br>🔵&nbsp;`R` | **[MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128)**<br>`19.3%`&nbsp; `36.7%`<br><sub>Training & self-improvement · arXiv 2612.41128 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](https://arxiv.org/abs/2612.40741)**<br><sub>Foundation models · arXiv 2612.40741 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587)**<br>`77.1%`&nbsp; `76.9%`&nbsp; `42.5%`<br><sub>Foundation models · arXiv 2612.40587 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[$η\_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976)**<br>`25.0%`&nbsp; `50.4%`&nbsp; `85.5%`<br><sub>Simulation & evaluation · arXiv 2612.40976 · 2026‑12‑24</sub> |
+| 05<br>🟡&nbsp;`M` | **[从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价](https://www.huxiu.com/article/4917468.html?f=rss)**<br><sub>Simulation & evaluation · 虎嗅 Huxiu · 2026‑12‑27</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–04</summary>
+<details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **SplatWorlds** — `AI draft` If your policy breaks in unseen environments because its training scenes lack diversity, the authors report 82.7% average success against 72.4% for the best compared method and lift π0.5 from 72.2% to 91.1%; the page flags real-robot work but does not say these figures come from it.
-2. **Applications of world models in autonomous driving** — `AI draft` Teams deciding whether a driving world model should serve data generation, representation learning, simulation or planning can use this preprint for orientation; the page carries no figures, so it cannot settle which of those uses pays off.
-3. **RUA-R1** — `AI draft` Teams training manipulation with online RL instead of teacher demonstrations can note that the authors keep asynchronous rollouts running across simulators despite a 20x episode-duration skew, reporting 89.0% on LIBERO and 88.3% zero-shot on LIBERO-PRO; these are self-reported benchmark scores.
-4. **SuTaR** — `AI draft` If you have few tactile demonstrations and need a pretrained VLA to handle contact-rich manipulation, the authors report mean success of 72.0% with GR00T and 69.0% with SmolVLA, which hints the method is not tied to one backbone; the page shows no real-robot result.
+1. **MF-OPD** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.
+2. **R3M-WAM** — Preprint, not yet peer-reviewed; the text gives no closed-loop results or figures. Watch whether it cuts the data a new task or embodiment needs.
+3. **EquiKey** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
+4. **$η\_0$** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
+5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-27.en.md)** · [Weekly roundup ›](radar/weekly/2026-W52.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-28.en.md)** · [Weekly roundup ›](radar/weekly/2026-W53.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

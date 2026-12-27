@@ -60,29 +60,31 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-27
+### 本日のレーダー · 2026-12-28
 
-`生成時刻: 2026-12-26 23:40 UTC` ｜ `対象期間: 論文 2026-12-23 → 2026-12-27 · ブログ・報道 2026-11-27 → 2026-12-27 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-27 23:40 UTC` ｜ `対象期間: 論文 2026-12-24 → 2026-12-28 · ブログ・報道 2026-11-28 → 2026-12-28 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation](https://arxiv.org/abs/2612.40948)**<br>`82.7%`&nbsp; `72.4%`&nbsp; `72.2%`<br><sub>基盤モデル · arXiv 2612.40948 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[Applications of world models in autonomous driving](https://arxiv.org/abs/2612.40879)**<br><sub>シミュレーションと評価 · arXiv 2612.40879 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437)**<br>`20x`&nbsp; `80.0%`&nbsp; `89.0%`<br><sub>シミュレーションと評価 · arXiv 2612.41437 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models](https://arxiv.org/abs/2612.40558)**<br>`72.0%`&nbsp; `69.0%`&nbsp; `62.7%`<br><sub>基盤モデル · arXiv 2612.40558 · 2026‑12‑24</sub> |
+| 01<br>🔵&nbsp;`R` | **[MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128)**<br>`19.3%`&nbsp; `36.7%`<br><sub>学習と自己改善 · arXiv 2612.41128 · 2026‑12‑24</sub> |
+| 02<br>🔵&nbsp;`R` | **[R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](https://arxiv.org/abs/2612.40741)**<br><sub>基盤モデル · arXiv 2612.40741 · 2026‑12‑24</sub> |
+| 03<br>🔵&nbsp;`R` | **[EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587)**<br>`77.1%`&nbsp; `76.9%`&nbsp; `42.5%`<br><sub>基盤モデル · arXiv 2612.40587 · 2026‑12‑24</sub> |
+| 04<br>🔵&nbsp;`R` | **[$η\_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976)**<br>`25.0%`&nbsp; `50.4%`&nbsp; `85.5%`<br><sub>シミュレーションと評価 · arXiv 2612.40976 · 2026‑12‑24</sub> |
+| 05<br>🟡&nbsp;`M` | **[从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价](https://www.huxiu.com/article/4917468.html?f=rss)**<br><sub>シミュレーションと評価 · 虎嗅 Huxiu · 2026‑12‑27</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–04</summary>
+<details><summary><b>重要な理由</b> · 01–05</summary>
 
-1. **SplatWorlds** — `AI 下書き` 学習データの環境の偏りで未知の環境に弱い方策を抱えているなら一読の価値がある。著者は平均成功率 82.7%（比較手法の最良は 72.4%）、π0.5 を 72.2% から 91.1% へ引き上げたと自己申告するが、これらが実機の数字かはページから読み取れない。
-2. **Applications of world models in autonomous driving** — `AI 下書き` 運転用の世界モデルをデータ生成・表現学習・シミュレーション・計画のどこに使うかを検討する段階なら、全体像をつかむ材料になる。ただしページに数値はなく、どの用途が有効かを判断する根拠にはならない。
-3. **RUA-R1** — `AI 下書き` 教師デモの代わりにオンライン強化学習で操作を学ばせたいチーム向け。エピソード長に 20 倍の差がある複数シミュレータ間でも非同期ロールアウトを回せたとし、LIBERO で 89.0%、ゼロショットの LIBERO-PRO で 88.3% を報告するが、いずれも著者申告のベンチマーク値である。
-4. **SuTaR** — `AI 下書き` 触覚デモが少ないまま事前学習済み VLA を接触の多い操作に適応させたいなら参考になる。著者は GR00T で平均成功率 72.0%、SmolVLA で 69.0% と申告しており、特定のバックボーンに依存しない可能性がある。実機結果はページに示されていない。
+1. **MF-OPD** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。
+2. **R3M-WAM** — 査読前のプレプリント。本文に閉ループ評価の結果、定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+3. **EquiKey** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。
+4. **$η\_0$** — 査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-27.ja.md)** · [週間まとめ ›](radar/weekly/2026-W52.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-28.ja.md)** · [週間まとめ ›](radar/weekly/2026-W53.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">
