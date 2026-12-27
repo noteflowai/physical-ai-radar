@@ -95,7 +95,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40948" rel="noopener" target="_blank">SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation</a></h3>
 <p class="figure"><strong>82.7%</strong><span class="context">“average success rate of 82.7%”</span></p><p class="chips"><span class="chip">72.4%</span><span class="chip">72.2%</span><span class="chip">91.1%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果策略在没见过的环境里掉链子、根源是训练场景太单一，可以看看这篇：作者自报平均成功率 82.7%，最佳对比方法为 72.4%，并把 π0.5 从 72.2% 提到 91.1%；页面标有真机信号，但没说明这些数字是否来自真机。</p>
 <p class="excerpt">Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -110,7 +110,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40879" rel="noopener" target="_blank">Applications of world models in autonomous driving</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果、量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 在决定把驾驶世界模型用在数据生成、表征学习、仿真还是规划上的团队，可以把它当作梳理用途的入门材料；页面没有给出任何数字，不足以支撑其中某一种选择。</p>
 <p class="excerpt">World models for autonomous driving predict how traffic scenes evolve and are increasingly used for data generation, representation learning, simulation and planning.</p>
 <ul class="signals"><li>含闭环成功率</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -126,7 +126,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.41437" rel="noopener" target="_blank">RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</a></h3>
 <p class="figure"><strong>20x</strong><span class="context">“asynchronous rollouts despite a 20x episode-duration skew”</span></p><p class="chips"><span class="chip">80.0%</span><span class="chip">89.0%</span><span class="chip">88.3%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 想用在线强化学习代替示教数据来训练操作的团队可以留意：作者称在回合时长相差 20 倍的多个仿真器间仍能异步采样，并自报 LIBERO 89.0%、零样本 LIBERO-PRO 88.3%；这些是基准成绩，属作者自报。</p>
 <p class="excerpt">Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -142,7 +142,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40558" rel="noopener" target="_blank">SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models</a></h3>
 <p class="figure"><strong>72.0%</strong><span class="context">“mean success rates of 72.0% with GR00T and”</span></p><p class="chips"><span class="chip">69.0%</span><span class="chip">62.7%</span><span class="chip">49.3%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及真机结果。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 触觉示教数据不多、又想让预训练 VLA 胜任接触密集操作的团队可以参考：作者自报在 GR00T 上平均成功率 72.0%、在 SmolVLA 上 69.0%，看起来不绑定单一骨干；页面没有展示真机结果。</p>
 <p class="excerpt">Adapting pretrained vision-language-action (VLA) models to contact-rich manipulation with limited tactile demonstrations remains challenging.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li></ul>
 <footer>

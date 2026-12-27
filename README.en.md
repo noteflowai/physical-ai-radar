@@ -75,10 +75,10 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–04</summary>
 
-1. **SplatWorlds** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-2. **Applications of world models in autonomous driving** — Preprint, not yet peer-reviewed; the text gives no real-robot results or figures. Watch how well the simulated result predicts real-robot performance.
-3. **RUA-R1** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
-4. **SuTaR** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether it cuts the data a new task or embodiment needs.
+1. **SplatWorlds** — `AI draft` If your policy breaks in unseen environments because its training scenes lack diversity, the authors report 82.7% average success against 72.4% for the best compared method and lift π0.5 from 72.2% to 91.1%; the page flags real-robot work but does not say these figures come from it.
+2. **Applications of world models in autonomous driving** — `AI draft` Teams deciding whether a driving world model should serve data generation, representation learning, simulation or planning can use this preprint for orientation; the page carries no figures, so it cannot settle which of those uses pays off.
+3. **RUA-R1** — `AI draft` Teams training manipulation with online RL instead of teacher demonstrations can note that the authors keep asynchronous rollouts running across simulators despite a 20x episode-duration skew, reporting 89.0% on LIBERO and 88.3% zero-shot on LIBERO-PRO; these are self-reported benchmark scores.
+4. **SuTaR** — `AI draft` If you have few tactile demonstrations and need a pretrained VLA to handle contact-rich manipulation, the authors report mean success of 72.0% with GR00T and 69.0% with SmolVLA, which hints the method is not tied to one backbone; the page shows no real-robot result.
 
 </details>
 
