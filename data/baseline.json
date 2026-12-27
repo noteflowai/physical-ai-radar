@@ -221,7 +221,7 @@
       "title": "EgoScale: scaling dexterous manipulation with diverse egocentric human data",
       "publisher": "arXiv 2602.16710",
       "url": "https://arxiv.org/html/2602.16710v1",
-      "numbers": ["44k hours of egocentric video", "+54% average success vs no-pretraining on a 22-DoF hand", "transfers to lower-DoF hands"],
+      "numbers": ["20,854 hours of action-labeled egocentric video", "+54% average success vs no-pretraining on a 22-DoF hand", "transfers to lower-DoF hands"],
       "why": {
         "zh": "大规模人类动作被证明是可复用、跨本体的 motor prior，灵巧手不必从零学起。",
         "en": "Large-scale human motion is shown to be a reusable, embodiment-agnostic motor prior, so dexterous hands do not start from zero.",
