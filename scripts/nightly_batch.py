@@ -16,11 +16,11 @@ from typing import Any
 try:
     from .agent_pipeline import write_json
     from .job_schedule import night_day
-    from .feature_outcomes import DEFERRED_EXIT, TERMINAL_BATCH
+    from .feature_outcomes import DEFERRED_EXIT, IN_PROGRESS_EXIT, TERMINAL_BATCH
 except ImportError:
     from agent_pipeline import write_json
     from job_schedule import night_day
-    from feature_outcomes import DEFERRED_EXIT, TERMINAL_BATCH
+    from feature_outcomes import DEFERRED_EXIT, IN_PROGRESS_EXIT, TERMINAL_BATCH
 
 
 def timestamp() -> str:
@@ -183,6 +183,7 @@ def run_batch(root: Path, state_root: Path, day: str, executor=execute) -> dict:
                 if data.get("date") != day:
                     raise RuntimeError("Fresh snapshot has a different batch date")
             status = ("deferred" if name == "repos" and code == DEFERRED_EXIT
+                      else "in-progress" if name == "repos" and code == IN_PROGRESS_EXIT
                       else "complete" if code == 0 else "retry-needed")
             record.update(exit_code=code, status=status)
         except Exception as error:
@@ -191,7 +192,8 @@ def run_batch(root: Path, state_root: Path, day: str, executor=execute) -> dict:
         write_json(receipt, saved)
         print(f"[night {day}] {name}: {record['status']}", flush=True)
     statuses = {saved["stages"].get(name, {}).get("status") for name, _, _ in steps}
-    outcome = ("retry-needed" if statuses - {"complete", "deferred"} else
+    outcome = ("retry-needed" if statuses - {"complete", "deferred", "in-progress"} else
+               "in-progress" if "in-progress" in statuses else
                "complete-with-deferrals" if "deferred" in statuses else "complete")
     saved.update(status=outcome, finished_at=timestamp())
     write_json(receipt, saved)
@@ -212,7 +214,7 @@ def main() -> int:
     result = run_batch(Path(__file__).resolve().parents[1], args.state.resolve(),
                        night_day(args.date, previous_day=args.previous_day))
     print(json.dumps(result), flush=True)
-    return (0 if result["status"] == "complete" else
+    return (0 if result["status"] in {"complete", "in-progress"} else
             DEFERRED_EXIT if result["status"] == "complete-with-deferrals" else 1)
 
 

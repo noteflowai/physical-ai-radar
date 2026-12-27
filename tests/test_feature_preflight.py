@@ -149,6 +149,11 @@ class ControllerTests(unittest.TestCase):
                     patch.object(developer, "publication_preflight", side_effect=readiness), \
                     patch.object(developer, "execute_stage", side_effect=execute), \
                     patch.object(developer, "ask") as ask, redirect_stdout(io.StringIO()):
+                # The first unfinished night is in progress; after two more it is a failure.
+                self.assertEqual(developer.main(), 21)
+                for night in ("2026-09-25", "2026-09-26"):
+                    write_json(root / "state" / night / "results.json",
+                               [{"repo": "noteflowai/evalarc", "status": "retry-needed"}])
                 self.assertEqual(developer.main(), 1)
                 ask.assert_not_called()
             self.assertEqual(started, ["robot-reel"])

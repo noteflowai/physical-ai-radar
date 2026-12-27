@@ -44,6 +44,11 @@ def deferred(name, code):
     return name == "repos" and code == 20
 
 
+def in_progress(name, code):
+    # IN_PROGRESS_EXIT in feature_outcomes; this file is installed on its own.
+    return name == "repos" and code == 21
+
+
 def validate(name, code, root, state, day):
     if code == 0 and name == "notes" and not (root / f"data/notes/{day}.json").is_file():
         raise RuntimeError("Notes command returned without publishing the day's notes")

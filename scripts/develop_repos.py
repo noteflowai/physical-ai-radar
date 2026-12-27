@@ -33,7 +33,7 @@ try:
                                   reviewer_visibility_for_planner, CONTROLLER_RULES,
                                   MAX_INSPECT_RANGES, SIGNATURE_ONLY_BYTES)
     from .feature_planning import correction_context, remember_candidate, remember_failure, previous_deferral
-    from .feature_outcomes import deferral_details, outcome_exit
+    from .feature_outcomes import deferral_details, outcome_exit, stuck_nights
     from .feature_governance import bind_decision, load_roadmap, next_version, validate_decision
     from .feature_recovery import check_original_effects, close_original
     from .feature_quarantine import before_new_task, terminal_quarantine, archive_terminal_active
@@ -56,7 +56,7 @@ except ImportError:
                                  reviewer_visibility_for_planner, CONTROLLER_RULES,
                                  MAX_INSPECT_RANGES, SIGNATURE_ONLY_BYTES)
     from feature_planning import correction_context, remember_candidate, remember_failure, previous_deferral
-    from feature_outcomes import deferral_details, outcome_exit
+    from feature_outcomes import deferral_details, outcome_exit, stuck_nights
     from feature_governance import bind_decision, load_roadmap, next_version, validate_decision
     from feature_recovery import check_original_effects, close_original
     from feature_quarantine import before_new_task, terminal_quarantine, archive_terminal_active
@@ -1470,6 +1470,9 @@ def main() -> int:
             results.append(result)
             print(json.dumps(result), flush=True)
         if not args.worker:
+            for item in results:
+                if item.get("status") == "retry-needed":
+                    item["stuck_nights"] = stuck_nights(args.state, day, item.get("repo"))
             write_json(state / "results.json", results)
         return outcome_exit(results, plan_only=args.plan_only)
 

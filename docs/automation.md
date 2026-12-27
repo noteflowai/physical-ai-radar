@@ -251,7 +251,8 @@ Atomic stage receipts and append-only logs live under
 `~/.local/state/pairadar/nightly/YYYY-MM-DD/`. Retries skip successful stages.
 A failed repair does not block independent research or companion work; failed
 publication blocks its dependent notes. The batch remains `retry-needed` if any
-stage fails. A notes command that produces no notes cannot count as completed.
+stage fails. A batch whose only unfinished stage is `repos` work that is not yet
+stuck is `in-progress`: it is not a failure, and the next run retries it. A notes command that produces no notes cannot count as completed.
 At **02:30**, `--previous-day` resumes the preceding evening's Singapore date, so
 the batch and research issue keep their original date. Feature releases additionally
 consume the actual Singapore calendar day's allowance: a feature completed during
