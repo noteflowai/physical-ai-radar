@@ -101,6 +101,9 @@ finishes as `complete-with-deferrals`. This is a terminal scheduling outcome, no
 a claim that every feature shipped. Announcements and the delivery report still run;
 the bootstrap and 02:30 catch-up do not retry the exhausted projects. Actual
 retryable failures still exit 1 and resume through the existing bounded retries.
+A repository that is `retry-needed` for one or two nights in a row is `in-progress`
+(exit 21): it is retried and is not reported as a failure. From the third night it
+exits 1. A failed release preflight or a crashed worker counts the same way.
 
 Before starting a paid feature worker, the controller checks the scheduling identity's
 repository push permission, required workflow availability, and npm/PyPI environment
