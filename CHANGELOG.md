@@ -21,6 +21,11 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **DeepMind was not refusing the radar.** `deepmind.google` answers some requests with gzip although none was asked for, so the
+  feed failed to parse (and robots.txt was once `unjudgeable`). A body that starts with the gzip magic is now decompressed;
+  a cut or oversized stream counts as no answer.
+- **Leiphone: at most one pick a day** (`max_picks`, a hard cap) and weight 0.85 -> 0.7. In 60 days it gave 44 picks and no article.
+
 - **`robots_detail`: why a host's robots.txt was `unreachable`.** On 2026-11-17 MONOist was refused as `unreachable` and only the
   run log told a limit from an answer our own checks did not take for a robots.txt. The run record, `radar/latest.json`'s `fetch`
   block (and its `signals` block) and `pairadar.health` now carry `robots_detail` next to `robots_reasons`, which keeps its words

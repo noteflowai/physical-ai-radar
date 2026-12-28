@@ -30,6 +30,7 @@ import os
 import re
 import time
 import urllib.robotparser
+import zlib
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -65,6 +66,7 @@ ARXIV_DELAY = 3.0
 # is boilerplate that would otherwise lead every excerpt in the digest.
 _ANNOUNCE = re.compile(r"^\s*arXiv:\S+\s+Announce Type:\s*(\S+)\s*(?:Abstract:\s*)?", re.I)
 RETRIES = 2
+MAX_INFLATED_BYTES = 32 * 1024 * 1024
 # At least arXiv's spacing, so a retry is never the burst that earned the refusal.
 RETRY_DELAY = 3.0
 MAX_RETRY_AFTER = 30.0
@@ -136,6 +138,21 @@ def _urlopen(request: urllib.request.Request, timeout: float | None = None):
     return _OPENER.open(request, timeout=timeout)
 
 
+def _inflate(body: bytes) -> bytes:
+    """A body that starts with the gzip magic, decompressed; any other body unchanged.
+
+    deepmind.google answers some requests with gzip although none was asked for, and the compressed bytes read as a
+    broken feed or an unjudgeable robots.txt. A cut or oversized stream is a failed reply, not a shorter document.
+    """
+    if not body.startswith(b"\x1f\x8b"):
+        return body
+    stream = zlib.decompressobj(16 + zlib.MAX_WBITS)
+    plain = stream.decompress(body, MAX_INFLATED_BYTES)
+    if not stream.eof:
+        raise ValueError("gzip body is cut short or too large")
+    return plain
+
+
 def http_get(url: str, retries: int = RETRIES, report: dict[str, Any] | None = None) -> bytes | None:
     """Fetch a URL, retrying transient failures; never raise into the caller.
 
@@ -179,7 +196,7 @@ def http_get(url: str, retries: int = RETRIES, report: dict[str, Any] | None = N
                     report["status"] = getattr(response, "status", 200)
                     report["final_url"] = response.geturl()
                     report["content_type"] = _media_type(response.headers.get("Content-Type"))
-                return response.read()
+                return _inflate(response.read())
         except HostNotRequested as exc:
             # a redirect to a host that is off: the answer will be the same on every retry, so there is no retry
             last = exc
@@ -196,7 +213,7 @@ def http_get(url: str, retries: int = RETRIES, report: dict[str, Any] | None = N
         # http.client raises its own family for a garbled status line or a body cut
         # short, and none of it is an OSError; one such reply used to end the whole run.
         except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError,
-                ValueError) as exc:
+                ValueError, zlib.error) as exc:
             last = exc
             if report is not None:
                 report["status"] = None

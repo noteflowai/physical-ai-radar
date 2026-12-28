@@ -425,6 +425,7 @@ def select(
     reserve: Iterable[str] = (),
     report: dict[str, Any] | None = None,
     event_min_score: float | None = None,
+    source_max: dict[str, int] | None = None,
 ) -> list[Item]:
     """Pick the daily shortlist, capping each lane so one topic cannot dominate.
 
@@ -457,6 +458,9 @@ def select(
     more than once, and `event_min_score` lowers the score bar for such posts); any other name is ignored and reported
     as `unknown:<name>`. A reservation obeys every gate and
     cap above; when no item can fill it, it stays empty and `report` says so.
+
+    `source_max` is a hard cap per feed id (`max_picks` in data/sources.json). Like `max_arxiv` it holds in the
+    reservations and in the fill pass.
 
     `report` also gets `pool`: how many items qualified and had not been published before (`eligible`), the lane
     cap in force (`per_lane`) and the same count by lane (`by_lane`). A lane's picks are at most `per_lane` a day,
@@ -496,6 +500,10 @@ def select(
         return (max_arxiv is not None and item.source_id == "arxiv"
                 and source_counts.get("arxiv", 0) >= max_arxiv)
 
+    def source_full(item: Item) -> bool:
+        cap = (source_max or {}).get(item.source_id)
+        return cap is not None and source_counts.get(item.source_id, 0) >= cap
+
     kinds = {
         "official": lambda item: item.evidence == "O",
         "hot": lambda item: "trending" in item.signals and item.source_id != "arxiv",
@@ -516,7 +524,7 @@ def select(
         for index, item in enumerate(eligible):
             if index in picked or not kinds[kind](item):
                 continue
-            if lane_counts.get(item.lane, 0) >= per_lane or retold(index) or arxiv_full(item):
+            if lane_counts.get(item.lane, 0) >= per_lane or retold(index) or arxiv_full(item) or source_full(item):
                 continue
             take(index, item)
             reserved[name] = item.id
@@ -541,7 +549,7 @@ def select(
             held = 1 if capped and item.lane in deferred else 0
             if index in picked or lane_counts.get(item.lane, 0) + held >= per_lane:
                 continue
-            if retold(index) or arxiv_full(item):
+            if retold(index) or arxiv_full(item) or source_full(item):
                 continue
             if capped and ((per_source is not None and source_counts.get(item.source_id, 0) >= per_source)
                            or (per_evidence is not None

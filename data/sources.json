@@ -131,9 +131,10 @@
       "id": "leiphone",
       "url": "https://www.leiphone.com/feed",
       "evidence": "M",
-      "weight": 0.85,
+      "weight": 0.7,
       "publisher": "雷峰网 Leiphone",
-      "lang": "zh"
+      "lang": "zh",
+      "max_picks": 1
     },
     {
       "id": "monoist",
