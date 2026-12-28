@@ -142,14 +142,15 @@ def _inflate(body: bytes) -> bytes:
     """A body that starts with the gzip magic, decompressed; any other body unchanged.
 
     deepmind.google answers some requests with gzip although none was asked for, and the compressed bytes read as a
-    broken feed or an unjudgeable robots.txt. A cut or oversized stream is a failed reply, not a shorter document.
+    broken feed or an unjudgeable robots.txt. A cut or oversized stream, or one with bytes after its end, is a failed reply.
     """
     if not body.startswith(b"\x1f\x8b"):
         return body
     stream = zlib.decompressobj(16 + zlib.MAX_WBITS)
     plain = stream.decompress(body, MAX_INFLATED_BYTES)
-    if not stream.eof:
-        raise ValueError("gzip body is cut short or too large")
+    # Bytes left after the first member would be dropped unread, and a robots.txt could lose its Disallow lines.
+    if not stream.eof or stream.unused_data:
+        raise ValueError("gzip body is cut short, too large or has more after its end")
     return plain
 
 
