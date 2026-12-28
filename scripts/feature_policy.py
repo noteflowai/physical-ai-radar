@@ -56,7 +56,7 @@ PROJECTS = {
         "docs": ["docs/", "README.md", "README.zh-CN.md"],
         "tests": ["tests/"],
         "test_runners": ["unittest", "node"],
-        "setup": ["pip install --no-cache-dir -e '.[director,inspect]'", "npm ci",
+        "setup": ["pip install --no-cache-dir -e '.[director,inspect,lerobot]'", "npm ci",
                   "npx playwright install chromium", BROWSER_FONTS],
         "acceptance_setup": [["python", "-m", "robot_reel.pages", "--write"]],
         "checks": [["python", "-m", "robot_reel.pages", "--write"],
