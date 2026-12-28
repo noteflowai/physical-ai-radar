@@ -34,6 +34,10 @@ class GzipReply(unittest.TestCase):
     def test_unasked_gzip_is_decompressed(self):
         self.assertEqual(self.reply(gzip.compress(b"<rss/>")), b"<rss/>")
 
+    def test_second_member_is_no_answer_not_a_shorter_document(self):
+        two = gzip.compress(b"User-agent: *\nAllow: /a\n") + gzip.compress(b"Disallow: /private\n")
+        self.assertIsNone(self.reply(two))
+
     def test_cut_stream_is_no_answer(self):
         self.assertIsNone(self.reply(gzip.compress(b"<rss/>" * 100)[:20]))
 
