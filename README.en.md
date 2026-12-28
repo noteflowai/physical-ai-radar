@@ -76,11 +76,11 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–05</summary>
 
-1. **MF-OPD** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch whether the gain holds outside the training tasks.
-2. **R3M-WAM** — Preprint, not yet peer-reviewed; the text gives no closed-loop results or figures. Watch whether it cuts the data a new task or embodiment needs.
-3. **EquiKey** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether it cuts the data a new task or embodiment needs.
-4. **$η\_0$** — Preprint, not yet peer-reviewed; the text gives no closed-loop results. Watch how well the simulated result predicts real-robot performance.
-5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — Secondary report, so check the primary source before citing; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+1. **MF-OPD** — `AI draft` Teams post-training multi-task flow VLAs may want to test on-policy distillation as a step alongside fine-tuning and RL; the authors self-report average gains of 19.3% in simulation and 36.7% on real-world tasks, without the page naming the baseline.
+2. **R3M-WAM** — `AI draft` If your tasks contain look-alike states that need different actions depending on interaction history, this preprint on memory supervision belongs on the reading list; the page gives no figures, so it is not yet grounds for changing a policy architecture.
+3. **EquiKey** — `AI draft` For teams that must adapt a VLA to a new manipulation task from a single demonstration, the authors report 77.1% and 76.9% average success across two settings, 42.5% and 44.6% above the strongest VLA baseline; the page does not say which experiments produced these figures.
+4. **$η\_0$** — `AI draft` Teams weighing one large agentic model that drives both simulated and physical robots through a shared interface can note the self-reported RoboCasa kitchen gain from 25.0% to 50.4% and LIBERO scores of 85.5% for a variant versus 88.5%; these are simulation benchmarks.
+5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — `AI draft` This opinion piece, reposted from a WeChat account, questions the valuations of digital-twin companies rebranded as world-model firms; when vetting such a vendor, use it as a prompt to ask for evidence behind the label, since the excerpt carries no checkable data.
 
 </details>
 

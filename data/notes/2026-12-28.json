@@ -1,0 +1,43 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-28",
+  "generated": "2026-12-28 13:43 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-opus-5.5",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.41128": {
+      "zh": "正在给多任务流匹配 VLA 做后训练的团队，可以考虑在 SFT 与 RL 之外加一步同策略蒸馏：作者自报仿真平均提升 19.3%、真实任务 36.7%，但页面没有说明比较基线，属作者自报。",
+      "en": "Teams post-training multi-task flow VLAs may want to test on-policy distillation as a step alongside fine-tuning and RL; the authors self-report average gains of 19.3% in simulation and 36.7% on real-world tasks, without the page naming the baseline.",
+      "ja": "フローベースのマルチタスク VLA を事後学習しているチームなら、SFT や RL に加えてオンポリシー蒸留を試す価値がある。著者はシミュレーションで平均 19.3%、実タスクで 36.7% の改善を自己申告するが、比較対象はページから読み取れない。"
+    },
+    "https://arxiv.org/abs/2612.40741": {
+      "zh": "如果你的任务里外观相似的状态需要依据交互历史做出不同动作，这篇关于记忆监督的预印本值得放进阅读清单；页面没有给出任何数字，还不足以据此改动策略架构。",
+      "en": "If your tasks contain look-alike states that need different actions depending on interaction history, this preprint on memory supervision belongs on the reading list; the page gives no figures, so it is not yet grounds for changing a policy architecture.",
+      "ja": "見た目が似た状態でも操作履歴によって異なる行動が必要なタスクを扱うなら、記憶の教師付けを論じるこのプレプリントは読む候補になる。ただしページに数値はなく、方策の設計を変える根拠としてはまだ弱い。"
+    },
+    "https://arxiv.org/abs/2612.40587": {
+      "zh": "只有一条示教就要把 VLA 适配到新操作任务的团队可以重点看：作者自报两档设置下平均成功率 77.1% 和 76.9%，比最强 VLA 基线高 42.5% 和 44.6%；页面标有真机与闭环信号，但未说明这些数字出自哪种实验。",
+      "en": "For teams that must adapt a VLA to a new manipulation task from a single demonstration, the authors report 77.1% and 76.9% average success across two settings, 42.5% and 44.6% above the strongest VLA baseline; the page does not say which experiments produced these figures.",
+      "ja": "デモ 1 本で VLA を新しい操作タスクに適応させる必要があるなら注目したい。著者は Easy を含む 2 つの設定で平均成功率 77.1% と 76.9%、最強の VLA ベースラインを 42.5% と 44.6% 上回ったと申告する。どの実験の数値かはページに書かれていない。"
+    },
+    "https://arxiv.org/abs/2612.40976": {
+      "zh": "考虑让一个大型 agent 模型通过同一接口同时驱动仿真和真实机器人的团队可以参考：作者自报 RoboCasa 厨房任务从 25.0% 升到 50.4%，某一变体在 LIBERO 上 85.5%、完整模型 88.5%；这些是仿真基准成绩。",
+      "en": "Teams weighing one large agentic model that drives both simulated and physical robots through a shared interface can note the self-reported RoboCasa kitchen gain from 25.0% to 50.4% and LIBERO scores of 85.5% for a variant versus 88.5%; these are simulation benchmarks.",
+      "ja": "1 つの大規模エージェントモデルに共通インターフェース経由でシミュレーションと実機の両方を操作させる構成を検討中なら参考になる。著者は RoboCasa のキッチンタスクで 25.0% から 50.4%、LIBERO で派生版 85.5%、完全版 88.5% と申告するが、いずれもシミュレーション上のベンチマークである。"
+    },
+    "https://www.huxiu.com/article/4917468.html?f=rss": {
+      "zh": "这是一篇转载自公众号的评论文章，质疑数字孪生公司改称世界模型后的估值；评估供应商或合作方时，可以借它的思路追问对方拿什么证据支撑“世界模型”这一说法，但页面摘录未给出可核对的数据。",
+      "en": "This opinion piece, reposted from a WeChat account, questions the valuations of digital-twin companies rebranded as world-model firms; when vetting such a vendor, use it as a prompt to ask for evidence behind the label, since the excerpt carries no checkable data.",
+      "ja": "WeChat 公式アカウントからの転載で、「世界モデル」を名乗り直したデジタルツイン企業の評価額に疑問を呈する論評である。こうした取引先を見極める際に、その看板の裏付けを問う材料にはなるが、抜粋に検証できるデータはない。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-opus-5.5",
+    "verdict": "APPROVE"
+  }
+}
