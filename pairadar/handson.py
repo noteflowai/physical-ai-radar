@@ -17,7 +17,7 @@ import urllib.parse
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from .config import ROOT
+from .config import ROOT, md_text, md_url
 from .fetch import ALLOW, GITHUB_API, RobotsCache, github_get, http_get, polite, read_github_releases
 
 REPOS = (("LeRobot", "huggingface/lerobot"), ("MuJoCo", "google-deepmind/mujoco"), ("Isaac Lab", "isaac-sim/IsaacLab"))
@@ -29,9 +29,9 @@ RELEASE_DAYS = 7
 
 
 def clean(title: str) -> str:
-    """A stranger's title as one line of plain Markdown table text: no markup, link or HTML survives."""
-    text = re.sub(r"[\[\]<>|`*]+", " ", html.unescape(title))
-    return " ".join(text.split())[:120]
+    """A stranger's title as one line of plain Markdown table text: no markup, link, HTML or Liquid survives."""
+    text = re.sub(r"[\[\]<>|`*\\]+", " ", html.unescape(title))
+    return md_text(" ".join(text.split())[:120])
 
 
 def issue_url(repo: str, since: str) -> str:
@@ -56,7 +56,7 @@ def rows_from(payload: bytes | None, key: str, prefix: str, kind: str) -> list[t
                 for item in json.loads(payload.decode("utf-8"))[key]]
     except (AttributeError, KeyError, TypeError, ValueError):
         return None
-    safe = [row for row in rows if row[2].startswith(prefix) and not re.search(r"[\s()<>|]", row[2])]
+    safe = [row for row in rows if row[2].startswith(prefix) and not re.search(r"[\s()<>|{}\\]", row[2])]
     return sorted(safe, key=lambda row: row[3], reverse=True)
 
 
@@ -108,7 +108,7 @@ def render(day: date, rows: list, missed: list[str]) -> str:
              "Where people building robots got stuck: comments for GitHub issues (opened in the last "
              f"{ISSUE_DAYS} days), views for Robotics Stack Exchange questions ({QUESTION_DAYS} days).", "",
              "| from | title | comments or views |", "|---|---|---|"]
-    lines += [f"| {kind} | [{title}]({link}) | {'' if number is None else number} |"
+    lines += [f"| {kind} | [{title}]({md_url(link)}) | {'' if number is None else number} |"
               for kind, title, link, number in rows]
     if missed:
         lines += ["", f"Not read this time: {', '.join(missed)}."]

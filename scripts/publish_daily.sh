@@ -95,9 +95,12 @@ fi
 log "generating the ${DAY} radar"
 python3 -m pairadar --limit "$LIMIT" --date "$DAY"
 # Mondays also refresh the list of hands-on questions; a source that does not answer never stops the day.
-if [ "$(date -d "$DAY" +%u)" = "1" ]; then
-  python3 -m pairadar.handson --date "$DAY" || log "hands-on list not refreshed"
-fi
+hands_on() {
+  if [ "$(date -d "$DAY" +%u)" = "1" ]; then
+    python3 -m pairadar.handson --date "$DAY" || log "hands-on list not refreshed"
+  fi
+}
+hands_on
 # stdout is the pipeline talking to itself; the verdict and any failure go to
 # stderr, so dropping stdout keeps this log about tonight's run.
 python3 -m unittest discover -s tests >/dev/null
@@ -146,6 +149,7 @@ until git push --quiet origin "$BRANCH_BASE"; do
     exit 0
   fi
   python3 -m pairadar --limit "$LIMIT" --date "$DAY"
+  hands_on
   if [ -z "$(changed_paths)" ]; then
     log "the new ${BRANCH_BASE} already carries an equivalent update"
     verify_publication

@@ -15,7 +15,7 @@ class Robots:
 
 def issues(url, report):
     repo = url.split("repo%3A")[1].split("+")[0].replace("%2F", "/")
-    return json.dumps({"items": [{"title": f"q{n} [x](http://evil) | `a`", "comments": n, "user": {"login": "someone"},
+    return json.dumps({"items": [{"title": f"q{n} [x](http://evil) | `a` {{% raw %}} {{{{ x }}}} \\", "comments": n, "user": {"login": "someone"},
                                   "html_url": f"https://github.com/{repo}/issues/{n}"} for n in range(5)]
                                 + [{"title": "elsewhere", "comments": 99, "html_url": "https://evil.example/1"}]}).encode()
 
@@ -46,6 +46,9 @@ class HandsOn(unittest.TestCase):
         self.assertNotIn("evil.example", text)
         self.assertIn("s2 &", text)
         self.assertNotIn("<b>", text)
+        self.assertNotIn("{%", text)
+        self.assertNotIn("{{", text)
+        self.assertNotIn("\\]", text)
 
     def test_missed_source_is_named_and_nothing_read_keeps_old_list(self):
         code, text = self.run_main(issues, None)
