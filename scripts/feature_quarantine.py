@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import os
 from pathlib import Path
+import re
 import subprocess
 
 
@@ -92,5 +93,9 @@ def archive_terminal_active(root: Path | None, service_state: Path, task: dict):
             or value.get("scope") != "terminal-feature-quarantine"
             or value.get("repository") != task["repo"] or value.get("task_id") != task["id"]
             or value.get("state") != "active-archived"):
-        raise ValueError("Terminal active archive held; retain the original task")
+        # Only the owner's short protocol codes reach logs, never arbitrary subprocess text.
+        reason = value.get("reason") if isinstance(value, dict) else None
+        if not isinstance(reason, str) or not re.fullmatch(r"quarantine-[a-z-]{1,80}", reason):
+            reason = "unclassified"
+        raise ValueError(f"Terminal active archive held; retain the original task (reason={reason})")
     return value

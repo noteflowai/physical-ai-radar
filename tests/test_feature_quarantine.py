@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts import develop_repos as controller
-from scripts.feature_quarantine import before_new_task, terminal_quarantine
+from scripts.feature_quarantine import archive_terminal_active, before_new_task, terminal_quarantine
 from scripts.nightly_batch import execute
 
 
@@ -59,6 +59,21 @@ class QuarantineAdapterTests(unittest.TestCase):
         self.assertFalse(self.active.exists())
         self.assertEqual(json.loads((self.state / 'archived-active.json').read_bytes()), self.task)
         self.assertEqual(json.loads((self.state / 'retired-task.json').read_text())['attempts'], 9)
+
+    def test_held_archive_names_only_a_protocol_reason(self):
+        for reason, shown in (('quarantine-active-archive-identity-required', None),
+                              ('quarantine-git-failed: /home/x token', 'unclassified'),
+                              (None, 'unclassified')):
+            with self.subTest(reason=reason):
+                value = {'schema_version': 1, 'scope': 'terminal-feature-quarantine',
+                         'repository': self.task['repo'], 'task_id': 'task', 'state': 'hold',
+                         'reason': reason}
+                self.entry.write_text('#!/usr/bin/env python3\nimport sys\n'
+                                      f'print({json.dumps(value)!r})\nsys.exit(20)\n')
+                self.entry.chmod(0o700)
+                with self.assertRaises(ValueError) as held:
+                    archive_terminal_active(self.root, self.root, self.task)
+                self.assertTrue(str(held.exception).endswith(f'(reason={shown or reason})'))
 
     def test_failed_retirement_keeps_pointer_and_original_counter(self):
         self.response('hold', 20)
