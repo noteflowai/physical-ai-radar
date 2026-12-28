@@ -62,31 +62,23 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-28
+### 今日雷达 · 2026-12-29
 
-`生成时间: 2026-12-27 23:40 UTC` ｜ `统计窗口: 论文 2026-12-24 → 2026-12-28 · 博客与报道 2026-11-28 → 2026-12-28 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-28 23:40 UTC` ｜ `统计窗口: 论文 2026-12-25 → 2026-12-29 · 博客与报道 2026-11-29 → 2026-12-29 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128)**<br>`19.3%`&nbsp; `36.7%`<br><sub>训练与自我改进 · arXiv 2612.41128 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](https://arxiv.org/abs/2612.40741)**<br><sub>基座模型 · arXiv 2612.40741 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587)**<br>`77.1%`&nbsp; `76.9%`&nbsp; `42.5%`<br><sub>基座模型 · arXiv 2612.40587 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[$η\_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976)**<br>`25.0%`&nbsp; `50.4%`&nbsp; `85.5%`<br><sub>仿真与评测 · arXiv 2612.40976 · 2026‑12‑24</sub> |
-| 05<br>🟡&nbsp;`M` | **[从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价](https://www.huxiu.com/article/4917468.html?f=rss)**<br><sub>仿真与评测 · 虎嗅 Huxiu · 2026‑12‑27</sub> |
+| 01<br>🟡&nbsp;`M` | **[10 most popular robotics stories of 2026](https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/)**<br><sub>本体与供应链 · The Robot Report · 2026‑12‑28</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
-<details><summary><b>为什么重要</b> · 01–05</summary>
+<details><summary><b>为什么重要</b> · 01–01</summary>
 
-1. **MF-OPD** — `AI 起草` 正在给多任务流匹配 VLA 做后训练的团队，可以考虑在 SFT 与 RL 之外加一步同策略蒸馏：作者自报仿真平均提升 19.3%、真实任务 36.7%，但页面没有说明比较基线，属作者自报。
-2. **R3M-WAM** — `AI 起草` 如果你的任务里外观相似的状态需要依据交互历史做出不同动作，这篇关于记忆监督的预印本值得放进阅读清单；页面没有给出任何数字，还不足以据此改动策略架构。
-3. **EquiKey** — `AI 起草` 只有一条示教就要把 VLA 适配到新操作任务的团队可以重点看：作者自报两档设置下平均成功率 77.1% 和 76.9%，比最强 VLA 基线高 42.5% 和 44.6%；页面标有真机与闭环信号，但未说明这些数字出自哪种实验。
-4. **$η\_0$** — `AI 起草` 考虑让一个大型 agent 模型通过同一接口同时驱动仿真和真实机器人的团队可以参考：作者自报 RoboCasa 厨房任务从 25.0% 升到 50.4%，某一变体在 LIBERO 上 85.5%、完整模型 88.5%；这些是仿真基准成绩。
-5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — `AI 起草` 这是一篇转载自公众号的评论文章，质疑数字孪生公司改称世界模型后的估值；评估供应商或合作方时，可以借它的思路追问对方拿什么证据支撑“世界模型”这一说法，但页面摘录未给出可核对的数据。
+1. **10 most popular robotics stories of 2026** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-28.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-29.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

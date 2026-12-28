@@ -13,6 +13,40 @@
   ],
   "items": [
     {
+      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:cc057b0b83f2",
+      "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "title": "10 most popular robotics stories of 2026",
+      "content_html": "<p><b>Lane</b>: Embodiment &amp; supply chain (hardware / cost)<br><b>Evidence</b>: [M]<br><b>Source</b>: The Robot Report · 2026-12-28</p>\n<blockquote>From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-29.en.html\">Full radar for 2026-12-29</a></p>",
+      "content_text": "Lane: Embodiment & supply chain (hardware / cost)\nEvidence: [M]\nSource: The Robot Report · 2026-12-28\n\nFrom major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.\n\nFull radar for 2026-12-29: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-29.en.html",
+      "summary": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.",
+      "date_published": "2026-12-28T23:40:00Z",
+      "authors": [
+        {
+          "name": "The Robot Report"
+        }
+      ],
+      "tags": [
+        "Embodiment & supply chain (hardware / cost)",
+        "[M]"
+      ],
+      "language": "en",
+      "_radar": {
+        "date": "2026-12-29",
+        "id": "the-robot-report:cc057b0b83f2",
+        "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+        "title": "10 most popular robotics stories of 2026",
+        "publisher": "The Robot Report",
+        "source_id": "the-robot-report",
+        "evidence": "M",
+        "lane": "hardware",
+        "published": "2026-12-28",
+        "radar_published": "2026-12-28T23:40:00Z",
+        "numbers": [],
+        "signals": [],
+        "excerpt": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026."
+      }
+    },
+    {
       "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41128",
       "url": "https://arxiv.org/abs/2612.41128",
       "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
@@ -3832,47 +3866,6 @@
           "closed_loop"
         ],
         "excerpt": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator."
-      }
-    },
-    {
-      "id": "tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17206",
-      "url": "https://arxiv.org/abs/2612.17206",
-      "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
-      "content_html": "<p><b>Lane</b>: Foundation models (VLA / WAM)<br><b>Evidence</b>: [R]<br><b>Source</b>: arXiv 2612.17206 · 2026-12-10<br><b>Key numbers</b>: 83.88% · 82.34% · 61.13% · 21.28%<br><b>Signals</b>: quantitative results</p>\n<blockquote>Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.</blockquote>\n<p><a href=\"https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html\">Full radar for 2026-12-14</a></p>",
-      "content_text": "Lane: Foundation models (VLA / WAM)\nEvidence: [R]\nSource: arXiv 2612.17206 · 2026-12-10\nKey numbers: 83.88% · 82.34% · 61.13% · 21.28%\nSignals: quantitative results\n\nLanguage-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.\n\nFull radar for 2026-12-14: https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.en.html",
-      "summary": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.",
-      "date_published": "2026-12-13T23:40:00Z",
-      "authors": [
-        {
-          "name": "arXiv 2612.17206"
-        }
-      ],
-      "tags": [
-        "Foundation models (VLA / WAM)",
-        "[R]"
-      ],
-      "language": "en",
-      "_radar": {
-        "date": "2026-12-14",
-        "id": "arxiv:2612.17206",
-        "url": "https://arxiv.org/abs/2612.17206",
-        "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
-        "publisher": "arXiv 2612.17206",
-        "source_id": "arxiv",
-        "evidence": "R",
-        "lane": "foundation",
-        "published": "2026-12-10",
-        "radar_published": "2026-12-13T23:40:00Z",
-        "numbers": [
-          "83.88%",
-          "82.34%",
-          "61.13%",
-          "21.28%"
-        ],
-        "signals": [
-          "numbers"
-        ],
-        "excerpt": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences."
       }
     }
   ]

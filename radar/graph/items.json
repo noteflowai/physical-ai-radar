@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -13063,6 +13063,20 @@
       ],
       "numbers": [],
       "excerpt": "本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。"
+    },
+    {
+      "id": "the-robot-report:cc057b0b83f2",
+      "date": "2026-12-29",
+      "published": "2026-12-28",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "the-robot-report",
+      "publisher": "The Robot Report",
+      "title": "10 most popular robotics stories of 2026",
+      "url": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026."
     }
   ]
 }

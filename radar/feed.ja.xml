@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:ja</id>
   <title>Physical AI フロンティア・レーダー</title>
   <subtitle>フィジカルAIの最前線を毎日更新：8つの軸、三言語の要約、追跡可能な根拠。</subtitle>
-  <updated>2026-12-27T23:40:00Z</updated>
+  <updated>2026-12-28T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/ja/" />
   <author>
@@ -11,6 +11,23 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:the-robot-report:cc057b0b83f2</id>
+    <title>10 most popular robotics stories of 2026</title>
+    <link rel="alternate" href="https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-29.ja.html" />
+    <published>2026-12-28T23:40:00Z</published>
+    <updated>2026-12-28T23:40:00Z</updated>
+    <author>
+      <name>The Robot Report</name>
+    </author>
+    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
+    <category term="M" label="[M]" />
+    <summary type="text">From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: The Robot Report · 2026-12-28&lt;/p&gt;
+&lt;blockquote&gt;From major acquisitions to advances in humanoids, here are the 10 most-read stories on The Robot Report in 2026.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-29.ja.html"&gt;2026-12-29 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.41128</id>
     <title>MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs</title>
@@ -1684,23 +1701,6 @@
     <summary type="text">First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.</summary>
     <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.17195 · 2026-12-10&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 20% · 64x · 8x&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり&lt;/p&gt;
 &lt;blockquote&gt;First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html"&gt;2026-12-14 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.17206</id>
-    <title>Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.17206" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html" />
-    <published>2026-12-13T23:40:00Z</published>
-    <updated>2026-12-13T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.17206</name>
-    </author>
-    <category term="foundation" label="基盤モデル（VLA / WAM）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.17206 · 2026-12-10&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 83.88% · 82.34% · 61.13% · 21.28%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり&lt;/p&gt;
-&lt;blockquote&gt;Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences.&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-14.ja.html"&gt;2026-12-14 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

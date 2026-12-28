@@ -60,31 +60,23 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-28
+### 本日のレーダー · 2026-12-29
 
-`生成時刻: 2026-12-27 23:40 UTC` ｜ `対象期間: 論文 2026-12-24 → 2026-12-28 · ブログ・報道 2026-11-28 → 2026-12-28 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-28 23:40 UTC` ｜ `対象期間: 論文 2026-12-25 → 2026-12-29 · ブログ・報道 2026-11-29 → 2026-12-29 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128)**<br>`19.3%`&nbsp; `36.7%`<br><sub>学習と自己改善 · arXiv 2612.41128 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](https://arxiv.org/abs/2612.40741)**<br><sub>基盤モデル · arXiv 2612.40741 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587)**<br>`77.1%`&nbsp; `76.9%`&nbsp; `42.5%`<br><sub>基盤モデル · arXiv 2612.40587 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[$η\_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976)**<br>`25.0%`&nbsp; `50.4%`&nbsp; `85.5%`<br><sub>シミュレーションと評価 · arXiv 2612.40976 · 2026‑12‑24</sub> |
-| 05<br>🟡&nbsp;`M` | **[从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价](https://www.huxiu.com/article/4917468.html?f=rss)**<br><sub>シミュレーションと評価 · 虎嗅 Huxiu · 2026‑12‑27</sub> |
+| 01<br>🟡&nbsp;`M` | **[10 most popular robotics stories of 2026](https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/)**<br><sub>ハードウェアとサプライチェーン · The Robot Report · 2026‑12‑28</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
-<details><summary><b>重要な理由</b> · 01–05</summary>
+<details><summary><b>重要な理由</b> · 01–01</summary>
 
-1. **MF-OPD** — `AI 下書き` フローベースのマルチタスク VLA を事後学習しているチームなら、SFT や RL に加えてオンポリシー蒸留を試す価値がある。著者はシミュレーションで平均 19.3%、実タスクで 36.7% の改善を自己申告するが、比較対象はページから読み取れない。
-2. **R3M-WAM** — `AI 下書き` 見た目が似た状態でも操作履歴によって異なる行動が必要なタスクを扱うなら、記憶の教師付けを論じるこのプレプリントは読む候補になる。ただしページに数値はなく、方策の設計を変える根拠としてはまだ弱い。
-3. **EquiKey** — `AI 下書き` デモ 1 本で VLA を新しい操作タスクに適応させる必要があるなら注目したい。著者は Easy を含む 2 つの設定で平均成功率 77.1% と 76.9%、最強の VLA ベースラインを 42.5% と 44.6% 上回ったと申告する。どの実験の数値かはページに書かれていない。
-4. **$η\_0$** — `AI 下書き` 1 つの大規模エージェントモデルに共通インターフェース経由でシミュレーションと実機の両方を操作させる構成を検討中なら参考になる。著者は RoboCasa のキッチンタスクで 25.0% から 50.4%、LIBERO で派生版 85.5%、完全版 88.5% と申告するが、いずれもシミュレーション上のベンチマークである。
-5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — `AI 下書き` WeChat 公式アカウントからの転載で、「世界モデル」を名乗り直したデジタルツイン企業の評価額に疑問を呈する論評である。こうした取引先を見極める際に、その看板の裏付けを問う材料にはなるが、抜粋に検証できるデータはない。
+1. **10 most popular robotics stories of 2026** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-28.ja.md)** · [週間まとめ ›](radar/weekly/2026-W53.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-29.ja.md)** · [週間まとめ ›](radar/weekly/2026-W53.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">

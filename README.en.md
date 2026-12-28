@@ -60,31 +60,23 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-28
+### Today's radar · 2026-12-29
 
-`Generated: 2026-12-27 23:40 UTC` ｜ `Window: papers 2026-12-24 → 2026-12-28 · posts 2026-11-28 → 2026-12-28 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-28 23:40 UTC` ｜ `Window: papers 2026-12-25 → 2026-12-29 · posts 2026-11-29 → 2026-12-29 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs](https://arxiv.org/abs/2612.41128)**<br>`19.3%`&nbsp; `36.7%`<br><sub>Training & self-improvement · arXiv 2612.41128 · 2026‑12‑24</sub> |
-| 02<br>🔵&nbsp;`R` | **[R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation](https://arxiv.org/abs/2612.40741)**<br><sub>Foundation models · arXiv 2612.40741 · 2026‑12‑24</sub> |
-| 03<br>🔵&nbsp;`R` | **[EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation](https://arxiv.org/abs/2612.40587)**<br>`77.1%`&nbsp; `76.9%`&nbsp; `42.5%`<br><sub>Foundation models · arXiv 2612.40587 · 2026‑12‑24</sub> |
-| 04<br>🔵&nbsp;`R` | **[$η\_0$: On the Emergence of Robot Use Capabilities in Agentic Models](https://arxiv.org/abs/2612.40976)**<br>`25.0%`&nbsp; `50.4%`&nbsp; `85.5%`<br><sub>Simulation & evaluation · arXiv 2612.40976 · 2026‑12‑24</sub> |
-| 05<br>🟡&nbsp;`M` | **[从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价](https://www.huxiu.com/article/4917468.html?f=rss)**<br><sub>Simulation & evaluation · 虎嗅 Huxiu · 2026‑12‑27</sub> |
+| 01<br>🟡&nbsp;`M` | **[10 most popular robotics stories of 2026](https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑28</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–05</summary>
+<details><summary><b>Why it matters</b> · 01–01</summary>
 
-1. **MF-OPD** — `AI draft` Teams post-training multi-task flow VLAs may want to test on-policy distillation as a step alongside fine-tuning and RL; the authors self-report average gains of 19.3% in simulation and 36.7% on real-world tasks, without the page naming the baseline.
-2. **R3M-WAM** — `AI draft` If your tasks contain look-alike states that need different actions depending on interaction history, this preprint on memory supervision belongs on the reading list; the page gives no figures, so it is not yet grounds for changing a policy architecture.
-3. **EquiKey** — `AI draft` For teams that must adapt a VLA to a new manipulation task from a single demonstration, the authors report 77.1% and 76.9% average success across two settings, 42.5% and 44.6% above the strongest VLA baseline; the page does not say which experiments produced these figures.
-4. **$η\_0$** — `AI draft` Teams weighing one large agentic model that drives both simulated and physical robots through a shared interface can note the self-reported RoboCasa kitchen gain from 25.0% to 50.4% and LIBERO scores of 85.5% for a variant versus 88.5%; these are simulation benchmarks.
-5. **从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价** — `AI draft` This opinion piece, reposted from a WeChat account, questions the valuations of digital-twin companies rebranded as world-model firms; when vetting such a vendor, use it as a prompt to ask for evidence behind the label, since the excerpt carries no checkable data.
+1. **10 most popular robotics stories of 2026** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-28.en.md)** · [Weekly roundup ›](radar/weekly/2026-W53.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-29.en.md)** · [Weekly roundup ›](radar/weekly/2026-W53.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
