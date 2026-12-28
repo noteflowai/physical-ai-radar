@@ -250,34 +250,39 @@ class CutRangeTest(PromptHarness):
         return calls, None
 
     def test_a_range_cut_by_the_byte_budget_is_returned_to_the_planner_not_reviewed(self):
-        # Mirrors the observed case: a plan listed 279-414 of a 766-line file and the
-        # reviewer was shown 279-373 only, because earlier excerpts already used the budget.
+        self.numbered_file("lerobot.py", 766, width=170)
+        calls, failure = self.run_expecting_correction(self.plan_with_range("lerobot.py", 279, 614))
+        self.assertIsNotNone(failure)
+        self.assertFalse([label for label in calls if label.startswith("plan-review")])
+        failure = (self.active.parent / "fixture/plan-1-failure.json").read_text()
+        self.assertIn("would not see these requested ranges in full", failure)
+        self.assertIn("src/lerobot.py lines 279-614 would be cut at line", failure)
+        self.assertIn("request a narrower range", failure)
+        task = json.loads(self.active.read_text())
+        self.assertNotIn("src/lerobot.py [lines", json.dumps(task["planning"]["inspected_files"]))
+
+    def test_earlier_excerpts_give_way_to_the_range_the_plan_asks_for(self):
+        # Observed on 2026-12-28: 44429 of 45000 bytes were older excerpts, so a new range got 1000 bytes.
         self.numbered_file("lerobot.py", 766, width=170)
         for i in range(4):
             self.numbered_file(f"filler{i}.py", 100, width=100)
         plan = self.plan_with_range("lerobot.py", 279, 414)
         reads = {"need_files": [{"path": f"src/filler{i}.py", "start_line": 1, "end_line": 100}
                                 for i in range(4)]}
-        calls = []
+        prompts = {}
 
         def ask(prompt, state, label, *, review=False):
-            calls.append(label)
+            prompts[label] = prompt
             if review:
                 return {"approved": True, "findings": []}
             return copy.deepcopy(reads if label == "plan-1-read-0" else plan)
 
         with patch.object(developer, "ask", side_effect=ask):
-            with self.assertRaises(RuntimeError):
-                developer.develop("evalarc", {}, self.root / "workspace", self.state, DAY,
-                                  plan_only=True)
-        self.assertEqual(calls[:2], ["plan-1-read-0", "plan-1-read-1"])
-        self.assertFalse([label for label in calls if label.startswith("plan-review")])
-        failure = (self.active.parent / "fixture/plan-1-failure.json").read_text()
-        self.assertIn("would not see these requested ranges in full", failure)
-        self.assertIn("src/lerobot.py lines 279-414 would be cut at line", failure)
-        self.assertIn("request a narrower range", failure)
-        task = json.loads(self.active.read_text())
-        self.assertNotIn("src/lerobot.py [lines", json.dumps(task["planning"]["inspected_files"]))
+            developer.develop("evalarc", {}, self.root / "workspace", self.state, DAY, plan_only=True)
+        reviewed = prompts["plan-review-1"]
+        self.assertIn("src/lerobot.py [lines 279-414]", reviewed)
+        self.assertIn("src/filler3.py [lines 1-99]", reviewed)
+        self.assertNotIn("src/filler0.py [lines 1-99]", reviewed)
 
     def test_a_range_over_the_line_cap_is_also_reported(self):
         self.numbered_file("long.py", 600, width=20)

@@ -551,7 +551,9 @@ def validate_feature(root: Path, task: dict, config: dict, state: Path,
                 or executed[-1].get("executed") is not True
                 or executed[-1].get("exit_code", 0) in {0, 124, 125, 126, 127}
                 or executed[:-1] != [{"argv": argv, "exit_code": 0, "executed": True} for argv in setup]):
-            raise ValueError("Acceptance must fail on the old behavior, without a container/timeout failure")
+            passed = ("; it passed there. A skipped test counts as passed: check the run's log for skips"
+                      if failing["exit_code"] == 0 else "")
+            raise ValueError("Acceptance must fail on the old behavior, without a container/timeout failure" + passed)
         generated_paths = generated_for(task, config)
         passing = checked(green, image, [*setup, test, *config["checks"]], "checks",
                           generated=generated_paths, timeout=1800)
@@ -1131,24 +1133,29 @@ def develop(name: str, inputs: dict, workspace: Path, service_state: Path, day: 
                 if (root / candidate_plan["test_path"]).exists():
                     raise ValueError("Choose a NEW behavioral test file; existing regression tests are immutable")
                 inspected = bounded_files(root, candidate_plan["read_paths"], 28000)
-                # Retain source excerpts used to establish the missing capability.
-                for key, value in reversed(list(ctx.get("inspected_files", {}).items())):
-                    if key not in inspected and sum(len(s.encode()) for s in inspected.values()) + len(value.encode()) <= 45000:
-                        inspected[key] = value
-                ctx["inspected_files"] = inspected
                 ranges = candidate_plan.get("inspect_ranges", [])
                 if not isinstance(ranges, list) or len(ranges) > MAX_INSPECT_RANGES:
                     raise ValueError(f"Read at most {MAX_INSPECT_RANGES} focused source ranges for the plan")
-                cut = []
+                cut, requested = [], {}
                 for request in ranges:
                     remaining = max(1000, 45000 - sum(
-                        len(s.encode()) for s in ctx["inspected_files"].values()))
+                        len(s.encode()) for s in [*inspected.values(), *requested.values()]))
                     key, value = inspect_source(root, request, config, max_bytes=min(24000, remaining))
                     message = range_cut_message(root, request, key, value)
                     if message:
                         cut.append(message)
                         continue
-                    ctx["inspected_files"][key] = value
+                    requested[key] = value
+                # Older excerpts only take what this plan's own reads leave. Kept first, they filled the budget and
+                # every range asked for later was cut to 1000 bytes, whatever its size.
+                used = sum(len(s.encode()) for s in [*inspected.values(), *requested.values()])
+                retained = {}
+                for key, value in reversed(list(ctx.get("inspected_files", {}).items())):
+                    if key not in inspected and key not in requested and used + len(value.encode()) <= 45000:
+                        retained[key] = value
+                        used += len(value.encode())
+                # Oldest first: fit_context drops from the front.
+                ctx["inspected_files"] = {**dict(reversed(list(retained.items()))), **inspected, **requested}
                 if cut:
                     raise ValueError("The reviewer would not see these requested ranges in full: "
                                      + "; ".join(cut))

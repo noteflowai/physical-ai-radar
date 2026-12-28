@@ -21,6 +21,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Feature night: two defects behind repeated retries.** Robot Reel's test image lacked the `lerobot` extra, so new
+  LeRobot tests were skipped, "passed" on the old code and used up nine attempts. In planning, older source excerpts filled
+  the 45,000-byte budget and every newly requested range was cut to 1,000 bytes; the plan's own reads now come first.
 - **Monday hands-on list** (`radar/hands-on.md`, `python3 -m pairadar.handson`): at most ten rows of new releases, the most
   commented recent LeRobot, MuJoCo and Isaac Lab issues and the most viewed Robotics Stack Exchange questions. Title, link and
   one number only.
