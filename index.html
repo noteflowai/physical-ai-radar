@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.41128" rel="noopener" target="_blank">MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs</a></h3>
 <p class="figure"><strong>19.3%</strong><span class="context">“an average improvement of 19.3% in simulation and”</span></p><p class="chips"><span class="chip">36.7%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注提升在训练任务之外是否依然成立。</p>
+<p class="why"><span class="draft">AI 起草</span> 正在给多任务流匹配 VLA 做后训练的团队，可以考虑在 SFT 与 RL 之外加一步同策略蒸馏：作者自报仿真平均提升 19.3%、真实任务 36.7%，但页面没有说明比较基线，属作者自报。</p>
 <p class="excerpt">Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -111,7 +111,7 @@
 <span class="ev ev-R" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">R · 论文预印本</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40741" rel="noopener" target="_blank">R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation</a></h3>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 如果你的任务里外观相似的状态需要依据交互历史做出不同动作，这篇关于记忆监督的预印本值得放进阅读清单；页面没有给出任何数字，还不足以据此改动策略架构。</p>
 <p class="excerpt">Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history.</p>
 <ul class="signals"><li>含真机实验</li><li>含延迟或控制频率</li></ul>
 <footer>
@@ -127,7 +127,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40587" rel="noopener" target="_blank">EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation</a></h3>
 <p class="figure"><strong>77.1%</strong><span class="context">“average success rates of 77.1% and 76.9% under”</span></p><p class="chips"><span class="chip">76.9%</span><span class="chip">42.5%</span><span class="chip">44.6%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注它能否减少新任务或新本体所需的数据。</p>
+<p class="why"><span class="draft">AI 起草</span> 只有一条示教就要把 VLA 适配到新操作任务的团队可以重点看：作者自报两档设置下平均成功率 77.1% 和 76.9%，比最强 VLA 基线高 42.5% 和 44.6%；页面标有真机与闭环信号，但未说明这些数字出自哪种实验。</p>
 <p class="excerpt">Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available.</p>
 <ul class="signals"><li>含量化指标</li><li>含闭环成功率</li><li>含真机实验</li></ul>
 <footer>
@@ -143,7 +143,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40976" rel="noopener" target="_blank">$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models</a></h3>
 <p class="figure"><strong>25.0%</strong><span class="context">“RoboCasa kitchen tasks from 25.0% to 50.4%”</span></p><p class="chips"><span class="chip">50.4%</span><span class="chip">85.5%</span><span class="chip">88.5%</span></p>
-<p class="why">预印本，尚未经过同行评审；原文未提及闭环结果。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 考虑让一个大型 agent 模型通过同一接口同时驱动仿真和真实机器人的团队可以参考：作者自报 RoboCasa 厨房任务从 25.0% 升到 50.4%，某一变体在 LIBERO 上 85.5%、完整模型 88.5%；这些是仿真基准成绩。</p>
 <p class="excerpt">We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA.</p>
 <ul class="signals"><li>含量化指标</li><li>含真机实验</li></ul>
 <footer>
@@ -158,7 +158,7 @@
 <span class="ev ev-M" title="证据标注：O = 一手官方 · R = 论文/预印本 · M = 媒体或二手">M · 媒体二手</span>
 </header>
 <h3><a href="https://www.huxiu.com/article/4917468.html?f=rss" rel="noopener" target="_blank">从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价</a></h3>
-<p class="why">二手报道，引用前请核对原始来源；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。</p>
+<p class="why"><span class="draft">AI 起草</span> 这是一篇转载自公众号的评论文章，质疑数字孪生公司改称世界模型后的估值；评估供应商或合作方时，可以借它的思路追问对方拿什么证据支撑“世界模型”这一说法，但页面摘录未给出可核对的数据。</p>
 <p class="excerpt">本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。</p>
 <ul class="signals"><li>产业事件（融资、并购、上市、量产、政策）</li></ul>
 <footer>

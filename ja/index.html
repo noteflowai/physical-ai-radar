@@ -96,7 +96,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.41128" rel="noopener" target="_blank">MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs</a></h3>
 <p class="figure"><strong>19.3%</strong><span class="context">“an average improvement of 19.3% in simulation and”</span></p><p class="chips"><span class="chip">36.7%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。学習タスクの外でも改善が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> フローベースのマルチタスク VLA を事後学習しているチームなら、SFT や RL に加えてオンポリシー蒸留を試す価値がある。著者はシミュレーションで平均 19.3%、実タスクで 36.7% の改善を自己申告するが、比較対象はページから読み取れない。</p>
 <p class="excerpt">Vision-language-action (VLA) models have recently achieved remarkable progress through large-scale pretraining followed by supervised fine-tuning and reinforcement learning, particularly with the emergence of flow-based policies.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -111,7 +111,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40741" rel="noopener" target="_blank">R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation</a></h3>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果、定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 見た目が似た状態でも操作履歴によって異なる行動が必要なタスクを扱うなら、記憶の教師付けを論じるこのプレプリントは読む候補になる。ただしページに数値はなく、方策の設計を変える根拠としてはまだ弱い。</p>
 <p class="excerpt">Robotic manipulation is inherently partially observable: similar observations may require different actions depending on interaction history.</p>
 <ul class="signals"><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -127,7 +127,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40587" rel="noopener" target="_blank">EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation</a></h3>
 <p class="figure"><strong>77.1%</strong><span class="context">“average success rates of 77.1% and 76.9% under”</span></p><p class="chips"><span class="chip">76.9%</span><span class="chip">42.5%</span><span class="chip">44.6%</span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> デモ 1 本で VLA を新しい操作タスクに適応させる必要があるなら注目したい。著者は Easy を含む 2 つの設定で平均成功率 77.1% と 76.9%、最強の VLA ベースラインを 42.5% と 44.6% 上回ったと申告する。どの実験の数値かはページに書かれていない。</p>
 <p class="excerpt">Vision-Language-Action (VLA) models acquire broad semantic and visuomotor priors from large-scale robot data, yet adapting them to novel manipulation tasks remains challenging when only a single demonstration is available.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -143,7 +143,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.40976" rel="noopener" target="_blank">$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models</a></h3>
 <p class="figure"><strong>25.0%</strong><span class="context">“RoboCasa kitchen tasks from 25.0% to 50.4%”</span></p><p class="chips"><span class="chip">50.4%</span><span class="chip">85.5%</span><span class="chip">88.5%</span></p>
-<p class="why">査読前のプレプリント。本文に閉ループ評価の結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 1 つの大規模エージェントモデルに共通インターフェース経由でシミュレーションと実機の両方を操作させる構成を検討中なら参考になる。著者は RoboCasa のキッチンタスクで 25.0% から 50.4%、LIBERO で派生版 85.5%、完全版 88.5% と申告するが、いずれもシミュレーション上のベンチマークである。</p>
 <p class="excerpt">We introduce $η_0$ (ETA0), a 27B agentic model for robot use. In the ETA System, $η_0$ controls simulated and physical robots through a shared interface called OpenETA.</p>
 <ul class="signals"><li>定量結果あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -158,7 +158,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.huxiu.com/article/4917468.html?f=rss" rel="noopener" target="_blank">从“现在的镜子”到“未来的沙盘”：数字孪生公司凭什么值世界模型的价</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> WeChat 公式アカウントからの転載で、「世界モデル」を名乗り直したデジタルツイン企業の評価額に疑問を呈する論評である。こうした取引先を見極める際に、その看板の裏付けを問う材料にはなるが、抜粋に検証できるデータはない。</p>
 <p class="excerpt">本文来自微信公众号： 独雕寒江雪 ，作者：独雕寒江雪 一个改名就值几十倍的故事，和一把能戳穿它的尺子。 先说两个数字。</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
