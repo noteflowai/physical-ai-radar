@@ -21,6 +21,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Monday hands-on list** (`radar/hands-on.md`, `python3 -m pairadar.handson`): at most ten rows of new releases, the most
+  commented recent LeRobot, MuJoCo and Isaac Lab issues and the most viewed Robotics Stack Exchange questions. Title, link and
+  one number only.
 - **DeepMind was not refusing the radar.** `deepmind.google` answers some requests with gzip although none was asked for, so the
   feed failed to parse (and robots.txt was once `unjudgeable`). A body that starts with the gzip magic is now decompressed;
   a cut or oversized stream counts as no answer.

@@ -94,6 +94,10 @@ if [ "$FORCE" = "0" ] && [ "$(published_day)" = "$DAY" ]; then
 fi
 log "generating the ${DAY} radar"
 python3 -m pairadar --limit "$LIMIT" --date "$DAY"
+# Mondays also refresh the list of hands-on questions; a source that does not answer never stops the day.
+if [ "$(date -d "$DAY" +%u)" = "1" ]; then
+  python3 -m pairadar.handson --date "$DAY" || log "hands-on list not refreshed"
+fi
 # stdout is the pipeline talking to itself; the verdict and any failure go to
 # stderr, so dropping stdout keeps this log about tonight's run.
 python3 -m unittest discover -s tests >/dev/null
