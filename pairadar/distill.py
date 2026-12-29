@@ -516,6 +516,8 @@ def select(
     kinds = {
         "official": lambda item: item.evidence == "O",
         "hot": lambda item: "trending" in item.signals and item.source_id != "arxiv",
+        # A new model of a listed organisation. It has no numbers or heat, so it would rank under every paper and post.
+        "model": lambda item: item.source_id == "hf-models",
         # An industry event (funding, M&A, listing, production milestone, policy) in a post. Papers are excluded.
         "event": is_event,
     }
@@ -537,6 +539,8 @@ def select(
                 continue
             take(index, item)
             reserved[name] = item.id
+            if kind == "model" and max_arxiv is not None:
+                max_arxiv = max(0, max_arxiv - 1)     # the model's slot is one of the papers', not of the posts'
             break
         else:
             # Only the first slot of a kind may be satisfied by an item picked earlier; a repeat stays empty.

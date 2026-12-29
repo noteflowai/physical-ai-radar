@@ -62,13 +62,13 @@ def page_watch_ids() -> frozenset[str]:
 def release_feed_ids() -> frozenset[str]:
     """The ids of the feeds declared with `"kind": "github-releases"` in data/sources.json; empty if unreadable.
 
-    They are read from the GitHub API, not as RSS/Atom, so the repair job (whose verifier parses RSS/Atom and accepts a
+    With the `huggingface-models` feeds they are read from an API, not as RSS/Atom, so the repair job (whose verifier parses RSS/Atom and accepts a
     change of the feed's `url` alone) cannot repair them: a renamed repository needs `repo` and `url` changed together."""
     try:
         with (DATA_DIR / "sources.json").open(encoding="utf-8") as handle:
             entries = json.load(handle).get("feeds", [])
         return frozenset(e["id"] for e in entries if isinstance(e, dict) and isinstance(e.get("id"), str)
-                         and e.get("kind") == "github-releases")
+                         and e.get("kind") in ("github-releases", "huggingface-models"))
     except (OSError, ValueError, AttributeError, TypeError):
         return frozenset()
 

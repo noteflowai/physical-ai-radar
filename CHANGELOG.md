@@ -24,6 +24,8 @@ radar content itself is dated, not versioned.
 - **Official robotics posts are no longer dropped for want of a lane word** (filed under systems; same score bar).
 - **Nine overseas feeds:** Hexagon, Pollen, Hello Robot, Franka, Shadow Robot, and (robotics keywords only) Sony AI, Amazon,
   Rerun, Foxglove.
+- **New robotics models of 15 official Hugging Face organisations** (`kind: huggingface-models`): tagged `robotics`, with a
+  model card, quantised copies left out, one item per family, at most two picks a day, one of them reserved. The card is not read.
 - **Each run record keeps who was picked** (`picks`: source, evidence, lane in `radar/history.json`), so counts over weeks can
   be read with DuckDB or any JSON tool.
 - **More official robotics sources.** Feeds: NEURA, Sanctuary, CMU Robotics Institute, and (robotics keywords only) Allen AI,
