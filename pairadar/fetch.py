@@ -1009,6 +1009,34 @@ def read_github_accounts(feed: dict[str, Any], config: Config, robots: RobotsCac
     return None if len(unread) == len(feed["accounts"]) else sorted(entries, key=lambda e: e[3], reverse=True)
 
 
+CROSSREF = "crossref"               # a feed's `kind`: the newest works of one journal, from the Crossref REST API
+_CROSSREF_URL = re.compile(r"https://api\.crossref\.org/journals/\d{4}-\d{3}[\dX]/works\?sort=published&order=desc"
+                           r"&rows=20&select=title,DOI,published,abstract")
+
+
+def parse_crossref(payload: bytes) -> list[tuple[str, str, str, str]] | None:
+    """(title, DOI link, abstract, day) per work; None when the reply is not a Crossref work list. A work without a
+    title, a DOI or a full publication date is left out; most have no abstract."""
+    try:
+        works = json.loads(payload.decode("utf-8"))["message"]["items"]
+    except (UnicodeDecodeError, ValueError, RecursionError, KeyError, TypeError):
+        return None
+    if not isinstance(works, list) or not all(isinstance(work, dict) for work in works):
+        return None
+    out = []
+    for work in works:
+        try:
+            title, doi = clean_text(work["title"][0]), work["DOI"]
+            day = date(*work["published"]["date-parts"][0][:3]).isoformat()
+        except (KeyError, IndexError, TypeError, ValueError):
+            continue
+        if title and isinstance(doi, str) and re.fullmatch(r"10\.\d{4,9}/[^\s<>\"()\[\]]+", doi):
+            abstract = work.get("abstract")
+            out.append((title[:MAX_TITLE_CHARS], "https://doi.org/" + doi,
+                        clean_text(abstract) if isinstance(abstract, str) else "", day))
+    return out
+
+
 def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 skipped: list[str] | None = None,
                 reasons: dict[str, str] | None = None,
@@ -1042,7 +1070,8 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
         # robots.txt that decides is still api.github.com's, once the configuration is known to be that.)
         kind = feed.get("kind")
         check = {GITHUB_RELEASES: github_config_problem, HF_MODELS: hf_config_problem,
-                 GITHUB_ACCOUNTS: github_accounts_problem}.get(kind)
+                 GITHUB_ACCOUNTS: github_accounts_problem,
+                 CROSSREF: lambda f: None if _CROSSREF_URL.fullmatch(str(f.get("url"))) else "bad-config"}.get(kind)
         if kind is not None and (check is None or check(feed)):
             print(f"[fetch] feed {feed['id']}: " + ("unknown kind" if check is None else "bad configuration")
                   + ", not read")
@@ -1076,6 +1105,13 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 continue
         elif kind in (HF_MODELS, GITHUB_ACCOUNTS):
             entries = read_hf_models(feed) if kind == HF_MODELS else read_github_accounts(feed, config, robots)
+            if entries is None:
+                failed.append(feed["id"])
+                if failures is not None:
+                    failures[feed["id"]] = "unavailable"
+                continue
+        elif kind == CROSSREF:
+            entries = parse_crossref(http_get(feed["url"]) or b"")
             if entries is None:
                 failed.append(feed["id"])
                 if failures is not None:

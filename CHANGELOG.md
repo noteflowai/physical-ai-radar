@@ -21,6 +21,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Nature Machine Intelligence and Science Robotics through Crossref** (`kind: crossref`). The journal site answered 503 and
+  the other's table of contents may not be read. Robotics keywords apply; most works carry no abstract.
 - **Listing pages can give addresses only** (`details: article`): title, date and excerpt come from each new article's own page.
   A page that states no date is marked "First seen"; what was listed at the first look is never offered. Added with it:
   Boston Dynamics, Skild, ETH RSL, Amazon Science, Agile Robots, Sunday, AgiBot, Flexion, World Labs, Intrinsic, Agility.

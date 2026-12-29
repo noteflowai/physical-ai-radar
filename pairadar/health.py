@@ -68,7 +68,8 @@ def release_feed_ids() -> frozenset[str]:
         with (DATA_DIR / "sources.json").open(encoding="utf-8") as handle:
             entries = json.load(handle).get("feeds", [])
         return frozenset(e["id"] for e in entries if isinstance(e, dict) and isinstance(e.get("id"), str)
-                         and e.get("kind") in ("github-releases", "huggingface-models", "github-accounts"))
+                         and e.get("kind") in ("github-releases", "huggingface-models", "github-accounts",
+                                                                  "crossref"))
     except (OSError, ValueError, AttributeError, TypeError):
         return frozenset()
 

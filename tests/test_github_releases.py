@@ -626,7 +626,7 @@ class ReleaseFeedHealthTest(unittest.TestCase):
     def test_a_release_feed_is_recognised_by_its_kind_in_the_committed_sources(self):
         self.assertEqual(health.release_feed_ids(), {"github-" + name for name in (
             "lerobot", "isaaclab", "mujoco", "newton", "genesis", "isaacsim", "mjlab", "mujoco-playground", "gr00t",
-            "genie-sim", "drake", "maniskill")} | {"hf-models", "github-accounts"})
+            "genie-sim", "drake", "maniskill")} | {"hf-models", "github-accounts", "nature-machine-intelligence", "science-robotics"})
 
     def test_a_release_feed_that_answered_today_or_failed_too_few_days_is_not_listed(self):
         releases = frozenset({"github-mujoco"})
@@ -669,7 +669,7 @@ class CommittedSourcesTests(unittest.TestCase):
     def test_no_enabled_feed_has_an_unknown_kind_or_asks_for_an_atom_file_on_github(self):
         for entry in fetch.enabled_feeds(load_config().sources):
             with self.subTest(entry["id"]):
-                self.assertIn(entry.get("kind"), (None, fetch.GITHUB_RELEASES, fetch.HF_MODELS, fetch.GITHUB_ACCOUNTS))
+                self.assertIn(entry.get("kind"), (None, fetch.GITHUB_RELEASES, fetch.HF_MODELS, fetch.GITHUB_ACCOUNTS, fetch.CROSSREF))
                 self.assertFalse(entry["url"].startswith("https://github.com/") and entry["url"].endswith(".atom"))
 
     def test_openpi_is_not_a_release_source(self):
