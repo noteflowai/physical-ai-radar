@@ -21,6 +21,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Humanoid's newsroom** (posts live at the site root, so the whole site is the prefix; only links new after the first look
+  are offered).
 - **Nature Machine Intelligence and Science Robotics through Crossref** (`kind: crossref`). The journal site answered 503 and
   the other's table of contents may not be read. Robotics keywords apply; most works carry no abstract.
 - **Listing pages can give addresses only** (`details: article`): title, date and excerpt come from each new article's own page.

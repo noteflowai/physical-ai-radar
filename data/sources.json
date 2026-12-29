@@ -1086,6 +1086,22 @@
       "weight": 1.0,
       "publisher": "Agility Robotics Press",
       "topical": true
+    },
+    {
+      "id": "humanoid",
+      "url": "https://thehumanoid.ai/newsroom/",
+      "mode": "listing",
+      "link_prefix": "/",
+      "hosts": [
+        "thehumanoid.ai"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Humanoid Newsroom",
+      "topical": true
     }
   ]
 }
