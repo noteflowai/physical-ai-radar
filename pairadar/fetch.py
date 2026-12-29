@@ -926,6 +926,87 @@ def read_hf_models(feed: dict[str, Any]) -> list[tuple[str, str, str, str]] | No
     return None if len(unread) == len(feed["authors"]) else entries
 
 
+GITHUB_ACCOUNTS = "github-accounts"   # a feed's `kind`: new repositories of the listed companies' GitHub accounts
+GITHUB_REPOS = "https://api.github.com/users/{name}/repos?sort=created&direction=desc&per_page=10&type=owner"
+NEW_REPO_DAYS = 45                  # older repositories are not asked for their README; the radar keeps 30 days
+
+
+def github_accounts_problem(feed: dict[str, Any]) -> str | None:
+    """Why a `github-accounts` feed cannot be read as configured, or None."""
+    accounts = feed.get("accounts")
+    if feed.get("url") != "https://api.github.com/users" or not isinstance(accounts, list) or not accounts:
+        return "bad-config"
+    for account in accounts:
+        name = account.get("name") if isinstance(account, dict) else None
+        if not isinstance(name, str) or not _HF_NAME.fullmatch(name) or not name.strip("."):
+            return "bad-config"
+    return None
+
+
+def parse_new_repos(payload: bytes, name: str, since: str) -> list[tuple[str, str, str]] | None:
+    """(repository, description, day) of the account's own repositories created on or after `since`; None when the reply
+    is not a repository list. Forks, archived and private repositories and `.github` are left out."""
+    try:
+        data = json.loads(payload.decode("utf-8"))
+    except (UnicodeDecodeError, ValueError, RecursionError):
+        return None
+    if not isinstance(data, list) or not all(isinstance(repo, dict) for repo in data):
+        return None
+    out = []
+    for repo in data:
+        full, created = repo.get("full_name"), repo.get("created_at")
+        if not isinstance(full, str) or not isinstance(created, str):
+            continue
+        owner, _, short = full.partition("/")
+        day = parse_date(created)
+        if (owner.lower() == name.lower() and _HF_NAME.fullmatch(short) and short != ".github"
+                and day and day >= since and repo.get("fork") is False and repo.get("archived") is False
+                and repo.get("private") is False):
+            out.append((short, clean_text(repo.get("description") or "")[:200], day))
+    return out
+
+
+def read_github_accounts(feed: dict[str, Any], config: Config) -> list[tuple[str, str, str, str]] | None:
+    """One item per account and day: its new repositories that have a README. None when no account could be read.
+
+    An account with `keywords` (a general research lab) keeps only repositories whose name or description names one.
+    A limit answer ends the round: the host is not asked again.
+    """
+    since = (datetime.now(timezone.utc).date() - timedelta(days=NEW_REPO_DAYS)).isoformat()
+    entries: list[tuple[str, str, str, str]] = []
+    unread: list[str] = []
+    for index, account in enumerate(feed["accounts"]):
+        name = account["name"]
+        url = GITHUB_REPOS.format(name=name)
+        polite(url)
+        report: dict[str, Any] = {}
+        payload = github_get(url, report, MAX_HF_BYTES)
+        repos = None if payload is None else parse_new_repos(payload, name, since)
+        if repos is None:
+            unread.append(name)
+            if report.get("status") in (403, 429):
+                unread.extend(other["name"] for other in feed["accounts"][index + 1:])
+                break
+            continue
+        days: dict[str, list[tuple[str, str]]] = {}
+        for short, about, day in repos:
+            if account.get("keywords") and not _on_topic(short.replace("-", " "), about, account, config):
+                continue
+            readme = f"https://raw.githubusercontent.com/{name}/{short}/HEAD/README.md"
+            polite(readme)
+            if http_get(readme):
+                days.setdefault(day, []).append((short, about))
+        for day, found in days.items():
+            short, about = min(found, key=lambda repo: (not repo[1], len(repo[0]), repo[0]))
+            more = f" (+{len(found) - 1} more)" if len(found) > 1 else ""
+            said = f" The authors describe it: {about}" if about else ""
+            entries.append((f"{name} repository on GitHub: {short}{more}", f"https://github.com/{name}/{short}",
+                            f"Repository created by {name} on {day}.{said}", day))
+    if unread:
+        print(f"[fetch] github accounts not read: {', '.join(unread)}")
+    return None if len(unread) == len(feed["accounts"]) else sorted(entries, key=lambda e: e[3], reverse=True)
+
+
 def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 skipped: list[str] | None = None,
                 reasons: dict[str, str] | None = None,
@@ -958,7 +1039,8 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
         # spacing wait, not the API. (The `url` of a `github-releases` feed is the API address built from `repo`, so the
         # robots.txt that decides is still api.github.com's, once the configuration is known to be that.)
         kind = feed.get("kind")
-        check = {GITHUB_RELEASES: github_config_problem, HF_MODELS: hf_config_problem}.get(kind)
+        check = {GITHUB_RELEASES: github_config_problem, HF_MODELS: hf_config_problem,
+                 GITHUB_ACCOUNTS: github_accounts_problem}.get(kind)
         if kind is not None and (check is None or check(feed)):
             print(f"[fetch] feed {feed['id']}: " + ("unknown kind" if check is None else "bad configuration")
                   + ", not read")
@@ -990,8 +1072,8 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 if failures is not None:
                     failures[feed["id"]] = why
                 continue
-        elif kind == HF_MODELS:
-            entries = read_hf_models(feed)
+        elif kind in (HF_MODELS, GITHUB_ACCOUNTS):
+            entries = read_hf_models(feed) if kind == HF_MODELS else read_github_accounts(feed, config)
             if entries is None:
                 failed.append(feed["id"])
                 if failures is not None:
@@ -1024,7 +1106,7 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 head = cut.rsplit(" ", 1)[0]
                 summary = (head if len(head) > limit // 2 else cut) + " …"
             lane: dict[str, Any] = {}
-            if kind == HF_MODELS:
+            if kind in (HF_MODELS, GITHUB_ACCOUNTS):
                 from .distill import classify  # distill imports this module
                 lane = {"lane": classify(f"{title}. {summary}", config)[0], "lane_locked": True}
             items.append(

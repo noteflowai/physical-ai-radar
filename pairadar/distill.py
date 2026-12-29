@@ -507,8 +507,8 @@ def select(
     kinds = {
         "official": lambda item: item.evidence == "O",
         "hot": lambda item: "trending" in item.signals and item.source_id != "arxiv",
-        # A new model of a listed organisation. It has no numbers or heat, so it would rank under every paper and post.
-        "model": lambda item: item.source_id == "hf-models",
+        # A new model or repository of a listed company. It has no numbers or heat, so it would rank under every paper and post.
+        "model": lambda item: item.source_id in ("hf-models", "github-accounts"),
         # An industry event (funding, M&A, listing, production milestone, policy) in a post. Papers are excluded.
         "event": is_event,
     }
