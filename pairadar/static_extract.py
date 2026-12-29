@@ -225,3 +225,69 @@ def page_problem(raw_html: str, markdown: str, title: str, mode: str, *, min_tex
     if expect_text and expect_text.lower() not in text.lower():
         return "marker-missing"
     return ""
+
+
+class _ArticleHead(html.parser.HTMLParser):
+    """The few things an article page says about itself: its meta tags, title, JSON-LD and the first <time> after <h1>."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.meta: dict[str, str] = {}
+        self.title = self.ld = self.time = ""
+        self._in = ""
+        self._seen_h1 = False
+
+    def handle_starttag(self, tag, attrs):
+        values = {key: value or "" for key, value in attrs}
+        if tag == "meta":
+            name = (values.get("property") or values.get("name") or values.get("itemprop") or "").lower()
+            if name and values.get("content"):
+                self.meta.setdefault(name, values["content"])
+        elif tag == "title":
+            self._in = "title"
+        elif tag == "script" and values.get("type", "").lower() == "application/ld+json":
+            self._in = "ld"
+        elif tag == "h1":
+            self._seen_h1 = True
+        elif tag == "time" and self._seen_h1 and not self.time:
+            self.time = values.get("datetime", "")
+
+    def handle_endtag(self, tag):
+        if tag in ("title", "script"):
+            self._in = ""
+
+    def handle_data(self, data):
+        if self._in == "title" and len(self.title) < 1000:
+            self.title += data
+        elif self._in == "ld" and len(self.ld) < 100_000:
+            self.ld += data
+
+
+def article_details(raw_html: str, site: str) -> tuple[str, str, str]:
+    """(title, day, description) as the article page states them; an empty string for what it does not state.
+
+    The title is `og:title`, else `<title>`, without a trailing "| Site" part that names `site`. The day is taken only
+    from `article:published_time`, `datePublished` (meta or JSON-LD) or the first `<time datetime>` after the heading.
+    """
+    head = _ArticleHead()
+    try:
+        head.feed(raw_html)
+        head.close()
+    except Exception:  # noqa: BLE001 -- a page the parser cannot take states nothing
+        return "", "", ""
+    title = " ".join((head.meta.get("og:title") or head.title).split())
+    parts = re.split(r"\s+[|\u2013\u2014-]\s+", title)
+    first = re.sub(r"\W+", "", site.split()[0]).lower() if site.split() else ""
+    for part in parts[1:]:
+        if first and first in re.sub(r"\W+", "", part).lower():
+            title = title[:title.index(part)].rstrip(" |\u2013\u2014-")
+            break
+    stated = re.search(r'"datePublished"\s*:\s*"([^"]+)"', head.ld)
+    day = ""
+    for value in (head.meta.get("article:published_time"), head.meta.get("datepublished"),
+                  stated.group(1) if stated else "", head.time):
+        match = re.match(r"\s*(\d{4}-\d{2}-\d{2})", value or "")
+        if match:
+            day = match.group(1)
+            break
+    return title, day, " ".join((head.meta.get("og:description") or head.meta.get("description") or "").split())
