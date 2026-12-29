@@ -21,6 +21,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **arXiv lookback 4 -> 7 days.** After a holiday pause arXiv releases papers submitted days earlier. On 2026-12-29 no arXiv
+  paper was picked, and 40 `cs.RO` papers of 12-25 would have fallen outside the next day's window.
 - **Feature night: two defects behind repeated retries.** Robot Reel's test image lacked the `lerobot` extra, so new
   LeRobot tests were skipped, "passed" on the old code and used up nine attempts. In planning, older source excerpts filled
   the 45,000-byte budget and every newly requested range was cut to 1,000 bytes; the plan's own reads now come first.

@@ -46,8 +46,8 @@
     "evidence": "R",
     "weight": 1.0,
     "max_results": 120,
-    "lookback_days": 4,
-    "lookback_note": "the API dates a paper by its first submission; Monday's announcement carries papers submitted from Thursday 18:00 UTC, so a three-day lookback missed them",
+    "lookback_days": 7,
+    "lookback_note": "the API dates a paper by its first submission; Monday's announcement carries papers submitted from Thursday 18:00 UTC, so a three-day lookback missed them. A holiday pause releases older papers later: on 2026-12-29 the 12-25 batch appeared after the run and a four-day window would have dropped it the next day, so seven days; repeat_days keeps a paper from being picked twice",
     "queries": [
       "cat:cs.RO AND (abs:\"vision-language-action\" OR abs:\"world model\" OR abs:\"foundation model\")",
       "cat:cs.RO AND (abs:\"sim-to-real\" OR abs:\"real-to-sim\" OR abs:\"policy evaluation\")",
