@@ -1,0 +1,23 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-29",
+  "generated": "2026-12-29 15:31 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-sonnet-5.6",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026": {
+      "zh": "做年度复盘时，可以把这份媒体的阅读量榜单当作线索清单，回查并购和人形机器人进展的原始来源；阅读热度本身不宜作为选型或路线决策的依据。",
+      "en": "Use this outlet's most-read roundup as a lead list for year-end review, tracing its acquisition and humanoid stories to primary sources; readership alone should not drive supplier or roadmap decisions.",
+      "ja": "年末の振り返りでは、この閲読数ランキングを手がかりに買収やヒューマノイド進展の一次情報をたどるとよい。読まれた量だけで調達先や開発計画を決めるのは避けたい。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-sonnet-5.6",
+    "verdict": "APPROVE"
+  }
+}

@@ -72,7 +72,7 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 
 <details><summary><b>重要な理由</b> · 01–01</summary>
 
-1. **10 most popular robotics stories of 2026** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+1. **10 most popular robotics stories of 2026** — `AI 下書き` 年末の振り返りでは、この閲読数ランキングを手がかりに買収やヒューマノイド進展の一次情報をたどるとよい。読まれた量だけで調達先や開発計画を決めるのは避けたい。
 
 </details>
 

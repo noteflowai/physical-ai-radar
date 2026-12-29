@@ -72,7 +72,7 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–01</summary>
 
-1. **10 most popular robotics stories of 2026** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+1. **10 most popular robotics stories of 2026** — `AI draft` Use this outlet's most-read roundup as a lead list for year-end review, tracing its acquisition and humanoid stories to primary sources; readership alone should not drive supplier or roadmap decisions.
 
 </details>
 
