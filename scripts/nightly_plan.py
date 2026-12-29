@@ -24,7 +24,7 @@ def steps(root, state, day):
 
 
 def environment(day):
-    return {**os.environ, "RADAR_RUN_DAY": day, "RADAR_LOCK_HELD": "1", "RADAR_IN_BATCH": "1",
+    return {**os.environ, "RADAR_RUN_DAY": day, "RADAR_LOCK_HELD": "1",
             "GIT_TERMINAL_PROMPT": "0", "GH_PROMPT_DISABLED": "1", "PIP_NO_INPUT": "1"}
 
 
