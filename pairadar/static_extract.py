@@ -264,6 +264,29 @@ class _ArticleHead(html.parser.HTMLParser):
             self.ld += data
 
 
+def _without_site(title: str, site: str) -> str:
+    """`title` without its trailing "| Site" part.
+
+    Only the end is ever cut, so a headline that names the company stays whole: the last part when it is the site's
+    name, else the part before it when that begins with the name and has at most three words (a name before a tagline).
+    """
+    def bare(text: str) -> str:
+        return re.sub(r"[\W_]+", "", text).lower()
+
+    words = [w for w in site.split() if w.lower() not in ("blog", "news", "press")]
+    name = bare(" ".join(words))
+    gaps = list(re.finditer(r"\s+[|\u2013\u2014-]\s+", title))
+    if not name or not gaps:
+        return title
+    if bare(title[gaps[-1].end():]) in (name, bare(words[0])):      # "| Agility" for "Agility Robotics Press"
+        return title[:gaps[-1].start()]
+    if len(gaps) > 1:
+        part = title[gaps[-2].end():gaps[-1].start()]
+        if bare(part).startswith(name) and len(part.split()) <= 3:
+            return title[:gaps[-2].start()]
+    return title
+
+
 def article_details(raw_html: str, site: str) -> tuple[str, str, str]:
     """(title, day, description) as the article page states them; an empty string for what it does not state.
 
@@ -277,14 +300,7 @@ def article_details(raw_html: str, site: str) -> tuple[str, str, str]:
     except Exception:  # noqa: BLE001 -- a page the parser cannot take states nothing
         return "", "", ""
     title = " ".join((head.meta.get("og:title") or head.title).split())
-    first = re.sub(r"\W+", "", site.split()[0]).lower() if site.split() else ""
-    # Cut at the first separator whose following part names the site; the words before it are never searched, so a
-    # headline that begins with the company's name stays whole.
-    for separator in re.finditer(r"\s+[|\u2013\u2014-]\s+", title):
-        part = re.split(r"\s+[|\u2013\u2014-]\s+", title[separator.end():])[0]
-        if first and first in re.sub(r"\W+", "", part).lower():
-            title = title[:separator.start()]
-            break
+    title = _without_site(title, site)
     stated = re.search(r'"datePublished"\s*:\s*"([^"]+)"', head.ld)
     day = ""
     for value in (head.meta.get("article:published_time"), head.meta.get("datepublished"),

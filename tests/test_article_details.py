@@ -28,6 +28,18 @@ class ArticleDetails(unittest.TestCase):
             '<meta property="og:title" content="A"><meta name="description" content="Dec 16, 2026">', "Acme")[1:],
             ("2026-12-16", ""))
 
+    def test_only_the_site_name_at_the_end_is_cut(self):
+        for title, site, want in (
+                ("Marble - a world model you can walk in | World Labs", "World Labs Blog",
+                 "Marble - a world model you can walk in"),
+                ("Warehouse robots - how Amazon plans paths - Amazon Science", "Amazon Science",
+                 "Warehouse robots - how Amazon plans paths"),
+                ("Memo learns laundry - a Sunday chore | Sunday", "Sunday Blog", "Memo learns laundry - a Sunday chore"),
+                ("ACT-2 Preview | Sunday Robotics | The helpful robotics company", "Sunday Blog", "ACT-2 Preview"),
+                ("Agility ships | Agility", "Agility Robotics Press", "Agility ships")):
+            with self.subTest(title):
+                self.assertEqual(static_extract._without_site(title, site), want)
+
     def test_undated_is_marked_old_and_unreadable_are_left_out(self):
         pages = {"1": DATED, "2": PAGE % "", "3": OLD}
 
