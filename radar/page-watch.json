@@ -63,7 +63,7 @@
         {
           "url": "https://www.unitree.com/news/50",
           "first_seen": "2026-12-10",
-          "offered": "2026-12-29"
+          "offered": "2026-12-30"
         },
         {
           "url": "https://www.unitree.com/news/44",
@@ -127,7 +127,7 @@
         {
           "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
           "first_seen": "2026-12-23",
-          "offered": "2026-12-29"
+          "offered": "2026-12-30"
         },
         {
           "url": "https://www.figure.ai/news/f-02-decommission",
@@ -239,9 +239,9 @@
       "link_count": 21
     },
     "1x": {
-      "digest": "8dc54a048bdabc904aa7066d1e823128d4ec791da1a31d12a81b78a3870db347",
+      "digest": "2dc7718a1f532303bf84d4577bcb5c19bae2d838b8798c4934e246d3d56fdfa5",
       "since": "2026-11-15",
-      "changed": "2026-11-19",
+      "changed": "2026-12-30",
       "links": [
         {
           "url": "https://www.1x.tech/discover/category/stories",
@@ -264,17 +264,17 @@
           "seeded": true
         },
         {
+          "url": "https://www.1x.tech/discover/1x-2026-update",
+          "first_seen": "2026-12-30",
+          "offered": "2026-12-30"
+        },
+        {
+          "url": "https://www.1x.tech/discover/1x-delivery-update",
+          "first_seen": "2026-12-30",
+          "offered": "2026-12-30"
+        },
+        {
           "url": "https://www.1x.tech/discover/neos-hands",
-          "first_seen": "2026-11-15",
-          "seeded": true
-        },
-        {
-          "url": "https://www.1x.tech/discover/bill-nash-cfo",
-          "first_seen": "2026-11-15",
-          "seeded": true
-        },
-        {
-          "url": "https://www.1x.tech/discover/1x-world-model-lab",
           "first_seen": "2026-11-15",
           "seeded": true
         },
@@ -294,6 +294,31 @@
           "seeded": true
         },
         {
+          "url": "https://www.1x.tech/discover/1x-world-model-lab",
+          "first_seen": "2026-11-15",
+          "seeded": true
+        },
+        {
+          "url": "https://www.1x.tech/discover/bill-nash-cfo",
+          "first_seen": "2026-11-15",
+          "seeded": true
+        },
+        {
+          "url": "https://www.1x.tech/discover/neo-factory",
+          "first_seen": "2026-11-15",
+          "seeded": true
+        },
+        {
+          "url": "https://www.1x.tech/discover/amy-lentz-svp-people",
+          "first_seen": "2026-11-15",
+          "seeded": true
+        },
+        {
+          "url": "https://www.1x.tech/discover/vikram-vp-operations",
+          "first_seen": "2026-11-19",
+          "offered": "2026-12-19"
+        },
+        {
           "url": "https://www.1x.tech/discover/1x-ceo-bernt-bornich-on-the-venture-europe-podcast",
           "first_seen": "2026-11-15",
           "seeded": true
@@ -304,21 +329,6 @@
           "seeded": true
         },
         {
-          "url": "https://www.1x.tech/discover/amy-lentz-svp-people",
-          "first_seen": "2026-11-15",
-          "seeded": true
-        },
-        {
-          "url": "https://www.1x.tech/discover/neo-factory",
-          "first_seen": "2026-11-15",
-          "seeded": true
-        },
-        {
-          "url": "https://www.1x.tech/discover/vikram-vp-operations",
-          "first_seen": "2026-11-19",
-          "offered": "2026-12-19"
-        },
-        {
           "url": "https://www.1x.tech/discover/tom-sanocki-vp-engineering",
           "first_seen": "2026-11-15",
           "seeded": true
@@ -326,6 +336,1013 @@
       ],
       "extractor": "static-1",
       "link_count": 15
+    },
+    "field-ai": {
+      "digest": "6272b5b0af8faba50801abe692bcdc56ea58e1c359c0289594891cfd011e8f61",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.fieldai.com/news/kajima-full-scale-deployment-of-robots-with-general-purpose-autonomy-software-on-construction-sites",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/disney-accelerators-2026-demo-day-explores-new-frontiers-in-storytelling-robotics-and-guest-experiences",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/htx-opens-singapores-home-team-humanoid-robotics-centre-with-fieldai-as-a-partner",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/bechtel-features-fieldai-robots-on-site-in-a-bloomberg-tv-segment",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/caterpillar-and-fieldai-advance-ai-powered-industrial-innovation",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/robot-com-unveils-r-dog-and-expands-its-fieldai-collaboration",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/mclaren-construction-to-deploy-autonomous-robots-at-scale-with-fieldai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/dr-sebastian-scherer-on-joining-fieldai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/innovo-and-fieldai-bring-general-purpose-robots-to-the-middle-east",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/robot-com-launches-r-noid-with-fieldai-autonomy",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/fieldai-selected-to-research-test-and-deploy-physical-ai-in-singapores-punggol-digital-district",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/bringing-general-purpose-robots-to-every-construction-site-inside-big-d-constructions-expansion-with-fieldai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/fieldai-wins-2026-security-industry-association-sia-new-products-and-solutions-award",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/fast-company-names-fieldai-one-of-the-most-innovative-ai-companies-of-2026",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/fieldai-and-nvidia-omniverse-building-the-next-generation-of-industrial-ai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/fieldai-accelerates-industrial-customers-adoption-of-ai-in-collaboration-with-nvidia",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/boston-dynamics-and-fieldai-partner-to-bring-robots-into-uncharted-and-dynamic-environments",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/fieldai-becomes-the-inaugural-corporate-tenant-at-cmus-robotics-innovation-center",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/certis-and-fieldai-form-strategic-partnership-to-deploy-autonomous-robotics-in-real-world-security-operations",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/how-fieldai-and-boston-dynamics-made-robot-autonomy-practical-on-construction-sites",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/delivering-joy-with-robots-one-package-at-a-time",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/unlocking-efficiency-through-robotic-ai-with-dpr-construction",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/fieldai-announces-over-400m-in-funds-raised-to-advance-embodied-ai-at-scale",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/field-ai-research-institute-is-leveraging-nvidia-omniverse-platform",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/field-ai-nvidia-partnership",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/field-ai-named-by-the-generalist-as-one-of-its-future-50-startups-to-watch",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/how-field-ai-is-conquering-unstructured-autonomy",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.fieldai.com/news/some-robots-dont-just-need-great-bodies-they-need-great-brains-too---bill-gates-on-field-ai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 28
+    },
+    "boston-dynamics": {
+      "digest": "cf5154b13c1da5612c97af9e8ce49ea22170336d900f76f707e5ce4d5073d995",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/atlas-evolution-from-research-robot-to-industrial-humanoid/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/retrospective-on-boston-dynamics-spot-robot-uses/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/introducing-visual-vibration-inspection/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/50-million-boxes-unloaded-and-counting/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/breaking-down-data-silos-in-the-physical-world/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/atlas-on-a-roll/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/spot-to-the-rescue/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/robot-hands-for-modern-ai-and-real-work/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/ask-a-roboticist-meet-diane/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/boston-dynamics-joins-dow-skillbridge-program/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://bostondynamics.com/blog/the-missing-piece-of-your-ai-stack/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 12
+    },
+    "skild": {
+      "digest": "b987b8e61ba6793e694569101b608590746d720cce8f2e2011dca14dfd673bd0",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.skild.ai/blogs/steel",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/loops-of-steel",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/self-improvement-physical-world",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/openshell",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/physical-self-play",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/skild-crosses-100m-arr",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/s1",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/skild-zebra",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/reindustrial-revolution",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/bengaluru",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/series-c",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/learning-by-watching",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/omni-bodied",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/one-policy-all-scenarios",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/building-the-general-purpose-robotic-brain",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.skild.ai/blogs/announcing-our-300m-series-a",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 16
+    },
+    "eth-rsl": {
+      "digest": "30d6950496fc8eb16e456b4530b8ea33a8aef051a9d3b946674cb8adcbd32463",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://rsl.ethz.ch/the-lab/news/2026/12/christmas-at-the-robotic-systems-lab.html",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://rsl.ethz.ch/the-lab/news/2026/12/test-weihnachten.html",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://rsl.ethz.ch/the-lab/news/2026/11/open-lab-day-2026.html",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://rsl.ethz.ch/the-lab/news/2026/10/test.html",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://rsl.ethz.ch/the-lab/news/2026/09/european-ai-powered-robotics-takes-centre-stage-at-the-european-parliament-eurobin.html",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 5
+    },
+    "amazon-science": {
+      "digest": "817068dc294eab21bcceb000374ed0ade3a735471283e62cebfaf7ead87de8bd",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.amazon.science/blog/top-publications-2026",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/top-10-blog-posts-of-2026",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/personalizing-seller-forum-discussions-for-over-a-million-sellers-across-five-stores",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/proving-the-robustness-of-aws-auroras-data-distribution-protocol-in-lean-4",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/formally-verifying-authorization-decisions-with-verus",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/aws-trainium4-delivers-the-full-value-of-4-bit-ai-with-almost-nothing-wasted",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/toward-sample-efficient-agentic-post-training",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.amazon.science/blog/lazy-gas-hot-gas-and-a-thousand-robots",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 13
+    },
+    "agile-robots": {
+      "digest": "b6e570f9418fa093ef72bb0873b702fc451f09ac503159ad4eb9f671ad280a70",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/ai-ran-the-brain/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/halos-a-humanoid-a-crate-and-a-colleague/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/from-simulation-to-physical-validation-delmia/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/agile-robots-and-audi-to-transform-automotive-logistics/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/agile-robots-launches-agile-one-sn/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/agile-robots-and-hitachi-partner-on-physical-ai-for-manufacturing/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/from-lab-to-line-six-months-to-a-humanoid-factory/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agile-robots.com/en/news/detail/agile-robots-se-grows-in-india-with-investment-in-xng-automation/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 9
+    },
+    "sunday": {
+      "digest": "3295f7e82ae051184508189ab7dae6e4319fd3920e64efc02b1bf86954d59b96",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.sunday.ai/blog/beta",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.sunday.ai/blog/act-2-preview",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.sunday.ai/blog/no-robot-data",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.sunday.ai/blog/series-b",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 4
+    },
+    "agibot": {
+      "digest": "d5798a1a7cf47cf3901eaae47851a6db7addd5ff0ec5705886ec3dbefa7a8602",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-and-chimelong-launch-daily-parade-with-a-aifkbh",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-showcases-practical-robotics-applications-4rot4v",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-expands-real-world-robotics-applications-50gg57",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-retains-global-lead-in-humanoid-robot-shi-8ud31f",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-signs-agreements-with-macao-and-hengqin-a-au2n43",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-among-leading-contenders-in-goldman-sachs-tm7t05",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 7
+    },
+    "flexion": {
+      "digest": "94cfb2d1023d44adb49ee2dc58cf55b648572c60df4b3d4769895ec5a3f88487",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://flexion.ai/news/niantic-spatial-flexion-and-nvidia-closing-the-sim2real-gap-for-humanoids",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://flexion.ai/news/flexion-reflect-v1.0",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://flexion.ai/news/flexion-reflect-v0-towards-generalizable-robot-autonomy",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://flexion.ai/news/flexion-raises-50m-to-build-the-brain-of-humanoid-robots-at-scale",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://flexion.ai/news/the-hard-part-of-robotics-is-robotics",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 6
+    },
+    "world-labs": {
+      "digest": "26abbcc1c639451408956889f2a9d659dab983653e2f08065958646f9f4d5897",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://worldlabs.ai/blog/martel",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/atlas-paper",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/atlas-realtime",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/amd-announcement",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/atlas",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/real-to-sim-to-real",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/taxonomy-of-world-models",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/spark-2.0",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/3d-as-code",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/announcing-the-world-api",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/marble-world-model",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/rtfm",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/bigger-better-worlds",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/generating-worlds",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/scenix",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://worldlabs.ai/blog/funding-2026",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 16
+    },
+    "intrinsic": {
+      "digest": "ddd6783077d5e2fb7fcc0c8fbfe515cc87d8102cd1304893363356c90e58b898",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/introducing-intrinsic-core",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/ai-for-industry-challenge",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/unlocking-the-value-of-physical-ai-for-manufacturing",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/accelerating-physical-ai-fanuc-integrates-with-intrinsic-and-flowstate",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/intrinsic-joins-google-to-accelerate-physical-ai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/foxconn-and-intrinsic-launch-joint-venture-to-build-the-ai-factory-of-the-future",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/enabling-the-next-generation-developer-ecosystem-for-intelligent-robotics",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/specialized-ai-for-scalable-and-adaptive-multi-robot-orchestration",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/accelerating-advances-in-ai-driven-perception-to-unlock-new-value-for-industry",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/unveiling-next-generation-solutions-built-with-intrinsic",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/intrinsic-and-trinity-robotics-automation-are-collaborating-on-intelligent-cnc-machine-tending-solutions",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/intrinsic-and-nvidia-deepen-platform-integrations-for-intelligent-robotics",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/categories/flowstate",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/categories/partners",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/building-stronger-connections-between-intrinsic-and-ros",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/intrinsic-at-hannover-messe-2025",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/intrinsic-at-nvidia-gtc-2025",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/developing-an-ecosystem-for-ai-based-robotics",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/building-a-backbone-for-a-scalable-way-to-roll-out-robotics-software",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/a-generalizable-al-enabled-3d-vision-system-for-industrial-robotics",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/trumpf-intrinsic-ai-enabled-robotics-for-the-machine-tool-industry",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/a-first-look-at-supporting-ros-within-the-intrinsic-platform",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/advancing-real-world-robotics-through-simulation-with-gazebo-ionic",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/showcasing-ai-enabled-robotics-solutions-for-machine-tending",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/welcoming-jazzy-jalisco-as-the-latest-ros-2-release",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/unlocking-new-value-in-industrial-automation-with-ai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/supporting-the-open-source-robotics-alliance",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/taking-steps-toward-seamless-robotic-compatibility",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/building-openness-into-industrial-robotics",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/learning-with-flowstate-beta-testers",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/going-behind-the-scenes-to-build-with-comau",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/celebrating-iron-irwini",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/introducing-intrinsic-flowstate",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/building-opportunities-for-the-worlds-robotics-developers",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/new-chapter-for-intrinsic",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/mission-momentum",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.intrinsic.ai/blog/posts/introducing-intrinsic",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 37
+    },
+    "agility": {
+      "digest": "a1054271ab0448cdc4530e4a9e23a550aa1a8b2ae8bf8edd8940aa93cc745516",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agilityrobotics.com/content/asylon-robotics-wins-multi-million-dollar-u-s-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-evolves-executive-leadership-team-to-support-next-phase-of-growth-as-a-public-company",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-files-customary-registration-statements-following-completion-of-business-combination",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agilityrobotics.com/content/agility-becomes-first-u-s-publicly-listed-pure-play-humanoid-robotics-company-begins-trading-today-on-nasdaq-as-aglt",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-and-churchill-capital-corp-xi-complete-business-combination",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://www.agilityrobotics.com/content/churchill-capital-corp-xi-shareholders-approve-business-combination-with-agility-robotics",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 8
+    },
+    "humanoid": {
+      "digest": "d261d6606064556d722ac35ebafeaed4248094cd0057f027c6c7c739e21b7bc3",
+      "since": "2026-12-30",
+      "changed": "2026-12-30",
+      "links": [
+        {
+          "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/hmnd-01-alpha-bipedal/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/technology/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/team/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/careers/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/one-year-of-alpha-humanoid-shares-the-story-behind-its-first-generation-of-wheeled-robots-in-a-new-video/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/humanoid-expands-collaboration-with-nvidia-to-power-its-next-generation-of-humanoid-robots/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/humanoid-raises-152-million-at-1-35-billion-post-money-valuation-becoming-europes-first-pure-play-humanoid-robotics-unicorn/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/kinetiq-ascend-toward-100-reliable-manipulation-and-superhuman-speed/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/humanoid-secures-partnership-with-bosch-following-a-successful-poc/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/humanoid-secures-landmark-deal-with-schaeffler-to-deploy-thousands-of-humanoid-robots/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/siemens-and-humanoid-bring-physical-ai-to-the-factory-floor-deploying-humanoids-in-industrial-operations-with-nvidia/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/hmnd-01-alpha-goes-to-work-humanoid-completes-automotive-manufacturing-logistics-poc-with-sap-and-martur-fompak/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/humanoid-brings-voice-controlled-robotic-fulfillment-powered-by-kinetiqto-life-at-nvidia-gtc/",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/wp-content/uploads/2025/09/Press-kit-2.zip",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        },
+        {
+          "url": "https://thehumanoid.ai/privacy-policy",
+          "first_seen": "2026-12-30",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 17
     }
   }
 }

@@ -2,28 +2,28 @@
   "schema": "pairadar-heat-1",
   "stars": {
     "google-deepmind/mujoco": {
-      "count": 19364,
-      "date": "2026-12-29",
-      "prev_count": 19330,
-      "prev_date": "2026-12-28"
+      "count": 19420,
+      "date": "2026-12-30",
+      "prev_count": 19364,
+      "prev_date": "2026-12-29"
     },
     "huggingface/lerobot": {
-      "count": 29768,
-      "date": "2026-12-29",
-      "prev_count": 29733,
-      "prev_date": "2026-12-28"
+      "count": 29788,
+      "date": "2026-12-30",
+      "prev_count": 29768,
+      "prev_date": "2026-12-29"
     },
     "isaac-sim/isaaclab": {
-      "count": 8986,
-      "date": "2026-12-29",
-      "prev_count": 8975,
-      "prev_date": "2026-12-28"
+      "count": 8999,
+      "date": "2026-12-30",
+      "prev_count": 8986,
+      "prev_date": "2026-12-29"
     },
     "physical-intelligence/openpi": {
-      "count": 15112,
-      "date": "2026-12-29",
-      "prev_count": 15109,
-      "prev_date": "2026-12-28"
+      "count": 15122,
+      "date": "2026-12-30",
+      "prev_count": 15112,
+      "prev_date": "2026-12-29"
     }
   }
 }

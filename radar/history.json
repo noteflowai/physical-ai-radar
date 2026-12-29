@@ -1632,13 +1632,6 @@
       "date": "2026-11-29",
       "count": 5,
       "lanes": 4,
-      "urls": [
-        "https://arxiv.org/abs/2611.34538",
-        "https://arxiv.org/abs/2611.34287",
-        "https://arxiv.org/abs/2611.34655",
-        "https://arxiv.org/abs/2611.33579",
-        "https://www.tri.global/research/fastmap-revisiting-dense-and-scalable-structure-motion"
-      ],
       "failed": [],
       "failed_reasons": {},
       "fallback": [],
@@ -3763,6 +3756,119 @@
           "simeval": 0,
           "edge": 0,
           "safety": 0,
+          "systems": 0,
+          "hardware": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "count": 8,
+      "lanes": 6,
+      "urls": [
+        "https://arxiv.org/abs/2612.41881",
+        "https://arxiv.org/abs/2612.45040",
+        "https://arxiv.org/abs/2612.42549",
+        "https://www.1x.tech/discover/1x-delivery-update",
+        "https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont",
+        "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop",
+        "https://huggingface.co/dexmal/dm1-flash",
+        "https://doi.org/10.1126/scirobotics.aeh6743"
+      ],
+      "picks": [
+        {
+          "source": "arxiv",
+          "evidence": "R",
+          "lane": "simeval"
+        },
+        {
+          "source": "arxiv",
+          "evidence": "R",
+          "lane": "simeval"
+        },
+        {
+          "source": "arxiv",
+          "evidence": "R",
+          "lane": "edge"
+        },
+        {
+          "source": "1x",
+          "evidence": "O",
+          "lane": "hardware"
+        },
+        {
+          "source": "aws-physical-ai",
+          "evidence": "O",
+          "lane": "safety"
+        },
+        {
+          "source": "github-accounts",
+          "evidence": "O",
+          "lane": "data"
+        },
+        {
+          "source": "hf-models",
+          "evidence": "O",
+          "lane": "foundation"
+        },
+        {
+          "source": "science-robotics",
+          "evidence": "R",
+          "lane": "edge"
+        }
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [
+        "leiphone"
+      ],
+      "robots_reasons": {
+        "leiphone": "forbidden"
+      },
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 3,
+        "max_arxiv": 3,
+        "reserved": {
+          "official": "1x:e2cdc75bba87",
+          "hot": null,
+          "event": null,
+          "event#2": null,
+          "model": "github-accounts:bfe85284d760"
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "hot"
+        ]
+      },
+      "pool": {
+        "live": 302,
+        "eligible": 110,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 8,
+          "data": 12,
+          "training": 12,
+          "simeval": 40,
+          "edge": 15,
+          "safety": 5,
+          "systems": 5,
+          "hardware": 13
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 1,
+          "training": 0,
+          "simeval": 2,
+          "edge": 2,
+          "safety": 1,
           "systems": 0,
           "hardware": 1
         }

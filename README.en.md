@@ -60,23 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2026-12-29
+### Today's radar · 2026-12-30
 
-`Generated: 2026-12-28 23:40 UTC` ｜ `Window: papers 2026-12-25 → 2026-12-29 · posts 2026-11-29 → 2026-12-29 · no repeats within 30 days (UTC)`
+`Generated: 2026-12-29 23:40 UTC` ｜ `Window: papers 2026-12-23 → 2026-12-30 · posts 2026-11-30 → 2026-12-30 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🟡&nbsp;`M` | **[10 most popular robotics stories of 2026](https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/)**<br><sub>Embodiment & supply chain · The Robot Report · 2026‑12‑28</sub> |
+| 01<br>🔵&nbsp;`R` | **[Scaling Physical Intelligence through Verifiable Experience](https://arxiv.org/abs/2612.41881)**<br>`100.0%`&nbsp; `87.7%`&nbsp; `87.6%`<br><sub>Simulation & evaluation · arXiv 2612.41881 · 2026‑12‑25</sub> |
+| 02<br>🔵&nbsp;`R` | **[AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control](https://arxiv.org/abs/2612.45040)**<br>`93.2%`&nbsp; `64.7%`&nbsp; `46.8%`<br><sub>Simulation & evaluation · arXiv 2612.45040 · 2026‑12‑28</sub> |
+| 03<br>🔵&nbsp;`R` | **[Bringing $π\_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation](https://arxiv.org/abs/2612.42549)**<br>`60 Hz`&nbsp; `9.64 ms`&nbsp; `25.2 ms`<br><sub>Edge & real-time · arXiv 2612.42549 · 2026‑12‑26</sub> |
+| 04<br>🟢&nbsp;`O` | **[1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X team. Developers follow starting 2027, then everyone.DEC 29 '261X](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>Embodiment & supply chain · 1X Discover · 2026‑12‑30</sub> |
+| 05<br>🟢&nbsp;`O` | **[When Robot Capabilities Change but Permissions Don’t](https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont/)**<br><sub>Safety, permissions & compliance · AWS Physical AI Blog · 2026‑12‑08</sub> |
+| 06<br>🟢&nbsp;`O` | **[unitreerobotics repository on GitHub: unitree\_dex5s\_vision\_teleop](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)**<br><sub>Data engine · GitHub official accounts · 2026‑12‑25</sub> |
+| 07<br>🟢&nbsp;`O` | **[Dexmal model on Hugging Face: DM1-Flash](https://huggingface.co/Dexmal/DM1-Flash)**<br><sub>Foundation models · Hugging Face official models · 2026‑12‑25</sub> |
+| 08<br>🔵&nbsp;`R` | **[Beyond single metrics: Toward multidimensional mobility in wearable robotics](https://doi.org/10.1126/scirobotics.aeh6743)**<br><sub>Edge & real-time · Science Robotics · 2026‑12‑02</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
-<details><summary><b>Why it matters</b> · 01–01</summary>
+<details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **10 most popular robotics stories of 2026** — `AI draft` Use this outlet's most-read roundup as a lead list for year-end review, tracing its acquisition and humanoid stories to primary sources; readership alone should not drive supplier or roadmap decisions.
+1. **Scaling Physical Intelligence through Verifiable Experience** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+2. **AlphaBrain 2.0** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
+3. **Bringing $π\_{0.5}$ to 60 Hz** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
+4. **1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X…** — First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.
+5. **When Robot Capabilities Change but Permissions Don’t** — First-party release; the text gives no figures. Watch what it changes for certification and deployment approval.
+6. **unitreerobotics repository on GitHub** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+7. **Dexmal model on Hugging Face** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+8. **Beyond single metrics** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether the speed-up holds on the target hardware at control rate.
 
 </details>
 
-**[Today's radar ›](radar/daily/2026-12-29.en.md)** · [Weekly roundup ›](radar/weekly/2026-W53.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2026-12-30.en.md)** · [Weekly roundup ›](radar/weekly/2026-W53.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">
