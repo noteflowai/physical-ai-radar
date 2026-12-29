@@ -62,6 +62,13 @@ class HuggingFaceModels(unittest.TestCase):
         picked = [i.source_id for i in select(pool, limit=8, max_arxiv=4, reserve=["model"])]
         self.assertEqual([picked.count(s) for s in ("arxiv", "blog", "hf-models")], [3, 4, 1])
 
+    def test_an_old_model_does_not_take_the_reserved_slot(self):
+        old = Item(id="m", title="m words", url="https://example.org/m", publisher="x", source_id="hf-models",
+                   evidence="O", published="2026-12-01", lane="m", lane_locked=True, score=1.0)
+        report: dict = {}
+        select([old], limit=8, reserve=["model"], report=report, model_since="2026-12-23")
+        self.assertIsNone(report["reserved"]["model"])
+
     def test_a_configuration_that_names_no_organisation_is_refused(self):
         self.assertEqual(fetch.hf_config_problem({"url": "https://huggingface.co/api/models", "authors": []}),
                          "bad-config")

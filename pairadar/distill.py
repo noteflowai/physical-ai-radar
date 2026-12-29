@@ -426,6 +426,7 @@ def select(
     report: dict[str, Any] | None = None,
     event_min_score: float | None = None,
     source_max: dict[str, int] | None = None,
+    model_since: str | None = None,
 ) -> list[Item]:
     """Pick the daily shortlist, capping each lane so one topic cannot dominate.
 
@@ -508,7 +509,8 @@ def select(
         "official": lambda item: item.evidence == "O",
         "hot": lambda item: "trending" in item.signals and item.source_id != "arxiv",
         # A new model or repository of a listed company. It has no numbers or heat, so it would rank under every paper and post.
-        "model": lambda item: item.source_id in ("hf-models", "github-accounts"),
+        "model": lambda item: (item.source_id in ("hf-models", "github-accounts")
+                               and (model_since is None or item.published >= model_since)),
         # An industry event (funding, M&A, listing, production milestone, policy) in a post. Papers are excluded.
         "event": is_event,
     }
