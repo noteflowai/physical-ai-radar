@@ -3,22 +3,6 @@
 Versions cover the pipeline in `pairadar/` and the published formats. The daily
 radar content itself is dated, not versioned.
 
-## 1.4.1 — 2026-10-04
-
-- fix: label README baseline fallback on days with no live picks. On a day with no live picks, the README radar block (ZH/EN/JA) now matches the daily page. Under the day's heading and generated/window line it shows the localized no-items sentence as a quote, followed by a bold baseline label, and then the curated baseline table, reasons and links as before. Previously these baseline entries appeared under today's heading with ranks, with no explanation. When there are no picks and no baseline, the block shows the no-items line and an empty table header without raising. Days with picks render exactly as before. docs/METHODOLOGY.md section 3 describes the behavior. New tests in tests/test_feature_b41f745004f1.py cover all three cases in every language.
-
-## 1.4.0 — 2026-09-30
-
-- claim-audit worksheet for recently published numeric claims (RA-01). Adds python3 -m pairadar.claims, an offline, read-only command for the RA-01 review. It reads the published radar/feed.json store and prints a deterministic Markdown review sheet with one row per published figure. Each row has the day, evidence tag, figure, status, the quoted clause, a source link and an empty review cell. Statuses are quoted (found in the stored excerpt), title (found only in the title), no-excerpt (a baseline entry with no stored excerpt) and unlocated (not found in the stored title or truncated excerpt, so check the original source first). The reference day is the newest entry date, not the clock. The header gives the whole-window figure total, the rows shown and the skipped malformed entries. A whole-window status-count line always appears. When rows are capped, a truncation line says how many unlocated and no-excerpt figures are hidden and gives a --limit value that works. Text in cells is escaped for Markdown and table pipes. Store problems exit 2 with one 'claims: ' line and no traceback.
-
-## 1.3.0 — 2026-09-29
-
-- score keyword lane classification against a labeled shortlist. python3 -m pairadar.lanes now has a --labels PATH option that measures the keyword lane classifier against a hand-labeled file. For each entry it scores title + '. ' + summary with the same ranked_lanes/classify logic the pipeline uses. It applies the existing thin/ambiguous rules, which now live in a shared flag_reasons helper that inspect() also calls, so inspect() output is unchanged. It prints a JSON report with labels (the file's basename only), labeled, margin, agreement for all, confident and flagged entries (n, agree, rate; rate is null when n is 0) and the disagreements in input order. Each disagreement has id (null when absent), title, label, predicted, reasons, best and runner_up. A disagreement with reasons [] is a confident misfile that the flags missed. Invalid input exits 2 with one 'lanes: ' line on stderr and empty stdout. This covers an unreadable file, invalid JSON, no items list, a malformed entry (the index is named), a non-string id or summary, an unknown lane (the valid lanes are listed), and combining --labels with --latest or --fail-on-suspicious. Without --labels, the command behaves exactly as before. docs/METHODOLOGY.md section 9 documents the file format, the command and its limits.
-
-## 1.2.0 — 2026-09-27
-
-- report consecutive-failure streak and failing_since date for struggling sources in pairadar.health. Add a `streak(runs, reference, window, source)` helper returning `(streak_days, failing_since)`: the number of consecutive runs, counted backwards from the latest run with health inside the window, in which the source appears in `failed`, and the `date` of the oldest run in that streak. A run that lists the source under `fallback` or does not list it at all ends the streak. `report()` keeps every existing key and adds `streak_days` and `failing_since` to each entry of `struggling`. Because `struggling` already requires the source to have failed on the latest run, `streak_days` is always >= 1 there. The CLI (`python3 -m pairadar.health`) prints the enriched JSON; `--fail-on-struggling` semantics are unchanged. The module docstring and docs/automation.md gain one sentence explaining the two fields.
-
 ## Unreleased
 
 - **A Space publication read back as "differs" after Hugging Face began adding share tags** to the served page. The
@@ -262,6 +246,22 @@ radar content itself is dated, not versioned.
   `run-raised`); `firecrawl-unavailable` is given when the Firecrawl channel stopped. `python3 -m pairadar.health` lists every feed and `page_watch`
   entry whose `enabled` is present and not `true` under `switched_off` with its `disabled_reason`; such an entry is still never a
   failure. The coverage page that shows them is not part of this change.
+
+## 1.4.1 — 2026-10-04
+
+- fix: label README baseline fallback on days with no live picks. On a day with no live picks, the README radar block (ZH/EN/JA) now matches the daily page. Under the day's heading and generated/window line it shows the localized no-items sentence as a quote, followed by a bold baseline label, and then the curated baseline table, reasons and links as before. Previously these baseline entries appeared under today's heading with ranks, with no explanation. When there are no picks and no baseline, the block shows the no-items line and an empty table header without raising. Days with picks render exactly as before. docs/METHODOLOGY.md section 3 describes the behavior. New tests in tests/test_feature_b41f745004f1.py cover all three cases in every language.
+
+## 1.4.0 — 2026-09-30
+
+- claim-audit worksheet for recently published numeric claims (RA-01). Adds python3 -m pairadar.claims, an offline, read-only command for the RA-01 review. It reads the published radar/feed.json store and prints a deterministic Markdown review sheet with one row per published figure. Each row has the day, evidence tag, figure, status, the quoted clause, a source link and an empty review cell. Statuses are quoted (found in the stored excerpt), title (found only in the title), no-excerpt (a baseline entry with no stored excerpt) and unlocated (not found in the stored title or truncated excerpt, so check the original source first). The reference day is the newest entry date, not the clock. The header gives the whole-window figure total, the rows shown and the skipped malformed entries. A whole-window status-count line always appears. When rows are capped, a truncation line says how many unlocated and no-excerpt figures are hidden and gives a --limit value that works. Text in cells is escaped for Markdown and table pipes. Store problems exit 2 with one 'claims: ' line and no traceback.
+
+## 1.3.0 — 2026-09-29
+
+- score keyword lane classification against a labeled shortlist. python3 -m pairadar.lanes now has a --labels PATH option that measures the keyword lane classifier against a hand-labeled file. For each entry it scores title + '. ' + summary with the same ranked_lanes/classify logic the pipeline uses. It applies the existing thin/ambiguous rules, which now live in a shared flag_reasons helper that inspect() also calls, so inspect() output is unchanged. It prints a JSON report with labels (the file's basename only), labeled, margin, agreement for all, confident and flagged entries (n, agree, rate; rate is null when n is 0) and the disagreements in input order. Each disagreement has id (null when absent), title, label, predicted, reasons, best and runner_up. A disagreement with reasons [] is a confident misfile that the flags missed. Invalid input exits 2 with one 'lanes: ' line on stderr and empty stdout. This covers an unreadable file, invalid JSON, no items list, a malformed entry (the index is named), a non-string id or summary, an unknown lane (the valid lanes are listed), and combining --labels with --latest or --fail-on-suspicious. Without --labels, the command behaves exactly as before. docs/METHODOLOGY.md section 9 documents the file format, the command and its limits.
+
+## 1.2.0 — 2026-09-27
+
+- report consecutive-failure streak and failing_since date for struggling sources in pairadar.health. Add a `streak(runs, reference, window, source)` helper returning `(streak_days, failing_since)`: the number of consecutive runs, counted backwards from the latest run with health inside the window, in which the source appears in `failed`, and the `date` of the oldest run in that streak. A run that lists the source under `fallback` or does not list it at all ends the streak. `report()` keeps every existing key and adds `streak_days` and `failing_since` to each entry of `struggling`. Because `struggling` already requires the source to have failed on the latest run, `streak_days` is always >= 1 there. The CLI (`python3 -m pairadar.health`) prints the enriched JSON; `--fail-on-struggling` semantics are unchanged. The module docstring and docs/automation.md gain one sentence explaining the two fields.
 
 ## 1.1.0 — 2026-09-26
 
