@@ -283,6 +283,8 @@ def enrich(items: Iterable[Item], config: Config, reference: date) -> list[Item]
             lane, hits = item.lane, lane_hits(blob, config.lane(item.lane))
         else:
             lane, hits = classify(blob, config)
+            if not hits and official_robotics(item):
+                lane = "systems"
         item.lane = lane
         item.lane_hits = hits
         item.anchor_hits = anchor_hits(blob, config.taxonomy)
@@ -384,10 +386,17 @@ def same_story(first: frozenset[str], second: frozenset[str]) -> bool:
     return shared >= 3 and shared * 2 >= min(len(first), len(second))
 
 
+def official_robotics(item: Item) -> bool:
+    """A first-party post from a source that publishes only robotics."""
+    return item.evidence == "O" and item.topical and item.source_id != "arxiv"
+
+
 def qualifies(item: Item, min_score: float) -> bool:
     """The gates every pick must pass, whatever the caps say.
 
-    An item needs at least one lane keyword. Evidence and recency alone can clear
+    A first-party post of a robotics-only source (evidence `O`, topical) needs no lane keyword: it is filed under
+    systems (see `enrich`), so that a new official source is not silent for want of a word. Every other
+    item needs at least one. Evidence and recency alone can clear
     `min_score`, and without this gate an off-topic hit from the broad arXiv queries
     would be published under whichever lane the classifier fell back to -- labelled
     as if it belonged there.
@@ -400,7 +409,7 @@ def qualifies(item: Item, min_score: float) -> bool:
     """
     if item.lane_locked:
         return item.score >= min_score
-    if item.lane_hits < 1:
+    if item.lane_hits < 1 and not official_robotics(item):
         return False
     if not item.topical and item.anchor_hits < 1:
         return False
