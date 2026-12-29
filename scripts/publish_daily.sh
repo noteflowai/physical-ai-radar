@@ -93,7 +93,10 @@ if [ "$FORCE" = "0" ] && [ "$(published_day)" = "$DAY" ]; then
   exit 0
 fi
 log "generating the ${DAY} radar"
-python3 -m pairadar --limit "$LIMIT" --date "$DAY"
+# The candidates of this very run, for the shadow selection below; outside the repository, which is cleaned.
+POOL="${XDG_STATE_HOME:-$HOME/.local/state}/pairadar/shadow/pool.json"
+mkdir -p "$(dirname "$POOL")"
+RADAR_POOL_OUT="$POOL" python3 -m pairadar --limit "$LIMIT" --date "$DAY"
 # Mondays also refresh the list of hands-on questions; a source that does not answer never stops the day.
 hands_on() {
   if [ "$(date -d "$DAY" +%u)" = "1" ]; then
@@ -161,4 +164,6 @@ until git push --quiet origin "$BRANCH_BASE"; do
 done
 verify_publication
 log "published ${DAY} on attempt ${attempt}"
+# Trial until 2027-01-05: the model's own shortlist, recorded only. A failure never touches the published day.
+timeout 20m python3 scripts/shadow_select.py --pool "$POOL" || log "shadow selection not recorded"
 exit 0

@@ -171,6 +171,7 @@ def build_context(config: Config, offline: bool, limit: int, day: str, robots_st
     model_days = int(highlights.get("model_max_age_days", 7))
     picked = select(live, limit=limit, seen=recent_urls(history, reference, repeat_days),
                     model_since=(reference - timedelta(days=model_days)).isoformat(),
+                    max_media=_optional_int(highlights.get("max_media")),
                     per_source=_optional_int(filters.get("per_source")),
                     per_evidence=_optional_int(filters.get("per_evidence")), told=told,
                     max_arxiv=int(limit * float(share)) if share is not None else None,
@@ -183,6 +184,10 @@ def build_context(config: Config, offline: bool, limit: int, day: str, robots_st
     pool = quota.pop("pool", {})
     pool_lanes = pool.get("by_lane", {})
     picked_lanes = dict(lane_distribution(picked, config))
+
+    # What the shortlist was cut from, for `--pool-out`: not yet published, whatever its score.
+    published_before = recent_urls(history, reference, repeat_days)
+    candidates = [item for item in live if url_key(item.url) not in set(map(url_key, published_before))]
 
     baseline_all = enrich(baseline_items(config), config, reference)
     curated = {
@@ -247,6 +252,7 @@ def build_context(config: Config, offline: bool, limit: int, day: str, robots_st
         "window": window_summary(window),
         "window_detail": window,
         "picked": picked,
+        "candidates": candidates,
         "baseline": rotate_baseline(baseline_all, day),
         "baseline_all": baseline_all,
         "curated": curated,
@@ -345,7 +351,7 @@ def write_charts(config: Config, ctx: dict[str, Any], root: Path) -> None:
 
 
 def run(offline: bool = False, limit: int = 8, day: str | None = None, write_readme: bool = True,
-        out: Path | None = None, robots_store: Any = None) -> dict[str, Any]:
+        out: Path | None = None, robots_store: Any = None, pool_out: Path | None = None) -> dict[str, Any]:
     """Generate one day of radar.
 
     `out` redirects every generated file under another directory, so a reader can
@@ -356,6 +362,10 @@ def run(offline: bool = False, limit: int = 8, day: str | None = None, write_rea
     config = load_config()
     day = day or datetime.now(timezone.utc).date().isoformat()
     ctx = build_context(config, offline=offline, limit=limit, day=day, robots_store=robots_store)
+    if pool_out:
+        dump_json(Path(pool_out), {"day": day, "picked": [item.id for item in ctx["picked"]],
+                                   "candidates": [{**item.to_dict(), "summary": item.summary[:300]}
+                                                  for item in ctx["candidates"]]})
 
     write_charts(config, ctx, root)
     written: list[Path] = write_daily(config, ctx, root) + write_site(config, ctx, root)
@@ -678,7 +688,9 @@ def main(argv: list[str] | None = None) -> int:
     store = None if args.offline else RobotsStore(robots_state_dir(), writable=reporting)
     try:
         ctx = run(offline=args.offline, limit=args.limit, day=args.day,
-                  write_readme=not args.no_readme, out=args.out, robots_store=store)
+                  write_readme=not args.no_readme, out=args.out, robots_store=store,
+                  # scripts/publish_daily.sh asks for the candidates of its own run, for the shadow selection
+                  pool_out=os.environ.get("RADAR_POOL_OUT") or None)
     except BaseException:
         if reporting:
             write_page_watch_evidence(None, day, error=True)

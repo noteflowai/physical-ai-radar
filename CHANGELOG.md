@@ -21,6 +21,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **At most two media picks a day** (`max_media`), and the reserved official slot takes only something at most seven days old.
+- **Shadow selection until 2027-01-05** (`scripts/shadow_select.py`): the model's shortlist from the same candidates is
+  recorded under the state directory, never published.
 - **Unattended roles use `claude-sonnet-5.6`** (was `claude-opus-5.5`), at the owner's request, as a trial. One line in
   `scripts/agent_model.py` puts it back.
 - **Two more GitHub accounts, proven by the company's own papers:** BoosterRobotics (arXiv 2506.15132) and UBTECH-Robot

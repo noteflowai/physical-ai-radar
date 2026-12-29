@@ -436,6 +436,7 @@ def select(
     event_min_score: float | None = None,
     source_max: dict[str, int] | None = None,
     model_since: str | None = None,
+    max_media: int | None = None,
 ) -> list[Item]:
     """Pick the daily shortlist, capping each lane so one topic cannot dominate.
 
@@ -514,8 +515,13 @@ def select(
         cap = (source_max or {}).get(item.source_id)
         return cap is not None and source_counts.get(item.source_id, 0) >= cap
 
+    def media_full(item: Item) -> bool:
+        # A hard cap on media picks, over all sources together, like `max_arxiv` for papers.
+        return max_media is not None and item.evidence == "M" and evidence_counts.get("M", 0) >= max_media
+
     kinds = {
-        "official": lambda item: item.evidence == "O",
+        # The reserved official slot takes something new; an older post can still enter on its rank.
+        "official": lambda item: item.evidence == "O" and (model_since is None or item.published >= model_since),
         "hot": lambda item: "trending" in item.signals and item.source_id != "arxiv",
         # A new model or repository of a listed company. It has no numbers or heat, so it would rank under every paper and post.
         "model": lambda item: (item.source_id in ("hf-models", "github-accounts")
@@ -537,7 +543,7 @@ def select(
         for index, item in enumerate(eligible):
             if index in picked or not kinds[kind](item):
                 continue
-            if lane_counts.get(item.lane, 0) >= per_lane or retold(index) or arxiv_full(item) or source_full(item):
+            if lane_counts.get(item.lane, 0) >= per_lane or retold(index) or arxiv_full(item) or source_full(item) or media_full(item):
                 continue
             take(index, item)
             reserved[name] = item.id
@@ -564,7 +570,7 @@ def select(
             held = 1 if capped and item.lane in deferred else 0
             if index in picked or lane_counts.get(item.lane, 0) + held >= per_lane:
                 continue
-            if retold(index) or arxiv_full(item) or source_full(item):
+            if retold(index) or arxiv_full(item) or source_full(item) or media_full(item):
                 continue
             if capped and ((per_source is not None and source_counts.get(item.source_id, 0) >= per_source)
                            or (per_evidence is not None
