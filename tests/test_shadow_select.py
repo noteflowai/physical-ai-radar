@@ -1,4 +1,6 @@
 import json
+import os
+import subprocess
 import tempfile
 import unittest
 from pathlib import Path
@@ -39,6 +41,22 @@ class Shadow(unittest.TestCase):
             self.assertIsNone(shadow_select.run(self.POOL, Path(tmp)))
             self.assertIsNone(shadow_select.run(self.POOL | {"day": "2027-01-06"}, Path(tmp)))
         ask.assert_called_once()
+
+
+class OnlyTheMorningRun(unittest.TestCase):
+    def guard_runs(self, *args):
+        """Run the script's own argument loop and shadow guard, with the shadow call replaced by an echo."""
+        script = (Path(__file__).resolve().parents[1]/"scripts"/"publish_daily.sh").read_text()
+        loop = script[script.index("DRY_RUN=0\n"):script.index("\n# One job at a time")]
+        guard = script[script.index('if [ "$DATE_GIVEN" = "0" ]; then'):]
+        guard = guard[:guard.index("\nfi\n") + 4].replace("timeout 20m python3 scripts/shadow_select.py", "echo shadow")
+        out = subprocess.run(["bash", "-c", "set -euo pipefail\nPOOL=x\n" + loop + "\n" + guard, "x", *args],
+                             capture_output=True, text=True, check=True, env={"PATH": os.environ["PATH"]})
+        return "shadow" in out.stdout
+
+    def test_a_run_given_a_date_skips_the_shadow_call(self):
+        self.assertTrue(self.guard_runs())
+        self.assertFalse(self.guard_runs("--date", "2026-12-30"))
 
 
 if __name__ == "__main__":
