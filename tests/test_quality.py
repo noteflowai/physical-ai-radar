@@ -95,7 +95,9 @@ def recorded_day(config) -> list[Item]:
         def get(self, url, budget, **kwargs):
             raise static_fetch.StaticFetchError("dns-failed")
 
+    # `github_get` reads the API feeds (GitHub releases, Hugging Face models): a recorded day must not reach them either.
     with patch.object(fetch, "http_get", recorded), patch.object(fetch.time, "sleep"), \
+            patch.object(fetch, "github_get", lambda *args, **kwargs: None), \
             patch.object(fetch, "firecrawl_post", side_effect=fetch.FirecrawlUnavailable("test")), \
             patch.object(fetch, "STATIC_FETCHER_FACTORY", NoStaticSite), \
             recorded_clock(), contextlib.redirect_stdout(io.StringIO()):
