@@ -793,6 +793,8 @@ def _release_entry(release: dict[str, Any], repo: str) -> tuple[str, str, str, s
     title = clean_text(name if isinstance(name, str) and name.strip() else tag)[:MAX_TITLE_CHARS]
     if not title:
         raise ValueError("no title")
+    if release.get("prerelease") is True:
+        title += " (pre-release)"
     return title, link, "", day
 
 
