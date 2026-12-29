@@ -624,7 +624,9 @@ class ReleaseFeedHealthTest(unittest.TestCase):
                          {"github-mujoco", "github-lerobot", "plain-feed"})
 
     def test_a_release_feed_is_recognised_by_its_kind_in_the_committed_sources(self):
-        self.assertEqual(health.release_feed_ids(), {"github-lerobot", "github-isaaclab", "github-mujoco"})
+        self.assertEqual(health.release_feed_ids(), {"github-" + name for name in (
+            "lerobot", "isaaclab", "mujoco", "newton", "genesis", "isaacsim", "mjlab", "mujoco-playground", "gr00t",
+            "genie-sim", "drake", "maniskill")})
 
     def test_a_release_feed_that_answered_today_or_failed_too_few_days_is_not_listed(self):
         releases = frozenset({"github-mujoco"})

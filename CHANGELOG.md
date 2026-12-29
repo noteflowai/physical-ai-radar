@@ -21,6 +21,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **More official robotics sources.** Feeds: NEURA, Sanctuary, CMU Robotics Institute, and (robotics keywords only) Allen AI,
+  Microsoft Research and Apple ML. Releases: Newton, Genesis, Isaac Sim, mjlab, MuJoCo Playground, Isaac GR00T, Genie Sim,
+  Drake, ManiSkill. Page: Field AI news. A GitHub pre-release is now titled "(pre-release)".
 - **Lane keywords for robot navigation, skill learning and permissions.** Four official robotics posts (MIT, NVIDIA, AWS)
   matched no lane keyword and could never be picked. Replaying today's feeds (60 days, scored on the publication day) adds
   five items, all about robots, and moves no item to another lane.
