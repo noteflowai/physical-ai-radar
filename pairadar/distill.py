@@ -421,6 +421,11 @@ def is_event(item: Item) -> bool:
     return "industry_event" in item.signals and item.evidence != "R"
 
 
+# Titles written by the radar from one template ("<owner> repository on GitHub: <name>"): the template's words are
+# shared by every item of an owner, so the title says nothing about two of them being one story. Their links do.
+TEMPLATED_TITLES = frozenset({"hf-models", "github-accounts"})
+
+
 def select(
     items: list[Item],
     limit: int = 8,
@@ -487,7 +492,12 @@ def select(
         return qualifies(item, min_score) or (event_min_score is not None and is_event(item)
                                               and qualifies(item, event_min_score))
 
-    eligible = [item for item in items if url_key(item.url) not in published and clears_score(item)]
+    def variant_of_published(item: Item) -> bool:
+        # `Org/Model-LoRA` the day after `Org/Model` was listed is the same release again.
+        return item.source_id == "hf-models" and any(url_key(item.url).startswith(old + "-") for old in published)
+
+    eligible = [item for item in items
+                if url_key(item.url) not in published and not variant_of_published(item) and clears_score(item)]
     picked: list[int] = []
     lane_counts: dict[str, int] = {}
     source_counts: dict[str, int] = {}
@@ -502,7 +512,7 @@ def select(
     stories = [story_terms(item.title) for item in eligible]
 
     def retold(index: int) -> bool:
-        if eligible[index].evidence == "R":
+        if eligible[index].evidence == "R" or eligible[index].source_id in TEMPLATED_TITLES:
             return False
         told_before = earlier + [stories[other] for other in picked if eligible[other].evidence != "R"]
         return any(same_story(stories[index], other) for other in told_before)

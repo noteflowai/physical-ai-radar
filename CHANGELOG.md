@@ -21,6 +21,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A second repository of the same account was dropped as "the same story"** (the title template shares three words).
+  Model and repository items are now told apart by link; a `Model-suffix` of an already listed model is not listed again.
+- **A used-up GitHub limit was recorded as "forbidden"**; it is now a wait (429), so reports do not say a site refused us.
 - **At most two media picks a day** (`max_media`), and the reserved official slot takes only something at most seven days old.
 - **Shadow selection until 2027-01-05** (`scripts/shadow_select.py`): the model's shortlist from the same candidates is
   recorded under the state directory, never published.
