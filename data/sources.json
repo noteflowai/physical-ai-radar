@@ -1039,6 +1039,22 @@
       "weight": 1.0,
       "publisher": "Intrinsic Blog",
       "topical": true
+    },
+    {
+      "id": "agility",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "mode": "listing",
+      "link_prefix": "/content/",
+      "hosts": [
+        "agilityrobotics.com"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Agility Robotics Press",
+      "topical": true
     }
   ]
 }

@@ -11,6 +11,7 @@ in docs/METHODOLOGY.md, and a page it cannot vouch for stays unread with its bas
 from __future__ import annotations
 
 import html.parser
+from datetime import datetime
 import re
 import time
 from typing import Callable
@@ -276,11 +277,13 @@ def article_details(raw_html: str, site: str) -> tuple[str, str, str]:
     except Exception:  # noqa: BLE001 -- a page the parser cannot take states nothing
         return "", "", ""
     title = " ".join((head.meta.get("og:title") or head.title).split())
-    parts = re.split(r"\s+[|\u2013\u2014-]\s+", title)
     first = re.sub(r"\W+", "", site.split()[0]).lower() if site.split() else ""
-    for part in parts[1:]:
+    # Cut at the first separator whose following part names the site; the words before it are never searched, so a
+    # headline that begins with the company's name stays whole.
+    for separator in re.finditer(r"\s+[|\u2013\u2014-]\s+", title):
+        part = re.split(r"\s+[|\u2013\u2014-]\s+", title[separator.end():])[0]
         if first and first in re.sub(r"\W+", "", part).lower():
-            title = title[:title.index(part)].rstrip(" |\u2013\u2014-")
+            title = title[:separator.start()]
             break
     stated = re.search(r'"datePublished"\s*:\s*"([^"]+)"', head.ld)
     day = ""
@@ -290,4 +293,13 @@ def article_details(raw_html: str, site: str) -> tuple[str, str, str]:
         if match:
             day = match.group(1)
             break
-    return title, day, " ".join((head.meta.get("og:description") or head.meta.get("description") or "").split())
+    about = " ".join((head.meta.get("og:description") or head.meta.get("description") or "").split())
+    # Agility's press pages put the publication date, and nothing else, in the description.
+    if re.fullmatch(r"[A-Z][a-z]{2,8} \d{1,2}, \d{4}", about):
+        for form in ("%b %d, %Y", "%B %d, %Y"):
+            try:
+                day, about = day or datetime.strptime(about, form).date().isoformat(), ""
+                break
+            except ValueError:
+                pass
+    return title, day, about

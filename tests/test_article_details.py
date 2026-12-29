@@ -22,6 +22,11 @@ class ArticleDetails(unittest.TestCase):
         self.assertEqual(static_extract.article_details(DATED, "Acme Blog"),
                          ("Loops of Steel", "2026-12-20", "About steel."))
         self.assertEqual(static_extract.article_details(PAGE % "", "Acme Blog")[1], "")
+        self.assertEqual(static_extract.article_details("<title>Acme ships an arm | Acme</title>", "Acme Blog")[0],
+                         "Acme ships an arm")
+        self.assertEqual(static_extract.article_details(
+            '<meta property="og:title" content="A"><meta name="description" content="Dec 16, 2026">', "Acme")[1:],
+            ("2026-12-16", ""))
 
     def test_undated_is_marked_old_and_unreadable_are_left_out(self):
         pages = {"1": DATED, "2": PAGE % "", "3": OLD}
