@@ -74,7 +74,7 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–01</summary>
 
-1. **10 most popular robotics stories of 2026** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+1. **10 most popular robotics stories of 2026** — `AI 起草` 做年度复盘时，可以把这份媒体的阅读量榜单当作线索清单，回查并购和人形机器人进展的原始来源；阅读热度本身不宜作为选型或路线决策的依据。
 
 </details>
 
