@@ -805,10 +805,10 @@
     "endpoint": "http://127.0.0.1:3002",
     "timeout_seconds": 60,
     "budget_seconds": 600,
-    "max_entries": 12,
+    "max_entries": 20,
     "max_items_per_source": 3,
     "static_mode": "live",
-    "note": "page_watch is the one exception to the machine-readable-endpoint rule: official sources that publish no feed, read only through a self-hosted Firecrawl on a loopback address. RADAR_FIRECRAWL_URL overrides endpoint, and any host other than 127.0.0.1, localhost or ::1 is refused. When Firecrawl does not answer the channel is skipped and recorded under `unavailable` in radar/history.json; the run carries on. mode listing: every first-party link under link_prefix is recorded with the day it was first seen; each run offers the ones still inside filters.max_age_days, max_items_per_source at most, least recently offered first, so an overflow comes on the next run. mode page: a changed page becomes one item pointing at the page, dated the run day. A page that cannot be read (including a 5xx with a Firecrawl error code) is that page failing (`page_failed`), never a source-repair target. A standards_watch entry is watched by naming its id in `standards_watch`; its url and title are read from there, never repeated. An entry with \"fetcher\": \"static\" is read by pairadar/static_fetch.py instead of Firecrawl (see docs/METHODOLOGY.md); while static_mode is \"observe\" (anything but \"live\" is observe) such a source is fetched and judged but changes no baseline, offers no item and counts for no freshness, and what it showed is written to $PAIRADAR_STATE_DIR/page-watch-observe/<day>.json."
+    "note": "page_watch is the one exception to the machine-readable-endpoint rule: official sources that publish no feed, read only through a self-hosted Firecrawl on a loopback address. RADAR_FIRECRAWL_URL overrides endpoint, and any host other than 127.0.0.1, localhost or ::1 is refused. When Firecrawl does not answer the channel is skipped and recorded under `unavailable` in radar/history.json; the run carries on. mode listing: every first-party link under link_prefix is recorded with the day it was first seen; each run offers the ones still inside filters.max_age_days, max_items_per_source at most, least recently offered first, so an overflow comes on the next run. mode page: a changed page becomes one item pointing at the page, dated the run day. A page that cannot be read (including a 5xx with a Firecrawl error code) is that page failing (`page_failed`), never a source-repair target. A standards_watch entry is watched by naming its id in `standards_watch`; its url and title are read from there, never repeated. An entry with \"fetcher\": \"static\" is read by pairadar/static_fetch.py instead of Firecrawl (see docs/METHODOLOGY.md); An entry with \"details\": \"article\" takes only addresses from the listing and reads each new article's own page for title, date and excerpt; while static_mode is \"observe\" (anything but \"live\" is observe) such a source is fetched and judged but changes no baseline, offers no item and counts for no freshness, and what it showed is written to $PAIRADAR_STATE_DIR/page-watch-observe/<day>.json."
   },
   "page_watch": [
     {
@@ -878,6 +878,182 @@
       "evidence": "O",
       "weight": 1.0,
       "publisher": "Field AI News",
+      "topical": true
+    },
+    {
+      "id": "boston-dynamics",
+      "url": "https://bostondynamics.com/blog/",
+      "mode": "listing",
+      "link_prefix": "/blog/",
+      "hosts": [
+        "bostondynamics.com"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Boston Dynamics Blog",
+      "topical": true
+    },
+    {
+      "id": "skild",
+      "url": "https://www.skild.ai/blogs",
+      "mode": "listing",
+      "link_prefix": "/blogs/",
+      "hosts": [
+        "skild.ai"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Skild AI Blog",
+      "topical": true
+    },
+    {
+      "id": "eth-rsl",
+      "url": "https://rsl.ethz.ch/the-lab/news.html",
+      "mode": "listing",
+      "link_prefix": "/the-lab/news/",
+      "hosts": [
+        "rsl.ethz.ch"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "ETH RSL News",
+      "topical": true
+    },
+    {
+      "id": "amazon-science",
+      "url": "https://www.amazon.science/blog",
+      "mode": "listing",
+      "link_prefix": "/blog/",
+      "hosts": [
+        "amazon.science"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Amazon Science",
+      "topical": false
+    },
+    {
+      "id": "agile-robots",
+      "url": "https://www.agile-robots.com/en/news/",
+      "mode": "listing",
+      "link_prefix": "/en/news/",
+      "hosts": [
+        "agile-robots.com"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Agile Robots News",
+      "topical": true
+    },
+    {
+      "id": "sunday",
+      "url": "https://www.sunday.ai/blog",
+      "mode": "listing",
+      "link_prefix": "/blog/",
+      "hosts": [
+        "sunday.ai"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Sunday Blog",
+      "topical": true
+    },
+    {
+      "id": "agibot",
+      "url": "https://www.agibot.com/news",
+      "mode": "listing",
+      "link_prefix": "/news/",
+      "hosts": [
+        "agibot.com"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "AgiBot News",
+      "topical": true
+    },
+    {
+      "id": "flexion",
+      "url": "https://flexion.ai/news",
+      "mode": "listing",
+      "link_prefix": "/news/",
+      "hosts": [
+        "flexion.ai"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Flexion News",
+      "topical": true
+    },
+    {
+      "id": "world-labs",
+      "url": "https://worldlabs.ai/blog",
+      "mode": "listing",
+      "link_prefix": "/blog/",
+      "hosts": [
+        "worldlabs.ai"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "World Labs Blog",
+      "topical": true
+    },
+    {
+      "id": "intrinsic",
+      "url": "https://www.intrinsic.ai/blog",
+      "mode": "listing",
+      "link_prefix": "/blog/",
+      "hosts": [
+        "intrinsic.ai"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Intrinsic Blog",
+      "topical": true
+    },
+    {
+      "id": "agility",
+      "url": "https://www.agilityrobotics.com/latest-press",
+      "mode": "listing",
+      "link_prefix": "/content/",
+      "hosts": [
+        "agilityrobotics.com"
+      ],
+      "fetcher": "static",
+      "details": "article",
+      "min_links": 2,
+      "evidence": "O",
+      "weight": 1.0,
+      "publisher": "Agility Robotics Press",
       "topical": true
     }
   ]

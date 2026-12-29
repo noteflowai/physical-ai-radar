@@ -36,7 +36,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from email.utils import parsedate_to_datetime
 from typing import Any, Iterable
 
@@ -1804,7 +1804,9 @@ def _watch_one(entry: dict[str, Any], reply: dict[str, Any], previous: dict[str,
             current.append(record)
         eligible = []
         for index, (link, record) in enumerate(zip(links, current)):
-            by_date = bool(link["date"]) and _within(link["date"], reference, max_age)
+            # With `details: article` the listing gives addresses only: a date or title printed there is not used, and
+            # what was on the page at the first look is never offered.
+            by_date = not entry.get("details") and bool(link["date"]) and _within(link["date"], reference, max_age)
             by_sight = not record.get("seeded") and _within(str(record.get("first_seen")), reference, max_age)
             if by_date or by_sight:
                 eligible.append((str(record.get("offered") or ""), index))
@@ -1814,7 +1816,8 @@ def _watch_one(entry: dict[str, Any], reply: dict[str, Any], previous: dict[str,
             items.append(item(f"{entry['id']}:{link_digest(link['url'])}", link["title"], link["url"],
                               # an undated link was published, as far as the radar knows,
                               # the day it first appeared
-                              link["date"] or str(record.get("first_seen") or today), link["summary"]))
+                              (not entry.get("details") and link["date"]) or str(record.get("first_seen") or today),
+                              link["summary"]))
         on_page = {record["url"] for record in current}
         merged = current + [record for url, record in known.items() if url not in on_page]
         state = {"digest": digest, "since": since,
@@ -1940,6 +1943,36 @@ def _page_429(robots: dict[str, Any], url: str, exc: static_fetch.StaticFetchErr
         store.record_backoff(origin, "http-429", exc.retry_after)
 
 
+def _article_details(entry: dict[str, Any], items: list[Item], fetcher: static_fetch.StaticFetcher,
+                     robots: dict[str, Any], reference: date, max_age: int, limit: float) -> list[Item]:
+    """The offered items with title, date and excerpt read from each article's own page.
+
+    An item whose page cannot be read or states no title is left out: the listing's text is not used in its place. A
+    page stating no date keeps the day the link was first seen, and the excerpt says so; a stated date outside the age
+    window drops the item.
+    """
+    out: list[Item] = []
+    for item in items:
+        budget = fetcher.budget(static_fetch.SOURCE_SECONDS, limit=limit)
+        try:
+            if _static_robots(fetcher, item.url, robots, budget)[0] != "allowed":
+                continue
+            page = fetcher.get(item.url, budget)
+        except static_fetch.StaticFetchError as exc:
+            if exc.reason == "http-429":
+                _page_429(robots, item.url, exc)
+                break
+            continue
+        title, day, about = static_extract.article_details(static_fetch.decode(page), item.publisher)
+        title, about = clean_text(title)[:MAX_TITLE_CHARS], clean_text(about)[:MAX_SUMMARY_CHARS]
+        if not title or (day and not _within(day, reference, max_age)):
+            continue
+        if not day:
+            about = f"First seen {item.published}; the page states no date. {about}".strip()
+        out.append(replace(item, title=title, published=day or item.published, summary=about))
+    return out
+
+
 def _static_read(entry: dict[str, Any], fetcher: static_fetch.StaticFetcher, robots: dict[str, Any],
                  previous: dict[str, Any], settings: dict[str, Any], reference: date, max_age: int,
                  limit: float) -> dict[str, Any]:
@@ -2018,6 +2051,8 @@ def _static_read(entry: dict[str, Any], fetcher: static_fetch.StaticFetcher, rob
                                              extractor=STATIC_EXTRACTOR)       # a 200 with content is always "read"
     if mode == "listing" and (new_state or previous).get("link_count") != len(links):
         new_state = {**(new_state or previous), "link_count": len(links)}
+    if entry.get("details") == "article":
+        items = _article_details(entry, items, fetcher, robots, reference, max_age, limit)
     out.update(outcome="checked", items=items, state=new_state)
     return out
 

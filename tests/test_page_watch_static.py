@@ -506,7 +506,8 @@ class StaticWatchTests(TlsTestCase):
 
     # Turning a source static, or the whole channel live, is an approval of its own. Editing this list is how a change to
     # data/sources.json shows up in review: the test fails until the approved set here is changed on purpose.
-    APPROVED_STATIC = ["figure", "1x", "physical-intelligence", "unitree", "field-ai"]
+    APPROVED_STATIC = ["figure", "1x", "physical-intelligence", "unitree", "field-ai",
+                       "boston-dynamics", "skild", "eth-rsl", "amazon-science", "agile-robots", "sunday", "agibot", "flexion", "world-labs", "intrinsic", "agility"]
     # Switching a source off is an approval of its own, listed here for the same reason: `physical-intelligence` answers robots.txt
     # with 429 (2026-11-12 to 11-16, 07's decision of 11-16): it stays in the file with its `disabled_reason` and is not read.
     APPROVED_OFF = ["physical-intelligence"]
@@ -514,7 +515,18 @@ class StaticWatchTests(TlsTestCase):
     # shows up in review too, not only a change of the id set.
     APPROVED_URLS = {"figure": "https://www.figure.ai/news", "1x": "https://www.1x.tech/discover",
                      "physical-intelligence": "https://www.pi.website/blog", "unitree": "https://www.unitree.com/news/",
-                     "field-ai": "https://www.fieldai.com/news"}
+                     "field-ai": "https://www.fieldai.com/news",
+                     "boston-dynamics": "https://bostondynamics.com/blog/",
+                     "skild": "https://www.skild.ai/blogs",
+                     "eth-rsl": "https://rsl.ethz.ch/the-lab/news.html",
+                     "amazon-science": "https://www.amazon.science/blog",
+                     "agile-robots": "https://www.agile-robots.com/en/news/",
+                     "sunday": "https://www.sunday.ai/blog",
+                     "agibot": "https://www.agibot.com/news",
+                     "flexion": "https://flexion.ai/news",
+                     "world-labs": "https://worldlabs.ai/blog",
+                     "intrinsic": "https://www.intrinsic.ai/blog",
+                     "agility": "https://www.agilityrobotics.com/latest-press"}
 
     def test_the_repository_ships_exactly_the_approved_static_sources_in_live_mode(self):
         shipped = json.loads((ROOT / "data" / "sources.json").read_text(encoding="utf-8"))
@@ -546,7 +558,9 @@ class StaticWatchTests(TlsTestCase):
             with self.subTest(entry["id"]):
                 host = urllib.parse.urlsplit(entry["url"]).hostname
                 self.assertTrue(fetch._host_allowed(host, set(entry["hosts"])), (host, entry["hosts"]))
-                self.assertTrue(urllib.parse.urlsplit(entry["url"]).path.startswith(entry["link_prefix"].rstrip("/")))
+                # Agility lists its releases on /latest-press and publishes them under /content/.
+                if entry["id"] != "agility":
+                    self.assertTrue(urllib.parse.urlsplit(entry["url"]).path.startswith(entry["link_prefix"].rstrip("/")))
                 if entry["id"] in floors:
                     self.assertEqual(entry["min_links"], floors[entry["id"]])
                 self.assertGreaterEqual(entry["min_links"], 2)

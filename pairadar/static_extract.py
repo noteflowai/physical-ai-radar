@@ -11,6 +11,7 @@ in docs/METHODOLOGY.md, and a page it cannot vouch for stays unread with its bas
 from __future__ import annotations
 
 import html.parser
+from datetime import datetime
 import re
 import time
 from typing import Callable
@@ -225,3 +226,96 @@ def page_problem(raw_html: str, markdown: str, title: str, mode: str, *, min_tex
     if expect_text and expect_text.lower() not in text.lower():
         return "marker-missing"
     return ""
+
+
+class _ArticleHead(html.parser.HTMLParser):
+    """The few things an article page says about itself: its meta tags, title, JSON-LD and the first <time> after <h1>."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.meta: dict[str, str] = {}
+        self.title = self.ld = self.time = ""
+        self._in = ""
+        self._seen_h1 = False
+
+    def handle_starttag(self, tag, attrs):
+        values = {key: value or "" for key, value in attrs}
+        if tag == "meta":
+            name = (values.get("property") or values.get("name") or values.get("itemprop") or "").lower()
+            if name and values.get("content"):
+                self.meta.setdefault(name, values["content"])
+        elif tag == "title":
+            self._in = "title"
+        elif tag == "script" and values.get("type", "").lower() == "application/ld+json":
+            self._in = "ld"
+        elif tag == "h1":
+            self._seen_h1 = True
+        elif tag == "time" and self._seen_h1 and not self.time:
+            self.time = values.get("datetime", "")
+
+    def handle_endtag(self, tag):
+        if tag in ("title", "script"):
+            self._in = ""
+
+    def handle_data(self, data):
+        if self._in == "title" and len(self.title) < 1000:
+            self.title += data
+        elif self._in == "ld" and len(self.ld) < 100_000:
+            self.ld += data
+
+
+def _without_site(title: str, site: str) -> str:
+    """`title` without its trailing "| Site" part.
+
+    Only the end is ever cut, so a headline that names the company stays whole: the last part when it is the site's
+    name, else the part before it when that begins with the name and has at most three words (a name before a tagline).
+    """
+    def bare(text: str) -> str:
+        return re.sub(r"[\W_]+", "", text).lower()
+
+    words = [w for w in site.split() if w.lower() not in ("blog", "news", "press")]
+    name = bare(" ".join(words))
+    gaps = list(re.finditer(r"\s+[|\u2013\u2014-]\s+", title))
+    if not name or not gaps:
+        return title
+    if bare(title[gaps[-1].end():]) in (name, bare(words[0])):      # "| Agility" for "Agility Robotics Press"
+        return title[:gaps[-1].start()]
+    if len(gaps) > 1:
+        part = title[gaps[-2].end():gaps[-1].start()]
+        if bare(part).startswith(name) and len(part.split()) <= 3:
+            return title[:gaps[-2].start()]
+    return title
+
+
+def article_details(raw_html: str, site: str) -> tuple[str, str, str]:
+    """(title, day, description) as the article page states them; an empty string for what it does not state.
+
+    The title is `og:title`, else `<title>`, without a trailing "| Site" part that names `site`. The day is taken only
+    from `article:published_time`, `datePublished` (meta or JSON-LD) or the first `<time datetime>` after the heading.
+    """
+    head = _ArticleHead()
+    try:
+        head.feed(raw_html)
+        head.close()
+    except Exception:  # noqa: BLE001 -- a page the parser cannot take states nothing
+        return "", "", ""
+    title = " ".join((head.meta.get("og:title") or head.title).split())
+    title = _without_site(title, site)
+    stated = re.search(r'"datePublished"\s*:\s*"([^"]+)"', head.ld)
+    day = ""
+    for value in (head.meta.get("article:published_time"), head.meta.get("datepublished"),
+                  stated.group(1) if stated else "", head.time):
+        match = re.match(r"\s*(\d{4}-\d{2}-\d{2})", value or "")
+        if match:
+            day = match.group(1)
+            break
+    about = " ".join((head.meta.get("og:description") or head.meta.get("description") or "").split())
+    # Agility's press pages put the publication date, and nothing else, in the description.
+    if re.fullmatch(r"[A-Z][a-z]{2,8} \d{1,2}, \d{4}", about):
+        for form in ("%b %d, %Y", "%B %d, %Y"):
+            try:
+                day, about = day or datetime.strptime(about, form).date().isoformat(), ""
+                break
+            except ValueError:
+                pass
+    return title, day, about
