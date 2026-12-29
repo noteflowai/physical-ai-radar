@@ -21,6 +21,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Each run record keeps who was picked** (`picks`: source, evidence, lane in `radar/history.json`), so counts over weeks can
+  be read with DuckDB or any JSON tool.
 - **More official robotics sources.** Feeds: NEURA, Sanctuary, CMU Robotics Institute, and (robotics keywords only) Allen AI,
   Microsoft Research and Apple ML. Releases: Newton, Genesis, Isaac Sim, mjlab, MuJoCo Playground, Isaac GR00T, Genie Sim,
   Drake, ManiSkill. Page: Field AI news. A GitHub pre-release is now titled "(pre-release)".
