@@ -21,6 +21,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Two more GitHub accounts, proven by the company's own papers:** BoosterRobotics (arXiv 2506.15132) and UBTECH-Robot
+  (arXiv 2610.18447).
 - **Humanoid's newsroom** (posts live at the site root, so the whole site is the prefix; only links new after the first look
   are offered).
 - **Nature Machine Intelligence and Science Robotics through Crossref** (`kind: crossref`). The journal site answered 503 and
