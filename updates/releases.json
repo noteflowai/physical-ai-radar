@@ -1,5 +1,21 @@
 [
   {
+    "id": "ai-chat-for-amazon-bedrock/1.74.4",
+    "repo": "noteflowai/ai-chat-for-amazon-bedrock",
+    "version": "1.74.4",
+    "commit": "7694f179b203d5bdb88ce5535efae4fce6973667",
+    "feature_id": "2026-12-29-ai-chat-for-amazon-bedrock-144223723726",
+    "pr": 78,
+    "title": "fix: report a guardrail IAM denial as a missing permission, not an invalid guardrail",
+    "summary": "An error containing both \"guardrail\" and \"is not authorized to perform\" is no longer reported as an invalid guardrail. It now reaches the existing IAM branch, so a refused bedrock:ApplyGuardrail is named, with the credential source when known. Guardrail errors without the authorization wording still get the guardrail ID and version advice. The controller's new test failed before the change and passed after it. The release gate, tooling test and 1.74.4 package build also passed.",
+    "usage": "On a site with a guardrail configured, send a chat message. If the error names bedrock:ApplyGuardrail, attach the IAM policy from the Diagnostics screen to the identity the site uses, after checking that it lists that action.\n\nSynthetic offline example. It needs PHP CLI, a POSIX shell and the plugin root as the current directory. It stubs WordPress functions and calls no AWS service:\n\nf=$(mktemp)\ncat >\"$f\" <<'PHP'\n<?php\ndefine( 'ABSPATH', __DIR__ );\nfunction __( $text, $domain = null ) { return $text; }\nclass AI_Chat_Bedrock_Translation {\n  public static function sentences( ...$parts ) { return implode( ' ', array_filter( $parts ) ); }\n}\nrequire getcwd() . '/includes/class-ai-chat-bedrock-bedrock-errors.php';\n$body = json_encode( array( 'message' => 'User: arn:aws:sts::123456789012:assumed-role/example/session is not authorized to perform: bedrock:ApplyGuardrail on resource: arn:aws:bedrock:us-east-1:123456789012:guardrail/example' ) );\n$r = AI_Chat_Bedrock_Bedrock_Errors::explain( 403, $body, '', 'us-east-1', array( 'source' => 'instance_role' ) );\necho $r['kind'], PHP_EOL, $r['message'], PHP_EOL;\nPHP\nphp \"$f\"\nrm \"$f\"\n\nExpected from the source (this example was not run): iam_denied, then a message naming bedrock:ApplyGuardrail and the instance IAM role.\n\nRepository test: php tests/test_feature_5c2faf5bfe7c.php",
+    "limitations": "Only denials containing \"is not authorized to perform\" are covered. The denial sample is synthetic, and nothing was checked against a live AWS account or live WordPress site. The controller's checks ran on PHP 8.4.28; no PHP 7.4 run is recorded. Plugin Check, live integration and the translation template comparison were skipped because no WP-CLI was given. The optional core AI library suite was also skipped. No browser or visual check is recorded; this change alters no layout or CSS. The message says the generated policy includes the refused action; confirm that bedrock:ApplyGuardrail is listed for your configuration.",
+    "upgrade": "Install 1.74.4 as usual. The change needs no settings or data migration. To roll back, reinstall the version you had before (1.74.3 if you were on the preceding patch). The earlier guardrail ID advice then returns for permission denials.",
+    "release_url": "https://github.com/noteflowai/ai-chat-for-amazon-bedrock/releases/tag/1.74.4",
+    "source_url": "https://github.com/noteflowai/ai-chat-for-amazon-bedrock/pull/78",
+    "released_at": "2026-12-29T15:04:36.342222+00:00"
+  },
+  {
     "id": "evalarc/0.23.14",
     "repo": "noteflowai/evalarc",
     "version": "0.23.14",

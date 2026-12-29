@@ -5,6 +5,13 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: report a guardrail IAM denial as a missing permission, not an invalid guardrail</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/ai-chat-for-amazon-bedrock/1.74.4/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/ai-chat-for-amazon-bedrock/1.74.4/</guid>
+      <description>An error containing both "guardrail" and "is not authorized to perform" is no longer reported as an invalid guardrail. It now reaches the existing IAM branch, so a refused bedrock:ApplyGuardrail is named, with the credential source when known. Guardrail errors without the authorization wording still get the guardrail ID and version advice. The controller's new test failed before the change and passed after it. The release gate, tooling test and 1.74.4 package build also passed.</description>
+      <pubDate>Tue, 29 Dec 2026 15:04:36 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: name the malformed field when a promptfoo result row's provider is not a string or an object instead of crashing</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.14/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.14/</guid>
