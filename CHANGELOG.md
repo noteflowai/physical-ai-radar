@@ -23,6 +23,8 @@ radar content itself is dated, not versioned.
 
 - **New robotics models of 15 official Hugging Face organisations** (`kind: huggingface-models`): tagged `robotics`, with a
   model card, quantised copies left out, one item per family, at most two picks a day, one of them reserved. The card is not read.
+- **Each run record keeps who was picked** (`picks`: source, evidence, lane in `radar/history.json`), so counts over weeks can
+  be read with DuckDB or any JSON tool.
 - **More official robotics sources.** Feeds: NEURA, Sanctuary, CMU Robotics Institute, and (robotics keywords only) Allen AI,
   Microsoft Research and Apple ML. Releases: Newton, Genesis, Isaac Sim, mjlab, MuJoCo Playground, Isaac GR00T, Genie Sim,
   Drake, ManiSkill. Page: Field AI news. A GitHub pre-release is now titled "(pre-release)".
