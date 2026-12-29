@@ -207,7 +207,9 @@ def http_get(url: str, retries: int = RETRIES, report: dict[str, Any] | None = N
         except urllib.error.HTTPError as exc:
             last = exc
             if report is not None:
-                report["status"] = exc.code
+                # GitHub says "limit reached" with a 403. To whoever reads `status` that is "wait", not "forbidden".
+                used_up = exc.code == 403 and exc.headers is not None and exc.headers.get("X-RateLimit-Remaining") == "0"
+                report["status"] = 429 if used_up else exc.code
             if 400 <= exc.code < 500 and exc.code not in RETRYABLE_STATUS:
                 break
             delay = _retry_after(exc)
