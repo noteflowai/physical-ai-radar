@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "note": "evidence: O = first-party official, R = research paper/preprint, M = media/secondary. weight biases ranking. topical = the feed only publishes Physical AI material, so its items need no anchor term. lang = the language a feed publishes in, when it is not English; its titles and excerpts are quoted as written.",
+  "note": "since = the day the radar began reading an entry; write it on every new entry. evidence: O = first-party official, R = research paper/preprint, M = media/secondary. weight biases ranking. topical = the feed only publishes Physical AI material, so its items need no anchor term. lang = the language a feed publishes in, when it is not English; its titles and excerpts are quoted as written.",
   "filters": {
     "max_age_days": 30,
     "exclude_phrases": [
@@ -269,6 +269,7 @@
     },
     {
       "id": "neura",
+      "since": "2026-12-29",
       "url": "https://neura-robotics.com/feed/",
       "evidence": "O",
       "weight": 1.0,
@@ -277,6 +278,7 @@
     },
     {
       "id": "sanctuary",
+      "since": "2026-12-29",
       "url": "https://sanctuary.ai/feed/",
       "evidence": "O",
       "weight": 1.0,
@@ -285,6 +287,7 @@
     },
     {
       "id": "cmu-ri",
+      "since": "2026-12-29",
       "url": "https://www.ri.cmu.edu/news/feed/",
       "evidence": "O",
       "weight": 1.0,
@@ -293,6 +296,7 @@
     },
     {
       "id": "microsoft-research",
+      "since": "2026-12-29",
       "url": "https://www.microsoft.com/en-us/research/feed/",
       "evidence": "O",
       "weight": 1.0,
@@ -322,6 +326,7 @@
     },
     {
       "id": "apple-ml",
+      "since": "2026-12-29",
       "url": "https://machinelearning.apple.com/rss.xml",
       "evidence": "O",
       "weight": 1.0,
@@ -351,6 +356,7 @@
     },
     {
       "id": "allenai",
+      "since": "2026-12-29",
       "url": "https://allenai.org/rss.xml",
       "evidence": "O",
       "weight": 1.0,
@@ -380,6 +386,7 @@
     },
     {
       "id": "github-newton",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/newton-physics/newton/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -392,6 +399,7 @@
     },
     {
       "id": "github-genesis",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/Genesis-Embodied-AI/genesis-world/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -404,6 +412,7 @@
     },
     {
       "id": "github-isaacsim",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/isaac-sim/IsaacSim/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -416,6 +425,7 @@
     },
     {
       "id": "github-mjlab",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/mujocolab/mjlab/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -428,6 +438,7 @@
     },
     {
       "id": "github-mujoco-playground",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/google-deepmind/mujoco_playground/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -440,6 +451,7 @@
     },
     {
       "id": "github-gr00t",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/NVIDIA/Isaac-GR00T/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -452,6 +464,7 @@
     },
     {
       "id": "github-genie-sim",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/AgibotTech/genie_sim/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -464,6 +477,7 @@
     },
     {
       "id": "github-drake",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/RobotLocomotion/drake/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -476,6 +490,7 @@
     },
     {
       "id": "github-maniskill",
+      "since": "2026-12-29",
       "url": "https://api.github.com/repos/mani-skill/ManiSkill/releases?per_page=1",
       "kind": "github-releases",
       "evidence": "O",
@@ -488,6 +503,7 @@
     },
     {
       "id": "hf-models",
+      "since": "2026-12-29",
       "kind": "huggingface-models",
       "url": "https://huggingface.co/api/models",
       "authors": [
@@ -515,6 +531,7 @@
     },
     {
       "id": "hexagon-robotics",
+      "since": "2026-12-29",
       "url": "https://robotics.hexagon.com/feed/",
       "evidence": "O",
       "weight": 1.0,
@@ -523,6 +540,7 @@
     },
     {
       "id": "pollen-robotics",
+      "since": "2026-12-29",
       "url": "https://pollen-robotics.com/blog/rss.xml",
       "evidence": "O",
       "weight": 1.0,
@@ -531,6 +549,7 @@
     },
     {
       "id": "hello-robot",
+      "since": "2026-12-29",
       "url": "https://hello-robot.com/feed/",
       "evidence": "O",
       "weight": 1.0,
@@ -539,6 +558,7 @@
     },
     {
       "id": "franka",
+      "since": "2026-12-29",
       "url": "https://franka.de/news/rss.xml",
       "evidence": "O",
       "weight": 1.0,
@@ -547,6 +567,7 @@
     },
     {
       "id": "shadow-robot",
+      "since": "2026-12-29",
       "url": "https://shadowrobot.com/blog/feed/",
       "evidence": "O",
       "weight": 1.0,
@@ -555,6 +576,7 @@
     },
     {
       "id": "sony-ai",
+      "since": "2026-12-29",
       "url": "https://ai.sony/archive/rss.xml",
       "evidence": "O",
       "weight": 1.0,
@@ -584,6 +606,7 @@
     },
     {
       "id": "amazon-news",
+      "since": "2026-12-29",
       "url": "https://www.aboutamazon.com/rss/feed.rss",
       "evidence": "O",
       "weight": 1.0,
@@ -613,6 +636,7 @@
     },
     {
       "id": "rerun",
+      "since": "2026-12-29",
       "url": "https://rerun.com/blog/rss.xml",
       "evidence": "O",
       "weight": 1.0,
@@ -642,6 +666,7 @@
     },
     {
       "id": "foxglove",
+      "since": "2026-12-29",
       "url": "https://foxglove.dev/rss.xml",
       "evidence": "O",
       "weight": 1.0,
@@ -671,6 +696,7 @@
     },
     {
       "id": "github-accounts",
+      "since": "2026-12-29",
       "kind": "github-accounts",
       "url": "https://api.github.com/users",
       "accounts": [
@@ -747,6 +773,7 @@
     },
     {
       "id": "science-robotics",
+      "since": "2026-12-29",
       "url": "https://api.crossref.org/journals/2470-9476/works?sort=published&order=desc&rows=20&select=title,DOI,published,abstract",
       "kind": "crossref",
       "evidence": "R",
@@ -904,6 +931,7 @@
     },
     {
       "id": "field-ai",
+      "since": "2026-12-29",
       "url": "https://www.fieldai.com/news",
       "mode": "listing",
       "link_prefix": "/news",
@@ -919,6 +947,7 @@
     },
     {
       "id": "boston-dynamics",
+      "since": "2026-12-29",
       "url": "https://bostondynamics.com/blog/",
       "mode": "listing",
       "link_prefix": "/blog/",
@@ -935,6 +964,7 @@
     },
     {
       "id": "skild",
+      "since": "2026-12-29",
       "url": "https://www.skild.ai/blogs",
       "mode": "listing",
       "link_prefix": "/blogs/",
@@ -951,6 +981,7 @@
     },
     {
       "id": "eth-rsl",
+      "since": "2026-12-29",
       "url": "https://rsl.ethz.ch/the-lab/news.html",
       "mode": "listing",
       "link_prefix": "/the-lab/news/",
@@ -967,6 +998,7 @@
     },
     {
       "id": "amazon-science",
+      "since": "2026-12-29",
       "url": "https://www.amazon.science/blog",
       "mode": "listing",
       "link_prefix": "/blog/",
@@ -983,6 +1015,7 @@
     },
     {
       "id": "agile-robots",
+      "since": "2026-12-29",
       "url": "https://www.agile-robots.com/en/news/",
       "mode": "listing",
       "link_prefix": "/en/news/",
@@ -999,6 +1032,7 @@
     },
     {
       "id": "sunday",
+      "since": "2026-12-29",
       "url": "https://www.sunday.ai/blog",
       "mode": "listing",
       "link_prefix": "/blog/",
@@ -1015,6 +1049,7 @@
     },
     {
       "id": "agibot",
+      "since": "2026-12-29",
       "url": "https://www.agibot.com/news",
       "mode": "listing",
       "link_prefix": "/news/",
@@ -1031,6 +1066,7 @@
     },
     {
       "id": "flexion",
+      "since": "2026-12-29",
       "url": "https://flexion.ai/news",
       "mode": "listing",
       "link_prefix": "/news/",
@@ -1047,6 +1083,7 @@
     },
     {
       "id": "world-labs",
+      "since": "2026-12-29",
       "url": "https://worldlabs.ai/blog",
       "mode": "listing",
       "link_prefix": "/blog/",
@@ -1063,6 +1100,7 @@
     },
     {
       "id": "intrinsic",
+      "since": "2026-12-29",
       "url": "https://www.intrinsic.ai/blog",
       "mode": "listing",
       "link_prefix": "/blog/",
@@ -1079,6 +1117,7 @@
     },
     {
       "id": "agility",
+      "since": "2026-12-29",
       "url": "https://www.agilityrobotics.com/latest-press",
       "mode": "listing",
       "link_prefix": "/content/",
@@ -1095,6 +1134,7 @@
     },
     {
       "id": "humanoid",
+      "since": "2026-12-29",
       "url": "https://thehumanoid.ai/newsroom/",
       "mode": "listing",
       "link_prefix": "/",
