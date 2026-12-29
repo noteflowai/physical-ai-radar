@@ -41,5 +41,15 @@ class Shadow(unittest.TestCase):
         ask.assert_called_once()
 
 
+class NotInTheNightBatch(unittest.TestCase):
+    def test_the_batch_marks_its_stages_and_the_publisher_then_skips_the_shadow_call(self):
+        root = Path(__file__).resolve().parents[1]
+        for name in ("nightly_batch.py", "nightly_plan.py"):
+            self.assertIn('"RADAR_IN_BATCH": "1"', (root/"scripts"/name).read_text())
+        script = (root/"scripts"/"publish_daily.sh").read_text()
+        guard = script.index('if [ -z "${RADAR_IN_BATCH:-}" ]; then')
+        self.assertLess(guard, script.index("scripts/shadow_select.py --pool"))
+
+
 if __name__ == "__main__":
     unittest.main()

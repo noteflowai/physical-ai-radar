@@ -165,5 +165,8 @@ done
 verify_publication
 log "published ${DAY} on attempt ${attempt}"
 # Trial until 2027-01-05: the model's own shortlist, recorded only. A failure never touches the published day.
-timeout 20m python3 scripts/shadow_select.py --pool "$POOL" || log "shadow selection not recorded"
+# Not inside the night batch: a catch-up publish there has 600 seconds, and a slow model call would fail the stage.
+if [ -z "${RADAR_IN_BATCH:-}" ]; then
+  timeout 20m python3 scripts/shadow_select.py --pool "$POOL" || log "shadow selection not recorded"
+fi
 exit 0

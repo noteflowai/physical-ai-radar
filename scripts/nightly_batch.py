@@ -140,7 +140,7 @@ def run_batch(root: Path, state_root: Path, day: str, executor=execute) -> dict:
     saved.pop("finished_at", None)
     saved.update(status="running", started_at=timestamp(), pipeline_version=3)
     write_json(receipt, saved)
-    env = {**os.environ, "RADAR_RUN_DAY": day, "RADAR_LOCK_HELD": "1",
+    env = {**os.environ, "RADAR_RUN_DAY": day, "RADAR_LOCK_HELD": "1", "RADAR_IN_BATCH": "1",
            "GIT_TERMINAL_PROMPT": "0", "GH_PROMPT_DISABLED": "1", "PIP_NO_INPUT": "1"}
     fresh = state / "fresh-radar"
     steps = [
