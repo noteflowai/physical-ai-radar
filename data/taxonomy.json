@@ -211,6 +211,9 @@
         "ja": "学習と自己改善"
       },
       "keywords": [
+        "robot learning",
+        "robot skill",
+        "complex skill",
         "reinforcement learning",
         "post-training",
         "post training",
@@ -356,6 +359,9 @@
         "ja": "安全・権限・コンプライアンス"
       },
       "keywords": [
+        "permission",
+        "authorization",
+        "threat model",
         "safety",
         "safe reinforcement",
         "control barrier function",
@@ -405,6 +411,10 @@
         "ja": "システムと編成"
       },
       "keywords": [
+        "robot navigation",
+        "robotic navigation",
+        "visual navigation",
+        "navigation system",
         "long-horizon",
         "long horizon",
         "orchestration",

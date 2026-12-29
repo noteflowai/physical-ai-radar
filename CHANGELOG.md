@@ -21,6 +21,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Lane keywords for robot navigation, skill learning and permissions.** Four official robotics posts (MIT, NVIDIA, AWS)
+  matched no lane keyword and could never be picked. Replaying today's feeds (60 days, scored on the publication day) adds
+  five items, all about robots, and moves no item to another lane.
 - **arXiv lookback 4 -> 7 days.** After a holiday pause arXiv releases papers submitted days earlier. On 2026-12-29 no arXiv
   paper was picked, and 40 `cs.RO` papers of 12-25 would have fallen outside the next day's window.
 - **Feature night: two defects behind repeated retries.** Robot Reel's test image lacked the `lerobot` extra, so new
