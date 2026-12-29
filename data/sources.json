@@ -33,6 +33,7 @@
       "max_arxiv_share": 0.5,
       "event_min_score": 0.6,
       "model_max_age_days": 7,
+      "max_media": 2,
       "reserve": [
         "official",
         "hot",
