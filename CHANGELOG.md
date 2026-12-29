@@ -21,6 +21,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Nature Machine Intelligence and Science Robotics through Crossref** (`kind: crossref`). The journal site answered 503 and
+  the other's table of contents may not be read. Robotics keywords apply; most works carry no abstract.
 - **New repositories of 12 official GitHub accounts** (`kind: github-accounts`): own, not forked, with a README, one item per
   account and day. It shares the reserved slot with the Hugging Face models. The slot is filled only by something at most
   7 days old; otherwise the papers keep it.
