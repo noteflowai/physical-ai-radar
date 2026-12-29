@@ -530,6 +530,8 @@ def select(
                 continue
             take(index, item)
             reserved[name] = item.id
+            if kind == "model" and max_arxiv is not None:
+                max_arxiv = max(0, max_arxiv - 1)     # the model's slot is one of the papers', not of the posts'
             break
         else:
             # Only the first slot of a kind may be satisfied by an item picked earlier; a repeat stays empty.

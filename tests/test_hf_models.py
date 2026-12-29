@@ -51,6 +51,17 @@ class HuggingFaceModels(unittest.TestCase):
         self.assertIn("m", [i.id for i in picked])
         self.assertEqual((len(picked), report["reserved"]["model"]), (8, "m"))
 
+    def test_the_model_slot_comes_out_of_the_papers_not_the_posts(self):
+        def item(name, source, evidence, score):
+            return Item(id=name, title=f"{name} words", url=f"https://example.org/{name}", publisher=source,
+                        source_id=source, evidence=evidence, published="2026-12-30", lane=name, lane_locked=True,
+                        score=score)
+
+        pool = ([item(f"a{n}", "arxiv", "R", 3.0) for n in range(8)] + [item(f"o{n}", "blog", "O", 2.0) for n in range(4)]
+                + [item("m", "hf-models", "O", 1.0)])
+        picked = [i.source_id for i in select(pool, limit=8, max_arxiv=4, reserve=["model"])]
+        self.assertEqual([picked.count(s) for s in ("arxiv", "blog", "hf-models")], [3, 4, 1])
+
     def test_a_configuration_that_names_no_organisation_is_refused(self):
         self.assertEqual(fetch.hf_config_problem({"url": "https://huggingface.co/api/models", "authors": []}),
                          "bad-config")
