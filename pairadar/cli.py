@@ -200,6 +200,9 @@ def build_context(config: Config, offline: bool, limit: int, day: str, robots_st
         "count": len(picked),
         "lanes": len({item.lane for item in picked}),
         "urls": [url_key(item.url) for item in picked],
+        # Who each pick came from. radar/feed.json keeps only the newest items and `urls` are trimmed, so without this
+        # no later question ("how many official picks a week") can be answered from the records.
+        "picks": [{"source": item.source_id, "evidence": item.evidence, "lane": item.lane} for item in picked],
         # Kept for every run, not pruned with the URLs: pairadar.health reads a
         # longer window to spot a source that has quietly stopped answering.
         "failed": sorted(report.failed),
