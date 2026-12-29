@@ -21,6 +21,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Official robotics posts are no longer dropped for want of a lane word** (filed under systems; same score bar).
+- **Nine overseas feeds:** Hexagon, Pollen, Hello Robot, Franka, Shadow Robot, and (robotics keywords only) Sony AI, Amazon,
+  Rerun, Foxglove.
 - **Each run record keeps who was picked** (`picks`: source, evidence, lane in `radar/history.json`), so counts over weeks can
   be read with DuckDB or any JSON tool.
 - **More official robotics sources.** Feeds: NEURA, Sanctuary, CMU Robotics Institute, and (robotics keywords only) Allen AI,
