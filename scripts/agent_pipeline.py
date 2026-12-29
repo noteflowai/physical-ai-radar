@@ -14,6 +14,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.parse
 import urllib.request
 
 class PublicationAbandoned(RuntimeError):
@@ -394,6 +395,22 @@ def read_public(url: str) -> dict:
             "sha256": hashlib.sha256(body).hexdigest()}
 
 
+def without_card_tags(repo: str, url: str, body: bytes) -> bytes:
+    """The five share tags Hugging Face adds at the end of a static Space's head (from the Space card).
+
+    Only this exact block, naming this Space's own thumbnail, with attribute text that cannot leave the attribute, is
+    taken out; anything else still differs from the build manifest.
+    """
+    name = repo.split("/")[-1]
+    owner = urllib.parse.urlsplit(url).hostname.removesuffix(f"-{name}.static.hf.space")
+    image = re.escape(f"https://huggingface.co/spaces/{owner}/{name}/resolve/main/thumbnail.png").encode()
+    text = rb'content="[^"<>]*">'
+    return re.sub(rb'<meta property="og:title" ' + text + rb'<meta property="og:description" ' + text
+                  + rb'<meta property="og:image" content="' + image
+                  + rb'"><meta name="twitter:card" content="summary_large_image">'
+                  + rb'<meta name="twitter:image" content="' + image + rb'">(?=</head>)', b"", body, count=1)
+
+
 def public_commit(repo: str, commit: str, url: str, build_commits: tuple | list = ()) -> dict:
     """Bind public content to the checked commit using existing build provenance.
 
@@ -417,6 +434,7 @@ def public_commit(repo: str, commit: str, url: str, build_commits: tuple | list 
                 rb'\{"SPACE_CREATOR_USER_ID":"[0-9a-f]{24}"\}\};</script>',
                 b"", body, count=1,
             )
+            body = without_card_tags(repo, url, body)
         expected = manifest["files"]["index.html"]
         if isinstance(expected, dict):
             expected = expected["sha256"]

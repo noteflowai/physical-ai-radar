@@ -21,6 +21,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A Space publication read back as "differs" after Hugging Face began adding share tags** to the served page. The
+  platform's exact five-tag block is now ignored in the readback, like its creator script.
 - **A second repository of the same account was dropped as "the same story"** (the title template shares three words).
   Model and repository items are now told apart by link; a `Model-suffix` of an already listed model is not listed again.
 - **A used-up GitHub limit was recorded as "forbidden"**; it is now a wait (429), so reports do not say a site refused us.
