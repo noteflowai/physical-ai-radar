@@ -691,14 +691,14 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-def github_get(url: str, report: dict[str, Any]) -> bytes | None:
+def github_get(url: str, report: dict[str, Any], max_bytes: int = MAX_API_BYTES) -> bytes | None:
     """One read of `url` with the radar's User-Agent: one attempt, no redirect followed, at most MAX_API_BYTES. `report`
     gets the HTTP `status` (None when there was no HTTP answer) and, for a 2xx answer, nothing else is trusted here."""
     request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     try:
         with urllib.request.build_opener(_NoRedirect).open(request, timeout=TIMEOUT) as response:
             report["status"] = getattr(response, "status", 200)
-            body = response.read(MAX_API_BYTES + 1)
+            body = response.read(max_bytes + 1)
     except urllib.error.HTTPError as exc:
         report["status"] = exc.code
         # GitHub answers 403 both for a rate limit and for a refusal: the headers say which. A primary limit has
@@ -711,7 +711,7 @@ def github_get(url: str, report: dict[str, Any]) -> bytes | None:
     except (urllib.error.URLError, http.client.HTTPException, TimeoutError, OSError, ValueError):
         report["status"] = None
         return None
-    if len(body) > MAX_API_BYTES:
+    if len(body) > max_bytes:
         report["status"] = None
         report["too_large"] = True
         return None
@@ -849,6 +849,83 @@ def read_github_releases(feed: dict[str, Any]) -> tuple[list[tuple[str, str, str
     return (entries, "") if entries is not None else (None, "bad-reply")
 
 
+HF_MODELS = "huggingface-models"    # a feed's `kind`: new robotics models of the listed Hugging Face organisations
+HF_HOME = "https://huggingface.co"
+HF_API = HF_HOME + "/api/models?author={author}&sort=createdAt&direction=-1&limit=30&full=true"
+MAX_HF_BYTES = 8_000_000            # `full=true` lists every file of every model
+_HF_NAME = re.compile(r"[A-Za-z0-9_.-]{1,96}")
+_HF_QUANTIZED = re.compile(r"(?i)gguf|awq|gptq|onnx|mlx|int[48]|fp[48]|[2-8]bit|w\da\d|quant")
+
+
+def hf_config_problem(feed: dict[str, Any]) -> str | None:
+    """Why a `huggingface-models` feed cannot be read as configured, or None."""
+    authors = feed.get("authors")
+    if feed.get("url") != HF_HOME + "/api/models" or not isinstance(authors, list) or not authors:
+        return "bad-config"
+    if not all(isinstance(name, str) and _HF_NAME.fullmatch(name) and name.strip(".") for name in authors):
+        return "bad-config"
+    return None
+
+
+def parse_hf_models(payload: bytes, author: str) -> list[tuple[str, str, str, str]] | None:
+    """(title, link, summary, day) per family of new robotics models; None when the reply is not a model list.
+
+    Kept: public models tagged `robotics` that have a model card; quantised copies are left out. Models whose names start
+    with the same word and were created on the same day are one family and give one item. The day is the day the
+    repository was created, which need not be the day it was made public. The card is not read, so nothing the authors
+    claim about their model gets into the item.
+    """
+    try:
+        data = json.loads(payload.decode("utf-8"))
+    except (UnicodeDecodeError, ValueError, RecursionError):
+        return None
+    if not isinstance(data, list) or not all(isinstance(model, dict) for model in data):
+        return None
+    families: dict[tuple[str, str], list[tuple[str, list[str]]]] = {}
+    for model in data:
+        ident, tags, created = model.get("id"), model.get("tags"), model.get("createdAt")
+        if not (isinstance(ident, str) and isinstance(tags, list) and isinstance(created, str)):
+            continue
+        owner, _, name = ident.partition("/")
+        files = [entry.get("rfilename") for entry in model.get("siblings") or [] if isinstance(entry, dict)]
+        if (owner != author or not _HF_NAME.fullmatch(name) or model.get("private") is not False
+                or "robotics" not in tags or "README.md" not in files or _HF_QUANTIZED.search(name)):
+            continue
+        day = parse_date(created)
+        if day:
+            words = [str(tag) for tag in tags if re.fullmatch(r"[A-Za-z0-9 _.-]{2,40}", str(tag))]
+            families.setdefault((day, re.split(r"[-_]", name)[0].lower()), []).append((name, words))
+    out = []
+    for (day, _), members in families.items():
+        name, tags = min(members, key=lambda member: (len(member[0]), member[0]))
+        more = f" (+{len(members) - 1} more)" if len(members) > 1 else ""
+        title = f"{author} model on Hugging Face: {name}{more}"
+        summary = f"Model repository created by {author} on {day}. Tags: {', '.join(tags[:10])}."
+        out.append((title, f"{HF_HOME}/{author}/{name}", summary, day))
+    return sorted(out, key=lambda entry: entry[3], reverse=True)
+
+
+def read_hf_models(feed: dict[str, Any]) -> list[tuple[str, str, str, str]] | None:
+    """The families of every listed organisation; None when not one of them could be read."""
+    entries: list[tuple[str, str, str, str]] = []
+    unread: list[str] = []
+    for author in feed["authors"]:
+        url = HF_API.format(author=author)
+        polite(url)
+        payload = github_get(url, {}, MAX_HF_BYTES)     # one attempt, no redirect followed, bounded
+        try:
+            found = None if payload is None else parse_hf_models(_inflate(payload), author)
+        except (ValueError, zlib.error):
+            found = None
+        if found is None:
+            unread.append(author)
+        else:
+            entries += found
+    if unread:
+        print(f"[fetch] hugging face models not read for: {', '.join(unread)}")
+    return None if len(unread) == len(feed["authors"]) else entries
+
+
 def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 skipped: list[str] | None = None,
                 reasons: dict[str, str] | None = None,
@@ -881,8 +958,9 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
         # spacing wait, not the API. (The `url` of a `github-releases` feed is the API address built from `repo`, so the
         # robots.txt that decides is still api.github.com's, once the configuration is known to be that.)
         kind = feed.get("kind")
-        if kind is not None and (kind != GITHUB_RELEASES or github_config_problem(feed)):
-            print(f"[fetch] feed {feed['id']}: " + ("unknown kind" if kind != GITHUB_RELEASES else "bad configuration")
+        check = {GITHUB_RELEASES: github_config_problem, HF_MODELS: hf_config_problem}.get(kind)
+        if kind is not None and (check is None or check(feed)):
+            print(f"[fetch] feed {feed['id']}: " + ("unknown kind" if check is None else "bad configuration")
                   + ", not read")
             failed.append(feed["id"])
             if failures is not None:
@@ -912,6 +990,13 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 if failures is not None:
                     failures[feed["id"]] = why
                 continue
+        elif kind == HF_MODELS:
+            entries = read_hf_models(feed)
+            if entries is None:
+                failed.append(feed["id"])
+                if failures is not None:
+                    failures[feed["id"]] = "unavailable"
+                continue
         else:
             payload = http_get(feed["url"])
             if not payload:
@@ -938,8 +1023,13 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 cut = summary[:limit]
                 head = cut.rsplit(" ", 1)[0]
                 summary = (head if len(head) > limit // 2 else cut) + " …"
+            lane: dict[str, Any] = {}
+            if kind == HF_MODELS:
+                from .distill import classify  # distill imports this module
+                lane = {"lane": classify(f"{title}. {summary}", config)[0], "lane_locked": True}
             items.append(
                 Item(
+                    **lane,
                     id=f"{feed['id']}:{link_digest(link)}",
                     title=title,
                     url=link,
