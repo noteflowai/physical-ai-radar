@@ -23,6 +23,9 @@ radar content itself is dated, not versioned.
 
 - **Nature Machine Intelligence and Science Robotics through Crossref** (`kind: crossref`). The journal site answered 503 and
   the other's table of contents may not be read. Robotics keywords apply; most works carry no abstract.
+- **Listing pages can give addresses only** (`details: article`): title, date and excerpt come from each new article's own page.
+  A page that states no date is marked "First seen"; what was listed at the first look is never offered. Added with it:
+  Boston Dynamics, Skild, ETH RSL, Amazon Science, Agile Robots, Sunday, AgiBot, Flexion, World Labs, Intrinsic, Agility.
 - **New repositories of 12 official GitHub accounts** (`kind: github-accounts`): own, not forked, with a README, one item per
   account and day. It shares the reserved slot with the Hugging Face models. The slot is filled only by something at most
   7 days old; otherwise the papers keep it.
