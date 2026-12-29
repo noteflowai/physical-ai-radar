@@ -1,7 +1,7 @@
 """The user's pinned model policy for every unattended agent role."""
 import argparse
 
-MODEL = "claude-opus-5.5"
+MODEL = "claude-sonnet-5.6"
 EFFORT = "high"
 
 

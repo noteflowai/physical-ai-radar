@@ -168,7 +168,7 @@ reruns metadata finalization and review. Code, test, product-documentation or
 validation blockers return to implementation. Neither path can publish without
 fresh approval, and the existing phase-attempt limit still applies.
 
-Every author and reviewer requests **Claude Opus 5.5** (`claude-opus-5.5`) with
+Every author and reviewer requests **Claude Sonnet 5.6** (`claude-sonnet-5.6`) with
 `high` effort, as pinned centrally in `scripts/agent_model.py`. Daily notes, source
 repairs and their reviewers use the same policy. A failed call stays with this model
 on controller retry or catch-up; no other model is substituted. Review independence
