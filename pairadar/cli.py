@@ -168,7 +168,9 @@ def build_context(config: Config, offline: bool, limit: int, day: str, robots_st
     highlights = filters.get("highlights", {})
     share = highlights.get("max_arxiv_share")
     quota: dict[str, Any] = {}
+    model_days = int(highlights.get("model_max_age_days", 7))
     picked = select(live, limit=limit, seen=recent_urls(history, reference, repeat_days),
+                    model_since=(reference - timedelta(days=model_days)).isoformat(),
                     per_source=_optional_int(filters.get("per_source")),
                     per_evidence=_optional_int(filters.get("per_evidence")), told=told,
                     max_arxiv=int(limit * float(share)) if share is not None else None,
