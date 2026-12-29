@@ -966,7 +966,7 @@ def parse_new_repos(payload: bytes, name: str, since: str) -> list[tuple[str, st
     return out
 
 
-def read_github_accounts(feed: dict[str, Any], config: Config) -> list[tuple[str, str, str, str]] | None:
+def read_github_accounts(feed: dict[str, Any], config: Config, robots: RobotsCache | None = None) -> list[tuple[str, str, str, str]] | None:
     """One item per account and day: its new repositories that have a README. None when no account could be read.
 
     An account with `keywords` (a general research lab) keeps only repositories whose name or description names one.
@@ -993,6 +993,8 @@ def read_github_accounts(feed: dict[str, Any], config: Config) -> list[tuple[str
             if account.get("keywords") and not _on_topic(short.replace("-", " "), about, account, config):
                 continue
             readme = f"https://raw.githubusercontent.com/{name}/{short}/HEAD/README.md"
+            if robots is not None and robots.verdict(readme) != ALLOW:
+                continue
             polite(readme)
             if http_get(readme):
                 days.setdefault(day, []).append((short, about))
@@ -1073,7 +1075,7 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                     failures[feed["id"]] = why
                 continue
         elif kind in (HF_MODELS, GITHUB_ACCOUNTS):
-            entries = read_hf_models(feed) if kind == HF_MODELS else read_github_accounts(feed, config)
+            entries = read_hf_models(feed) if kind == HF_MODELS else read_github_accounts(feed, config, robots)
             if entries is None:
                 failed.append(feed["id"])
                 if failures is not None:

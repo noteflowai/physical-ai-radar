@@ -41,6 +41,16 @@ class GitHubAccounts(unittest.TestCase):
         self.assertEqual(([i.title for i in items], failed), (["Org repository on GitHub: arm (+1 more)"], []))
         self.assertTrue(items[0].lane_locked and items[0].url == "https://github.com/Org/arm")
 
+    def test_a_readme_robots_refuses_is_not_requested(self):
+        class Refuses:
+            def verdict(self, url):
+                return fetch.DISALLOW
+
+        with mock.patch.object(fetch, "github_get", lambda url, report, size: REPLY), mock.patch.object(fetch, "polite"), \
+                mock.patch.object(fetch, "http_get", side_effect=AssertionError("requested")):
+            got = fetch.read_github_accounts({"accounts": [{"name": "Org"}]}, load_config(), Refuses())
+        self.assertEqual(got, [])
+
     def test_a_limit_answer_ends_the_round(self):
         (items, failed), asked = self.read(["Org", "Two", "Three"], None)
         self.assertEqual((items, failed, len(asked)), ([], ["github-accounts"], 1))

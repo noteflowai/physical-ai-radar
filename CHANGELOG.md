@@ -24,6 +24,9 @@ radar content itself is dated, not versioned.
 - **New repositories of 12 official GitHub accounts** (`kind: github-accounts`): own, not forked, with a README, one item per
   account and day. It shares the reserved slot with the Hugging Face models. The slot is filled only by something at most
   7 days old; otherwise the papers keep it.
+- **Official robotics posts are no longer dropped for want of a lane word** (filed under systems; same score bar).
+- **Nine overseas feeds:** Hexagon, Pollen, Hello Robot, Franka, Shadow Robot, and (robotics keywords only) Sony AI, Amazon,
+  Rerun, Foxglove.
 - **New robotics models of 15 official Hugging Face organisations** (`kind: huggingface-models`): tagged `robotics`, with a
   model card, quantised copies left out, one item per family, at most two picks a day, one of them reserved. The card is not read.
 - **Each run record keeps who was picked** (`picks`: source, evidence, lane in `radar/history.json`), so counts over weeks can
