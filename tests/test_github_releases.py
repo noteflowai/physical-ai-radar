@@ -669,7 +669,8 @@ class CommittedSourcesTests(unittest.TestCase):
     def test_no_enabled_feed_has_an_unknown_kind_or_asks_for_an_atom_file_on_github(self):
         for entry in fetch.enabled_feeds(load_config().sources):
             with self.subTest(entry["id"]):
-                self.assertIn(entry.get("kind"), (None, fetch.GITHUB_RELEASES, fetch.HF_MODELS, fetch.GITHUB_ACCOUNTS, fetch.CROSSREF))
+                self.assertIn(entry.get("kind"), (None, fetch.GITHUB_RELEASES, fetch.HF_MODELS, fetch.HF_DATASETS, fetch.GITHUB_ACCOUNTS,
+                                              fetch.CROSSREF))
                 self.assertFalse(entry["url"].startswith("https://github.com/") and entry["url"].endswith(".atom"))
 
     def test_openpi_is_not_a_release_source(self):
