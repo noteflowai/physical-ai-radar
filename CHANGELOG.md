@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **One story, several sources**: a pick now links the other sources that told it, and the weekly page opens with
+  three highlights.
 - **The weekly page has an industry section** (policy, funding, deployment): posts whose title reports the event,
   including ones the daily shortlist had no room for. Daily picks are unchanged.
 - **A card link's title ran into its summary and date** on listing pages (1X): the card's one heading is now the title.

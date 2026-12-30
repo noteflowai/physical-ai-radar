@@ -231,6 +231,17 @@ def clusters(items: list[Item]) -> list[list[int]]:
     return list(groups.values())
 
 
+def _also(item: Item, members: list[Item], limit: int = 4) -> list[dict[str, str]]:
+    """The other sources in the item's cluster, one link each."""
+    sources, links, found = {item.source_id}, {url_key(item.url)}, []
+    for other in members:
+        if other.source_id not in sources and url_key(other.url) not in links:
+            sources.add(other.source_id)
+            links.add(url_key(other.url))
+            found.append({"publisher": other.publisher or other.source_id, "url": other.url})
+    return found[:limit]
+
+
 def apply(items: list[Item], config: Config, signals: Signals | None = None,
           state: dict[str, Any] | None = None) -> list[Item]:
     """Set `heat`, add it to the score, mark `trending`; returns the list re-ranked.
@@ -266,6 +277,7 @@ def apply(items: list[Item], config: Config, signals: Signals | None = None,
         heat = (weights["cross"] * cross + weights["hf"] * hf + weights["hn"] * hn
                 + weights["stars"] * gh) / total
         for item in members:
+            item.also = _also(item, members)
             item.heat = round(heat, 4)
             item.score += cfg["weight"] * heat
             if (sources >= 2 or heat >= cfg["trending"]) and "trending" not in item.signals:

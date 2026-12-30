@@ -160,6 +160,8 @@ class Item:
     signals: list[str] = field(default_factory=list)
     # Ranking only (pairadar.heat): never changes `evidence`. 0..1.
     heat: float = 0.0
+    # Other sources telling the same story, as {"publisher", "url"}: shown to the reader, never ranked on.
+    also: list[dict[str, str]] = field(default_factory=list)
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -178,6 +180,7 @@ class Item:
             # The rendered page quotes an excerpt of this, so a snapshot without it
             # cannot reproduce the page it describes.
             "summary": self.summary,
+            **({"also": self.also} if self.also else {}),
         }
 
     @classmethod
@@ -193,6 +196,7 @@ class Item:
             numbers=list(payload.get("numbers", [])),
             signals=list(payload.get("signals", [])),
             heat=float(payload.get("heat", 0.0)),
+            also=list(payload.get("also", [])),
         )
 
 

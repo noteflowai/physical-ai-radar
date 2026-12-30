@@ -29,7 +29,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from . import events
-from .config import LANGS, ROOT, Config, Item, dump_json, md_text, md_url
+from .config import LANGS, ROOT, Config, Item, dump_json, load_notes, md_text, md_url
 from .distill import one_liner, url_key
 
 REPO = "noteflowai/physical-ai-radar"
@@ -114,6 +114,7 @@ def record(item: Item, day: str, published: str) -> dict[str, Any]:
         "numbers": list(item.numbers),
         "signals": list(item.signals),
         "excerpt": one_liner(item.summary) if item.source_id != "baseline" else "",
+        **({"also": item.also} if item.also else {}),
     }
 
 
@@ -319,6 +320,37 @@ WEEKLY_SWITCH = {
 }
 
 
+HIGHLIGHTS = 3
+
+
+def _also(config: Config, lang: str, entry: dict[str, Any]) -> str:
+    links = " · ".join(f"[{md_text(o['publisher'])}]({md_url(o['url'])})" for o in entry.get("also", []))
+    return f"{config.ui(lang)['also']}: {links}" if links else ""
+
+
+def _highlights(config: Config, lang: str, week: list[dict[str, Any]]) -> list[str]:
+    """The week's three picks told by the most sources, then first-party, then with numbers, then newest."""
+    if not week:
+        return []
+    ui = config.ui(lang)
+    top = sorted(week, key=lambda e: (len(e.get("also", [])), e["evidence"] == "O", bool(e["numbers"]), e["date"]),
+                 reverse=True)[:HIGHLIGHTS]
+    lines = [f"## {ui['highlights']}", "", ui["highlights_note"], ""]
+    for rank, entry in enumerate(top, 1):
+        lines.append(f"{rank}. `{_evidence(entry)}` **[{md_text(entry['title'])}]({md_url(entry['url'])})** — "
+                     f"{md_text(entry['publisher'])}")
+        drafted = {url_key(k): v for k, v in (load_notes(entry["date"]).get("notes") or {}).items()}
+        note = (drafted.get(url_key(entry["url"])) or {}).get(lang, "")
+        if note:
+            lines.append(f"   - `{ui['llm_draft']}` {note}")
+        elif entry["excerpt"]:
+            lines.append(f"   - > {md_text(entry['excerpt'])}")
+        if entry.get("also"):
+            lines.append(f"   - {_also(config, lang, entry)}")
+    lines.append("")
+    return lines
+
+
 def _industry(config: Config, lang: str, entries: list[dict[str, Any]]) -> list[str]:
     """The week's funding, deployment and policy posts, newest first, a few per kind."""
     if not entries:
@@ -357,6 +389,7 @@ def render_weekly(config: Config, lang: str, day: str, store: list[dict[str, Any
     ]
     if not week:
         lines.extend([ui["no_items"], ""])
+    lines.extend(_highlights(config, lang, week))
     lines.extend(_industry(config, lang, [e for e in industry or []
                                           if monday.isoformat() <= e["date"] <= sunday.isoformat()]))
     for lane in config.lanes:
@@ -371,6 +404,7 @@ def render_weekly(config: Config, lang: str, day: str, store: list[dict[str, Any
                 f"- `{_evidence(entry)}` **[{md_text(entry['title'])}]({md_url(entry['url'])})** — "
                 f"{md_text(entry['publisher'])}"
                 f"{numbers} ｜ [{entry['date']}](../daily/{entry['date']}.{lang}.md)"
+                + (f" ｜ {_also(config, lang, entry)}" if entry.get("also") else "")
             )
         lines.append("")
     lines.extend([
