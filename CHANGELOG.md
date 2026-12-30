@@ -5,6 +5,7 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A card link's title ran into its summary and date** on listing pages (1X): the card's one heading is now the title.
 - **A Space publication read back as "differs" after Hugging Face began adding share tags** to the served page. The
   platform's exact five-tag block is now ignored in the readback, like its creator script.
 - **A second repository of the same account was dropped as "the same story"** (the title template shares three words).

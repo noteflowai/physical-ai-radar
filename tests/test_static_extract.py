@@ -223,5 +223,18 @@ class PageProblemTests(unittest.TestCase):
         self.assertEqual(self.check(html, "page"), "")
 
 
+class CardLinkTests(unittest.TestCase):
+    CARD = ('<a href="/p/one"><article><div><h4>Delivery Update</h4><p>Deliveries began.</p></div>'
+            '<div><span>DEC 29</span><span>1X</span></div></article></a>')
+
+    def test_a_cards_heading_is_the_title_and_the_rest_follows_the_link(self):
+        markdown, _ = se.html_to_markdown(self.CARD)
+        self.assertEqual(markdown, "[Delivery Update](/p/one) Deliveries began. DEC 291X")   # spans are inline: no space added
+
+    def test_page_mode_and_a_link_without_a_heading_keep_the_whole_text(self):
+        self.assertIn("[Delivery Update Deliveries began.", se.html_to_markdown(self.CARD, "page")[0])
+        self.assertEqual(se.html_to_markdown('<a href="/p"><div>One</div><div>Two</div></a>')[0], "[One Two](/p)")
+
+
 if __name__ == "__main__":
     unittest.main()
