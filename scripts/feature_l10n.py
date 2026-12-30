@@ -23,6 +23,7 @@ DIFF_PATHS = ["--", ".", ":(exclude)languages/*.mo", ":(exclude)languages/*.l10n
 _QUOTED = r"'((?:[^'\\]|\\.)*)'|\"((?:[^\"\\]|\\.)*)\""
 _CALL = re.compile(r"(?<![\w>])(__|_e|_x|_ex|_n|_nx|_n_noop|esc_html__|esc_html_e|esc_html_x|esc_attr__|esc_attr_e|esc_attr_x)"
                    r"\(\s*(?:" + _QUOTED + ")")
+_PLACEHOLDER = r"%(?:\d+\$)?[-+ 0#']*\d*(?:\.\d+)?[bcdeEfFgGosuxX]"
 _SIMPLE = {"__", "_e", "esc_html__", "esc_html_e", "esc_attr__", "esc_attr_e"}
 
 
@@ -69,7 +70,7 @@ def _check(msgid: str, entry: object) -> dict[str, str]:
         value = entry[locale]
         if not isinstance(value, str) or not value.strip() or "\0" in value or len(value) > 2000:
             raise ValueError(f"{locale} translation is empty or too long for: {msgid!r}")
-        for pattern in (r"%(?:\d+\$)?[sd]", r"<[^>]+>"):
+        for pattern in (_PLACEHOLDER, r"<[^>]+>"):
             if sorted(re.findall(pattern, value)) != sorted(re.findall(pattern, msgid)):
                 raise ValueError(f"{locale} translation changes placeholders or markup of: {msgid!r}")
         if value == msgid and re.search(r"\b[a-z]{4,}\b", msgid):
@@ -128,9 +129,10 @@ def apply_translations(root: Path, before: dict[str, str | None], after: dict[st
         text += "".join(f"\nmsgid {_po(k)}\nmsgstr {_po(v[locale])}\n" for k, v in new.items())
         end = code.rindex("]];")
         entries = ",".join(f"{_php(k)}=>{_php(v[locale])}" for k, v in new.items())
+        head = code[:end].rstrip(",")
         if entries:
-            code = code[:end].rstrip(",") + "," + entries + code[end:]
-        written[po], written[php] = text, code.replace(",]];", "]];")
+            head += ("" if head.endswith("[") else ",") + entries
+        written[po], written[php] = text, head + code[end:]
     for file, content in written.items():
         file.write_text(content, encoding="utf-8")
     files = [file.relative_to(root).as_posix() for file in written]

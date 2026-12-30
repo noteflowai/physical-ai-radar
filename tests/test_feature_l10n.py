@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 import sys
 import tempfile
 import unittest
@@ -42,6 +43,7 @@ class Translations(unittest.TestCase):
     def read(self, name):
         return (self.root/"languages"/name).read_text()
 
+    @unittest.skipUnless(shutil.which("msgfmt"), "needs gettext's msgfmt")
     def test_a_reworded_string_replaces_the_old_entry_in_every_file(self):
         text = 'Check the "%s" source.'
         written = self.run_edit(php(text.replace('"', '"')), {text: {"zh_CN": '检查 "%s"。', "ja": '"%s" を確認。'}})
@@ -61,6 +63,14 @@ class Translations(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Unsupported"):
             self.run_edit(php("Keep me") + php("Ctx", name="_x"))
         self.assertEqual(self.read(f"{D}.pot"), before)
+
+    @unittest.skipUnless(shutil.which("msgfmt"), "needs gettext's msgfmt")
+    def test_wording_that_looks_like_the_list_end_is_kept(self):
+        text = "Odd ,]]; value %.2f"
+        with self.assertRaisesRegex(ValueError, "placeholders"):
+            self.run_edit(php("Keep me", text), {text: {"zh_CN": "值 ,]];", "ja": "値 %.2f"}})
+        self.run_edit(php("Keep me", text), {text: {"zh_CN": "值 ,]]; %.2f", "ja": "値 ,]]; %.2f"}})
+        self.assertIn("'Odd ,]]; value %.2f'=>'值 ,]]; %.2f'", self.read(f"{D}-zh_CN.l10n.php"))
 
     def test_logic_changes_and_reuse_need_nothing(self):
         self.assertEqual(self.run_edit(php("Keep me", "Shared") + "$x = 1;\n"), [])
