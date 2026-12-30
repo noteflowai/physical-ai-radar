@@ -7,6 +7,9 @@ radar content itself is dated, not versioned.
 
 - **One story, several sources**: a pick now links the other sources that told it, and the weekly page opens with
   three highlights.
+- **A listing post was quoted with the next post's words** (1X): its summary now stops at the next post's link.
+- **Two industry news sources**: Robotics & Automation News and Humanoid Robotics Technology (media, at most one
+  daily pick each).
 - **The weekly page has an industry section** (policy, funding, deployment): posts whose title reports the event,
   including ones the daily shortlist had no room for. Daily picks are unchanged.
 - **A card link's title ran into its summary and date** on listing pages (1X): the card's one heading is now the title.
