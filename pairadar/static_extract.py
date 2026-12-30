@@ -57,7 +57,7 @@ def _href(raw: str | None) -> str:
 
 
 class _Extractor(html.parser.HTMLParser):
-    def __init__(self) -> None:
+    def __init__(self, cards: bool = False) -> None:
         super().__init__(convert_charrefs=True)
         self.lines: list[tuple[str, bool, bool]] = []     # text, inside main/article, inside chrome
         self.title = ""
@@ -67,6 +67,8 @@ class _Extractor(html.parser.HTMLParser):
         self._chrome = 0
         self._href = ""
         self._anchor: list[str] = []
+        self._cards = cards                               # listing: a heading inside a link is the link's title
+        self._card: list[list[int]] = []
         self._in_title = False
         self._heading = False
         self._anchors = 0
@@ -97,6 +99,10 @@ class _Extractor(html.parser.HTMLParser):
             return
         if tag in _BLOCK:
             self._flush()
+            if self._href:
+                self._anchor.append(" ")
+                if _HEADING.match(tag) and self._cards:
+                    self._card.append([len(self._anchor)])
             if _HEADING.match(tag):
                 self._heading = True
         if tag in _MAIN:
@@ -130,11 +136,21 @@ class _Extractor(html.parser.HTMLParser):
         if self._skip:
             return
         if tag == "a" and self._href:
-            text = _WS.sub(" ", "".join(self._anchor).replace("[", " ").replace("]", " ")).strip()
+            title, rest = self._anchor, []
+            if len(self._card) == 1 and len(self._card[0]) == 2:      # one whole heading: a card
+                start, end = self._card[0]
+                if len("".join(self._anchor[start:end]).strip()) >= 4:
+                    title, rest = self._anchor[start:end], self._anchor[:start] + self._anchor[end:]
+            text = _WS.sub(" ", "".join(title)).strip()
             if text:
-                self._buf.append(f"[{text}]({self._href})")
-            self._href, self._anchor = "", []
+                after = _WS.sub(" ", "".join(rest)).strip()
+                self._buf.append(f"[{text}]({self._href}) {after}".rstrip())
+            self._href, self._anchor, self._card = "", [], []
         if tag in _BLOCK:
+            if self._href:
+                if _HEADING.match(tag) and self._card and len(self._card[-1]) == 1:
+                    self._card[-1].append(len(self._anchor))
+                self._anchor.append(" ")
             self._flush()
         if tag in _MAIN and self._main:
             self._main -= 1
@@ -173,7 +189,7 @@ def html_to_markdown(text: str, mode: str = "listing", deadline: float | None = 
     selected text over MAX_MARKDOWN_CHARS, or (listing) more than MAX_ANCHORS links, raises ExtractTruncated. The input
     is at most the fetcher's 2 MB, so the parser's own output is bounded without a cap inside it.
     """
-    parser = _Extractor()
+    parser = _Extractor(cards=mode == "listing")
     try:
         for start in range(0, len(text), FEED_CHUNK):
             if deadline is not None and clock() >= deadline:
