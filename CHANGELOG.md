@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **The weekly page has an industry section** (policy, funding, deployment): posts whose title reports the event,
+  including ones the daily shortlist had no room for. Daily picks are unchanged.
 - **A card link's title ran into its summary and date** on listing pages (1X): the card's one heading is now the title.
 - **A release stalled when a later merge superseded its source publication**: it now reads the release commit's own CI.
 - **A Space publication read back as "differs" after Hugging Face began adding share tags** to the served page. The
