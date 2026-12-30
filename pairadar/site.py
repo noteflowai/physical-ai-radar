@@ -130,6 +130,13 @@ def radar_svg(config: Config, lang: str, lane_rows: list[tuple[str, int]], picke
     return "\n".join(out)
 
 
+def _chip(value: str, text: str) -> str:
+    """A secondary figure, with the source words around it when there are any."""
+    context = number_context(value, text)
+    quote = f' <span class="chip-context">“{e(context)}”</span>' if context and context != value else ""
+    return f'<span class="chip">{e(value)}{quote}</span>'
+
+
 def _numbers(item: Item) -> str:
     text = f"{item.title}. {strip_boilerplate(item.summary)}"
     if not item.numbers:
@@ -137,7 +144,7 @@ def _numbers(item: Item) -> str:
     lead, *rest = item.numbers
     context = number_context(lead, text)
     quote = f'<span class="context">“{e(context)}”</span>' if context and context != lead else ""
-    chips = "".join(f'<span class="chip">{e(value)}</span>' for value in rest[:3])
+    chips = "".join(_chip(value, text) for value in rest[:3])
     return (f'<p class="figure"><strong>{e(lead)}</strong>{quote}</p>'
             + (f'<p class="chips">{chips}</p>' if chips else ""))
 
