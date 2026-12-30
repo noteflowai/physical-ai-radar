@@ -44,5 +44,17 @@ class AlsoTests(unittest.TestCase):
         self.assertNotIn("## This week", feeds.render_weekly(config, "en", "2027-02-01", store))
 
 
+class FigureTests(unittest.TestCase):
+    def test_a_weekly_figure_carries_its_words_and_an_old_entry_shows_none(self):
+        config = load_config()
+        pick = item("a", "https://a.example/x", title="Story a", evidence="R")
+        pick.summary, pick.numbers = "It reaches 82.7%, compared with 72.4% for the best baseline.", ["82.7%", "72.4%"]
+        entry = feeds.record(pick, "2026-12-29", "2026-12-29T00:00:00Z")
+        page = feeds.render_weekly(config, "en", "2026-12-30", [entry])
+        self.assertIn("compared with 72.4%", page)
+        old = {k: v for k, v in entry.items() if k != "contexts"}
+        self.assertNotIn("`72.4%`", feeds.render_weekly(config, "en", "2026-12-30", [old]))
+
+
 if __name__ == "__main__":
     unittest.main()
