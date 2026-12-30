@@ -9,6 +9,8 @@ radar content itself is dated, not versioned.
   an edit is refused before review.
 - **The night lane can now ship WordPress wording with its zh_CN and ja**: the author writes docs/translations.json
   and the controller updates and compiles the language files.
+- **The daily notes timed out after two review rejections**: the full test suite ran twice per round. Rounds now run
+  the notes, page and content tests; the full suite runs once, before publishing.
 ## 1.4.2 — 2026-12-30
 
 - quote source words beside every figure on site cards. Site cards now show the source words beside the second to fourth figures, as they already did for the lead figure. A baseline or before value can be read in its context. Figures with no surrounding words stay as bare chips. The lead figure, Markdown pages, feeds and stored data are unchanged.
