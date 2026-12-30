@@ -28,6 +28,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
+from . import events
 from .config import LANGS, ROOT, Config, Item, dump_json, md_text, md_url
 from .distill import one_liner, url_key
 
@@ -318,7 +319,26 @@ WEEKLY_SWITCH = {
 }
 
 
-def render_weekly(config: Config, lang: str, day: str, store: list[dict[str, Any]]) -> str:
+def _industry(config: Config, lang: str, entries: list[dict[str, Any]]) -> list[str]:
+    """The week's funding, deployment and policy posts, newest first, a few per kind."""
+    if not entries:
+        return []
+    ui = config.ui(lang)
+    lines = [f"## {ui['industry']}", "", ui["industry_note"], ""]
+    for kind in events.KINDS:
+        rows = sorted((e for e in entries if e["kind"] == kind), key=lambda e: e["date"], reverse=True)
+        if not rows:
+            continue
+        lines.extend([f"### {ui['event_kinds'][kind]}", ""])
+        for entry in rows[:events.MAX_PER_KIND]:
+            lines.append(f"- `{_evidence(entry)}` **[{md_text(entry['title'])}]({md_url(entry['url'])})** — "
+                         f"{md_text(entry['publisher'])} ｜ {entry['published']}")
+        lines.append("")
+    return lines
+
+
+def render_weekly(config: Config, lang: str, day: str, store: list[dict[str, Any]],
+                  industry: list[dict[str, Any]] | None = None) -> str:
     """One page per ISO week: every pick published that week, grouped by lane."""
     ui = config.ui(lang)
     stem, monday, sunday = iso_week(day)
@@ -337,6 +357,8 @@ def render_weekly(config: Config, lang: str, day: str, store: list[dict[str, Any
     ]
     if not week:
         lines.extend([ui["no_items"], ""])
+    lines.extend(_industry(config, lang, [e for e in industry or []
+                                          if monday.isoformat() <= e["date"] <= sunday.isoformat()]))
     for lane in config.lanes:
         rows = sorted((entry for entry in week if entry["lane"] == lane["id"]),
                       key=lambda entry: entry["date"])
@@ -367,7 +389,10 @@ def write_feeds(config: Config, ctx: dict[str, Any], root: Path = ROOT,
     """Upsert the day into the store read from `source`, then write every feed and
     the day's weekly pages under `root`."""
     store = upsert(load_store(source/"radar"/FEED_JSON), ctx["picked"], ctx["date"], ctx["generated"])
-    return write_store(config, store, ctx["generated"], root) + write_weekly(config, store, ctx["date"], root)
+    path = root/"radar"/events.FILE
+    events.save(path, events.upsert(events.load(ROOT/"radar"/events.FILE), ctx.get("candidates", []),
+                                    ctx["date"], ctx.get("event_min_score", 0.6)))
+    return write_store(config, store, ctx["generated"], root) + write_weekly(config, store, ctx["date"], root) + [path]
 
 
 def write_store(config: Config, store: list[dict[str, Any]], generated: str,
@@ -388,10 +413,11 @@ def write_weekly(config: Config, store: list[dict[str, Any]], day: str, root: Pa
     stem, _, _ = iso_week(day)
     weekly = root/"radar"/"weekly"
     weekly.mkdir(parents=True, exist_ok=True)
+    industry = events.load(root/"radar"/events.FILE)
     written = []
     for lang in LANGS:
         path = weekly/f"{stem}.{lang}.md"
-        path.write_text(render_weekly(config, lang, day, store), encoding="utf-8")
+        path.write_text(render_weekly(config, lang, day, store, industry), encoding="utf-8")
         written.append(path)
     return written
 

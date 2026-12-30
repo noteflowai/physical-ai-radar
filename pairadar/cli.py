@@ -253,6 +253,7 @@ def build_context(config: Config, offline: bool, limit: int, day: str, robots_st
         "window_detail": window,
         "picked": picked,
         "candidates": candidates,
+        "event_min_score": _optional_float(highlights.get("event_min_score")) or 0.6,
         "baseline": rotate_baseline(baseline_all, day),
         "baseline_all": baseline_all,
         "curated": curated,
