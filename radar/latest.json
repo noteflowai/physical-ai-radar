@@ -1,173 +1,166 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-29 23:40 UTC",
-  "window": "papers 2026-12-23 → 2026-12-30 · posts 2026-11-30 → 2026-12-30 (UTC)",
+  "date": "2026-12-31",
+  "generated": "2026-12-30 23:40 UTC",
+  "window": "papers 2026-12-24 → 2026-12-31 · posts 2026-12-01 → 2026-12-31 (UTC)",
   "window_detail": {
-    "day": "2026-12-30",
-    "papers_from": "2026-12-23",
-    "posts_from": "2026-11-30",
+    "day": "2026-12-31",
+    "papers_from": "2026-12-24",
+    "posts_from": "2026-12-01",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.41881",
-      "title": "Scaling Physical Intelligence through Verifiable Experience",
-      "url": "https://arxiv.org/abs/2612.41881",
-      "publisher": "arXiv 2612.41881",
+      "id": "arxiv:2612.46224",
+      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+      "url": "https://arxiv.org/abs/2612.46224",
+      "publisher": "arXiv 2612.46224",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-25",
-      "lane": "simeval",
-      "score": 3.925,
-      "numbers": [
-        "100.0%",
-        "87.7%",
-        "87.6%",
-        "79.3%"
-      ],
+      "published": "2026-12-29",
+      "lane": "foundation",
+      "score": 3.5,
+      "numbers": [],
       "signals": [
-        "numbers",
+        "closed_loop",
+        "real_robot"
+      ],
+      "heat": 0.0,
+      "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety."
+    },
+    {
+      "id": "arxiv:2612.46000",
+      "title": "Accelerating World Action Models at Test Time via Parallel Sampling",
+      "url": "https://arxiv.org/abs/2612.46000",
+      "publisher": "arXiv 2612.46000",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-29",
+      "lane": "simeval",
+      "score": 3.49,
+      "numbers": [],
+      "signals": [
         "closed_loop",
         "real_robot",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Deploying physical intelligence in the real world faces a practical dilemma. End-to-end policies demand massive demonstration data whenever tasks change, whereas running frontier models live in the control loop introduces latency and recurring API bills that are untenable for customers. We address both bottlenecks by front-loading frontier-model exploration into parallel simulation. By scaling verifiable experience offline, our system turns open-ended model reasoning into reliable local policies that run on-device with lightweight perception models, requiring zero cloud inference at deployment. To ensure this simulated experience transfers to the real world, we introduce a closed-loop Recursive Self-Improvement (RSI) pipeline. It first reconstructs physics-calibrated simulation scenes from real captures. Within these scenes, an agent evolves policies using only hardware-available sensors under injected noise, blocking privileged simulator shortcuts. Converged policies then deploy zero-shot onto physical hardware without rewrites. In turn, real-world rollouts form a closed experience loop that enables the agent to continuously self-improve the system. What generalizes in this paradigm is the self-improving loop itself, not a single universal policy: given any verifiable environment, the same RSI engine rapidly discovers high-performing controllers without demonstrations. It reaches 100.0% on LIBERO (87.7% on LIBERO-Plus, 87.6% on LIBERO-PRO 1.0, and 79.3% on Pro 2.0), 80.08% on NVIDIA RoboLab-120, 86.6% on RoboDojo, and 94.80% on RoboTwin 2.0, and extends directly beyond robotics to autonomous driving, scoring 95.84 PDMS on NAVSIM v1 and 56.98 Combined EPDMS on NAVSIM v2. In this report, we detail the complete RSI architecture, verification protocols, and empirical insights behind these evolved policies."
+      "summary": "World Action Models (WAMs) offer a promising approach to robot learning, but iterative sampling incurs substantial inference latency, limiting closed-loop responsiveness. Fast samplers and caching methods reduce the number or cost of model evaluations but typically retain sequential sampling dependencies. We present DASH, a training-free framework that accelerates pretrained WAMs through parallel trajectory refinement with action-aware acceptance. DASH initializes denoising states using joint video-action velocity extrapolation from the last accepted state and refines multiple positions concurrently through Picard iteration, reducing sequential execution depth. Its acceptance criterion uses offline-calibrated sensitivities to estimate how sampling inconsistencies in both modalities contribute to final-action deviation from sequential sampling. It accepts a contiguous prefix whose cumulative estimated contribution satisfies position-dependent budgets, determining how far the sampling window advances. Our approach achieves $1.89$-$2.66\\times$ wall-clock speedups on RoboTwin 2.0 and $1.75$-$2.04\\times$ on LIBERO-Plus over sequential sampling across multiple WAMs, while maintaining comparable task performance. Evaluation on three real-world manipulation tasks of increasing difficulty demonstrates a favorable performance-latency trade-off."
     },
     {
-      "id": "arxiv:2612.45040",
-      "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
-      "url": "https://arxiv.org/abs/2612.45040",
-      "publisher": "arXiv 2612.45040",
+      "id": "arxiv:2612.45130",
+      "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+      "url": "https://arxiv.org/abs/2612.45130",
+      "publisher": "arXiv 2612.45130",
       "source_id": "arxiv",
       "evidence": "R",
       "published": "2026-12-28",
-      "lane": "simeval",
-      "score": 3.84,
-      "numbers": [
-        "93.2%",
-        "64.7%",
-        "46.8%",
-        "98.3%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot",
-        "open_release"
-      ],
-      "heat": 0.0,
-      "summary": "Scaling generalist vision-language-action (VLA) foundation models to diverse robots and long-horizon real-world tasks requires more than raw data volume. Existing policies remain constrained by noisy, unaligned multi-source trajectories that cap pretraining quality, closed language-only interfaces isolated from planning agents, and stateless or linearly growing history mechanisms that break down over extended horizons. We propose AlphaBrain 2.0, an embodied foundation model pairing a vision-language backbone with a geometry-aware flow-matching action expert via two-stage pretraining. First, to raise the pretraining ceiling, an end-to-end data pipeline cleans, finely annotates, and aligns heterogeneous robot, handheld, egocentric, and simulation demonstrations into a unified cross-embodiment state-action space with statistics-guided mixing. Second, to scale alongside frontier foundation models and planning agents, Harness-friendly conditioning natively accepts diverse prompts (subtask instructions, spatial goals, and visual subgoals) for hierarchical collaboration and asynchronous intervention. Third, we introduce SynapMem, a decoupled fast-weight episodic memory that compresses interaction history into a fixed-size state for ultra-long-horizon memory at strictly $O(1)$ per-step cost, paired with online uncertainty monitoring for safe execution. Fine-tuned from a single pretrained checkpoint without architectural changes, AlphaBrain 2.0 achieves state-of-the-art manipulation performance, ranking first on RoboTwin 2.0 (93.2%), RoboCasa365 (64.7%), and RoboDojo (46.8% success, 50.87 score) as of December 23, 2026. It also reaches 98.3% on LIBERO and 77.50% mean success on real-world AlphaBot 2 tasks, while SynapMem lifts closed-loop success under partial observability to 2.43x over a memoryless baseline at flat runtime cost."
-    },
-    {
-      "id": "arxiv:2612.42549",
-      "title": "Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation",
-      "url": "https://arxiv.org/abs/2612.42549",
-      "publisher": "arXiv 2612.42549",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-26",
       "lane": "edge",
       "score": 3.46,
       "numbers": [
-        "60 Hz",
-        "9.64 ms",
-        "25.2 ms",
-        "99.7%"
+        "1.71M parameters",
+        "90.4%"
       ],
       "signals": [
         "numbers",
         "closed_loop",
-        "open_release",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "Responding quickly to changes in tasks and objectives is a core capability of physical intelligence. It requires a model that can run inference and replan quickly, and a control system with the bandwidth to execute the fast trajectories the model plans. In this work, we bring $π_{0.5}$, the most popular open-source vision-language-action model, to a 60 Hz replanning rate on an NVIDIA RTX 5090, a readily available edge inference device. This work focuses on supervised fine-tuning (SFT) and inference optimization of a pretrained $π_{0.5}$ model. Real-time inference runs on a single consumer-grade GPU, without online training or distributed computing. The main contributions are as follows: (1) Through optimizations to the model and the inference stack, we compress the end-to-end inference latency of $π_{0.5}$ to P50 9.64 ms per call. (2) Sensors, model inference, and the controller are scheduled on a single fixed system clock, and a new inference request is issued every control period. (3) To increase the speed and bandwidth of the actuators, we develop a low-latency arm controller, used for data collection and for executing planned actions, with a P50 end-to-end tracking latency of 25.2 ms. We validate the architecture on a highly dynamic throw-and-catch task: on a humanoid dual-arm workstation equipped with WUJI Hand 2 dexterous hands (20-DoF), a policy trained with SFT alone achieves a 99.7% success rate across 23,414 throws. The same architecture raises the execution rate of $π_{0.5}$ to 60 Hz and lets the model perform highly dynamic dexterous manipulation."
+      "summary": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an independent VLM for asynchronous lookahead reasoning and a lightweight Cross-Temporal Semantic Alignment (CTSA) module to selectively apply external steering signals based on the current execution state. With both foundation models frozen, S$^2$Ctrl trains only 1.71M parameters, enabling concurrent reasoning and execution without blocking the control loop. Across 10,000 paired episodes on LIBERO and LIBERO-Pro, S$^2$Ctrl improves the average success rate of $π_{0.5}$ by 3.31 percentage points across four generalization perturbations -- including an average gain of 7.15 percentage points under position and task perturbations -- while maintaining comparable in-distribution performance. Ablation studies further show that CTSA reduces harmful interventions by 90.4%. Moreover, S$^2$Ctrl transfers across VLMs and VLA implementations without retraining, offering a lightweight, non-blocking, and transferable paradigm for coordinating independently pretrained VLMs and VLAs."
     },
     {
-      "id": "1x:e2cdc75bba87",
-      "title": "1X Delivery Update",
-      "url": "https://www.1x.tech/discover/1x-delivery-update",
-      "publisher": "1X Discover",
-      "source_id": "1x",
+      "id": "hf-datasets:f40e7ed3323b",
+      "title": "limxdynamics dataset on Hugging Face: tron2-beans",
+      "url": "https://huggingface.co/datasets/limxdynamics/tron2-beans",
+      "publisher": "Hugging Face official datasets",
+      "source_id": "hf-datasets",
       "evidence": "O",
-      "published": "2026-12-30",
-      "lane": "hardware",
-      "score": 2.286,
-      "numbers": [],
-      "signals": [
-        "press_release"
-      ],
-      "heat": 0.049,
-      "summary": "Deliveries began in 2026 with Friends & Family of the 1X team. Developers follow starting 2027, then everyone."
-    },
-    {
-      "id": "aws-physical-ai:e869a5ae4aa4",
-      "title": "When Robot Capabilities Change but Permissions Don’t",
-      "url": "https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont/",
-      "publisher": "AWS Physical AI Blog",
-      "source_id": "aws-physical-ai",
-      "evidence": "O",
-      "published": "2026-12-08",
-      "lane": "safety",
-      "score": 2.005,
+      "published": "2026-12-29",
+      "lane": "data",
+      "score": 2.102,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "A model update helps your robot complete a task it previously failed. Its hardware, operator identities, and authorization rules remain unchanged. Alongside the performance improvement, a security assumption may have changed: something your threat model treated as inaccessible is now within reach. This post gives robotics and security teams a five-step review to assess whether […]"
+      "summary": "Robotics dataset repository created by limxdynamics on 2026-12-29. Tags: LeRobot, robotics, manipulation, teleoperation, dexterous-hand, openpi, tron2, limx-dynamics."
     },
     {
-      "id": "github-accounts:bfe85284d760",
-      "title": "unitreerobotics repository on GitHub: unitree_dex5s_vision_teleop",
-      "url": "https://github.com/unitreerobotics/unitree_dex5s_vision_teleop",
+      "id": "qbitai:f894c1a36456",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "publisher": "量子位 QbitAI",
+      "source_id": "qbitai",
+      "evidence": "M",
+      "published": "2026-12-30",
+      "lane": "hardware",
+      "score": 1.915,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
+    },
+    {
+      "id": "github-accounts:cf75e59b70e7",
+      "title": "X-Square-Robot repository on GitHub: span-mujoco",
+      "url": "https://github.com/X-Square-Robot/span-mujoco",
       "publisher": "GitHub official accounts",
       "source_id": "github-accounts",
       "evidence": "O",
-      "published": "2026-12-25",
-      "lane": "data",
-      "score": 1.485,
+      "published": "2026-12-29",
+      "lane": "simeval",
+      "score": 1.385,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "Repository created by unitreerobotics on 2026-12-25. The authors describe it: Monocular vision-based teleoperation for the Unitree Dex5-S dexterous hand"
+      "summary": "Repository created by X-Square-Robot on 2026-12-29."
     },
     {
-      "id": "hf-models:1addb2dd53ba",
-      "title": "Dexmal model on Hugging Face: DM1-Flash",
-      "url": "https://huggingface.co/Dexmal/DM1-Flash",
-      "publisher": "Hugging Face official models",
-      "source_id": "hf-models",
+      "id": "neura:4d3d52e89e90",
+      "title": "NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart",
+      "url": "https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/",
+      "publisher": "NEURA Robotics",
+      "source_id": "neura",
       "evidence": "O",
-      "published": "2026-12-25",
-      "lane": "foundation",
-      "score": 1.45,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "Model repository created by Dexmal on 2026-12-25. Tags: safetensors, dm1_flash, robotics, robot-control, vision-language-action, vla, opendm, dexinf, dm1-flash."
-    },
-    {
-      "id": "science-robotics:edb36bd339ee",
-      "title": "Beyond single metrics: Toward multidimensional mobility in wearable robotics",
-      "url": "https://doi.org/10.1126/scirobotics.aeh6743",
-      "publisher": "Science Robotics",
-      "source_id": "science-robotics",
-      "evidence": "R",
-      "published": "2026-12-02",
-      "lane": "edge",
-      "score": 1.052,
+      "published": "2026-12-17",
+      "lane": "systems",
+      "score": 1.107,
       "numbers": [],
       "signals": [
-        "latency"
+        "real_robot",
+        "trending"
+      ],
+      "heat": 0.133,
+      "summary": "Opening in spring 2027: In the Stuttgart economic region, robots will learn the tasks they will encounter in real-world operations […]",
+      "also": [
+        {
+          "publisher": "Humanoid Robotics Technology",
+          "url": "https://humanoidroboticstechnology.com/news/neura-robotics-unveils-neura-gym-stuttgart-for-physical-ai-robot-training/"
+        }
+      ]
+    },
+    {
+      "id": "humanoid-robotics-technology:712f19f4f1ae",
+      "title": "NN Inc Ramps Up Humanoid Robotics Production After New Business Wins",
+      "url": "https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/",
+      "publisher": "Humanoid Robotics Technology",
+      "source_id": "humanoid-robotics-technology",
+      "evidence": "M",
+      "published": "2026-12-17",
+      "lane": "hardware",
+      "score": 0.833,
+      "numbers": [],
+      "signals": [
+        "industry_event"
       ],
       "heat": 0.0,
-      "summary": "Human locomotion is multifaceted, yet human-in-the-loop optimization (HILO) for robotic-assisted mobility has largely centered on single-objective metrics, most prominently metabolic cost. This focus has produced meaningful and reproducible improvements in walking efficiency, in part, because metabolic rate provides a holistic scalar quantity that is well suited for real-time optimization. To truly advance mobility, however, we must extend beyond energetic economy and encompass complementary dimensions of mobility such as stability, agility, adaptability, and user experience. We discuss multiobjective HILO as one potential avenue for navigating trade-offs among potentially competing objectives, along with the methodological, validation, and practical challenges it raises."
+      "summary": "NN Inc has secured multiple business awards with a leading humanoid robotics manufacturer and is ramping up production of precision motion control components into 2027."
     }
   ],
   "lane_counts": {
     "foundation": 9,
-    "data": 2,
-    "training": 2,
+    "data": 3,
+    "training": 1,
     "simeval": 11,
     "edge": 4,
     "safety": 1,
@@ -175,14 +168,14 @@
     "hardware": 6
   },
   "evidence_mix": {
-    "O": 4,
-    "R": 24,
-    "M": 8
+    "O": 7,
+    "R": 23,
+    "M": 6
   },
   "fetch": {
-    "items": 1062,
-    "attempted": 65,
-    "answered": 65,
+    "items": 1252,
+    "attempted": 70,
+    "answered": 70,
     "failed": [],
     "fallback": [],
     "unavailable": [],
@@ -213,11 +206,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 21,
+      "hn_stories": 25,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 104,
+      "arxiv": 102,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -231,9 +224,11 @@
       "mit-news-robotics": 50,
       "nature-machine-intelligence": 2,
       "techcrunch-robotics": 15,
+      "robotics-automation-news": 11,
+      "humanoid-robotics-technology": 12,
       "robohub": 75,
-      "qbitai": 1,
-      "huxiu": 8,
+      "qbitai": 4,
+      "huxiu": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
@@ -252,6 +247,8 @@
       "github-drake": 1,
       "github-maniskill": 1,
       "hf-models": 95,
+      "hf-datasets": 69,
+      "waymo": 100,
       "hexagon-robotics": 10,
       "pollen-robotics": 12,
       "hello-robot": 10,
@@ -261,11 +258,12 @@
       "amazon-news": 1,
       "rerun": 12,
       "foxglove": 100,
-      "github-accounts": 25,
+      "github-accounts": 28,
       "science-robotics": 16,
       "figure": 1,
       "1x": 2,
-      "unitree": 1
+      "unitree": 1,
+      "generalist": 1
     },
     "page_watch": {
       "enabled": true,
@@ -285,7 +283,8 @@
         "world-labs",
         "intrinsic",
         "agility",
-        "humanoid"
+        "humanoid",
+        "generalist"
       ],
       "checked": [
         "figure",
@@ -303,12 +302,13 @@
         "world-labs",
         "intrinsic",
         "agility",
-        "humanoid"
+        "humanoid",
+        "generalist"
       ],
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 4
+      "items": 5
     }
   },
   "baseline_count": 29,

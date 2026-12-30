@@ -51,9 +51,9 @@
       "link_count": 8
     },
     "unitree": {
-      "digest": "eff56414e6d524a84f9c85de633487b244aa3abfd6a42d6eaa3ab25e0abac572",
+      "digest": "7f22afc1114d912b5bc0731bd0d9c9b63903381462ac22e21e122ada33ed0543",
       "since": "2026-11-08",
-      "changed": "2026-12-25",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.unitree.com/news/38",
@@ -63,7 +63,7 @@
         {
           "url": "https://www.unitree.com/news/50",
           "first_seen": "2026-12-10",
-          "offered": "2026-12-30"
+          "offered": "2026-12-31"
         },
         {
           "url": "https://www.unitree.com/news/44",
@@ -120,14 +120,14 @@
       "link_count": 12
     },
     "figure": {
-      "digest": "51a586bf59dc8e00358873035bfe0032d3b762a22dd0f2755bc8949e69907d3b",
+      "digest": "772e59ca7766ed31dfe4b5c63d28a6d12d5751c8fdfcc30e81e7ec0bedcd61a0",
       "since": "2026-11-15",
-      "changed": "2026-12-23",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
           "first_seen": "2026-12-23",
-          "offered": "2026-12-30"
+          "offered": "2026-12-31"
         },
         {
           "url": "https://www.figure.ai/news/f-02-decommission",
@@ -239,9 +239,9 @@
       "link_count": 21
     },
     "1x": {
-      "digest": "2dc7718a1f532303bf84d4577bcb5c19bae2d838b8798c4934e246d3d56fdfa5",
+      "digest": "4537c80de03795167cc5a9b94a9127eb5ab3dc03dd11bb52688e5b182f54f814",
       "since": "2026-11-15",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.1x.tech/discover/category/stories",
@@ -266,12 +266,12 @@
         {
           "url": "https://www.1x.tech/discover/1x-2026-update",
           "first_seen": "2026-12-30",
-          "offered": "2026-12-30"
+          "offered": "2026-12-31"
         },
         {
           "url": "https://www.1x.tech/discover/1x-delivery-update",
           "first_seen": "2026-12-30",
-          "offered": "2026-12-30"
+          "offered": "2026-12-31"
         },
         {
           "url": "https://www.1x.tech/discover/neos-hands",
@@ -338,9 +338,9 @@
       "link_count": 15
     },
     "field-ai": {
-      "digest": "6272b5b0af8faba50801abe692bcdc56ea58e1c359c0289594891cfd011e8f61",
+      "digest": "218caaec3a29930edbbea37fd9da46c8e7857cf1dbef6b34ebef3d8ac25a680f",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.fieldai.com/news/kajima-full-scale-deployment-of-robots-with-general-purpose-autonomy-software-on-construction-sites",
@@ -556,9 +556,9 @@
       "link_count": 12
     },
     "skild": {
-      "digest": "b987b8e61ba6793e694569101b608590746d720cce8f2e2011dca14dfd673bd0",
+      "digest": "f7136e4aa0192d38eff8699b045db7b6d8998db70408a3e08cf057a29becc928",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.skild.ai/blogs/steel",
@@ -679,9 +679,9 @@
       "link_count": 5
     },
     "amazon-science": {
-      "digest": "817068dc294eab21bcceb000374ed0ade3a735471283e62cebfaf7ead87de8bd",
+      "digest": "7ebe7b61cfaa4ce6e5f1a9df2c65f782cca4c250ffc28ec9aa6de338dcf8db79",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.amazon.science/blog/top-publications-2026",
@@ -753,9 +753,9 @@
       "link_count": 13
     },
     "agile-robots": {
-      "digest": "b6e570f9418fa093ef72bb0873b702fc451f09ac503159ad4eb9f671ad280a70",
+      "digest": "4f980d78398d233a06bfcbe33df95483e073bade655b8b9b4ea3a51a30274b8d",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.agile-robots.com/en/news/detail/physical-ai-leader-agile-robots-raises-500-million-series-f-funding/",
@@ -807,9 +807,9 @@
       "link_count": 9
     },
     "sunday": {
-      "digest": "3295f7e82ae051184508189ab7dae6e4319fd3920e64efc02b1bf86954d59b96",
+      "digest": "32498b70e6bd160d42781bc6d9baffe33d4a7f8cb3182b7d34c2ef62f3611a0e",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.sunday.ai/blog/beta",
@@ -836,9 +836,9 @@
       "link_count": 4
     },
     "agibot": {
-      "digest": "d5798a1a7cf47cf3901eaae47851a6db7addd5ff0ec5705886ec3dbefa7a8602",
+      "digest": "adf135a1a9dd9875814bad890addef40585873d36e50d8bbd22c842c3533aac5",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
@@ -880,9 +880,9 @@
       "link_count": 7
     },
     "flexion": {
-      "digest": "94cfb2d1023d44adb49ee2dc58cf55b648572c60df4b3d4769895ec5a3f88487",
+      "digest": "f41d8f08d071c4ec9db26c0fed50a04e6aab1f9046dd1456bd25e7a4ed351ef7",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://flexion.ai/news/fuse-a-new-post-training-paradigm-for-robot-learning",
@@ -919,9 +919,9 @@
       "link_count": 6
     },
     "world-labs": {
-      "digest": "26abbcc1c639451408956889f2a9d659dab983653e2f08065958646f9f4d5897",
+      "digest": "da72c8bc724ef2e49bdc1910b35c70d9acce6053a1cf2f49c522a6dc382cfb5c",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://worldlabs.ai/blog/martel",
@@ -1008,9 +1008,9 @@
       "link_count": 16
     },
     "intrinsic": {
-      "digest": "ddd6783077d5e2fb7fcc0c8fbfe515cc87d8102cd1304893363356c90e58b898",
+      "digest": "28fb3bab5345a7f1ccb136452fcc3358cdec737228d39c30be75ce3516640977",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.intrinsic.ai/blog/posts/introducing-intrinsic-core",
@@ -1202,9 +1202,9 @@
       "link_count": 37
     },
     "agility": {
-      "digest": "a1054271ab0448cdc4530e4a9e23a550aa1a8b2ae8bf8edd8940aa93cc745516",
+      "digest": "639c72830b9458dbd0347787be4b529b75ba6b45ba23fc72d90cae9deb6ad647",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai",
@@ -1251,9 +1251,9 @@
       "link_count": 8
     },
     "humanoid": {
-      "digest": "d261d6606064556d722ac35ebafeaed4248094cd0057f027c6c7c739e21b7bc3",
+      "digest": "c711dcac9e3ac6de0bc9fe59ebcab47ca82036c266b44801b2507dcc076d2b8d",
       "since": "2026-12-30",
-      "changed": "2026-12-30",
+      "changed": "2026-12-31",
       "links": [
         {
           "url": "https://thehumanoid.ai/hmnd-01-alpha-wheeled/",
@@ -1343,6 +1343,71 @@
       ],
       "extractor": "static-1",
       "link_count": 17
+    },
+    "generalist": {
+      "digest": "deba64affb0bfe9545a2e1a6ebdb5cd4ba908d579f466db65cebdb67f78817a6",
+      "since": "2026-12-31",
+      "changed": "2026-12-31",
+      "links": [
+        {
+          "url": "https://generalistai.com/blog/gen-1.6",
+          "first_seen": "2026-12-31",
+          "seeded": true,
+          "offered": "2026-12-31"
+        },
+        {
+          "url": "https://generalistai.com/blog/gen-1.5",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/towards-machines-with-a-thousand-hands",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/accelerating-the-next-phase-of-physical-ai",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/beyond-world-models",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/gen-1",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/the-real-breakthrough-behind-our-gtc-demo",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/physical-commonsense",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/gen-0",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/the-robots-build-now-too",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        },
+        {
+          "url": "https://generalistai.com/blog/research-preview",
+          "first_seen": "2026-12-31",
+          "seeded": true
+        }
+      ],
+      "extractor": "static-1",
+      "link_count": 11
     }
   }
 }
