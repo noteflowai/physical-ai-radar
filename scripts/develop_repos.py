@@ -34,7 +34,7 @@ try:
                                   MAX_INSPECT_RANGES, SIGNATURE_ONLY_BYTES)
     from .feature_planning import correction_context, remember_candidate, remember_failure, previous_deferral
     from .feature_outcomes import deferral_details, outcome_exit, stuck_nights
-    from .feature_l10n import RULE as L10N_RULE, require_unchanged_strings
+    from .feature_l10n import RULE as L10N_RULE, DIFF_PATHS, TRANSLATIONS, apply_translations
     from .feature_governance import bind_decision, load_roadmap, next_version, validate_decision
     from .feature_recovery import check_original_effects, close_original
     from .feature_quarantine import before_new_task, terminal_quarantine, archive_terminal_active
@@ -58,7 +58,7 @@ except ImportError:
                                  MAX_INSPECT_RANGES, SIGNATURE_ONLY_BYTES)
     from feature_planning import correction_context, remember_candidate, remember_failure, previous_deferral
     from feature_outcomes import deferral_details, outcome_exit, stuck_nights
-    from feature_l10n import RULE as L10N_RULE, require_unchanged_strings
+    from feature_l10n import RULE as L10N_RULE, DIFF_PATHS, TRANSLATIONS, apply_translations
     from feature_governance import bind_decision, load_roadmap, next_version, validate_decision
     from feature_recovery import check_original_effects, close_original
     from feature_quarantine import before_new_task, terminal_quarantine, archive_terminal_active
@@ -395,18 +395,26 @@ def apply(root: Path, proposal: dict, config: dict, plan: dict) -> list[str]:
         raise ValueError("The acceptance test must be part of the feature")
     if not any(matches(p, config["code"]) for p in after):
         raise ValueError("The daily feature needs an actual product implementation")
-    if not any(matches(p, config["docs"]) for p in after):
+    if not any(matches(p, config["docs"]) for p in after if p != TRANSLATIONS):
         raise ValueError("The feature needs usage documentation")
     if plan.get("gpu_test_path") and plan["gpu_test_path"] not in after:
         raise ValueError("Include the GPU experiment in the reviewed feature")
-    if config["code"] == PROJECTS[SLUG]["code"]:
-        require_unchanged_strings(root, before, after)
     for path, text in after.items():
         if not text.strip():
             raise ValueError("Daily features cannot empty existing files")
         file = root / path
         file.parent.mkdir(parents=True, exist_ok=True)
         file.write_text(text)
+    if config["code"] == PROJECTS[SLUG]["code"]:
+        try:
+            return sorted(set(after) | set(apply_translations(root, before, after)))
+        except Exception:
+            for path, old in before.items():
+                if old is None:
+                    (root / path).unlink(missing_ok=True)
+                else:
+                    (root / path).write_text(old)
+            raise
     return sorted(after)
 
 
@@ -754,7 +762,7 @@ def advance(root: Path, task: dict, config: dict, state: Path, active: Path,
         write_json(active, task)
     if task["phase"] == "acceptance-review":
         finalize_delivery(root, task, attempt_dir, active)
-        diff = command(["git", "diff", task["base"], task["head"], "--"], cwd=root)
+        diff = command(["git", "diff", task["base"], task["head"], *DIFF_PATHS], cwd=root)
         review = ask(
             'Final independent acceptance review. Verify the final diff implements the one '
             'feature, tests exercise the promised behavior, and measured claims match actual logs. '
@@ -1360,7 +1368,7 @@ def develop(name: str, inputs: dict, workspace: Path, service_state: Path, day: 
             task["release"] = prepare_release(root, name, task["base"], plan, day, delivery=delivery)
             changed = sorted(set(changed + task["release"]["metadata_files"]))
             command(["git", "add", "--", *changed], cwd=root)
-            diff = command(["git", "diff", "--cached", "--no-ext-diff"], cwd=root)
+            diff = command(["git", "diff", "--cached", "--no-ext-diff", *DIFF_PATHS], cwd=root)
             if len(diff.encode()) > 80000:
                 raise ValueError("Feature diff exceeds independent review budget")
             review = ask(
