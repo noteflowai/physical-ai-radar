@@ -370,8 +370,14 @@ def publish(root: Path, source: dict, state: Path) -> dict:
     elif name == "physical-ai-radar":
         item = managed_release(repo, tag, source, [], state, number)
     elif name == "evalarc":
-        ci = next(r for r in source["workflows"] if r["workflowName"] == "CI"
-                  and r["headSha"] == commit and r["conclusion"] == "success")
+        ci = next((r for r in source["workflows"] if r["workflowName"] == "CI"
+                   and r["headSha"] == commit and r["conclusion"] == "success"), None)
+        if ci is None:
+            # A later merge can supersede the source publication; its receipt then
+            # lists the newer commit's runs, while the release stays on this one.
+            ci = workflow(repo, "ci.yml", commit)
+        if ci is None or ci["status"] != "completed":
+            raise ReleasePending("The release commit's own CI has not finished")
         files = ci_distributions(repo, ci, commit, number, state)
         item = managed_release(repo, tag, source, files, state, number)
         downloads = asset_files(repo, item, state, (".whl", ".tar.gz"))
