@@ -5,6 +5,9 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **Three more official sources**: robotics datasets of the Hugging Face organisations already followed for models
+  (`hf-datasets`, at most one pick a day), the Generalist AI blog (its category links are not posts: the new
+  `dated_links_only` key of a listing) and the Waymo blog's RSS feed.
 - **The weekly page showed bare figures**, so a baseline or a gain read as a result: it now quotes the words around
   each figure. First claim audit (RA-01) and one correction: docs/claim-audit-2026-12-30.md.
 - **The industry section missed funding news without a technical word** and could list weeks-old posts: it now asks

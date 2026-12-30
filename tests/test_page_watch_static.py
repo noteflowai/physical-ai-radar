@@ -507,7 +507,7 @@ class StaticWatchTests(TlsTestCase):
     # Turning a source static, or the whole channel live, is an approval of its own. Editing this list is how a change to
     # data/sources.json shows up in review: the test fails until the approved set here is changed on purpose.
     APPROVED_STATIC = ["figure", "1x", "physical-intelligence", "unitree", "field-ai",
-                       "boston-dynamics", "skild", "eth-rsl", "amazon-science", "agile-robots", "sunday", "agibot", "flexion", "world-labs", "intrinsic", "agility", "humanoid"]
+                       "boston-dynamics", "skild", "eth-rsl", "amazon-science", "agile-robots", "sunday", "agibot", "flexion", "world-labs", "intrinsic", "agility", "humanoid", "generalist"]
     # Switching a source off is an approval of its own, listed here for the same reason: `physical-intelligence` answers robots.txt
     # with 429 (2026-11-12 to 11-16, 07's decision of 11-16): it stays in the file with its `disabled_reason` and is not read.
     APPROVED_OFF = ["physical-intelligence"]
@@ -527,7 +527,8 @@ class StaticWatchTests(TlsTestCase):
                      "world-labs": "https://worldlabs.ai/blog",
                      "intrinsic": "https://www.intrinsic.ai/blog",
                      "agility": "https://www.agilityrobotics.com/latest-press",
-                     "humanoid": "https://thehumanoid.ai/newsroom/"}
+                     "humanoid": "https://thehumanoid.ai/newsroom/",
+                     "generalist": "https://generalistai.com/blog"}
 
     def test_the_repository_ships_exactly_the_approved_static_sources_in_live_mode(self):
         shipped = json.loads((ROOT / "data" / "sources.json").read_text(encoding="utf-8"))

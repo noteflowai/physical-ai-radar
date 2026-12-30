@@ -1,5 +1,6 @@
 import json
 import unittest
+from datetime import date
 from unittest import mock
 
 from pairadar import fetch
@@ -15,6 +16,51 @@ def model(name, day="2026-12-20", tags=("robotics", "vla"), files=("README.md",)
 REPLY = json.dumps([model("Arm-1-Policy"), model("Arm-1"), model("Arm-1-AWQ"), model("Solo", day="2026-12-19"),
                     model("Chat", tags=("text",)), model("NoCard", files=()), model("Hidden", private=True),
                     model("Other", owner="Else")]).encode()
+
+
+def dataset(name, tags=("task_categories:robotics", "size_categories:1K<n<10K"), card="Real robot episodes.", **more):
+    return {"id": f"Org/{name}", "createdAt": "2026-12-20T10:00:00.000Z", "private": False, "disabled": False,
+            "tags": list(tags), "description": card, **more}
+
+
+class HuggingFaceDatasets(unittest.TestCase):
+    def test_noise_is_left_out_and_a_batch_is_one_item(self):
+        reply = json.dumps([
+            dataset("G1_Wipe_Sink"), dataset("G1_Wipe_Mirror"), dataset("Kitchen"), dataset("eval_pick"),
+            dataset("pick-test2"), dataset("Blank", card=""), dataset("Auto", card="\n This dataset was created using LeRobot."),
+            dataset("Tiny", tags=("task_categories:robotics", "size_categories:n<1K")), dataset("Text", tags=()),
+            dataset("Hidden", private=True), dataset("Off", disabled=True)]).encode()
+        got = fetch.parse_hf_datasets(reply, "Org")
+        self.assertEqual(sorted((t, l) for t, l, _, _ in got), [
+            ("Org dataset on Hugging Face: G1_Wipe_Sink (+1 more)", "https://huggingface.co/datasets/Org/G1_Wipe_Sink"),
+            ("Org dataset on Hugging Face: Kitchen", "https://huggingface.co/datasets/Org/Kitchen")])
+
+    def test_the_configured_feed_is_accepted_read_and_capped_at_one_pick(self):
+        config = load_config()
+        feed = next(f for f in config.sources["feeds"] if f["id"] == "hf-datasets")
+        self.assertIsNone(fetch.hf_config_problem(feed))
+        self.assertEqual(feed["max_picks"], 1)
+        config.sources["feeds"] = [{**feed, "authors": ["Org"]}]
+        asked: list[str] = []
+
+        def get(url, report, size):
+            asked.append(url)
+            return json.dumps([dataset("Kitchen")]).encode()
+
+        with mock.patch.object(fetch, "github_get", get), mock.patch.object(fetch, "polite"):
+            items, failed = fetch.fetch_feeds(config)
+        self.assertEqual(([i.source_id for i in items], failed), (["hf-datasets"], []))
+        self.assertIn("/api/datasets?author=Org&filter=task_categories:robotics", asked[0])
+
+
+class DatedLinksOnly(unittest.TestCase):
+    def test_category_tabs_are_not_posts(self):
+        markdown = ("[All Posts](/blog) [Research](/blog/research) [Company](/blog/company)\n"
+                    "[GEN-9 release](/blog/gen-9) Text. 1 min read December 8, 2026\n")
+        args = (markdown, "https://generalistai.com/blog", [], "/blog/", date(2026, 12, 30))
+        self.assertEqual(len(fetch.listing_links(*args)), 3)
+        self.assertEqual([link["url"] for link in fetch.listing_links(*args, dated_only=True)],
+                         ["https://generalistai.com/blog/gen-9"])
 
 
 class HuggingFaceModels(unittest.TestCase):

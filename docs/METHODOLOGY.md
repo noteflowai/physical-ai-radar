@@ -17,6 +17,11 @@ changes, this file changes in the same pull request.
 | Standards watch | ISO, EUR-Lex; the Council of the EU is listed as a link and marked not covered (its robots.txt answers 403, so the radar does not read it) | `O` | authoritative status and dates; the note of a page that is not covered is entered by hand and not checked |
 | Page watch | Figure, 1X and Unitree, read with the static fetcher (`pairadar/static_fetch.py`). Physical Intelligence is switched off since 2026-11-16, when the configuration was changed: no page of it was produced from 11-12 on; its robots.txt answered 429 in the runs of 11-12 to 11-15, and the 11-16 run used the remembered back-off and sent no request; since the switch-off nothing is requested from its host. The two standards pages that went through a loopback Firecrawl (ISO 25785-1, Regulation (EU) 2023/1230) are marked not covered: Firecrawl was unavailable on every one of the 26 days on record (2026-10-22 to 11-16), so they were never read. No entry uses Firecrawl now; the code path stays | `O` | first-party pages of sources that publish no feed |
 
+`hf-datasets` reads the Hugging Face datasets API for the same organisations as `hf-models`, filtered to the robotics
+task. Left out: private or disabled datasets, those without a card or with only the card LeRobot writes by itself, those
+declaring fewer than 1,000 rows, and names saying test, debug, dummy, tmp or eval. Uploads of one day whose names start
+with the same word are one item. At most one pick a day. `O` says only that the dataset repository exists.
+
 Rules:
 
 - only declared machine-readable endpoints (Atom / RSS / documented API);
@@ -152,6 +157,9 @@ Rules:
     `blocked: too-many-lines`, with the baseline unchanged: a page that could only be recorded in
     part would show its unrecorded part as new the next day. A listing that fits keeps every one of
     its links; only links that have left the page are forgotten when the record is full.
+  - **Listings with tabs.** `"dated_links_only": true` on a listing takes a link as a post only when the listing states a
+    date for it, so category tabs under the same prefix as the posts (Generalist: Research, Ideas, Stories, Company)
+    never become items. It is applied before `min_links`: a listing whose dates stop being readable is `no-links`.
   - **Observe first.** `page_watch_settings.static_mode` is `observe` unless it is exactly
     `"live"`; any other value, or none, is `observe`. In `observe` a static source is fetched and
     judged under every rule above, and the run takes nothing from it: no baseline change, no item,
