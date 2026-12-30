@@ -198,6 +198,8 @@
       "publisher": "TechCrunch (Robotics)",
       "keywords": ["robot", "robotic", "robotics", "humanoid", "embodied", "embodiment", "manipulation", "locomotion", "dexterous", "quadruped", "physical ai", "physical world", "autonomous driving", "self-driving", "autonomous vehicle", "sim-to-real", "vision-language-action", "world model", "teleoperation", "drone"]
     },
+    {"id": "robotics-automation-news", "url": "https://roboticsandautomationnews.com/feed/", "evidence": "M", "weight": 0.9, "publisher": "Robotics & Automation News", "keywords": ["robot", "robotic", "robotics", "humanoid", "embodied", "embodiment", "manipulation", "locomotion", "dexterous", "quadruped", "physical ai", "physical world", "autonomous driving", "self-driving", "autonomous vehicle", "sim-to-real", "vision-language-action", "world model", "teleoperation", "drone"], "max_picks": 1, "since": "2026-12-30"},
+    {"id": "humanoid-robotics-technology", "url": "https://humanoidroboticstechnology.com/feed/", "evidence": "M", "weight": 0.9, "publisher": "Humanoid Robotics Technology", "keywords": ["robot", "robotic", "robotics", "humanoid", "embodied", "embodiment", "manipulation", "locomotion", "dexterous", "quadruped", "physical ai", "physical world", "autonomous driving", "self-driving", "autonomous vehicle", "sim-to-real", "vision-language-action", "world model", "teleoperation", "drone"], "max_picks": 1, "since": "2026-12-30"},
     {
       "id": "robohub",
       "url": "https://robohub.org/feed/",
