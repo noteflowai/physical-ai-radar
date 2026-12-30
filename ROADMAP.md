@@ -1,8 +1,19 @@
 # Physical AI Radar roadmap
 
-Updated: 2026-09-29 · Owner: NoteFlowAI maintainer · Review: weekly; monthly source-quality review.
+Updated: 2026-12-30 · Owner: NoteFlowAI maintainer · Review: weekly; monthly source-quality review.
 
 This proposed roadmap prioritizes outcomes. Now / Next / Later is conditional sequencing, not a promise to ship one feature each day.
+
+## Status 2026-12-30
+
+- Latest release: v1.4.1. 2 stars, 19 unique visitors in the last 14 days (GitHub traffic). No reader feedback is recorded (RA-04).
+- The 2026-12-30 issue picked 8 items; all 65 planned sources answered. Collection was widened on 2026-12-28 and 29.
+- Its first published title carried a card's summary and date (1X). Fixed in the extractor (#307) and in the issue (#308).
+- Claim extraction exists (`pairadar/claims.py`); the 30-claim review of RA-01 has no recorded result.
+- A model shortlist runs beside the rules until 2027-01-05 and publishes nothing.
+- The sections below this one were not re-reviewed today; their dates say when they were.
+
+**Next quarter:** quality before more sources. Do the RA-01 review of 30 claims and record the errors found. Decide from the shadow records whether the model shortlist picks better than the rules (RA-02). After 2027-01-27, drop sources that gave nothing. Then ask three practitioners to try an issue (RA-04).
 
 ## User and outcome
 
