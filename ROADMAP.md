@@ -15,6 +15,8 @@ This proposed roadmap prioritizes outcomes. Now / Next / Later is conditional se
 
 **Next quarter:** quality before more sources. Do the RA-01 review of 30 claims and record the errors found. Decide from the shadow records whether the model shortlist picks better than the rules (RA-02). After 2027-01-27, drop sources that gave nothing. Then ask three practitioners to try an issue (RA-04).
 
+**Candidate from the 2026-12-30 upstream review** (not yet verified, no date): RA-01: notice when a paper whose figures were published gets a new arXiv version, and show a dated correction. One such revision was found by hand on 2026-12-30.
+
 ## User and outcome
 
 A practitioner quickly identifies **what changed in Physical AI, why the evidence matters, and which original source deserves attention**.
