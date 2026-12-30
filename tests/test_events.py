@@ -54,6 +54,18 @@ class UpsertTests(unittest.TestCase):
             self.assertEqual(events.load(Path(tmp)/"none.json"), [])
 
 
+class GateTests(unittest.TestCase):
+    def test_a_funding_headline_needs_no_lane_word_but_must_be_on_topic_and_recent(self):
+        money = item("Acme raises $840 million", "https://a.example/1")
+        money.lane_hits, money.topical = 0, False
+        off = item("Bank raises $5 billion", "https://a.example/2")
+        off.lane_hits, off.anchor_hits, off.topical = 0, 0, False
+        old = item("Old Co raises $1M", "https://a.example/3")
+        old.published = "2026-12-01"
+        found = events.upsert([], [money, off, old], "2026-12-29", 0.6)
+        self.assertEqual([e["url"] for e in found], ["https://a.example/1"])
+
+
 class WeeklyTests(unittest.TestCase):
     def test_the_weekly_page_lists_the_weeks_events_in_every_language(self):
         config = load_config()

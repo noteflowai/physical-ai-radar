@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **The industry section missed funding news without a technical word** and could list weeks-old posts: it now asks
+  only that a post is about Physical AI, and takes posts from the last seven days.
 - **One story, several sources**: a pick now links the other sources that told it, and the weekly page opens with
   three highlights.
 - **A listing post was quoted with the next post's words** (1X): its summary now stops at the next post's link.

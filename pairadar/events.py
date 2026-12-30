@@ -13,11 +13,12 @@ from pathlib import Path
 from typing import Any, Iterable
 
 from .config import Item
-from .distill import qualifies, same_story, story_terms, url_key
+from .distill import same_story, story_terms, url_key
 
 FILE = "events.json"
 SCHEMA = "pairadar-events-1"
 KEEP_DAYS = 30
+MAX_AGE_DAYS = 7  # the section sits on a weekly page: older news is not this week's
 MAX_PER_KIND = 6
 
 KINDS = {
@@ -54,10 +55,14 @@ def upsert(stored: Iterable[dict[str, Any]], candidates: Iterable[Item], day: st
     horizon = (date.fromisoformat(day) - timedelta(days=KEEP_DAYS)).isoformat()
     kept = [entry for entry in stored if horizon < entry["date"] != day]
     links = {url_key(entry["url"]) for entry in kept}
+    oldest = (date.fromisoformat(day) - timedelta(days=MAX_AGE_DAYS)).isoformat()
     told = [story_terms(entry["title"]) for entry in kept]
     for item in candidates:
         kind = kind_of(item.title)
-        if item.evidence == "R" or kind is None or not qualifies(item, min_score):
+        # A funding or policy headline rarely names a lane word, so no lane is required: only that it is about
+        # Physical AI (a robotics-only source, or an anchor word) and clears the score.
+        on_topic = item.topical or item.anchor_hits >= 1
+        if item.evidence == "R" or kind is None or not on_topic or item.score < min_score or item.published < oldest:
             continue
         terms = story_terms(item.title)
         if url_key(item.url) in links or any(same_story(terms, other) for other in told):
