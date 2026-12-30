@@ -160,6 +160,22 @@
     "released_at": "2026-10-02T23:57:45.612319+00:00"
   },
   {
+    "id": "dsh-skills-anywhere/0.19.4",
+    "repo": "noteflowai/dsh-skills-anywhere",
+    "version": "0.19.4",
+    "commit": "fd65c0000d2da3d55c72e58081f8e11c6ac211ae",
+    "feature_id": "2026-12-28-dsh-skills-anywhere-133227672218",
+    "pr": 119,
+    "title": "fix: re-clone Git source caches made before 0.19.3 so they deliver committed line endings",
+    "summary": "For a Git source cache that already exists, syncSource now reads the cache's local core.autocrlf and core.eol. If either is missing or not false/lf, the cache predates 0.19.3. If git status (including untracked and ignored files) is clean, syncSource re-clones into '<dir>.tmp-<pid>' with the same commands a fresh clone uses and swaps it in through '<dir>.old-<pid>'. It then returns 'updated' with the HEAD sha, even when the commit did not change. Pinned-SHA caches already at their ref are migrated too. A cache with local files is not touched, and the log names the manual delete. If the config check, status or clone fails, the old cache is kept and the existing update path runs. Caches created by the current code are not re-cloned.\n\nThe controller ran the checks on candidate fd0d45b; I ran nothing. Before the fix, the new test file tests/test_feature_72442e2d83bc.test.ts had 4 of 5 tests failing; only 'never re-clones a cache made by the current version' passed. On the candidate, build passed, that file passed 5/5, and pnpm run check passed (31 files, 314 tests, including the existing tests/sources-line-endings.test.ts). The existing showcase:build and showcase:check also passed, including the showcase browser checks.",
+    "usage": "Prerequisites: git, Node 22.7 or later, and this repository checked out at fd0d45b with pnpm install done.\n\nTest the controller ran:\npnpm exec vitest run tests/test_feature_72442e2d83bc.test.ts\n\nManual reproduction with synthetic data only (the controller did not run this). It builds a pre-0.19.3 style CRLF cache, then syncs it:\nW=$(mktemp -d)\nmkdir -p \"$W/repo\" \"$W/home\" \"$W/cache\"\nprintf 'One.\\nTwo.\\n' > \"$W/repo/SKILL.md\"\ngit -C \"$W/repo\" init -q\ngit -C \"$W/repo\" add -A\ngit -C \"$W/repo\" -c user.name=demo -c user.email=demo@example.invalid -c core.autocrlf=false commit -qm one\nprintf '[core]\\n\\tautocrlf = true\\n' > \"$W/home/.gitconfig\"\ncat > \"$W/demo.mts\" <<EOF\nimport { execFileSync } from 'node:child_process'\nimport { readFileSync } from 'node:fs'\nimport { resolveSource, syncSource } from '$PWD/src/sources.ts'\nconst source = resolveSource('$W/repo', '$W/cache')\nexecFileSync('git', ['clone', '-q', '--', '$W/repo', source.dir])\nconst cr = () => readFileSync(source.dir + '/SKILL.md').includes(13)\nconsole.log('old cache has CR:', cr())\nconst r = await syncSource(source)\nconsole.log(r.status, r.sha, 'CR after sync:', cr())\nEOF\nHOME=\"$W/home\" USERPROFILE=\"$W/home\" XDG_CONFIG_HOME=\"$W/home\" node --experimental-transform-types \"$W/demo.mts\"\n\nExpected output: 'old cache has CR: true', then 'updated <sha> CR after sync: false'. In normal use, run your usual sync or let the dsh provider's background sync run.",
+    "limitations": "Only clean caches are migrated. A cache with tracked edits, untracked files or ignored files keeps the manual delete. Every pre-0.19.3 cache is re-cloned once with one shallow clone, Linux and macOS caches included. If the upstream stays unreachable, every sync tries the re-clone again and falls back. The code handles failures of either rename and of removing the old copy, but no test forces these failures. If the global autocrlf setting changed after the old clone, git status reports changes and the cache stays on the manual path. Windows was not run on a real desktop: the tests simulate autocrlf through a test HOME. The tests check cache bytes and git config only. The effect on receipt skill_sha256 and expected_sha256 pins is an inference and is not tested through openSkill. The showcase browser checks are existing regression checks and do not review this feature visually. This change has no UI. Passing tests on synthetic repositories do not show behavior on every real cache.",
+    "upgrade": "Upgrade: install the new version. The first sync re-clones each clean pre-0.19.3 cache once. Later syncs find the local settings and behave as before. The old checkout stays in place until the new one is there. Any failure before the swap leaves the old cache untouched and runs the existing update path. Caches with local or ignored files are never removed. If a '<dir>.old-<pid>' directory is left behind, the log names it; delete it by hand. Rollback: reinstall 0.19.3. It reads migrated caches normally, because the added local settings only turn off line-ending conversion. Lock files and receipts keep their formats.",
+    "release_url": "https://github.com/noteflowai/dsh-skills-anywhere/releases/tag/v0.19.4",
+    "source_url": "https://github.com/noteflowai/dsh-skills-anywhere/pull/119",
+    "released_at": "2026-12-30T18:30:58.770512+00:00"
+  },
+  {
     "id": "evalarc/0.16.0",
     "repo": "noteflowai/evalarc",
     "version": "0.16.0",
@@ -430,6 +446,22 @@
     "release_url": "https://github.com/noteflowai/evalarc/releases/tag/v0.23.14",
     "source_url": "https://github.com/noteflowai/evalarc/pull/111",
     "released_at": "2026-12-27T13:34:48.155737+00:00"
+  },
+  {
+    "id": "evalarc/0.23.15",
+    "repo": "noteflowai/evalarc",
+    "version": "0.23.15",
+    "commit": "47d41894572b97e4c8870b0ea841ae02b372f843",
+    "feature_id": "2026-12-29-evalarc-133615059107",
+    "pr": 112,
+    "title": "fix: compare JUnit testcases placed directly under the testsuites root",
+    "summary": "The JUnit comparison now reads testcases placed directly under a <testsuites> root. Before, the loader skipped them, so a regression or removal there could not affect the gate. They follow the suite testcase rules for identity, outcomes, repeated attempts and missing names. The root's name is not used in IDs. In the controller's run without the fix, 5 focused tests failed. On commit 2d8b7176 the focused tests, full pytest suite, ruff check, ruff format check, site build and site check script all exited 0.",
+    "usage": "Prerequisite: a Python environment with this commit of EvalArc installed (from the checkout: python -m pip install .). The two input files below are synthetic, hand-written examples. Run in an empty directory:\n\ncat > baseline.xml <<'EOF'\n<testsuites><testcase name=\"refund\"/></testsuites>\nEOF\ncat > current.xml <<'EOF'\n<testsuites><testcase name=\"refund\"><failure message=\"paid twice\"/></testcase></testsuites>\nEOF\nevalarc diff baseline.xml current.xml --output review\necho $?\n\nExpected: the check refund is reported as regressed, the report is written to review/index.html, and the exit code is 1. No new option is needed.",
+    "limitations": "Only direct testcase children of the <testsuites> root are newly read. Testcases under other non-suite elements stay unread, and rerun or flaky child elements get no new handling. All tests use synthetic XML; no export from a real test runner was verified, so compatibility with any particular runner is unconfirmed. The controller did not run the usage example as written. Its browser checks exercised existing site pages, including at widths of 1440, 390 and 320. This change adds no interface, and no visual review of its report output was done. Passing tests cover only the tested inputs.",
+    "upgrade": "No data or file format changes. After upgrading, rerun comparisons of files with root-level testcases: they may show more checks and may newly fail the gate, because these results were previously skipped. To roll back, install the previous version. Input files are unchanged, but root-level testcases will be skipped again, so a passing result from the old version does not cover them.",
+    "release_url": "https://github.com/noteflowai/evalarc/releases/tag/v0.23.15",
+    "source_url": "https://github.com/noteflowai/evalarc/pull/112",
+    "released_at": "2026-12-30T18:30:29.045816+00:00"
   },
   {
     "id": "evalarc/0.23.2",

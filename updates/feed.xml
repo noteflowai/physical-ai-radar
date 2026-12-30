@@ -5,6 +5,22 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: re-clone Git source caches made before 0.19.3 so they deliver committed line endings</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/dsh-skills-anywhere/0.19.4/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/dsh-skills-anywhere/0.19.4/</guid>
+      <description>For a Git source cache that already exists, syncSource now reads the cache's local core.autocrlf and core.eol. If either is missing or not false/lf, the cache predates 0.19.3. If git status (including untracked and ignored files) is clean, syncSource re-clones into '&lt;dir&gt;.tmp-&lt;pid&gt;' with the same commands a fresh clone uses and swaps it in through '&lt;dir&gt;.old-&lt;pid&gt;'. It then returns 'updated' with the HEAD sha, even when the commit did not change. Pinned-SHA caches already at their ref are migrated too. A cache with local files is not touched, and the log names the manual delete. If the config check, status or clone fails, the old cache is kept and the existing update path runs. Caches created by the current code are not re-cloned.
+
+The controller ran the checks on candidate fd0d45b; I ran nothing. Before the fix, the new test file tests/test_feature_72442e2d83bc.test.ts had 4 of 5 tests failing; only 'never re-clones a cache made by the current version' passed. On the candidate, build passed, that file passed 5/5, and pnpm run check passed (31 files, 314 tests, including the existing tests/sources-line-endings.test.ts). The existing showcase:build and showcase:check also passed, including the showcase browser checks.</description>
+      <pubDate>Wed, 30 Dec 2026 18:30:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>fix: compare JUnit testcases placed directly under the testsuites root</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.15/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/evalarc/0.23.15/</guid>
+      <description>The JUnit comparison now reads testcases placed directly under a &lt;testsuites&gt; root. Before, the loader skipped them, so a regression or removal there could not affect the gate. They follow the suite testcase rules for identity, outcomes, repeated attempts and missing names. The root's name is not used in IDs. In the controller's run without the fix, 5 focused tests failed. On commit 2d8b7176 the focused tests, full pytest suite, ruff check, ruff format check, site build and site check script all exited 0.</description>
+      <pubDate>Wed, 30 Dec 2026 18:30:29 +0000</pubDate>
+    </item>
+    <item>
       <title>quote source words beside every figure on site cards</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/physical-ai-radar/1.4.2/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/physical-ai-radar/1.4.2/</guid>
