@@ -1673,7 +1673,16 @@ def listing_links(markdown: str, page_url: str, hosts: Iterable[str], prefix: st
                 continue
             url = urllib.parse.urlunsplit(("https", parsed.netloc.lower(), parsed.path, parsed.query, ""))
             title = _cut(_plain(match.group(1)), MAX_TITLE_CHARS)
-            after = _plain(" ".join([line[match.end():], *lines[number + 1:number + 3]]))
+            # The two lines that follow belong to this post only up to the next link to a different page under
+            # the same prefix: past it they are that post's card, and quoting them would attribute its words here.
+            following: list[str] = []
+            for next_line in lines[number + 1:number + 3]:
+                if any(urllib.parse.urlsplit(other).path.startswith(prefix)
+                       and urllib.parse.urljoin(page_url, other).rstrip("/") != target.rstrip("/")
+                       for other in (found_link.group(2).strip() for found_link in _MD_LINK.finditer(next_line))):
+                    break
+                following.append(next_line)
+            after = _plain(" ".join([line[match.end():], *following]))
             context = f"{_plain(match.group(1))} {after}"
             entry = found.get(url)
             usable = len(title) >= 4 and not _GENERIC_LINK.match(title)

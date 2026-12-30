@@ -5,6 +5,7 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A listing post was quoted with the next post's words** (1X): its summary now stops at the next post's link.
 - **Two industry news sources**: Robotics & Automation News and Humanoid Robotics Technology (media, at most one
   daily pick each).
 - **The weekly page has an industry section** (policy, funding, deployment): posts whose title reports the event,
