@@ -29,12 +29,11 @@ LIMIT="${RADAR_LIMIT:-8}"
 DRY_RUN=0
 FORCE=0
 DAY="${RADAR_RUN_DAY:-}"
-DATE_GIVEN=0
 
 while [ $# -gt 0 ]; do
   case "$1" in
     --limit) LIMIT="$2"; shift 2 ;;
-    --date) DAY="$2"; DATE_GIVEN=1; shift 2 ;;
+    --date) DAY="$2"; shift 2 ;;
     --dry-run) DRY_RUN=1; shift ;;
     --force) FORCE=1; shift ;;
     *) echo "unknown argument: $1" >&2; exit 1 ;;
