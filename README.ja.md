@@ -69,7 +69,7 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 | 01<br>🔵&nbsp;`R` | **[Scaling Physical Intelligence through Verifiable Experience](https://arxiv.org/abs/2612.41881)**<br>`100.0%`&nbsp; `87.7%`&nbsp; `87.6%`<br><sub>シミュレーションと評価 · arXiv 2612.41881 · 2026‑12‑25</sub> |
 | 02<br>🔵&nbsp;`R` | **[AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control](https://arxiv.org/abs/2612.45040)**<br>`93.2%`&nbsp; `64.7%`&nbsp; `46.8%`<br><sub>シミュレーションと評価 · arXiv 2612.45040 · 2026‑12‑28</sub> |
 | 03<br>🔵&nbsp;`R` | **[Bringing $π\_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation](https://arxiv.org/abs/2612.42549)**<br>`60 Hz`&nbsp; `9.64 ms`&nbsp; `25.2 ms`<br><sub>エッジとリアルタイム · arXiv 2612.42549 · 2026‑12‑26</sub> |
-| 04<br>🟢&nbsp;`O` | **[1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X team. Developers follow starting 2027, then everyone.DEC 29 '261X](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>ハードウェアとサプライチェーン · 1X Discover · 2026‑12‑30</sub> |
+| 04<br>🟢&nbsp;`O` | **[1X Delivery Update](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>ハードウェアとサプライチェーン · 1X Discover · 2026‑12‑30</sub> |
 | 05<br>🟢&nbsp;`O` | **[When Robot Capabilities Change but Permissions Don’t](https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont/)**<br><sub>安全・権限・コンプライアンス · AWS Physical AI Blog · 2026‑12‑08</sub> |
 | 06<br>🟢&nbsp;`O` | **[unitreerobotics repository on GitHub: unitree\_dex5s\_vision\_teleop](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)**<br><sub>データエンジン · GitHub official accounts · 2026‑12‑25</sub> |
 | 07<br>🟢&nbsp;`O` | **[Dexmal model on Hugging Face: DM1-Flash](https://huggingface.co/Dexmal/DM1-Flash)**<br><sub>基盤モデル · Hugging Face official models · 2026‑12‑25</sub> |
@@ -82,7 +82,7 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 1. **Scaling Physical Intelligence through Verifiable Experience** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
 2. **AlphaBrain 2.0** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
 3. **Bringing $π\_{0.5}$ to 60 Hz** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
-4. **1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X…** — 当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+4. **1X Delivery Update** — 当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 5. **When Robot Capabilities Change but Permissions Don’t** — 当事者による一次発表。本文に定量データの記載なし。認証や導入承認に何が変わるかに注目。
 6. **unitreerobotics repository on GitHub** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
 7. **Dexmal model on Hugging Face** — 当事者による一次発表。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
