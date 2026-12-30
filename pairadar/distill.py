@@ -423,7 +423,7 @@ def is_event(item: Item) -> bool:
 
 # Titles written by the radar from one template ("<owner> repository on GitHub: <name>"): the template's words are
 # shared by every item of an owner, so the title says nothing about two of them being one story. Their links do.
-TEMPLATED_TITLES = frozenset({"hf-models", "github-accounts"})
+TEMPLATED_TITLES = frozenset({"hf-models", "hf-datasets", "github-accounts"})
 
 
 def select(
@@ -494,7 +494,7 @@ def select(
 
     def variant_of_published(item: Item) -> bool:
         # `Org/Model-LoRA` the day after `Org/Model` was listed is the same release again.
-        return item.source_id == "hf-models" and any(url_key(item.url).startswith(old + "-") for old in published)
+        return item.source_id in ("hf-models", "hf-datasets") and any(url_key(item.url).startswith(old + "-") for old in published)
 
     eligible = [item for item in items
                 if url_key(item.url) not in published and not variant_of_published(item) and clears_score(item)]

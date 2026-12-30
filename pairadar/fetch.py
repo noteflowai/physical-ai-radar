@@ -854,15 +854,20 @@ def read_github_releases(feed: dict[str, Any]) -> tuple[list[tuple[str, str, str
 HF_MODELS = "huggingface-models"    # a feed's `kind`: new robotics models of the listed Hugging Face organisations
 HF_HOME = "https://huggingface.co"
 HF_API = HF_HOME + "/api/models?author={author}&sort=createdAt&direction=-1&limit=30&full=true"
+HF_DATASETS = "huggingface-datasets"    # a feed's `kind`: new robotics datasets of the same organisations
+HF_DATASETS_API = (HF_HOME + "/api/datasets?author={author}&filter=task_categories:robotics"
+                   "&sort=createdAt&direction=-1&limit=30&full=true")
+_HF_SCRATCH_NAME = re.compile(r"(?i)(?:^|[-_.])(?:test|testing|debug|dummy|tmp|temp|eval)(?=$|[-_.0-9])")
 MAX_HF_BYTES = 8_000_000            # `full=true` lists every file of every model
 _HF_NAME = re.compile(r"[A-Za-z0-9_.-]{1,96}")
 _HF_QUANTIZED = re.compile(r"(?i)gguf|awq|gptq|onnx|mlx|int[48]|fp[48]|[2-8]bit|w\da\d|quant")
 
 
 def hf_config_problem(feed: dict[str, Any]) -> str | None:
-    """Why a `huggingface-models` feed cannot be read as configured, or None."""
+    """Why a `huggingface-models` or `huggingface-datasets` feed cannot be read as configured, or None."""
     authors = feed.get("authors")
-    if feed.get("url") != HF_HOME + "/api/models" or not isinstance(authors, list) or not authors:
+    what = "datasets" if feed.get("kind") == HF_DATASETS else "models"
+    if feed.get("url") != f"{HF_HOME}/api/{what}" or not isinstance(authors, list) or not authors:
         return "bad-config"
     if not all(isinstance(name, str) and _HF_NAME.fullmatch(name) and name.strip(".") for name in authors):
         return "bad-config"
@@ -907,16 +912,59 @@ def parse_hf_models(payload: bytes, author: str) -> list[tuple[str, str, str, st
     return sorted(out, key=lambda entry: entry[3], reverse=True)
 
 
+def parse_hf_datasets(payload: bytes, author: str) -> list[tuple[str, str, str, str]] | None:
+    """(title, link, summary, day) per family of new robotics datasets; None when the reply is not a dataset list.
+
+    Kept: public datasets tagged for the robotics task with a card somebody wrote. Left out: the card LeRobot generates
+    by itself, datasets that declare fewer than 1,000 rows, and names that say test, debug, dummy, tmp or eval. Families
+    are made as for models (same first word, same day), so a batch of per-task uploads gives one item. The card decides
+    only whether there is one; nothing it claims gets into the item.
+    """
+    try:
+        data = json.loads(payload.decode("utf-8"))
+    except (UnicodeDecodeError, ValueError, RecursionError):
+        return None
+    if not isinstance(data, list) or not all(isinstance(dataset, dict) for dataset in data):
+        return None
+    families: dict[tuple[str, str], list[tuple[str, list[str]]]] = {}
+    for dataset in data:
+        ident, tags, created = dataset.get("id"), dataset.get("tags"), dataset.get("createdAt")
+        if not (isinstance(ident, str) and isinstance(tags, list) and isinstance(created, str)):
+            continue
+        owner, _, name = ident.partition("/")
+        card = " ".join(str(dataset.get("description") or "").split())
+        if (owner != author or not _HF_NAME.fullmatch(name) or dataset.get("private") is not False
+                or dataset.get("disabled") or "task_categories:robotics" not in tags
+                or "size_categories:n<1K" in tags or _HF_SCRATCH_NAME.search(name)
+                or not card or card.startswith("This dataset was created using")):
+            continue
+        day = parse_date(created)
+        if day:
+            words = [str(tag) for tag in tags if re.fullmatch(r"[A-Za-z0-9 _.-]{2,40}", str(tag))]
+            families.setdefault((day, re.split(r"[-_]", name)[0].lower()), []).append((name, words))
+    out = []
+    for (day, _), members in families.items():
+        name, tags = min(members, key=lambda member: (len(member[0]), member[0]))
+        more = f" (+{len(members) - 1} more)" if len(members) > 1 else ""
+        title = f"{author} dataset on Hugging Face: {name}{more}"
+        summary = f"Robotics dataset repository created by {author} on {day}. Tags: {', '.join(tags[:10])}."
+        out.append((title, f"{HF_HOME}/datasets/{author}/{name}", summary, day))
+    return sorted(out, key=lambda entry: entry[3], reverse=True)
+
+
 def read_hf_models(feed: dict[str, Any]) -> list[tuple[str, str, str, str]] | None:
-    """The families of every listed organisation; None when not one of them could be read."""
+    """The families (of models, or of datasets) of every listed organisation; None when not one of them could be read."""
+    datasets = feed.get("kind") == HF_DATASETS
+    what = "datasets" if datasets else "models"
     entries: list[tuple[str, str, str, str]] = []
     unread: list[str] = []
     for author in feed["authors"]:
-        url = HF_API.format(author=author)
+        url = (HF_DATASETS_API if datasets else HF_API).format(author=author)
         polite(url)
         payload = github_get(url, {}, MAX_HF_BYTES)     # one attempt, no redirect followed, bounded
         try:
-            found = None if payload is None else parse_hf_models(_inflate(payload), author)
+            parse = parse_hf_datasets if datasets else parse_hf_models
+            found = None if payload is None else parse(_inflate(payload), author)
         except (ValueError, zlib.error):
             found = None
         if found is None:
@@ -924,7 +972,7 @@ def read_hf_models(feed: dict[str, Any]) -> list[tuple[str, str, str, str]] | No
         else:
             entries += found
     if unread:
-        print(f"[fetch] hugging face models not read for: {', '.join(unread)}")
+        print(f"[fetch] hugging face {what} not read for: {', '.join(unread)}")
     return None if len(unread) == len(feed["authors"]) else entries
 
 
@@ -1071,7 +1119,7 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
         # spacing wait, not the API. (The `url` of a `github-releases` feed is the API address built from `repo`, so the
         # robots.txt that decides is still api.github.com's, once the configuration is known to be that.)
         kind = feed.get("kind")
-        check = {GITHUB_RELEASES: github_config_problem, HF_MODELS: hf_config_problem,
+        check = {GITHUB_RELEASES: github_config_problem, HF_MODELS: hf_config_problem, HF_DATASETS: hf_config_problem,
                  GITHUB_ACCOUNTS: github_accounts_problem,
                  CROSSREF: lambda f: None if _CROSSREF_URL.fullmatch(str(f.get("url"))) else "bad-config"}.get(kind)
         if kind is not None and (check is None or check(feed)):
@@ -1105,8 +1153,8 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 if failures is not None:
                     failures[feed["id"]] = why
                 continue
-        elif kind in (HF_MODELS, GITHUB_ACCOUNTS):
-            entries = read_hf_models(feed) if kind == HF_MODELS else read_github_accounts(feed, config, robots)
+        elif kind in (HF_MODELS, HF_DATASETS, GITHUB_ACCOUNTS):
+            entries = read_github_accounts(feed, config, robots) if kind == GITHUB_ACCOUNTS else read_hf_models(feed)
             if entries is None:
                 failed.append(feed["id"])
                 if failures is not None:
@@ -1146,7 +1194,7 @@ def fetch_feeds(config: Config, robots: RobotsCache | None = None,
                 head = cut.rsplit(" ", 1)[0]
                 summary = (head if len(head) > limit // 2 else cut) + " …"
             lane: dict[str, Any] = {}
-            if kind in (HF_MODELS, GITHUB_ACCOUNTS):
+            if kind in (HF_MODELS, HF_DATASETS, GITHUB_ACCOUNTS):
                 from .distill import classify  # distill imports this module
                 lane = {"lane": classify(f"{title}. {summary}", config)[0], "lane_locked": True}
             items.append(
@@ -1350,6 +1398,8 @@ def page_watch_problems(sources: dict[str, Any]) -> list[str]:
             problems.append(f"{where}: url must be a public https URL")
         if mode == "listing" and not str(entry.get("link_prefix", "")).startswith("/"):
             problems.append(f"{where}: a listing needs a link_prefix path starting with /")
+        if "dated_links_only" in entry and not isinstance(entry["dated_links_only"], bool):
+            problems.append(f"{where}: dated_links_only must be true or false")
         hosts = entry.get("hosts", [])
         if not isinstance(hosts, list) or not all(isinstance(host, str) and "." in host for host in hosts):
             problems.append(f"{where}: hosts must be a list of domain names")
@@ -1647,13 +1697,14 @@ def listing_date(text: str, reference: date) -> str:
 
 
 def listing_links(markdown: str, page_url: str, hosts: Iterable[str], prefix: str,
-                  reference: date) -> list[dict[str, str]]:
+                  reference: date, dated_only: bool = False) -> list[dict[str, str]]:
     """First-party post links on a listing page, in page order, one per URL.
 
     A link counts when it stays on the publisher's hosts, its path starts with
     `prefix` and it is not the listing itself. Its title is the link text, its date
     the first date written in the link text or the two lines after it, its summary
-    those lines as plain text.
+    those lines as plain text. With `dated_only` (an entry's `dated_links_only`) a link with no date is not a post:
+    that drops category tabs that live under the same prefix as the posts.
     """
     page = urllib.parse.urlsplit(page_url)
     allowed = {page.hostname.lower().removeprefix("www."), *(host.lower() for host in hosts)}
@@ -1694,7 +1745,7 @@ def listing_links(markdown: str, page_url: str, hosts: Iterable[str], prefix: st
                 if usable and not entry["title"]:
                     entry["title"] = title
                 entry["date"] = entry["date"] or listing_date(context, reference)
-    return [entry for entry in found.values() if entry["title"]]
+    return [entry for entry in found.values() if entry["title"] and (entry["date"] or not dated_only)]
 
 
 def _page_lines(markdown: str) -> list[str]:
@@ -1839,7 +1890,7 @@ def _watch_one(entry: dict[str, Any], reply: dict[str, Any], previous: dict[str,
         # offered per run, never what is recorded, and the least recently offered go first.
         digest = hashlib.sha256(_WS.sub(" ", markdown).strip().encode("utf-8")).hexdigest()
         links = listing_links(markdown, entry["url"], entry.get("hosts", []),
-                              entry.get("link_prefix", "/"), reference)
+                              entry.get("link_prefix", "/"), reference, entry.get("dated_links_only") is True)
         known = {link["url"]: link for link in _known_links(previous)}
         current: list[dict[str, Any]] = []
         for link in links:
@@ -2072,7 +2123,8 @@ def _static_read(entry: dict[str, Any], fetcher: static_fetch.StaticFetcher, rob
                                           expect_text=entry.get("expect_text"))
     links: list[dict[str, str]] = []
     if mode == "listing":
-        links = listing_links(markdown, entry["url"], entry.get("hosts", []), entry.get("link_prefix", "/"), reference)
+        links = listing_links(markdown, entry["url"], entry.get("hosts", []), entry.get("link_prefix", "/"), reference,
+                              entry.get("dated_links_only") is True)
         out["links"] = len(links)
         if not problem and len(links) < int(entry.get("min_links", 1)):
             problem = "no-links"
