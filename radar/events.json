@@ -1,0 +1,32 @@
+{
+ "schema": "pairadar-events-1",
+ "events": [
+  {
+   "date": "2026-12-31",
+   "kind": "deployment",
+   "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+   "url": "https://www.qbitai.com/2026/12/520116.html",
+   "evidence": "M",
+   "publisher": "量子位 QbitAI",
+   "published": "2026-12-30"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "deployment",
+   "title": "FF EAI Robotics begins pilot production at California factory",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
+   "evidence": "M",
+   "publisher": "Robotics & Automation News",
+   "published": "2026-12-29"
+  },
+  {
+   "date": "2026-12-31",
+   "kind": "funding",
+   "title": "10 robotics funding deals worth more than $1B in 2026",
+   "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+   "evidence": "M",
+   "publisher": "The Robot Report",
+   "published": "2026-12-29"
+  }
+ ]
+}

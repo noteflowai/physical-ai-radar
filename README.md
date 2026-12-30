@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-30
+### 今日雷达 · 2026-12-31
 
-`生成时间: 2026-12-29 23:40 UTC` ｜ `统计窗口: 论文 2026-12-23 → 2026-12-30 · 博客与报道 2026-11-30 → 2026-12-30 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-30 23:40 UTC` ｜ `统计窗口: 论文 2026-12-24 → 2026-12-31 · 博客与报道 2026-12-01 → 2026-12-31 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Scaling Physical Intelligence through Verifiable Experience](https://arxiv.org/abs/2612.41881)**<br>`100.0%`&nbsp; `87.7%`&nbsp; `87.6%`<br><sub>仿真与评测 · arXiv 2612.41881 · 2026‑12‑25</sub> |
-| 02<br>🔵&nbsp;`R` | **[AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control](https://arxiv.org/abs/2612.45040)**<br>`93.2%`&nbsp; `64.7%`&nbsp; `46.8%`<br><sub>仿真与评测 · arXiv 2612.45040 · 2026‑12‑28</sub> |
-| 03<br>🔵&nbsp;`R` | **[Bringing $π\_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation](https://arxiv.org/abs/2612.42549)**<br>`60 Hz`&nbsp; `9.64 ms`&nbsp; `25.2 ms`<br><sub>边缘与实时性 · arXiv 2612.42549 · 2026‑12‑26</sub> |
-| 04<br>🟢&nbsp;`O` | **[1X Delivery Update](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>本体与供应链 · 1X Discover · 2026‑12‑30</sub> |
-| 05<br>🟢&nbsp;`O` | **[When Robot Capabilities Change but Permissions Don’t](https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont/)**<br><sub>安全、权限与合规 · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 06<br>🟢&nbsp;`O` | **[unitreerobotics repository on GitHub: unitree\_dex5s\_vision\_teleop](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)**<br><sub>数据引擎 · GitHub official accounts · 2026‑12‑25</sub> |
-| 07<br>🟢&nbsp;`O` | **[Dexmal model on Hugging Face: DM1-Flash](https://huggingface.co/Dexmal/DM1-Flash)**<br><sub>基座模型 · Hugging Face official models · 2026‑12‑25</sub> |
-| 08<br>🔵&nbsp;`R` | **[Beyond single metrics: Toward multidimensional mobility in wearable robotics](https://doi.org/10.1126/scirobotics.aeh6743)**<br><sub>边缘与实时性 · Science Robotics · 2026‑12‑02</sub> |
+| 01<br>🔵&nbsp;`R` | **[BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224)**<br><sub>基座模型 · arXiv 2612.46224 · 2026‑12‑29</sub> |
+| 02<br>🔵&nbsp;`R` | **[Accelerating World Action Models at Test Time via Parallel Sampling](https://arxiv.org/abs/2612.46000)**<br><sub>仿真与评测 · arXiv 2612.46000 · 2026‑12‑29</sub> |
+| 03<br>🔵&nbsp;`R` | **[S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130)**<br>`1.71M parameters`&nbsp; `90.4%`<br><sub>边缘与实时性 · arXiv 2612.45130 · 2026‑12‑28</sub> |
+| 04<br>🟢&nbsp;`O` | **[limxdynamics dataset on Hugging Face: tron2-beans](https://huggingface.co/datasets/limxdynamics/tron2-beans)**<br><sub>数据引擎 · Hugging Face official datasets · 2026‑12‑29</sub> |
+| 05<br>🟡&nbsp;`M` | **[元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)**<br><sub>本体与供应链 · 量子位 QbitAI · 2026‑12‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[X-Square-Robot repository on GitHub: span-mujoco](https://github.com/X-Square-Robot/span-mujoco)**<br><sub>仿真与评测 · GitHub official accounts · 2026‑12‑29</sub> |
+| 07<br>🟢&nbsp;`O` | **[NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart](https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/)**<br><sub>系统与编排 · NEURA Robotics · 2026‑12‑17</sub> |
+| 08<br>🟡&nbsp;`M` | **[NN Inc Ramps Up Humanoid Robotics Production After New Business Wins](https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/)**<br><sub>本体与供应链 · Humanoid Robotics Technology · 2026‑12‑17</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **Scaling Physical Intelligence through Verifiable Experience** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
-2. **AlphaBrain 2.0** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
-3. **Bringing $π\_{0.5}$ to 60 Hz** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
-4. **1X Delivery Update** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
-5. **When Robot Capabilities Change but Permissions Don’t** — 一手官方发布；原文未提及量化数据。关注它对认证和上线审批意味着什么。
-6. **unitreerobotics repository on GitHub** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
-7. **Dexmal model on Hugging Face** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
-8. **Beyond single metrics** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注在目标硬件和实际控制频率下加速是否成立。
+1. **BAAI REAL** — 预印本，尚未经过同行评审；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+2. **Accelerating World Action Models at Test Time via Parallel Sampling** — 预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+3. **S$^2$Ctrl** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
+4. **limxdynamics dataset on Hugging Face** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+6. **X-Square-Robot repository on GitHub** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — 一手官方发布；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
+8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-30.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2026-12-31.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

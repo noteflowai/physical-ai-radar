@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -13223,6 +13223,139 @@
       ],
       "numbers": [],
       "excerpt": "Human locomotion is multifaceted, yet human-in-the-loop optimization (HILO) for robotic-assisted mobility has largely centered on single-objective metrics, most prominently metabolic cost."
+    },
+    {
+      "id": "arxiv:2612.46224",
+      "date": "2026-12-31",
+      "published": "2026-12-29",
+      "lane": "foundation",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.46224",
+      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+      "url": "https://arxiv.org/abs/2612.46224",
+      "signals": [
+        "closed_loop",
+        "real_robot"
+      ],
+      "numbers": [],
+      "excerpt": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual…"
+    },
+    {
+      "id": "arxiv:2612.46000",
+      "date": "2026-12-31",
+      "published": "2026-12-29",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.46000",
+      "title": "Accelerating World Action Models at Test Time via Parallel Sampling",
+      "url": "https://arxiv.org/abs/2612.46000",
+      "signals": [
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [],
+      "excerpt": "World Action Models (WAMs) offer a promising approach to robot learning, but iterative sampling incurs substantial inference latency, limiting closed-loop responsiveness."
+    },
+    {
+      "id": "arxiv:2612.45130",
+      "date": "2026-12-31",
+      "published": "2026-12-28",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.45130",
+      "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+      "url": "https://arxiv.org/abs/2612.45130",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [
+        "1.71M parameters",
+        "90.4%"
+      ],
+      "excerpt": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control."
+    },
+    {
+      "id": "hf-datasets:f40e7ed3323b",
+      "date": "2026-12-31",
+      "published": "2026-12-29",
+      "lane": "data",
+      "evidence": "O",
+      "source_id": "hf-datasets",
+      "publisher": "Hugging Face official datasets",
+      "title": "limxdynamics dataset on Hugging Face: tron2-beans",
+      "url": "https://huggingface.co/datasets/limxdynamics/tron2-beans",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Robotics dataset repository created by limxdynamics on 2026-12-29. Tags: LeRobot, robotics, manipulation, teleoperation, dexterous-hand, openpi, tron2, limx-dynamics."
+    },
+    {
+      "id": "qbitai:f894c1a36456",
+      "date": "2026-12-31",
+      "published": "2026-12-30",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "qbitai",
+      "publisher": "量子位 QbitAI",
+      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+      "url": "https://www.qbitai.com/2026/12/520116.html",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
+    },
+    {
+      "id": "github-accounts:cf75e59b70e7",
+      "date": "2026-12-31",
+      "published": "2026-12-29",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "github-accounts",
+      "publisher": "GitHub official accounts",
+      "title": "X-Square-Robot repository on GitHub: span-mujoco",
+      "url": "https://github.com/X-Square-Robot/span-mujoco",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Repository created by X-Square-Robot on 2026-12-29."
+    },
+    {
+      "id": "neura:4d3d52e89e90",
+      "date": "2026-12-31",
+      "published": "2026-12-17",
+      "lane": "systems",
+      "evidence": "O",
+      "source_id": "neura",
+      "publisher": "NEURA Robotics",
+      "title": "NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart",
+      "url": "https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/",
+      "signals": [
+        "real_robot",
+        "trending"
+      ],
+      "numbers": [],
+      "excerpt": "Opening in spring 2027: In the Stuttgart economic region, robots will learn the tasks they will encounter in real-world operations […]"
+    },
+    {
+      "id": "humanoid-robotics-technology:712f19f4f1ae",
+      "date": "2026-12-31",
+      "published": "2026-12-17",
+      "lane": "hardware",
+      "evidence": "M",
+      "source_id": "humanoid-robotics-technology",
+      "publisher": "Humanoid Robotics Technology",
+      "title": "NN Inc Ramps Up Humanoid Robotics Production After New Business Wins",
+      "url": "https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "NN Inc has secured multiple business awards with a leading humanoid robotics manufacturer and is ramping up production of precision motion control components into 2027."
     }
   ]
 }
