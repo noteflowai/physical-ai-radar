@@ -14,7 +14,9 @@ from typing import Any
 from .distill import url_key
 from .fetch import Item
 
-TIMEOUT = 900
+# The night catch-up publish is killed at 600 s as a whole, so the selector must give up well before that for the
+# keyword fallback to run. A real call took about 14 s.
+TIMEOUT = 180
 
 
 def rank(items: list[Item], day: str, limit: int, lanes: list[str], published: set[str],
