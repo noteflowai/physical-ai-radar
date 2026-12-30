@@ -5,6 +5,10 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+## 1.4.2 — 2026-12-30
+
+- quote source words beside every figure on site cards. Site cards now show the source words beside the second to fourth figures, as they already did for the lead figure. A baseline or before value can be read in its context. Figures with no surrounding words stay as bare chips. The lead figure, Markdown pages, feeds and stored data are unchanged.
+
 - **Three more official sources**: robotics datasets of the Hugging Face organisations already followed for models
   (`hf-datasets`, at most one pick a day), the Generalist AI blog (its category links are not posts: the new
   `dated_links_only` key of a listing) and the Waymo blog's RSS feed.

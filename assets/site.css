@@ -201,7 +201,8 @@ main h2 { margin: 48px 0 6px; font-size: 24px; letter-spacing: -.01em; }
 .figure strong { font: 800 30px/1 var(--mono); letter-spacing: -.03em; color: var(--lane); white-space: nowrap; }
 .figure .context { color: var(--muted); font-size: 13px; line-height: 1.4; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
-.chip { padding: 1px 8px; border-radius: 6px; background: rgba(148, 163, 184, .1); font: 600 12px/1.6 var(--mono); }
+.chip { max-width: 100%; min-width: 0; overflow-wrap: anywhere; padding: 1px 8px; border-radius: 6px; background: rgba(148, 163, 184, .1); font: 600 12px/1.6 var(--mono); }
+.chip-context { color: var(--muted); font: 400 12px/1.5 var(--sans); }
 .why { margin: 0; font-size: 14.5px; color: #cbd5e1; }
 .draft { padding: 1px 6px; border-radius: 4px; background: rgba(251, 191, 36, .15); color: var(--ev-M); font-size: 11px; font-weight: 700; }
 .excerpt { margin: 0; color: var(--muted); font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; border-left: 2px solid var(--line); padding-left: 10px; }
