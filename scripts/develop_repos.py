@@ -34,6 +34,7 @@ try:
                                   MAX_INSPECT_RANGES, SIGNATURE_ONLY_BYTES)
     from .feature_planning import correction_context, remember_candidate, remember_failure, previous_deferral
     from .feature_outcomes import deferral_details, outcome_exit, stuck_nights
+    from .feature_l10n import RULE as L10N_RULE, require_unchanged_strings
     from .feature_governance import bind_decision, load_roadmap, next_version, validate_decision
     from .feature_recovery import check_original_effects, close_original
     from .feature_quarantine import before_new_task, terminal_quarantine, archive_terminal_active
@@ -57,6 +58,7 @@ except ImportError:
                                  MAX_INSPECT_RANGES, SIGNATURE_ONLY_BYTES)
     from feature_planning import correction_context, remember_candidate, remember_failure, previous_deferral
     from feature_outcomes import deferral_details, outcome_exit, stuck_nights
+    from feature_l10n import RULE as L10N_RULE, require_unchanged_strings
     from feature_governance import bind_decision, load_roadmap, next_version, validate_decision
     from feature_recovery import check_original_effects, close_original
     from feature_quarantine import before_new_task, terminal_quarantine, archive_terminal_active
@@ -298,6 +300,7 @@ def context(root: Path, name: str, inputs: dict, config: dict) -> dict:
                 "new_acceptance": "The controller explicitly executes test_path using test_runner before and after the feature, even when package scripts enumerate older suites.",
                 "regressions": config["checks"],
                 "wordpress": "The existing bin/prerelease.sh discovers every top-level tests/*.php suite; composer.json is not the release gate.",
+                "wordpress_strings": L10N_RULE,
             },
             "gpu": "L40S, serial offline experiments; Python 3.12, PyTorch 2.9.1 CUDA 12.8. GPU checks must use existing dependencies and small synthetic/local fixtures.",
             "wordpress_release": "WordPress features increment the minor version; fixes and maintenance increment the patch version. Update the plugin header, constant, stable tag, changelog and upgrade notice consistently. Preserve PHP 7.4 and WordPress compatibility."}
@@ -396,6 +399,8 @@ def apply(root: Path, proposal: dict, config: dict, plan: dict) -> list[str]:
         raise ValueError("The feature needs usage documentation")
     if plan.get("gpu_test_path") and plan["gpu_test_path"] not in after:
         raise ValueError("Include the GPU experiment in the reviewed feature")
+    if config["code"] == PROJECTS[SLUG]["code"]:
+        require_unchanged_strings(root, before, after)
     for path, text in after.items():
         if not text.strip():
             raise ValueError("Daily features cannot empty existing files")

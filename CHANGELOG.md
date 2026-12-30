@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A night WordPress change with new wording failed CI for lack of translations**: the planner is now told, and such
+  an edit is refused before review.
 - **The daily notes timed out after two review rejections**: the full test suite ran twice per round. Rounds now run
   the notes, page and content tests; the full suite runs once, before publishing.
 ## 1.4.2 — 2026-12-30
