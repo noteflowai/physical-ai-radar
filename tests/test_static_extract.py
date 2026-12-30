@@ -223,6 +223,17 @@ class PageProblemTests(unittest.TestCase):
         self.assertEqual(self.check(html, "page"), "")
 
 
+class ListingSummaryTests(unittest.TestCase):
+    def test_a_posts_summary_stops_at_the_next_posts_link(self):
+        markdown = ("[First post](/p/first) First summary. 2026-12-29\n[Second post](/p/second) Second summary.\n"
+                    "[Third post](/p/third)\n2026-12-01\nThird summary.")
+        rows = {r["title"]: r for r in fetch.listing_links(markdown, "https://x.example/p", [], "/p/",
+                                                           date(2026, 12, 30))}
+        self.assertEqual(rows["First post"]["summary"], "First summary. 2026-12-29")
+        self.assertEqual(rows["Third post"]["date"], "2026-12-01")
+        self.assertIn("Third summary.", rows["Third post"]["summary"])
+
+
 class CardLinkTests(unittest.TestCase):
     CARD = ('<a href="/p/one"><article><div><h4>Delivery Update</h4><p>Deliveries began.</p></div>'
             '<div><span>DEC 29</span><span>1X</span></div></article></a>')
