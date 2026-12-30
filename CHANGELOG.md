@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A night WordPress change with new wording failed CI for lack of translations**: the planner is now told, and such
+  an edit is refused before review.
 ## 1.4.2 — 2026-12-30
 
 - quote source words beside every figure on site cards. Site cards now show the source words beside the second to fourth figures, as they already did for the lead figure. A baseline or before value can be read in its context. Figures with no surrounding words stay as bare chips. The lead figure, Markdown pages, feeds and stored data are unchanged.
