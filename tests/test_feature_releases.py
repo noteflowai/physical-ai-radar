@@ -124,6 +124,21 @@ class PackageTests(Temporary):
             release.ci_distributions("noteflowai/evalarc", {**ci, "headSha": "b"*40},
                                      "b"*40, "0.16.0", self.root)
 
+    def test_superseded_publication_releases_from_its_own_commits_ci(self):
+        later = {"workflowName": "CI", "headSha": "b" * 40, "conclusion": "success",
+                 "databaseId": 2, "status": "completed"}
+        item = {**source(), "workflows": [later]}
+        own = {"headSha": SHA, "conclusion": "success", "databaseId": 1, "status": "completed"}
+        for found, error in ((None, release.ReleasePending), (own, OSError)):
+            with patch.object(release, "command"), patch.object(release, "version", return_value="0.16.0"), \
+                    patch.object(release, "ensure_tag"), \
+                    patch.object(release, "workflow", return_value=found) as lookup, \
+                    patch.object(release, "ci_distributions", side_effect=OSError("stop")) as build:
+                with self.assertRaises(error):
+                    release.publish(self.root, item, self.root / "distribution")
+            lookup.assert_called_once_with("noteflowai/evalarc", "ci.yml", SHA)
+        self.assertEqual(build.call_args.args[1], own)
+
     def test_corrupt_github_download_does_not_pass_upload_digest(self):
         item = {"tag_name": "v0.16.0", "assets": [{"name": "artifact.zip", "size": 10,
                 "digest": "sha256:" + hashlib.sha256(b"expected").hexdigest()}]}
