@@ -26,6 +26,7 @@ from .config import (
     load_notes,
     now_iso,
 )
+from . import selector
 from .distill import deduplicate, enrich, evidence_mix, lane_distribution, prefilter, select, url_key
 from .fetch import baseline_items, fetch_all
 from .feeds import FEED_JSON, load_store, upsert, within, write_feeds
@@ -168,6 +169,9 @@ def build_context(config: Config, offline: bool, limit: int, day: str, robots_st
     highlights = filters.get("highlights", {})
     share = highlights.get("max_arxiv_share")
     quota: dict[str, Any] = {}
+    live, selected_by = selector.rank(live, day, limit, [lane["id"] for lane in config.lanes],
+                                      {url_key(u) for u in recent_urls(history, reference, repeat_days)},
+                                      float(filters.get("min_score", 0.9)))
     model_days = int(highlights.get("model_max_age_days", 7))
     picked = select(live, limit=limit, seen=recent_urls(history, reference, repeat_days),
                     model_since=(reference - timedelta(days=model_days)).isoformat(),

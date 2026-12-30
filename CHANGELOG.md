@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **The model now chooses the daily picks** and their lane; the repeat window, source, paper and media caps and
+  evidence tags stay in code, and the keyword rules are the fallback. The parallel shadow trial is gone.
 ## 1.4.2 — 2026-12-30
 
 - quote source words beside every figure on site cards. Site cards now show the source words beside the second to fourth figures, as they already did for the lead figure. A baseline or before value can be read in its context. Figures with no surrounding words stay as bare chips. The lead figure, Markdown pages, feeds and stored data are unchanged.
