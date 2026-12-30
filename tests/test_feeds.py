@@ -122,7 +122,7 @@ class RecordedFeedTest(unittest.TestCase):
                     self.assertIn(f"[{item.title}]({item.url})", page)
                 self.assertIn(f"(../daily/2026-09-25.{lang}.md)", page)
                 lanes = {item.lane for item in self.picked}
-                self.assertEqual(page.count("\n## "), len(lanes), "one section per lane present")
+                self.assertEqual(page.count("\n## "), len(lanes) + 1, "the highlights, then one section per lane present")
 
     def test_the_index_links_the_feeds_and_the_week(self) -> None:
         index = update_index(self.config, {}, [], self.root).read_text(encoding="utf-8")
