@@ -60,37 +60,37 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 > **購読：** [Atom（日本語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml) · [JSON Feed（英語）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)。フィードリーダーに URL を貼るだけで、各項目の軸・根拠区分・主要な数値が届きます。
 
 <!-- RADAR:START -->
-### 本日のレーダー · 2026-12-30
+### 本日のレーダー · 2026-12-31
 
-`生成時刻: 2026-12-29 23:40 UTC` ｜ `対象期間: 論文 2026-12-23 → 2026-12-30 · ブログ・報道 2026-11-30 → 2026-12-30 · 30 日以内の重複なし (UTC)`
+`生成時刻: 2026-12-30 23:40 UTC` ｜ `対象期間: 論文 2026-12-24 → 2026-12-31 · ブログ・報道 2026-12-01 → 2026-12-31 · 30 日以内の重複なし (UTC)`
 
 | # | 項目 · 主要数値 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[Scaling Physical Intelligence through Verifiable Experience](https://arxiv.org/abs/2612.41881)**<br>`100.0%`&nbsp; `87.7%`&nbsp; `87.6%`<br><sub>シミュレーションと評価 · arXiv 2612.41881 · 2026‑12‑25</sub> |
-| 02<br>🔵&nbsp;`R` | **[AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control](https://arxiv.org/abs/2612.45040)**<br>`93.2%`&nbsp; `64.7%`&nbsp; `46.8%`<br><sub>シミュレーションと評価 · arXiv 2612.45040 · 2026‑12‑28</sub> |
-| 03<br>🔵&nbsp;`R` | **[Bringing $π\_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation](https://arxiv.org/abs/2612.42549)**<br>`60 Hz`&nbsp; `9.64 ms`&nbsp; `25.2 ms`<br><sub>エッジとリアルタイム · arXiv 2612.42549 · 2026‑12‑26</sub> |
-| 04<br>🟢&nbsp;`O` | **[1X Delivery Update](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>ハードウェアとサプライチェーン · 1X Discover · 2026‑12‑30</sub> |
-| 05<br>🟢&nbsp;`O` | **[When Robot Capabilities Change but Permissions Don’t](https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont/)**<br><sub>安全・権限・コンプライアンス · AWS Physical AI Blog · 2026‑12‑08</sub> |
-| 06<br>🟢&nbsp;`O` | **[unitreerobotics repository on GitHub: unitree\_dex5s\_vision\_teleop](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)**<br><sub>データエンジン · GitHub official accounts · 2026‑12‑25</sub> |
-| 07<br>🟢&nbsp;`O` | **[Dexmal model on Hugging Face: DM1-Flash](https://huggingface.co/Dexmal/DM1-Flash)**<br><sub>基盤モデル · Hugging Face official models · 2026‑12‑25</sub> |
-| 08<br>🔵&nbsp;`R` | **[Beyond single metrics: Toward multidimensional mobility in wearable robotics](https://doi.org/10.1126/scirobotics.aeh6743)**<br><sub>エッジとリアルタイム · Science Robotics · 2026‑12‑02</sub> |
+| 01<br>🔵&nbsp;`R` | **[BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224)**<br><sub>基盤モデル · arXiv 2612.46224 · 2026‑12‑29</sub> |
+| 02<br>🔵&nbsp;`R` | **[Accelerating World Action Models at Test Time via Parallel Sampling](https://arxiv.org/abs/2612.46000)**<br><sub>シミュレーションと評価 · arXiv 2612.46000 · 2026‑12‑29</sub> |
+| 03<br>🔵&nbsp;`R` | **[S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130)**<br>`1.71M parameters`&nbsp; `90.4%`<br><sub>エッジとリアルタイム · arXiv 2612.45130 · 2026‑12‑28</sub> |
+| 04<br>🟢&nbsp;`O` | **[limxdynamics dataset on Hugging Face: tron2-beans](https://huggingface.co/datasets/limxdynamics/tron2-beans)**<br><sub>データエンジン · Hugging Face official datasets · 2026‑12‑29</sub> |
+| 05<br>🟡&nbsp;`M` | **[元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)**<br><sub>ハードウェアとサプライチェーン · 量子位 QbitAI · 2026‑12‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[X-Square-Robot repository on GitHub: span-mujoco](https://github.com/X-Square-Robot/span-mujoco)**<br><sub>シミュレーションと評価 · GitHub official accounts · 2026‑12‑29</sub> |
+| 07<br>🟢&nbsp;`O` | **[NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart](https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/)**<br><sub>システムとオーケストレーション · NEURA Robotics · 2026‑12‑17</sub> |
+| 08<br>🟡&nbsp;`M` | **[NN Inc Ramps Up Humanoid Robotics Production After New Business Wins](https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/)**<br><sub>ハードウェアとサプライチェーン · Humanoid Robotics Technology · 2026‑12‑17</sub> |
 
 🟢 `O` 公式一次 · 🔵 `R` 論文 · 🟡 `M` 報道
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **Scaling Physical Intelligence through Verifiable Experience** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-2. **AlphaBrain 2.0** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-3. **Bringing $π\_{0.5}$ to 60 Hz** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
-4. **1X Delivery Update** — 当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
-5. **When Robot Capabilities Change but Permissions Don’t** — 当事者による一次発表。本文に定量データの記載なし。認証や導入承認に何が変わるかに注目。
-6. **unitreerobotics repository on GitHub** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
-7. **Dexmal model on Hugging Face** — 当事者による一次発表。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
-8. **Beyond single metrics** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+1. **BAAI REAL** — 査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
+2. **Accelerating World Action Models at Test Time via Parallel Sampling** — 査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+3. **S$^2$Ctrl** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+4. **limxdynamics dataset on Hugging Face** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
+5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+6. **X-Square-Robot repository on GitHub** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
+7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — 当事者による一次発表。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
+8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
 
 </details>
 
-**[本日のレーダー ›](radar/daily/2026-12-30.ja.md)** · [週間まとめ ›](radar/weekly/2026-W53.ja.md) · [アーカイブ ›](radar/INDEX.md)
+**[本日のレーダー ›](radar/daily/2026-12-31.ja.md)** · [週間まとめ ›](radar/weekly/2026-W53.ja.md) · [アーカイブ ›](radar/INDEX.md)
 
 <img src="assets/cadence.ja.svg" width="100%" alt="日次ペース（各回の採択件数）">
 <img src="assets/evidence-mix.ja.svg" width="100%" alt="出典構成">
