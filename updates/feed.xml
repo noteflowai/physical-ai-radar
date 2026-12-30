@@ -5,6 +5,20 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>quote source words beside every figure on site cards</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/physical-ai-radar/1.4.2/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/physical-ai-radar/1.4.2/</guid>
+      <description>On site cards, the second to fourth figures now show quoted source words inside their chips whenever number_context returns words beyond the value. A figure without such words stays a bare chip. The controller ran the 9 new tests before the change, with 6 failures and 1 error. In its final run the page rerender, those tests and the full suite all exited 0 (1277 tests, 1 skipped).</description>
+      <pubDate>Wed, 30 Dec 2026 14:08:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>fix: a failed LeRobot export leaves the output directory ready for a retry</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/robot-reel/0.19.6/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/robot-reel/0.19.6/</guid>
+      <description>When a 'robot-reel lerobot' export fails or is interrupted with Ctrl+C, between creating the output and the final media check, it now removes what it wrote and re-raises the original error. You can then rerun the same command after fixing the cause. Controller checks on commit 22d2aec: 5 of the 6 new tests failed in the before-fix run. After the change, the new tests, the full Python unittest suite, the JavaScript check and all 57 Node tests passed.</description>
+      <pubDate>Wed, 30 Dec 2026 13:36:14 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: report a guardrail IAM denial as a missing permission, not an invalid guardrail</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/ai-chat-for-amazon-bedrock/1.74.4/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/ai-chat-for-amazon-bedrock/1.74.4/</guid>
