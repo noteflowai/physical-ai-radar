@@ -243,9 +243,19 @@ ${problems}" || return 1
 # models that actually wrote them. stdout is the pipeline talking to itself; the
 # verdict and any failure go to stderr, so dropping stdout keeps this log about
 # tonight's run. Called outside any condition, so `set -e` still applies inside.
+# Between review rounds only the tests that read the notes and pages run: the full suite takes over three minutes,
+# and running it twice per round pushed a night with two rejections past the stage's 20 minutes. The full suite
+# still runs once, on the final tree, before anything is published.
+reader_checks() {
+  local pattern
+  for pattern in test_notes.py test_published.py test_content.py; do
+    python3 -m unittest discover -s tests -p "$pattern" >/dev/null || return 1
+  done
+}
+
 prepare() {
   python3 -m pairadar.notes stamp "$DAY" --drafter "${DRAFTERS// /, }"
-  if ! python3 -m unittest discover -s tests >/dev/null; then
+  if ! reader_checks; then
     log "the suite rejects the draft; reverting"
     restore_tree
     exit 1
@@ -279,7 +289,7 @@ prepare() {
       restore_tree
       exit 1
     fi
-    python3 -m unittest discover -s tests >/dev/null
+    reader_checks
   else
     log "snapshot has no stored excerpts; leaving the published pages untouched"
   fi
@@ -356,7 +366,11 @@ Revise that file to address every listed unsupported claim in all three language
 done
 python3 -m pairadar.notes stamp "$DAY" --drafter "${DRAFTERS// /, }" \
   --reviewer "$REVIEWER" --reviewer-model "$REVIEW_MODEL"
-python3 -m unittest discover -s tests >/dev/null
+if ! python3 -m unittest discover -s tests >/dev/null; then
+  log "the suite rejects the reviewed notes; reverting"
+  restore_tree
+  exit 1
+fi
 
 if [ "$DRY_RUN" = "1" ]; then
   log "dry run: keeping $NOTES in the working tree, no branch, no pull request"
