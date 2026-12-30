@@ -1,5 +1,37 @@
 [
   {
+    "id": "physical-ai-radar/1.4.2",
+    "repo": "noteflowai/physical-ai-radar",
+    "version": "1.4.2",
+    "commit": "f186f399b832284c67f6c1068028ad4bc993b23e",
+    "feature_id": "2026-12-30-physical-ai-radar-135039250635",
+    "pr": 318,
+    "title": "quote source words beside every figure on site cards",
+    "summary": "On site cards, the second to fourth figures now show quoted source words inside their chips whenever number_context returns words beyond the value. A figure without such words stays a bare chip. The controller ran the 9 new tests before the change, with 6 failures and 1 error. In its final run the page rerender, those tests and the full suite all exited 0 (1277 tests, 1 skipped).",
+    "usage": "Prerequisites: a clean clone containing this commit, Python with the project's requirements, and a shell at the repository root.\n\n1. Check the behavior. The test file builds its own synthetic items in memory, so no input file is needed:\npython -m unittest discover -s tests -p test_feature_4332d4a84421.py\n\n2. Rebuild pages from the stored issues. This rewrites generated files in the working tree:\npython -m pairadar --rerender --no-readme\n\n3. Open the home page in Chinese, English or Japanese (index.html, en/index.html or ja/index.html). On a card with several figures, the secondary chips show a value followed by its quoted words. Follow the card title to check the source.\n\nSynthetic illustration of a chip:\n25.0% “Success rose from 25.0% to 50.4% on”",
+    "limitations": "The quote is a short clause window (up to four words before the figure and three after). It may not show that a figure is a baseline, comparison or setting. It does not verify the claim, unit or population. Quotes stay in the source language on all three pages. Figures without surrounding words stay bare. Markdown pages, feeds and stored data are not changed by this feature. The tests use synthetic items and check markup and CSS rules. No browser or screenshot check of this feature appears in the controller's receipts, so wrapping, contrast and layout at 320px and desktop widths are visually unverified.",
+    "upgrade": "No data or schema migration and no new dependency. Published pages pick up the change at the next site build. To roll back, revert the feature commit (6ad5d9d in this candidate) and rebuild the pages. Stored issues and feeds need no repair.",
+    "release_url": "https://github.com/noteflowai/physical-ai-radar/releases/tag/v1.4.2",
+    "source_url": "https://github.com/noteflowai/physical-ai-radar/pull/318",
+    "released_at": "2026-12-30T14:08:22.380002+00:00"
+  },
+  {
+    "id": "robot-reel/0.19.6",
+    "repo": "noteflowai/robot-reel",
+    "version": "0.19.6",
+    "commit": "d087edcff201f2abf1f570ab356c894f0803644a",
+    "feature_id": "2026-12-29-robot-reel-140918661277",
+    "pr": 124,
+    "title": "fix: a failed LeRobot export leaves the output directory ready for a retry",
+    "summary": "When a 'robot-reel lerobot' export fails or is interrupted with Ctrl+C, between creating the output and the final media check, it now removes what it wrote and re-raises the original error. You can then rerun the same command after fixing the cause. Controller checks on commit 22d2aec: 5 of the 6 new tests failed in the before-fix run. After the change, the new tests, the full Python unittest suite, the JavaScript check and all 57 Node tests passed.",
+    "usage": "Synthetic example, needing no dataset of your own. From a repository checkout at this commit, with Python and the project's test requirements, run:\n\npython -m unittest discover -s tests -p test_feature_3fa5b4777f3f.py\n\nThe test creates its own temporary inputs and outputs, substitutes the source reader and encoder, and induces failures. All tests should pass.\n\nManual example, not run by the controller checks as written. You need an installed robot-reel, your own LeRobot dataset (here ~/datasets/mine, containing episode 3), pyarrow and ffmpeg:\n\nrobot-reel lerobot ~/datasets/mine --episode 3 --output artifacts/mine\n\nIf it fails, fix the reported cause and run the identical command again. If it succeeds, open artifacts/mine/index.html in a browser.",
+    "limitations": "A non-empty output directory is still refused and left untouched. Cleanup covers only the files the run writes. Unrelated files and the directories holding them are kept. A file that cannot be deleted stays behind, as may parent directories created for a nested output. A killed process or power loss can still leave files; choose a new output or delete that directory yourself. There is no resume or overwrite mode. Failures were induced in tests with a substituted reader and encoder, so a failing export of a real dataset was not reproduced, and no user has reported the problem. The Node run includes existing browser checks, such as the LeRobot replay on a mobile layout. These are regression checks, not a visual review. This change adds no interface. No GPU run was made.",
+    "upgrade": "No data or format migration is needed. Existing exports stay valid, and leftovers from earlier failed runs are not touched. This change is prepared as version 0.19.6. Install that version once it is published, or run 'python -m pip install .' from a checkout of this commit. To roll back, reinstall 0.19.5 or revert the commit, which restores the previous failure behavior.",
+    "release_url": "https://github.com/noteflowai/robot-reel/releases/tag/v0.19.6",
+    "source_url": "https://github.com/noteflowai/robot-reel/pull/124",
+    "released_at": "2026-12-30T13:36:14.979373+00:00"
+  },
+  {
     "id": "ai-chat-for-amazon-bedrock/1.74.4",
     "repo": "noteflowai/ai-chat-for-amazon-bedrock",
     "version": "1.74.4",
