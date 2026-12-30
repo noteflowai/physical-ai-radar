@@ -71,7 +71,7 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 | 01<br>🔵&nbsp;`R` | **[Scaling Physical Intelligence through Verifiable Experience](https://arxiv.org/abs/2612.41881)**<br>`100.0%`&nbsp; `87.7%`&nbsp; `87.6%`<br><sub>仿真与评测 · arXiv 2612.41881 · 2026‑12‑25</sub> |
 | 02<br>🔵&nbsp;`R` | **[AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control](https://arxiv.org/abs/2612.45040)**<br>`93.2%`&nbsp; `64.7%`&nbsp; `46.8%`<br><sub>仿真与评测 · arXiv 2612.45040 · 2026‑12‑28</sub> |
 | 03<br>🔵&nbsp;`R` | **[Bringing $π\_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation](https://arxiv.org/abs/2612.42549)**<br>`60 Hz`&nbsp; `9.64 ms`&nbsp; `25.2 ms`<br><sub>边缘与实时性 · arXiv 2612.42549 · 2026‑12‑26</sub> |
-| 04<br>🟢&nbsp;`O` | **[1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X team. Developers follow starting 2027, then everyone.DEC 29 '261X](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>本体与供应链 · 1X Discover · 2026‑12‑30</sub> |
+| 04<br>🟢&nbsp;`O` | **[1X Delivery Update](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>本体与供应链 · 1X Discover · 2026‑12‑30</sub> |
 | 05<br>🟢&nbsp;`O` | **[When Robot Capabilities Change but Permissions Don’t](https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont/)**<br><sub>安全、权限与合规 · AWS Physical AI Blog · 2026‑12‑08</sub> |
 | 06<br>🟢&nbsp;`O` | **[unitreerobotics repository on GitHub: unitree\_dex5s\_vision\_teleop](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)**<br><sub>数据引擎 · GitHub official accounts · 2026‑12‑25</sub> |
 | 07<br>🟢&nbsp;`O` | **[Dexmal model on Hugging Face: DM1-Flash](https://huggingface.co/Dexmal/DM1-Flash)**<br><sub>基座模型 · Hugging Face official models · 2026‑12‑25</sub> |
@@ -84,7 +84,7 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 1. **Scaling Physical Intelligence through Verifiable Experience** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
 2. **AlphaBrain 2.0** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
 3. **Bringing $π\_{0.5}$ to 60 Hz** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
-4. **1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X…** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+4. **1X Delivery Update** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
 5. **When Robot Capabilities Change but Permissions Don’t** — 一手官方发布；原文未提及量化数据。关注它对认证和上线审批意味着什么。
 6. **unitreerobotics repository on GitHub** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
 7. **Dexmal model on Hugging Face** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。

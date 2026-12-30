@@ -69,7 +69,7 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 | 01<br>🔵&nbsp;`R` | **[Scaling Physical Intelligence through Verifiable Experience](https://arxiv.org/abs/2612.41881)**<br>`100.0%`&nbsp; `87.7%`&nbsp; `87.6%`<br><sub>Simulation & evaluation · arXiv 2612.41881 · 2026‑12‑25</sub> |
 | 02<br>🔵&nbsp;`R` | **[AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control](https://arxiv.org/abs/2612.45040)**<br>`93.2%`&nbsp; `64.7%`&nbsp; `46.8%`<br><sub>Simulation & evaluation · arXiv 2612.45040 · 2026‑12‑28</sub> |
 | 03<br>🔵&nbsp;`R` | **[Bringing $π\_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation](https://arxiv.org/abs/2612.42549)**<br>`60 Hz`&nbsp; `9.64 ms`&nbsp; `25.2 ms`<br><sub>Edge & real-time · arXiv 2612.42549 · 2026‑12‑26</sub> |
-| 04<br>🟢&nbsp;`O` | **[1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X team. Developers follow starting 2027, then everyone.DEC 29 '261X](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>Embodiment & supply chain · 1X Discover · 2026‑12‑30</sub> |
+| 04<br>🟢&nbsp;`O` | **[1X Delivery Update](https://www.1x.tech/discover/1x-delivery-update)**<br><sub>Embodiment & supply chain · 1X Discover · 2026‑12‑30</sub> |
 | 05<br>🟢&nbsp;`O` | **[When Robot Capabilities Change but Permissions Don’t](https://aws.amazon.com/blogs/physical-ai/when-robot-capabilities-change-but-permissions-dont/)**<br><sub>Safety, permissions & compliance · AWS Physical AI Blog · 2026‑12‑08</sub> |
 | 06<br>🟢&nbsp;`O` | **[unitreerobotics repository on GitHub: unitree\_dex5s\_vision\_teleop](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)**<br><sub>Data engine · GitHub official accounts · 2026‑12‑25</sub> |
 | 07<br>🟢&nbsp;`O` | **[Dexmal model on Hugging Face: DM1-Flash](https://huggingface.co/Dexmal/DM1-Flash)**<br><sub>Foundation models · Hugging Face official models · 2026‑12‑25</sub> |
@@ -82,7 +82,7 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 1. **Scaling Physical Intelligence through Verifiable Experience** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
 2. **AlphaBrain 2.0** — Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.
 3. **Bringing $π\_{0.5}$ to 60 Hz** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-4. **1X Delivery UpdateDeliveries began in 2026 with Friends & Family of the 1X…** — First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.
+4. **1X Delivery Update** — First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.
 5. **When Robot Capabilities Change but Permissions Don’t** — First-party release; the text gives no figures. Watch what it changes for certification and deployment approval.
 6. **unitreerobotics repository on GitHub** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
 7. **Dexmal model on Hugging Face** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
