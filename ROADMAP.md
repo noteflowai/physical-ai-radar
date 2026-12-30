@@ -15,7 +15,9 @@ This proposed roadmap prioritizes outcomes. Now / Next / Later is conditional se
 
 **Next quarter:** quality before more sources. Do the RA-01 review of 30 claims and record the errors found. Decide from the shadow records whether the model shortlist picks better than the rules (RA-02). After 2027-01-27, drop sources that gave nothing. Then ask three practitioners to try an issue (RA-04).
 
-**Candidate from the 2026-12-30 upstream review** (not yet verified, no date): RA-01: notice when a paper whose figures were published gets a new arXiv version, and show a dated correction. One such revision was found by hand on 2026-12-30.
+**Order set 2026-12-30, from the user's side:** first, give every item on the Chinese pages a one-line Chinese summary of what happened (RA-03); the Chinese weekly page quotes the English originals today. Then ask three readers to try an issue (RA-04). The invitation is a public or direct message and needs the owner's approval before it is sent.
+
+Later candidate, not verified: notice when a paper whose figures were published gets a new arXiv version, and show a dated correction (RA-01). One such revision was found by hand on 2026-12-30.
 
 ## User and outcome
 
