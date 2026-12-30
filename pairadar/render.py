@@ -123,6 +123,9 @@ def item_block(
         f"**{ui['source']}**: [{md_text(item.publisher or item.source_id)}]({md_url(item.url)}) ｜ "
         f"`{item.published}`",
     ]
+    if item.also:
+        lines.append(f"- **{ui['also']}**: " + " · ".join(
+            f"[{md_text(other['publisher'])}]({md_url(other['url'])})" for other in item.also))
     if item.numbers:
         lines.append(f"- **{ui['numbers']}**: " + " · ".join(
             _number(value, f"{item.title}. {strip_boilerplate(item.summary)}") for value in item.numbers))
