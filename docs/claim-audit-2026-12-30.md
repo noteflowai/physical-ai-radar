@@ -4,7 +4,9 @@ The 30 newest numeric claims of the published store, each checked against its ar
 reports; nothing was reproduced, and limitations in the full papers were not reviewed.
 
 - 30 of 30 matched the abstract version the radar read.
-- 2 changed afterwards: arXiv 2612.41437 v2 revised 80.0% to 57.3% and 88.3% to 83.8%. Corrected in the 2026-12-27 issue.
+- 2 changed afterwards (arXiv 2612.41437 v2). v2 reports 57.3% over nine benchmarks where v1 reported 80.0% over four:
+  not directly comparable. Zero-shot LIBERO-PRO went from 88.3% to 83.8%. Noted in the 2026-12-27 issue and the 2026-W52
+  pages; the feeds still carry the v1 figures.
 - 9 are not the paper's own headline result (a gain, a before value, a baseline, a comparison or a setting). Shown
   without their words they read as results; the weekly page now quotes the words around each figure.
 
