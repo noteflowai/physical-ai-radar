@@ -30,7 +30,7 @@ from typing import Any, Iterable
 
 from . import events
 from .config import LANGS, ROOT, Config, Item, dump_json, load_notes, md_text, md_url
-from .distill import one_liner, url_key
+from .distill import number_context, one_liner, strip_boilerplate, url_key
 
 REPO = "noteflowai/physical-ai-radar"
 HOME_URL = f"https://github.com/{REPO}"
@@ -112,6 +112,8 @@ def record(item: Item, day: str, published: str) -> dict[str, Any]:
         "published": item.published,
         "radar_published": published,
         "numbers": list(item.numbers),
+        # the words around each figure, so a figure is never shown as if it were the paper's own result
+        "contexts": [number_context(value, f"{item.title}. {strip_boilerplate(item.summary)}") for value in item.numbers],
         "signals": list(item.signals),
         "excerpt": one_liner(item.summary) if item.source_id != "baseline" else "",
         **({"also": item.also} if item.also else {}),
@@ -208,6 +210,13 @@ def _evidence(entry: dict[str, Any]) -> str:
     return f"[{entry['evidence']}]"
 
 
+def _figures(entry: dict[str, Any]) -> list[tuple[str, str]]:
+    """Each figure with its quoted words; entries stored before 2026-12-30 have none."""
+    contexts = entry.get("contexts") or []
+    return [(value, contexts[i] if i < len(contexts) and contexts[i] != value else "")
+            for i, value in enumerate(entry["numbers"])]
+
+
 def _facts(config: Config, lang: str, entry: dict[str, Any]) -> list[tuple[str, str]]:
     ui = config.ui(lang)
     facts = [
@@ -216,7 +225,8 @@ def _facts(config: Config, lang: str, entry: dict[str, Any]) -> list[tuple[str, 
         (ui["source"], f"{entry['publisher']} · {entry['published']}"),
     ]
     if entry["numbers"]:
-        facts.append((ui["numbers"], " · ".join(entry["numbers"])))
+        facts.append((ui["numbers"], " · ".join(f"{value} ({context})" if context else value
+                                                 for value, context in _figures(entry))))
     if entry["signals"]:
         facts.append((ui["signals_label"],
                       " · ".join(ui["signals"].get(signal, signal) for signal in entry["signals"])))
@@ -399,7 +409,9 @@ def render_weekly(config: Config, lang: str, day: str, store: list[dict[str, Any
             continue
         lines.extend([f"## {config.lane_name(lane['id'], lang)} ({len(rows)})", ""])
         for entry in rows:
-            numbers = f" ｜ {' · '.join(f'`{n}`' for n in entry['numbers'][:3])}" if entry["numbers"] else ""
+            # a bare figure can be a baseline or a gain, so only figures with their words are listed here
+            quoted = [f"`{value}` (“{md_text(context)}”)" for value, context in _figures(entry) if context][:2]
+            numbers = f" ｜ {' · '.join(quoted)}" if quoted else ""
             lines.append(
                 f"- `{_evidence(entry)}` **[{md_text(entry['title'])}]({md_url(entry['url'])})** — "
                 f"{md_text(entry['publisher'])}"
