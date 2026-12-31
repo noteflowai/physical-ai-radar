@@ -336,6 +336,7 @@ def readme_block(config: Config, lang: str, ctx: dict[str, Any]) -> str:
                                              item.publisher or item.source_id, day) if part)
         lines.append(
             f"| {rank:02d}<br>{EVIDENCE_DOT[evidence]}&nbsp;`{evidence}` | **[{_cell(item.title)}]({md_url(item.url)})**"
+            + (f"<br>`{ui['llm_draft']}` {_cell(gist)}" if (gist := note_gist(ctx.get("notes"), item.url, lang)) else "")
             + (f"<br>{figures}" if figures else "") + f"<br><sub>{_cell(under)}</sub> |")
     lines.extend(["", " · ".join(f"{EVIDENCE_DOT[key]} `{key}` {names[key]}" for key in ("O", "R", "M")), ""])
     whys = []
