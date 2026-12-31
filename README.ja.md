@@ -236,6 +236,8 @@ docs/        METHODOLOGY.md（方法論・翻訳方針・既知の限界）
 
 レーダーは最前線の主張を追跡します。[**Robot Reel**](https://huggingface.co/spaces/glayguo/robot-reel) はその先を担い、主張の一部を検証できる記録に変えます。
 
+レーダーで見つけて、ツールで試す：[Robot Reel](https://github.com/noteflowai/robot-reel) はロボットデータセットを再生 · [EvalArc](https://github.com/noteflowai/evalarc) は評価結果を比較 · [Skills Anywhere](https://github.com/noteflowai/dsh-skills-anywhere) はエージェントスキルを確認して読み込みます。
+
 - [SmolVLA Stress Lab](https://noteflowai.github.io/robot-reel/stress/) — 同一タスクを参照照明・減光・カメラ移動の三条件で回した 30 回の実クローズドループ実行（NVIDIA L40S / CUDA 推論）。対応シード、信頼区間、適用アクション、推論時間を個別に記録
 - [Butterfly Lab](https://noteflowai.github.io/robot-reel/chaos/) — 0.05° ずつ異なる初期角の Newton 世界 12 個。軌跡は 3D の時間彫刻になります
 - [対応結果データセット](https://huggingface.co/datasets/glayguo/robot-reel-paired-outcomes) — 記録された結果を機械可読な形で
