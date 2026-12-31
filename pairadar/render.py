@@ -106,6 +106,21 @@ def why_text(item: Item, config: Config, lang: str, curated: dict[str, dict[str,
     return composed_why(item, config, lang), False
 
 
+_LEROBOT_DATASET = re.compile(r"^https://huggingface\.co/datasets/([A-Za-z0-9][\w.-]*/[A-Za-z0-9][\w.-]*)$")
+
+
+def try_command(item: Item) -> str:
+    """The command that replays a picked LeRobot dataset with Robot Reel; "" for anything else.
+
+    Only the dataset's own tags say it is LeRobot, and the id is taken from the link, never from free text.
+    """
+    match = _LEROBOT_DATASET.match(item.url)
+    tags = item.summary.rsplit("Tags: ", 1)
+    if item.source_id != "hf-datasets" or not match or len(tags) != 2 or "lerobot" not in tags[1].lower():
+        return ""
+    return f"robot-reel lerobot {match.group(1)} --episode 0 --output replay"
+
+
 def item_block(
     item: Item,
     config: Config,
@@ -126,6 +141,8 @@ def item_block(
     if item.also:
         lines.append(f"- **{ui['also']}**: " + " · ".join(
             f"[{md_text(other['publisher'])}]({md_url(other['url'])})" for other in item.also))
+    if command := try_command(item):
+        lines.append(f"- **{ui['try_it']}**: `{command}` ([Robot Reel](https://github.com/noteflowai/robot-reel))")
     if item.numbers:
         lines.append(f"- **{ui['numbers']}**: " + " · ".join(
             _number(value, f"{item.title}. {strip_boilerplate(item.summary)}") for value in item.numbers))
