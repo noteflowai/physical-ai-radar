@@ -120,5 +120,15 @@ class HuggingFaceModels(unittest.TestCase):
                          "bad-config")
 
 
+class IntroTests(unittest.TestCase):
+    def test_the_first_prose_line_is_taken_without_markup(self):
+        card = "\t\n\t\tTRON 2 Bean Pouring\n# Title\n![badge](x.png)\n| a | b |\n" \
+               "Teleoperated [demonstrations](https://x.example) of a real robot: **1,393 episodes** at 30 fps.\nMore."
+        self.assertEqual(fetch._intro(card),
+                         "Teleoperated demonstrations of a real robot: 1,393 episodes at 30 fps.")
+        self.assertEqual(fetch._intro("# Only a title\n```\nsome code that is long enough to be taken as prose\n```"), "")
+        self.assertTrue(fetch._intro("word " * 100).endswith(" …"))
+
+
 if __name__ == "__main__":
     unittest.main()
