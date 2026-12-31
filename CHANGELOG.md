@@ -5,6 +5,7 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A picked LeRobot dataset now comes with the Robot Reel command that replays it** on the daily page.
 - **A new dataset or repository was listed by name only**: its own first line (size, licence, purpose) is now
   quoted when the card or README has one.
 - **The model now chooses the daily picks** and their lane; the repeat window, source, paper and media caps and

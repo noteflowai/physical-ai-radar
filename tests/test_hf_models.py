@@ -3,7 +3,7 @@ import unittest
 from datetime import date
 from unittest import mock
 
-from pairadar import fetch
+from pairadar import render, fetch
 from pairadar.config import Item, load_config
 from pairadar.distill import select
 
@@ -141,6 +141,19 @@ class IntroJunkTests(unittest.TestCase):
             self.assertEqual(fetch._intro(junk), "", junk)
         self.assertEqual(fetch._intro("本项目提供六轴机械臂的仿真模型、接口和原生窗口，默认示例使用标准夹爪，运行示例只需要本机图形环境和少量依赖。"),
                          "本项目提供六轴机械臂的仿真模型、接口和原生窗口，默认示例使用标准夹爪，运行示例只需要本机图形环境和少量依赖。")
+
+
+class TryItTests(unittest.TestCase):
+    def test_only_a_lerobot_dataset_gets_the_replay_command(self):
+        def item(source, url, summary):
+            return fetch.Item(id=url, title="t", url=url, publisher="p", source_id=source, evidence="O",
+                              published="2026-12-31", summary=summary)
+        url = "https://huggingface.co/datasets/limxdynamics/tron2-beans"
+        self.assertEqual(render.try_command(item("hf-datasets", url, "x Tags: LeRobot, robotics.")),
+                         "robot-reel lerobot limxdynamics/tron2-beans --episode 0 --output replay")
+        self.assertEqual(render.try_command(item("hf-datasets", url, "Mentions LeRobot. Tags: robotics.")), "")
+        self.assertEqual(render.try_command(item("hf-datasets", url + "`;rm", "x Tags: LeRobot.")), "")
+        self.assertEqual(render.try_command(item("hf-models", url, "x Tags: LeRobot.")), "")
 
 
 if __name__ == "__main__":
