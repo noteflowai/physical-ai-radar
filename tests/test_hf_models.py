@@ -120,5 +120,28 @@ class HuggingFaceModels(unittest.TestCase):
                          "bad-config")
 
 
+class IntroTests(unittest.TestCase):
+    def test_the_first_prose_line_is_taken_without_markup(self):
+        card = "\t\n\t\tTRON 2 Bean Pouring\n# Title\n![badge](x.png)\n| a | b |\n" \
+               "Teleoperated [demonstrations](https://x.example) of a real robot: **1,393 episodes** at 30 fps.\nMore."
+        self.assertEqual(fetch._intro(card),
+                         "Teleoperated demonstrations of a real robot: 1,393 episodes at 30 fps.")
+        self.assertEqual(fetch._intro("# Only a title\n```\nsome code that is long enough to be taken as prose\n```"), "")
+        self.assertTrue(fetch._intro("word " * 100).endswith(" …"))
+
+
+class IntroJunkTests(unittest.TestCase):
+    def test_card_dumps_markup_and_cut_stubs_are_not_quoted(self):
+        cut = ('"features": {"action": {"dtype": "float32", "shape": [6], "names": ["a", "b"]}}}\n6… '
+               "See the full description on the dataset page: https://huggingface.co/datasets/lerobot/so101_sim_blue_cube.")
+        for junk in (cut, '<img\n  src="https://x.example/a.png" width="80%">', "<!--\nThis comment is long enough to pass.\n-->",
+                     "---\npretty_name: A very long pretty name for the card here\n---\n",
+                     "~~~\nsome code that is long enough to be taken as prose\n~~~",
+                     "> A quoted line that is certainly long enough to be taken"):
+            self.assertEqual(fetch._intro(junk), "", junk)
+        self.assertEqual(fetch._intro("本项目提供六轴机械臂的仿真模型、接口和原生窗口，默认示例使用标准夹爪，运行示例只需要本机图形环境和少量依赖。"),
+                         "本项目提供六轴机械臂的仿真模型、接口和原生窗口，默认示例使用标准夹爪，运行示例只需要本机图形环境和少量依赖。")
+
+
 if __name__ == "__main__":
     unittest.main()

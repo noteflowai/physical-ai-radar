@@ -912,6 +912,35 @@ def parse_hf_models(payload: bytes, author: str) -> list[tuple[str, str, str, st
     return sorted(out, key=lambda entry: entry[3], reverse=True)
 
 
+_CARD_TAIL = "See the full description on the dataset page"
+
+
+def _intro(text: str, limit: int = 240) -> str:
+    """The first sentence-like line of a README or card, as plain text; "" when there is none worth quoting.
+
+    Card dumps are full of things that are not the author speaking: front matter, comments, code, HTML, tables,
+    quotes and the host's own "see the full description" tail. A line that is not clearly prose is passed over.
+    """
+    if _CARD_TAIL in text:
+        # The host cut the card: what stands right before its notice is a stub, not a sentence.
+        text = text.split(_CARD_TAIL, 1)[0].rsplit("\n", 1)[0]
+    text = re.sub(r"\A\s*---\s*\n.*?\n---\s*(?:\n|\Z)", "", text, flags=re.S)
+    text = re.sub(r"<!--.*?(?:-->|\Z)", " ", text, flags=re.S)
+    text = re.sub(r"^\s*(```|~~~).*?(?:^\s*\1\s*$|\Z)", "", text, flags=re.S | re.M)
+    text = re.sub(r"<[A-Za-z/][^<>]*>", " ", text)
+    for raw in text.splitlines():
+        line = raw.strip()
+        if line.startswith(("#", "|", "---", "!", "<", "[!", "- ", "* ", ">", "{", "}", '"')) or '="' in line:
+            continue
+        line = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", line)
+        line = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", line)
+        line = " ".join(line.replace("**", "").replace("`", "").split())
+        prose = len(line.split()) >= 8 or len(re.findall(r"[\u3040-\u30ff\u4e00-\u9fff]", line)) >= 12
+        if len(line) >= 40 and prose:
+            return line if len(line) <= limit else line[:limit].rsplit(" ", 1)[0] + " …"
+    return ""
+
+
 def parse_hf_datasets(payload: bytes, author: str) -> list[tuple[str, str, str, str]] | None:
     """(title, link, summary, day) per family of new robotics datasets; None when the reply is not a dataset list.
 
@@ -941,13 +970,15 @@ def parse_hf_datasets(payload: bytes, author: str) -> list[tuple[str, str, str, 
         day = parse_date(created)
         if day:
             words = [str(tag) for tag in tags if re.fullmatch(r"[A-Za-z0-9 _.-]{2,40}", str(tag))]
-            families.setdefault((day, re.split(r"[-_]", name)[0].lower()), []).append((name, words))
+            intro = _intro(str(dataset.get("description") or ""))
+            families.setdefault((day, re.split(r"[-_]", name)[0].lower()), []).append((name, words, intro))
     out = []
     for (day, _), members in families.items():
-        name, tags = min(members, key=lambda member: (len(member[0]), member[0]))
+        name, tags, intro = min(members, key=lambda member: (len(member[0]), member[0]))
         more = f" (+{len(members) - 1} more)" if len(members) > 1 else ""
         title = f"{author} dataset on Hugging Face: {name}{more}"
-        summary = f"Robotics dataset repository created by {author} on {day}. Tags: {', '.join(tags[:10])}."
+        said = f" The authors describe it: {intro}" if intro else ""
+        summary = f"Robotics dataset repository created by {author} on {day}.{said} Tags: {', '.join(tags[:10])}."
         out.append((title, f"{HF_HOME}/datasets/{author}/{name}", summary, day))
     return sorted(out, key=lambda entry: entry[3], reverse=True)
 
@@ -1046,8 +1077,9 @@ def read_github_accounts(feed: dict[str, Any], config: Config, robots: RobotsCac
             if robots is not None and robots.verdict(readme) != ALLOW:
                 continue
             polite(readme)
-            if http_get(readme):
-                days.setdefault(day, []).append((short, about))
+            page = http_get(readme)
+            if page:
+                days.setdefault(day, []).append((short, about or _intro(page.decode("utf-8", "replace"))))
         for day, found in days.items():
             short, about = min(found, key=lambda repo: (not repo[1], len(repo[0]), repo[0]))
             more = f" (+{len(found) - 1} more)" if len(found) > 1 else ""

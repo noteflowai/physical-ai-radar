@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **A new dataset or repository was listed by name only**: its own first line (size, licence, purpose) is now
+  quoted when the card or README has one.
 - **The model now chooses the daily picks** and their lane; the repeat window, source, paper and media caps and
   evidence tags stay in code, and the keyword rules are the fallback. The parallel shadow trial is gone.
 - **A night WordPress change with new wording failed CI for lack of translations**: the planner is now told, and such
