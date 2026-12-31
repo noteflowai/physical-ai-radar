@@ -1,0 +1,58 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2026-12-31",
+  "generated": "2026-12-30 23:57 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-sonnet-5.6",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.46224": {
+      "zh": "这篇预印本提醒部署方：验收不能只看任务成功率，执行质量、效率、成本、安全和稳定性也应列入放行条件。",
+      "en": "The preprint argues against signing off a deployment on task success alone, so consider adding execution quality, efficiency, cost, safety and stability to your acceptance criteria.",
+      "ja": "導入可否をタスク成功率だけで判断せず、実行品質・効率・コスト・安全性・安定性も受け入れ基準に加えるべきだと示唆するプレプリントです。"
+    },
+    "https://arxiv.org/abs/2612.46000": {
+      "zh": "若因迭代采样太慢而不敢把世界动作模型放进闭环，可把并行采样列为待测方案，并在自己的硬件上实测延迟后再定。",
+      "en": "If iterative sampling makes a World Action Model too slow for your closed loop, put parallel sampling on the test list and decide only after timing it on your own hardware.",
+      "ja": "反復サンプリングの遅さで世界行動モデルの閉ループ利用を見送っているなら、並列サンプリングを検証候補に入れ、自分のハードウェアで遅延を測ってから判断するのが妥当です。"
+    },
+    "https://arxiv.org/abs/2612.45130": {
+      "zh": "想用通用 VLM 监督实时控制的团队，可评估这种非阻塞引导路线；有害干预减少 90.4% 是作者自报，上真机前需自行复核。",
+      "en": "Teams wanting VLM reasoning in real-time control could evaluate this non-blocking steering approach, but reproduce the self-reported 90.4% drop in harmful interventions on their own robot before relying on it.",
+      "ja": "実時間制御に VLM の推論を使いたい場合、非ブロッキング型の誘導は検討に値しますが、有害な介入が 90.4% 減るという値は著者の自己報告なので、自機で確かめてから採用すべきです。"
+    },
+    "https://huggingface.co/datasets/limxdynamics/tron2-beans": {
+      "zh": "用 LeRobot 或 openpi 做灵巧手操作的团队可以打开看看这份遥操作数据，先核对规模、格式和许可，再决定是否纳入训练。",
+      "en": "If you run LeRobot or openpi for dexterous-hand manipulation, this teleoperation repository is worth opening, but check its size, format and license before putting it in a training plan.",
+      "ja": "LeRobot や openpi で多指ハンドの操作に取り組むなら一度中身を見る価値はありますが、学習に組み込む前に規模・形式・ライセンスの確認が必要です。"
+    },
+    "https://www.qbitai.com/2026/12/520116.html": {
+      "zh": "考虑采购消费级人形机器人的团队，不宜仅凭这场下线交付仪式的报道判断供货能力，应向厂商核实实际到达用户的数量和交期。",
+      "en": "Before treating M1 as available in volume, buyers should ask the maker how many units have reached customers and at what lead time, since this is secondary coverage of a delivery ceremony.",
+      "ja": "M1 を量産調達できる機体とみなす前に、実際に顧客へ届いた台数と納期をメーカーに確認してください。これは出荷式典を伝える二次報道です。"
+    },
+    "https://github.com/x-square-robot/span-mujoco": {
+      "zh": "页面只显示该仓库已创建，在确认其中确有可运行的代码、文档和许可之前，不要把它排进 MuJoCo 仿真或评测计划。",
+      "en": "The page shows only that the repository was created, so keep it out of your MuJoCo simulation or evaluation plans until you have confirmed it holds runnable code, documentation and a license.",
+      "ja": "ページから分かるのはリポジトリが作成されたことだけなので、実行可能なコード、文書、ライセンスを確認するまで MuJoCo の評価計画には組み込まないでください。"
+    },
+    "https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training": {
+      "zh": "想借助 NEURA Gym 让机器人学习实际作业任务的团队，应按 2027 年春季开放来排期，近期的训练数据仍需另找场地解决。",
+      "en": "Anyone hoping to train robots on operational tasks at NEURA Gym should schedule around its spring 2027 opening and source nearer-term training capacity elsewhere.",
+      "ja": "NEURA Gym で実業務タスクの学習を見込むなら、開設予定の 2027 年春を前提に日程を組み、それまでの学習環境は別に確保する必要があります。"
+    },
+    "https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins": {
+      "zh": "采购精密运动控制部件的人形机器人团队，可向供应商确认 2027 年还有多少可分配产能；这则二手报道的摘录未点名客户。",
+      "en": "Humanoid builders sourcing precision motion control parts should ask NN Inc what capacity remains open into 2027; the excerpt shown here does not name the customer behind the ramp.",
+      "ja": "精密モーション制御部品を調達するなら、2027 年に向けて割り当て可能な生産枠を確認しておくとよいでしょう。ここに引用した抜粋では顧客名は示されていません。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-sonnet-5.6",
+    "verdict": "APPROVE"
+  }
+}

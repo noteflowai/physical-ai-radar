@@ -79,14 +79,14 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **BAAI REAL** — 査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
-2. **Accelerating World Action Models at Test Time via Parallel Sampling** — 査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-3. **S$^2$Ctrl** — 査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
-4. **limxdynamics dataset on Hugging Face** — 当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。
-5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
-6. **X-Square-Robot repository on GitHub** — 当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — 当事者による一次発表。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。
-8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
+1. **BAAI REAL** — `AI 下書き` 導入可否をタスク成功率だけで判断せず、実行品質・効率・コスト・安全性・安定性も受け入れ基準に加えるべきだと示唆するプレプリントです。
+2. **Accelerating World Action Models at Test Time via Parallel Sampling** — `AI 下書き` 反復サンプリングの遅さで世界行動モデルの閉ループ利用を見送っているなら、並列サンプリングを検証候補に入れ、自分のハードウェアで遅延を測ってから判断するのが妥当です。
+3. **S$^2$Ctrl** — `AI 下書き` 実時間制御に VLM の推論を使いたい場合、非ブロッキング型の誘導は検討に値しますが、有害な介入が 90.4% 減るという値は著者の自己報告なので、自機で確かめてから採用すべきです。
+4. **limxdynamics dataset on Hugging Face** — `AI 下書き` LeRobot や openpi で多指ハンドの操作に取り組むなら一度中身を見る価値はありますが、学習に組み込む前に規模・形式・ライセンスの確認が必要です。
+5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — `AI 下書き` M1 を量産調達できる機体とみなす前に、実際に顧客へ届いた台数と納期をメーカーに確認してください。これは出荷式典を伝える二次報道です。
+6. **X-Square-Robot repository on GitHub** — `AI 下書き` ページから分かるのはリポジトリが作成されたことだけなので、実行可能なコード、文書、ライセンスを確認するまで MuJoCo の評価計画には組み込まないでください。
+7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — `AI 下書き` NEURA Gym で実業務タスクの学習を見込むなら、開設予定の 2027 年春を前提に日程を組み、それまでの学習環境は別に確保する必要があります。
+8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — `AI 下書き` 精密モーション制御部品を調達するなら、2027 年に向けて割り当て可能な生産枠を確認しておくとよいでしょう。ここに引用した抜粋では顧客名は示されていません。
 
 </details>
 

@@ -78,7 +78,7 @@
 <a href="#p4" class="blip" style="--lane:#38bdf8;--delay:1.40s"><circle cx="79.4" cy="-79.4" r="11" class="halo"/><circle cx="79.4" cy="-79.4" r="5"/><title>limxdynamics dataset on Hugging Face: tron2-beans</title></a>
 <a href="#p5" class="blip" style="--lane:#22d3ee;--delay:1.75s"><circle cx="-82.3" cy="-69.0" r="11" class="halo"/><circle cx="-82.3" cy="-69.0" r="5"/><title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title></a>
 <a href="#p6" class="blip" style="--lane:#fb923c;--delay:2.10s"><circle cx="60.2" cy="71.7" r="11" class="halo"/><circle cx="60.2" cy="71.7" r="5"/><title>X-Square-Robot repository on GitHub: span-mujoco</title></a>
-<a href="#p7" class="blip" style="--lane:#a3e635;--delay:2.45s"><circle cx="-86.4" cy="0.0" r="11" class="halo"/><circle cx="-86.4" cy="0.0" r="5"/><title>NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart</title></a>
+<a href="#p7" class="blip" style="--lane:#a3e635;--delay:2.45s"><circle cx="-86.5" cy="0.0" r="11" class="halo"/><circle cx="-86.5" cy="0.0" r="5"/><title>NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart</title></a>
 <a href="#p8" class="blip" style="--lane:#22d3ee;--delay:2.80s"><circle cx="-51.0" cy="-60.8" r="11" class="halo"/><circle cx="-51.0" cy="-60.8" r="5"/><title>NN Inc Ramps Up Humanoid Robotics Production After New Business Wins</title></a>
 <circle class="core" r="3"/></svg>
 <ul class="lane-legend"><li style="--lane:#8b5cf6">基盤モデル（VLA / WAM） <b>9</b></li><li style="--lane:#38bdf8">データエンジン <b>3</b></li><li style="--lane:#34d399">学習と自己改善 <b>1</b></li><li style="--lane:#fb923c">シミュレーションと評価 <b>11</b></li><li style="--lane:#f472b6">エッジとリアルタイム <b>4</b></li><li style="--lane:#facc15">安全・権限・コンプライアンス <b>1</b></li><li style="--lane:#a3e635">システムと編成 <b>1</b></li><li style="--lane:#22d3ee">ハードウェアと供給網 <b>6</b></li></ul>
@@ -98,7 +98,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.46224" rel="noopener" target="_blank">BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications</a></h3>
-<p class="why">査読前のプレプリント。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 導入可否をタスク成功率だけで判断せず、実行品質・効率・コスト・安全性・安定性も受け入れ基準に加えるべきだと示唆するプレプリントです。</p>
 <p class="excerpt">High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual…</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 <span class="ev ev-R" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">R · 論文</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.46000" rel="noopener" target="_blank">Accelerating World Action Models at Test Time via Parallel Sampling</a></h3>
-<p class="why">査読前のプレプリント。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 反復サンプリングの遅さで世界行動モデルの閉ループ利用を見送っているなら、並列サンプリングを検証候補に入れ、自分のハードウェアで遅延を測ってから判断するのが妥当です。</p>
 <p class="excerpt">World Action Models (WAMs) offer a promising approach to robot learning, but iterative sampling incurs substantial inference latency, limiting closed-loop responsiveness.</p>
 <ul class="signals"><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.45130" rel="noopener" target="_blank">S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control</a></h3>
 <p class="figure"><strong>1.71M parameters</strong><span class="context">“S$^2$Ctrl trains only 1.71M parameters”</span></p><p class="chips"><span class="chip">90.4% <span class="chip-context">“reduces harmful interventions by 90.4%”</span></span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 実時間制御に VLM の推論を使いたい場合、非ブロッキング型の誘導は検討に値しますが、有害な介入が 90.4% 減るという値は著者の自己報告なので、自機で確かめてから採用すべきです。</p>
 <p class="excerpt">General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://huggingface.co/datasets/limxdynamics/tron2-beans" rel="noopener" target="_blank">limxdynamics dataset on Hugging Face: tron2-beans</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> LeRobot や openpi で多指ハンドの操作に取り組むなら一度中身を見る価値はありますが、学習に組み込む前に規模・形式・ライセンスの確認が必要です。</p>
 <p class="excerpt">Robotics dataset repository created by limxdynamics on 2026-12-29. Tags: LeRobot, robotics, manipulation, teleoperation, dexterous-hand, openpi, tron2, limx-dynamics.</p>
 <footer>
 <span class="source">Hugging Face official datasets · 2026-12-29</span>
@@ -158,7 +158,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://www.qbitai.com/2026/12/520116.html" rel="noopener" target="_blank">元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> M1 を量産調達できる機体とみなす前に、実際に顧客へ届いた台数と納期をメーカーに確認してください。これは出荷式典を伝える二次報道です。</p>
 <p class="excerpt">12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
@@ -173,7 +173,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://github.com/X-Square-Robot/span-mujoco" rel="noopener" target="_blank">X-Square-Robot repository on GitHub: span-mujoco</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ページから分かるのはリポジトリが作成されたことだけなので、実行可能なコード、文書、ライセンスを確認するまで MuJoCo の評価計画には組み込まないでください。</p>
 <p class="excerpt">Repository created by X-Square-Robot on 2026-12-29.</p>
 <footer>
 <span class="source">GitHub official accounts · 2026-12-29</span>
@@ -187,7 +187,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/" rel="noopener" target="_blank">NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。人手のリセットなしで長時間タスクを維持できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> NEURA Gym で実業務タスクの学習を見込むなら、開設予定の 2027 年春を前提に日程を組み、それまでの学習環境は別に確保する必要があります。</p>
 <p class="excerpt">Opening in spring 2027: In the Stuttgart economic region, robots will learn the tasks they will encounter in real-world operations […]</p>
 <ul class="signals"><li>実機実験あり</li><li>注目度高</li></ul>
 <footer>
@@ -202,7 +202,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/" rel="noopener" target="_blank">NN Inc Ramps Up Humanoid Robotics Production After New Business Wins</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 精密モーション制御部品を調達するなら、2027 年に向けて割り当て可能な生産枠を確認しておくとよいでしょう。ここに引用した抜粋では顧客名は示されていません。</p>
 <p class="excerpt">NN Inc has secured multiple business awards with a leading humanoid robotics manufacturer and is ramping up production of precision motion control components into 2027.</p>
 <ul class="signals"><li>業界の動き（資金調達・買収・上場・量産・政策）</li></ul>
 <footer>
