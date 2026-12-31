@@ -29,12 +29,11 @@ LIMIT="${RADAR_LIMIT:-8}"
 DRY_RUN=0
 FORCE=0
 DAY="${RADAR_RUN_DAY:-}"
-DATE_GIVEN=0
 
 while [ $# -gt 0 ]; do
   case "$1" in
     --limit) LIMIT="$2"; shift 2 ;;
-    --date) DAY="$2"; DATE_GIVEN=1; shift 2 ;;
+    --date) DAY="$2"; shift 2 ;;
     --dry-run) DRY_RUN=1; shift ;;
     --force) FORCE=1; shift ;;
     *) echo "unknown argument: $1" >&2; exit 1 ;;
@@ -94,10 +93,8 @@ if [ "$FORCE" = "0" ] && [ "$(published_day)" = "$DAY" ]; then
   exit 0
 fi
 log "generating the ${DAY} radar"
-# The candidates of this very run, for the shadow selection below; outside the repository, which is cleaned.
-POOL="${XDG_STATE_HOME:-$HOME/.local/state}/pairadar/shadow/pool.json"
-mkdir -p "$(dirname "$POOL")"
-RADAR_POOL_OUT="$POOL" python3 -m pairadar --limit "$LIMIT" --date "$DAY"
+# The model chooses the picks; the keyword rules are the fallback when it fails (pairadar/selector.py).
+RADAR_SELECTOR="python3 scripts/model_select.py" python3 -m pairadar --limit "$LIMIT" --date "$DAY"
 # Mondays also refresh the list of hands-on questions; a source that does not answer never stops the day.
 hands_on() {
   if [ "$(date -d "$DAY" +%u)" = "1" ]; then
@@ -165,10 +162,4 @@ until git push --quiet origin "$BRANCH_BASE"; do
 done
 verify_publication
 log "published ${DAY} on attempt ${attempt}"
-# Trial until 2027-01-05: the model's own shortlist, recorded only. A failure never touches the published day.
-# Only in the morning run, which passes no --date. The night batch always does, and its catch-up publish has 600
-# seconds, which a slow model call would use up.
-if [ "$DATE_GIVEN" = "0" ]; then
-  timeout 20m python3 scripts/shadow_select.py --pool "$POOL" || log "shadow selection not recorded"
-fi
 exit 0

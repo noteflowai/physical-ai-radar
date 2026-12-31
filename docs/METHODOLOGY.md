@@ -345,6 +345,9 @@ shortlist is always shown in rank order. Three further gates apply:
 
 - **on-topic** (the anchor rule in section 2);
 
+- **the daily picks are chosen by a model** (from 2027-01-01, `scripts/model_select.py`): it ranks the fresh
+  candidates and names each pick's lane. The repeat window, the per-source, paper and media caps and the evidence
+  tags stay in code. If it fails, the keyword rules below decide. A model pick skips the keyword gates.
 - **at least one lane keyword.** Evidence and same-day recency alone clear `min_score`, so
   without this an off-topic hit from the broad arXiv queries would be published under the
   fallback lane, labelled as if it belonged there. Curated entries are exempt, since a

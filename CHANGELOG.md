@@ -5,6 +5,8 @@ radar content itself is dated, not versioned.
 
 ## Unreleased
 
+- **The model now chooses the daily picks** and their lane; the repeat window, source, paper and media caps and
+  evidence tags stay in code, and the keyword rules are the fallback. The parallel shadow trial is gone.
 - **A night WordPress change with new wording failed CI for lack of translations**: the planner is now told, and such
   an edit is refused before review.
 - **The night lane can now ship WordPress wording with its zh_CN and ja**: the author writes docs/translations.json
