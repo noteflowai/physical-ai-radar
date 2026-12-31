@@ -28,7 +28,7 @@ from typing import Any
 from urllib.parse import urlencode
 
 from .config import LANGS, ROOT, Config, Item, load_config
-from .distill import number_context, one_liner, strip_boilerplate
+from .distill import note_gist, number_context, one_liner, strip_boilerplate
 from .feeds import SITE_URL, atom_name, iso_week, landing_url
 from .feeds import page_url as daily_url
 from .qr import rows as qr_rows
@@ -158,6 +158,7 @@ def card(config: Config, lang: str, ctx: dict[str, Any], item: Item, rank: int) 
     share_url = daily_url(ctx["date"], lang)
     intent = "https://twitter.com/intent/tweet?" + urlencode({"text": share_text, "url": share_url})
     draft_label = f'<span class="draft">{e(ui["llm_draft"])}</span> ' if drafted else ""
+    gist = note_gist(ctx.get("notes"), item.url, lang)
     signals = "".join(f'<li>{e(ui["signals"].get(signal, signal))}</li>' for signal in item.signals)
     return "\n".join(part for part in (
         f'<article class="card" id="p{rank}" data-lane="{e(item.lane)}" style="--lane:{lane_color(config, item.lane)}">',
@@ -169,6 +170,7 @@ def card(config: Config, lang: str, ctx: dict[str, Any], item: Item, rank: int) 
         '</header>',
         f'<h3><a href="{e(item.url)}" rel="noopener" target="_blank">{e(item.title)}</a></h3>',
         _numbers(item),
+        f'<p class="why"><span class="draft">{e(ui["llm_draft"])}</span> {e(ui["gist"])}：{e(gist)}</p>' if gist else "",
         f'<p class="why">{draft_label}{e(why)}</p>' if why else "",
         f'<p class="excerpt">{e(excerpt)}</p>' if excerpt else "",
         f'<ul class="signals">{signals}</ul>' if signals else "",
