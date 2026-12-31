@@ -15,11 +15,22 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from pairadar import notes  # noqa: E402
+from pairadar.distill import note_gist  # noqa: E402
 
 DAY = "2026-09-23"
 PAPER = "https://arxiv.org/abs/2609.11111"
 ROBOT = "https://spectrum.ieee.org/blood-draw-robot-vitestro-aletta"
-LINE = {"zh": "值得跟进。", "en": "Worth following.", "ja": "追う価値がある。"}
+LINE = {"zh": "值得跟进。", "en": "Worth following.", "ja": "追う価値がある。",
+        "zh_gist": "公司发布了抽血机器人。"}
+
+
+class GistTest(unittest.TestCase):
+    def test_gist_is_chinese_only_and_found_by_normalised_url(self) -> None:
+        document = {"notes": {PAPER: dict(LINE, zh_gist=" 作者发布了新评测框架。 ")}}
+        self.assertEqual(note_gist(document, PAPER + "/", "zh"), "作者发布了新评测框架。")
+        self.assertEqual(note_gist(document, PAPER, "en"), "")
+        self.assertEqual(note_gist({"notes": {PAPER: {"zh": "值得跟进。"}}}, PAPER, "zh"), "")
+        self.assertEqual(note_gist(None, PAPER, "zh"), "")
 
 
 class CheckTest(unittest.TestCase):
@@ -76,7 +87,7 @@ class CheckTest(unittest.TestCase):
         self.assertEqual(notes.check(DAY, self.root), ([], []))
 
     def test_a_missing_language_is_a_problem_and_a_missing_item_is_advice(self) -> None:
-        self.write(self.document(**{PAPER: {"zh": "只有中文。", "en": "", "ja": ""}}))
+        self.write(self.document(**{PAPER: {"zh": "只有中文。", "en": "", "ja": "", "zh_gist": "作者发布了新框架。"}}))
         problems, advice = notes.check(DAY, self.root)
         self.assertEqual(problems, [f"{PAPER}: no en, ja line; write all three languages or drop the item"])
         self.assertEqual(advice, [f"{ROBOT}: no note for “Blood-draw robot”"], "the baseline needs no note")

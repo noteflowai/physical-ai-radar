@@ -27,7 +27,7 @@ from .config import (
     md_text,
     md_url,
 )
-from .distill import number_context, one_liner, strip_boilerplate, url_key
+from .distill import number_context, one_liner, strip_boilerplate, note_gist, url_key
 from .charts import fit
 from .feeds import iso_week, weekly_stems
 
@@ -150,6 +150,8 @@ def item_block(
     if item.signals:
         tags = [ui["signals"].get(signal, signal) for signal in item.signals]
         lines.append(f"- **{ui['signals_label']}**: " + " · ".join(f"`{tag}`" for tag in tags))
+    if gist := note_gist(ctx_notes, item.url, lang):
+        lines.append(f"- **{ui['gist']}** `{ui['llm_draft']}`: {md_text(gist)}")
     why, drafted = why_text(item, config, lang, curated, ctx_notes)
     if why:
         label = f" `{ui['llm_draft']}`" if drafted else ""

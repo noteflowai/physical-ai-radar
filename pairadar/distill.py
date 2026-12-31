@@ -612,3 +612,12 @@ def evidence_mix(items: Iterable[Item]) -> dict[str, int]:
     for item in items:
         mix[item.evidence] = mix.get(item.evidence, 0) + 1
     return mix
+
+
+def note_gist(notes: dict[str, Any] | None, url: str, lang: str) -> str:
+    """The drafted one-line "what happened" for this item; only the Chinese pages carry one,
+    because their titles and quotes stay in the source's language."""
+    if lang != "zh":
+        return ""
+    drafted = {url_key(key): value for key, value in (notes or {}).get("notes", {}).items()}
+    return str((drafted.get(url_key(url)) or {}).get("zh_gist") or "").strip()

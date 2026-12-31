@@ -98,7 +98,7 @@ def check(day: str, root: Path = ROOT) -> tuple[list[str], list[str]]:
         missing = [lang for lang in LANGS if not str(note.get(lang) or "").strip()]
         if missing:
             problems.append(f"{key}: no {', '.join(missing)} line; write all three languages or drop the item")
-        for lang in LANGS:
+        for lang in (*LANGS, "zh_gist"):
             figures = unsupported_numbers(str(note.get(lang) or ""), source) if source else []
             if figures:
                 problems.append(f"{key} [{lang}]: cites {', '.join(figures)}, which the page does not contain; "
@@ -106,6 +106,8 @@ def check(day: str, root: Path = ROOT) -> tuple[list[str], list[str]]:
     covered = {url_key(key) for key in notes}
     advice = [f"{pick['url']}: no note for “{pick.get('title', '')}”"
               for key, pick in by_key.items() if key not in covered]
+    advice += [f"(optional) {key}: no zh_gist line saying in Chinese what happened"
+               for key, note in notes.items() if isinstance(note, dict) and not str(note.get("zh_gist") or "").strip()]
     return problems, advice
 
 
