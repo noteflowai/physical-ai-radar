@@ -244,6 +244,8 @@ docs/        METHODOLOGY.md（方法论、翻译策略与已知局限）
 
 雷达追踪前沿结论，[**Robot Reel**](https://huggingface.co/spaces/glayguo/robot-reel) 做的是另一半：把其中一类结论录制成可检查的证据。
 
+雷达发现，仓库动手：[Robot Reel](https://github.com/noteflowai/robot-reel) 回放机器人数据集 · [EvalArc](https://github.com/noteflowai/evalarc) 比对评测结果 · [Skills Anywhere](https://github.com/noteflowai/dsh-skills-anywhere) 核对并加载 Agent 技能。
+
 - [SmolVLA Stress Lab](https://noteflowai.github.io/robot-reel/stress/) —— 同一任务在参考光照／降低光照／换视角下的 30 次真实闭环运行（NVIDIA L40S / CUDA 推理），成对种子、置信区间、逐帧动作与推理计时
 - [Butterfly Lab](https://noteflowai.github.io/robot-reel/chaos/) —— 十二个 Newton 世界，释放角相差 0.05°，轨迹长成 3D 时间雕塑
 - [配对结果数据集](https://huggingface.co/datasets/glayguo/robot-reel-paired-outcomes) —— 可直接读取的运行结果

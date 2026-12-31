@@ -236,6 +236,8 @@ These will not be "fixed". Each one is what makes the rest checkable.
 
 The radar tracks frontier claims. [**Robot Reel**](https://huggingface.co/spaces/glayguo/robot-reel) does the other half: it records some of those claims as evidence you can inspect.
 
+The radar finds it, the tools try it: [Robot Reel](https://github.com/noteflowai/robot-reel) replays robot datasets · [EvalArc](https://github.com/noteflowai/evalarc) compares evaluation results · [Skills Anywhere](https://github.com/noteflowai/dsh-skills-anywhere) checks and loads agent skills.
+
 - [SmolVLA Stress Lab](https://noteflowai.github.io/robot-reel/stress/) — 30 real closed-loop rollouts of one task under reference lighting, reduced light and a shifted camera (NVIDIA L40S / CUDA inference), with paired seeds, confidence intervals, applied actions and separate inference timings
 - [Butterfly Lab](https://noteflowai.github.io/robot-reel/chaos/) — twelve Newton worlds released 0.05° apart, their trajectories drawn as a 3D time sculpture
 - [Paired-outcome dataset](https://huggingface.co/datasets/glayguo/robot-reel-paired-outcomes) — the recorded results, machine-readable
