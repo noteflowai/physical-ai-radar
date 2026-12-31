@@ -130,5 +130,18 @@ class IntroTests(unittest.TestCase):
         self.assertTrue(fetch._intro("word " * 100).endswith(" …"))
 
 
+class IntroJunkTests(unittest.TestCase):
+    def test_card_dumps_markup_and_cut_stubs_are_not_quoted(self):
+        cut = ('"features": {"action": {"dtype": "float32", "shape": [6], "names": ["a", "b"]}}}\n6… '
+               "See the full description on the dataset page: https://huggingface.co/datasets/lerobot/so101_sim_blue_cube.")
+        for junk in (cut, '<img\n  src="https://x.example/a.png" width="80%">', "<!--\nThis comment is long enough to pass.\n-->",
+                     "---\npretty_name: A very long pretty name for the card here\n---\n",
+                     "~~~\nsome code that is long enough to be taken as prose\n~~~",
+                     "> A quoted line that is certainly long enough to be taken"):
+            self.assertEqual(fetch._intro(junk), "", junk)
+        self.assertEqual(fetch._intro("本项目提供六轴机械臂的仿真模型、接口和原生窗口，默认示例使用标准夹爪，运行示例只需要本机图形环境和少量依赖。"),
+                         "本项目提供六轴机械臂的仿真模型、接口和原生窗口，默认示例使用标准夹爪，运行示例只需要本机图形环境和少量依赖。")
+
+
 if __name__ == "__main__":
     unittest.main()

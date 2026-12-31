@@ -912,19 +912,31 @@ def parse_hf_models(payload: bytes, author: str) -> list[tuple[str, str, str, st
     return sorted(out, key=lambda entry: entry[3], reverse=True)
 
 
+_CARD_TAIL = "See the full description on the dataset page"
+
+
 def _intro(text: str, limit: int = 240) -> str:
-    """The first line of prose of a README or card, as plain text; "" when there is none."""
-    fenced = False
+    """The first sentence-like line of a README or card, as plain text; "" when there is none worth quoting.
+
+    Card dumps are full of things that are not the author speaking: front matter, comments, code, HTML, tables,
+    quotes and the host's own "see the full description" tail. A line that is not clearly prose is passed over.
+    """
+    if _CARD_TAIL in text:
+        # The host cut the card: what stands right before its notice is a stub, not a sentence.
+        text = text.split(_CARD_TAIL, 1)[0].rsplit("\n", 1)[0]
+    text = re.sub(r"\A\s*---\s*\n.*?\n---\s*(?:\n|\Z)", "", text, flags=re.S)
+    text = re.sub(r"<!--.*?(?:-->|\Z)", " ", text, flags=re.S)
+    text = re.sub(r"^\s*(```|~~~).*?(?:^\s*\1\s*$|\Z)", "", text, flags=re.S | re.M)
+    text = re.sub(r"<[A-Za-z/][^<>]*>", " ", text)
     for raw in text.splitlines():
         line = raw.strip()
-        if line.startswith("```"):
-            fenced = not fenced
-        if fenced or line.startswith(("#", "|", "```", "---", "!", "<", "[!", "- ", "* ")):
+        if line.startswith(("#", "|", "---", "!", "<", "[!", "- ", "* ", ">", "{", "}", '"')) or '="' in line:
             continue
-        line = re.sub(r"!\[[^\]]*\]\([^)]*\)|<[^>]+>", " ", line)
+        line = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", line)
         line = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", line)
         line = " ".join(line.replace("**", "").replace("`", "").split())
-        if len(line) >= 40:
+        prose = len(line.split()) >= 8 or len(re.findall(r"[\u3040-\u30ff\u4e00-\u9fff]", line)) >= 12
+        if len(line) >= 40 and prose:
             return line if len(line) <= limit else line[:limit].rsplit(" ", 1)[0] + " …"
     return ""
 
