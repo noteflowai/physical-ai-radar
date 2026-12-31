@@ -30,7 +30,7 @@ from typing import Any, Iterable
 
 from . import events
 from .config import LANGS, ROOT, Config, Item, dump_json, load_notes, md_text, md_url
-from .distill import number_context, one_liner, strip_boilerplate, url_key
+from .distill import number_context, one_liner, strip_boilerplate, note_gist, url_key
 
 REPO = "noteflowai/physical-ai-radar"
 HOME_URL = f"https://github.com/{REPO}"
@@ -349,8 +349,11 @@ def _highlights(config: Config, lang: str, week: list[dict[str, Any]]) -> list[s
     for rank, entry in enumerate(top, 1):
         lines.append(f"{rank}. `{_evidence(entry)}` **[{md_text(entry['title'])}]({md_url(entry['url'])})** — "
                      f"{md_text(entry['publisher'])}")
-        drafted = {url_key(k): v for k, v in (load_notes(entry["date"]).get("notes") or {}).items()}
+        notes = load_notes(entry["date"])
+        drafted = {url_key(k): v for k, v in (notes.get("notes") or {}).items()}
         note = (drafted.get(url_key(entry["url"])) or {}).get(lang, "")
+        if gist := note_gist(notes, entry["url"], lang):
+            lines.append(f"   - `{ui['llm_draft']}` {ui['gist']}：{md_text(gist)}")
         if note:
             lines.append(f"   - `{ui['llm_draft']}` {note}")
         elif entry["excerpt"]:
@@ -418,6 +421,8 @@ def render_weekly(config: Config, lang: str, day: str, store: list[dict[str, Any
                 f"{numbers} ｜ [{entry['date']}](../daily/{entry['date']}.{lang}.md)"
                 + (f" ｜ {_also(config, lang, entry)}" if entry.get("also") else "")
             )
+            if gist := note_gist(load_notes(entry["date"]), entry["url"], lang):
+                lines.append(f"  - `{ui['llm_draft']}` {md_text(gist)}")
         lines.append("")
     lines.extend([
         "---",

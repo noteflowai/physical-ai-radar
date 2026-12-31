@@ -536,6 +536,10 @@ This is the part most repositories get wrong, so it is explicit here:
    (`ui`, `why_parts`) and from hand-written trilingual fields in
    `data/baseline.json`.
 
+   The Chinese pages also carry a drafted one-line summary of what happened (`zh_gist` in
+   the day's notes), labelled as a draft. It summarises the quoted excerpt and title; the
+   title and the excerpt stay as published.
+
    Without a curated or drafted line, the line is composed from what the item's text
    shows (`render.composed_why`): what its evidence tag means, which of the checks
    expected for that tag it gives or leaves out (real-robot results, closed-loop
