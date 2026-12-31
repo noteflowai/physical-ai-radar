@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:ja</id>
   <title>Physical AI フロンティア・レーダー</title>
   <subtitle>フィジカルAIの最前線を毎日更新：8つの軸、三言語の要約、追跡可能な根拠。</subtitle>
-  <updated>2026-12-30T23:40:00Z</updated>
+  <updated>2026-12-31T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.ja.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/ja/" />
   <author>
@@ -11,6 +11,142 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.48085</id>
+    <title>WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.48085" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.48085</name>
+    </author>
+    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.48085 · 2026-12-30&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 96.37% (WeaveWAM reaches 96.37% on RoboTwin 2.0) · 28.53% (28.53% bare (31.48% with) · 31.48% (28.53% bare ( 31.48% with low-touch harnesses)) · 90.0% (and 90.0% / 80.0% real-world)&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 実機実験あり · コードまたは重み公開 · 遅延・制御周期の数値あり&lt;/p&gt;
+&lt;blockquote&gt;Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.49157</id>
+    <title>AnthroVLA: Towards Human-Like Whole-Body Intelligence</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.49157" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.49157</name>
+    </author>
+    <category term="data" label="データエンジン（収集 / 精査 / スケーリング）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: データエンジン（収集 / 精査 / スケーリング）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.49157 · 2026-12-30&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 50,000 hours (is pretrained on about 50,000 hours of egocentric human) · 4,000 hours (trained once on over 4,000 hours of human motion) · 82.5% (mean success rate of 82.5% and chains all)&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり · 実機実験あり · 遅延・制御周期の数値あり&lt;/p&gt;
+&lt;blockquote&gt;Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.47800</id>
+    <title>TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.47800" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.47800</name>
+    </author>
+    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly…</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.47800 · 2026-12-30&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 11.9% (substantial partial completion ( 11.9% -77.5%) hidden by) · 77.5% (uncover substantial partial completion (11.9%-77.5% ) hidden by)&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 閉ループ成功率あり&lt;/p&gt;
+&lt;blockquote&gt;Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly…&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:hf-models:18b5c0f38e0a</id>
+    <title>agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT</title>
+    <link rel="alternate" href="https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>Hugging Face official models</name>
+    </author>
+    <category term="foundation" label="基盤モデル（VLA / WAM）" />
+    <category term="O" label="[O]" />
+    <summary type="text">Model repository created by agibot-world on 2026-12-31. Tags: safetensors, egocraft, robocasa, vision-language-action, robot-learning, flow-matching, robotics.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: Hugging Face official models · 2026-12-31&lt;/p&gt;
+&lt;blockquote&gt;Model repository created by agibot-world on 2026-12-31. Tags: safetensors, egocraft, robocasa, vision-language-action, robot-learning, flow-matching, robotics.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:hf-datasets:67ad3aa630e6</id>
+    <title>limxdynamics dataset on Hugging Face: tron2-candy (+5 more)</title>
+    <link rel="alternate" href="https://huggingface.co/datasets/limxdynamics/tron2-candy" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>Hugging Face official datasets</name>
+    </author>
+    <category term="data" label="データエンジン（収集 / 精査 / スケーリング）" />
+    <category term="O" label="[O]" />
+    <summary type="text">Robotics dataset repository created by limxdynamics on 2026-12-02. The authors describe it: Teleoperated demonstrations of a real LimX TRON 2 handing out candy of a requested color (white, green or yellow): 5,156 episodes, 2,079,340…</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: データエンジン（収集 / 精査 / スケーリング）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: Hugging Face official datasets · 2026-12-02&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 5,156 episodes · 19.3 hours (340 frames ( 19.3 hours ) at 30) · 30 fps (frames (19.3 hours) at 30 fps)&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり&lt;/p&gt;
+&lt;blockquote&gt;Robotics dataset repository created by limxdynamics on 2026-12-02. The authors describe it: Teleoperated demonstrations of a real LimX TRON 2 handing out candy of a requested color (white, green or yellow): 5,156 episodes, 2,079,340…&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:agibot:7eb6d58f6001</id>
+    <title>AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin</title>
+    <link rel="alternate" href="https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>AgiBot News</name>
+    </author>
+    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
+    <category term="O" label="[O]" />
+    <summary type="text">【HENGQIN, China, December 31, 2026】 AGIBOT and Chimelong Group will kick off tonight’s New Year’s Eve celebrations at Chimelong Ocean Kingdom with “AGIBOT…</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: AgiBot News · 2026-12-31&lt;/p&gt;
+&lt;blockquote&gt;【HENGQIN, China, December 31, 2026】 AGIBOT and Chimelong Group will kick off tonight’s New Year’s Eve celebrations at Chimelong Ocean Kingdom with “AGIBOT…&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:github-accounts:4b40548ca7ad</id>
+    <title>BoosterRobotics repository on GitHub: BoosterRobotics</title>
+    <link rel="alternate" href="https://github.com/BoosterRobotics/BoosterRobotics" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>GitHub official accounts</name>
+    </author>
+    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
+    <category term="O" label="[O]" />
+    <summary type="text">Repository created by BoosterRobotics on 2026-12-30. The authors describe it: Explore Booster humanoid robots through 3v3 soccer, T2 manipulation, robot SDKs and motion training.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: GitHub official accounts · 2026-12-30&lt;/p&gt;
+&lt;blockquote&gt;Repository created by BoosterRobotics on 2026-12-30. The authors describe it: Explore Booster humanoid robots through 3v3 soccer, T2 manipulation, robot SDKs and motion training.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:robotics-automation-news:b2e4d813379a</id>
+    <title>Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering</title>
+    <link rel="alternate" href="https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html" />
+    <published>2026-12-31T23:40:00Z</published>
+    <updated>2026-12-31T23:40:00Z</updated>
+    <author>
+      <name>Robotics &amp; Automation News</name>
+    </author>
+    <category term="edge" label="エッジとリアルタイム（オンデバイス推論 / 制御周期）" />
+    <category term="M" label="[M]" />
+    <summary type="text">Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of…</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: エッジとリアルタイム（オンデバイス推論 / 制御周期）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: Robotics &amp;amp; Automation News · 2026-12-30&lt;/p&gt;
+&lt;blockquote&gt;Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of…&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-01.ja.html"&gt;2027-01-01 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.46224</id>
     <title>BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications</title>
@@ -1568,141 +1704,5 @@
     <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.23756 · 2026-12-15&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 20 tasks&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 実機実験あり · コードまたは重み公開&lt;/p&gt;
 &lt;blockquote&gt;Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce.&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.23913</id>
-    <title>Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.23913" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.23913</name>
-    </author>
-    <category term="foundation" label="基盤モデル（VLA / WAM）" />
-    <category term="R" label="[R]" />
-    <summary type="text">World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.23913 · 2026-12-15&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 1M parameters · 88.1% · 99.1% · 90.8%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 実機実験あり · 遅延・制御周期の数値あり&lt;/p&gt;
-&lt;blockquote&gt;World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.22954</id>
-    <title>Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.22954" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.22954</name>
-    </author>
-    <category term="foundation" label="基盤モデル（VLA / WAM）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 基盤モデル（VLA / WAM）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.22954 · 2026-12-14&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 1% · 95% · 2000 episodes&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 遅延・制御周期の数値あり&lt;/p&gt;
-&lt;blockquote&gt;Dual-system robot architectures pair a slow planner (System 2) that knows what to manipulate and where it is with a fast vision-language-action (VLA) policy (System 1) that knows how.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:aws-physical-ai:bfb86355d974</id>
-    <title>Operate your robots from the cloud with IoT Bridge for ROS 2 on AWS</title>
-    <link rel="alternate" href="https://aws.amazon.com/blogs/physical-ai/operate-your-robots-from-the-cloud-with-iot-bridge-for-ros-2-on-aws/" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>AWS Physical AI Blog</name>
-    </author>
-    <category term="systems" label="システムとオーケストレーション（長期タスク / 複数方策）" />
-    <category term="O" label="[O]" />
-    <summary type="text">Introduction IoT Bridge for ROS 2 on AWS is a new open-source ROS 2 package that connects ROS 2 robots and physical AI devices to AWS IoT.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: システムとオーケストレーション（長期タスク / 複数方策）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: AWS Physical AI Blog · 2026-12-16&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: コードまたは重み公開&lt;/p&gt;
-&lt;blockquote&gt;Introduction IoT Bridge for ROS 2 on AWS is a new open-source ROS 2 package that connects ROS 2 robots and physical AI devices to AWS IoT.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:ieee-spectrum-robotics:ab7ff3151f6a</id>
-    <title>Ping-Pong Robot Is a Breakthrough for Humanoids</title>
-    <link rel="alternate" href="https://spectrum.ieee.org/ping-pong-humanoid-robot" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>IEEE Spectrum Robotics</name>
-    </author>
-    <category term="edge" label="エッジとリアルタイム（オンデバイス推論 / 制御周期）" />
-    <category term="M" label="[M]" />
-    <summary type="text">The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: エッジとリアルタイム（オンデバイス推論 / 制御周期）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: IEEE Spectrum Robotics · 2026-12-16&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 16.7 ms · 8.3 ms · 20 ms&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 遅延・制御周期の数値あり&lt;/p&gt;
-&lt;blockquote&gt;The first humanoid robot that plays table tennis relying solely on onboard cameras in a breakthrough demonstration that could pave the way for massive cost reductions in humanoid robot deployments.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:40c4f28e81d9</id>
-    <title>交付期限仅剩二十多天！海外人形机器人 NEO 能否如期交付？</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/ai/TyZOGf8KhOrylF7M.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="hardware" label="ハードウェアとサプライチェーン（機体 / コスト）" />
-    <category term="M" label="[M]" />
-    <summary type="text">开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: ハードウェアとサプライチェーン（機体 / コスト）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-16&lt;/p&gt;
-&lt;blockquote&gt;开放预订一年多，海外明星人形机器人NEO迟迟未公布交付进展。【雷峰网】一年前，挪威人形机器人公司1X Technologies正式开放旗下家用人形机器人NEO的预订。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:41c711096e00</id>
-    <title>具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="training" label="学習と自己改善（RL / 事後学習）" />
-    <category term="M" label="[M]" />
-    <summary type="text">周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: 学習と自己改善（RL / 事後学習）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-16&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 業界の動き（資金調達・買収・上場・量産・政策）&lt;/p&gt;
-&lt;blockquote&gt;周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:5c8e6ff19d13</id>
-    <title>智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="simeval" label="シミュレーションと評価（sim2real / 閉ループ）" />
-    <category term="M" label="[M]" />
-    <summary type="text">“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: シミュレーションと評価（sim2real / 閉ループ）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-15&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 業界の動き（資金調達・買収・上場・量産・政策） · プレスリリース&lt;/p&gt;
-&lt;blockquote&gt;“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.ja.html"&gt;2026-12-17 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.20788</id>
-    <title>APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.20788" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-16.ja.html" />
-    <published>2026-12-15T20:27:00Z</published>
-    <updated>2026-12-15T20:27:00Z</updated>
-    <author>
-      <name>arXiv 2612.20788</name>
-    </author>
-    <category term="edge" label="エッジとリアルタイム（オンデバイス推論 / 制御周期）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;軸&lt;/b&gt;: エッジとリアルタイム（オンデバイス推論 / 制御周期）&lt;br&gt;&lt;b&gt;根拠&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;出典&lt;/b&gt;: arXiv 2612.20788 · 2026-12-13&lt;br&gt;&lt;b&gt;主要数値&lt;/b&gt;: 4.9x · 9.7x · 53.8% · 18.3%&lt;br&gt;&lt;b&gt;シグナル&lt;/b&gt;: 定量結果あり · 実機実験あり · コードまたは重み公開 · 遅延・制御周期の数値あり&lt;/p&gt;
-&lt;blockquote&gt;Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-16.ja.html"&gt;2026-12-16 のレーダー全文&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>

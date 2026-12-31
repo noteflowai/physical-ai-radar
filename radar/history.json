@@ -1749,15 +1749,6 @@
       "date": "2026-12-01",
       "count": 7,
       "lanes": 5,
-      "urls": [
-        "https://arxiv.org/abs/2611.37034",
-        "https://arxiv.org/abs/2611.37941",
-        "https://arxiv.org/abs/2611.37013",
-        "https://arxiv.org/abs/2611.37830",
-        "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback",
-        "https://aws.amazon.com/blogs/physical-ai/from-vr-teleoperation-to-scalable-physical-ai-data-generation",
-        "https://www.therobotreport.com/china-imposes-export-controls-on-robotics"
-      ],
       "failed": [
         "deepmind"
       ],
@@ -3971,6 +3962,119 @@
           "edge": 1,
           "safety": 0,
           "systems": 1,
+          "hardware": 2
+        }
+      }
+    },
+    {
+      "date": "2027-01-01",
+      "count": 8,
+      "lanes": 5,
+      "urls": [
+        "https://arxiv.org/abs/2612.48085",
+        "https://arxiv.org/abs/2612.49157",
+        "https://arxiv.org/abs/2612.47800",
+        "https://huggingface.co/agibot-world/egocraft-4b-robocasa365-sft",
+        "https://huggingface.co/datasets/limxdynamics/tron2-candy",
+        "https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde",
+        "https://github.com/boosterrobotics/boosterrobotics",
+        "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547"
+      ],
+      "picks": [
+        {
+          "source": "arxiv",
+          "evidence": "R",
+          "lane": "simeval"
+        },
+        {
+          "source": "arxiv",
+          "evidence": "R",
+          "lane": "data"
+        },
+        {
+          "source": "arxiv",
+          "evidence": "R",
+          "lane": "simeval"
+        },
+        {
+          "source": "hf-models",
+          "evidence": "O",
+          "lane": "foundation"
+        },
+        {
+          "source": "hf-datasets",
+          "evidence": "O",
+          "lane": "data"
+        },
+        {
+          "source": "agibot",
+          "evidence": "O",
+          "lane": "hardware"
+        },
+        {
+          "source": "github-accounts",
+          "evidence": "O",
+          "lane": "hardware"
+        },
+        {
+          "source": "robotics-automation-news",
+          "evidence": "M",
+          "lane": "edge"
+        }
+      ],
+      "failed": [],
+      "failed_reasons": {},
+      "fallback": [],
+      "unavailable": [],
+      "page_failed": [],
+      "page_robots_skipped": [],
+      "robots_skipped": [
+        "leiphone"
+      ],
+      "robots_reasons": {
+        "leiphone": "forbidden"
+      },
+      "robots_detail": {},
+      "robots_newly_denied": {},
+      "signal_failed": [],
+      "quota": {
+        "arxiv": 3,
+        "max_arxiv": 3,
+        "reserved": {
+          "official": "hf-models:18b5c0f38e0a",
+          "hot": null,
+          "event": null,
+          "event#2": null,
+          "model": "github-accounts:4b40548ca7ad"
+        },
+        "unmet": [
+          "event",
+          "event#2",
+          "hot"
+        ]
+      },
+      "pool": {
+        "live": 315,
+        "eligible": 122,
+        "per_lane_cap": 2,
+        "by_lane": {
+          "foundation": 11,
+          "data": 13,
+          "training": 8,
+          "simeval": 48,
+          "edge": 17,
+          "safety": 4,
+          "systems": 5,
+          "hardware": 16
+        },
+        "picked_by_lane": {
+          "foundation": 1,
+          "data": 2,
+          "training": 0,
+          "simeval": 2,
+          "edge": 1,
+          "safety": 0,
+          "systems": 0,
           "hardware": 2
         }
       }

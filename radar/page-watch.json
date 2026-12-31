@@ -63,7 +63,7 @@
         {
           "url": "https://www.unitree.com/news/50",
           "first_seen": "2026-12-10",
-          "offered": "2026-12-31"
+          "offered": "2027-01-01"
         },
         {
           "url": "https://www.unitree.com/news/44",
@@ -127,7 +127,7 @@
         {
           "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
           "first_seen": "2026-12-23",
-          "offered": "2026-12-31"
+          "offered": "2027-01-01"
         },
         {
           "url": "https://www.figure.ai/news/f-02-decommission",
@@ -266,12 +266,12 @@
         {
           "url": "https://www.1x.tech/discover/1x-2026-update",
           "first_seen": "2026-12-30",
-          "offered": "2026-12-31"
+          "offered": "2027-01-01"
         },
         {
           "url": "https://www.1x.tech/discover/1x-delivery-update",
           "first_seen": "2026-12-30",
-          "offered": "2026-12-31"
+          "offered": "2027-01-01"
         },
         {
           "url": "https://www.1x.tech/discover/neos-hands",
@@ -556,9 +556,9 @@
       "link_count": 12
     },
     "skild": {
-      "digest": "f7136e4aa0192d38eff8699b045db7b6d8998db70408a3e08cf057a29becc928",
+      "digest": "5dbbf98879bc786a6a2d335dd585fe539c6bb2718331ad47c8cf25af50cf8ec0",
       "since": "2026-12-30",
-      "changed": "2026-12-31",
+      "changed": "2027-01-01",
       "links": [
         {
           "url": "https://www.skild.ai/blogs/steel",
@@ -679,9 +679,9 @@
       "link_count": 5
     },
     "amazon-science": {
-      "digest": "7ebe7b61cfaa4ce6e5f1a9df2c65f782cca4c250ffc28ec9aa6de338dcf8db79",
+      "digest": "f03c358b860b5b4a0b122c3556926c260a4c6f502bc0823d7819873fbc8c2861",
       "since": "2026-12-30",
-      "changed": "2026-12-31",
+      "changed": "2027-01-01",
       "links": [
         {
           "url": "https://www.amazon.science/blog/top-publications-2026",
@@ -836,10 +836,15 @@
       "link_count": 4
     },
     "agibot": {
-      "digest": "adf135a1a9dd9875814bad890addef40585873d36e50d8bbd22c842c3533aac5",
+      "digest": "6872a0eb652704b55c4d123035470567db7af3f5e82fce421867874de63ec2d3",
       "since": "2026-12-30",
-      "changed": "2026-12-31",
+      "changed": "2027-01-01",
       "links": [
+        {
+          "url": "https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde",
+          "first_seen": "2027-01-01",
+          "offered": "2027-01-01"
+        },
         {
           "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
           "first_seen": "2026-12-30",
@@ -1353,7 +1358,7 @@
           "url": "https://generalistai.com/blog/gen-1.6",
           "first_seen": "2026-12-31",
           "seeded": true,
-          "offered": "2026-12-31"
+          "offered": "2027-01-01"
         },
         {
           "url": "https://generalistai.com/blog/gen-1.5",

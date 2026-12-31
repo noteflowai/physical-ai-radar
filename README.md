@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2026-12-31
+### 今日雷达 · 2027-01-01
 
-`生成时间: 2026-12-30 23:40 UTC` ｜ `统计窗口: 论文 2026-12-24 → 2026-12-31 · 博客与报道 2026-12-01 → 2026-12-31 · 30 天内不重复 (UTC)`
+`生成时间: 2026-12-31 23:40 UTC` ｜ `统计窗口: 论文 2026-12-25 → 2027-01-01 · 博客与报道 2026-12-02 → 2027-01-01 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications](https://arxiv.org/abs/2612.46224)**<br><sub>基座模型 · arXiv 2612.46224 · 2026‑12‑29</sub> |
-| 02<br>🔵&nbsp;`R` | **[Accelerating World Action Models at Test Time via Parallel Sampling](https://arxiv.org/abs/2612.46000)**<br><sub>仿真与评测 · arXiv 2612.46000 · 2026‑12‑29</sub> |
-| 03<br>🔵&nbsp;`R` | **[S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control](https://arxiv.org/abs/2612.45130)**<br>`1.71M parameters`&nbsp; `90.4%`<br><sub>边缘与实时性 · arXiv 2612.45130 · 2026‑12‑28</sub> |
-| 04<br>🟢&nbsp;`O` | **[limxdynamics dataset on Hugging Face: tron2-beans](https://huggingface.co/datasets/limxdynamics/tron2-beans)**<br><sub>数据引擎 · Hugging Face official datasets · 2026‑12‑29</sub> |
-| 05<br>🟡&nbsp;`M` | **[元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)**<br><sub>本体与供应链 · 量子位 QbitAI · 2026‑12‑30</sub> |
-| 06<br>🟢&nbsp;`O` | **[X-Square-Robot repository on GitHub: span-mujoco](https://github.com/X-Square-Robot/span-mujoco)**<br><sub>仿真与评测 · GitHub official accounts · 2026‑12‑29</sub> |
-| 07<br>🟢&nbsp;`O` | **[NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart](https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/)**<br><sub>系统与编排 · NEURA Robotics · 2026‑12‑17</sub> |
-| 08<br>🟡&nbsp;`M` | **[NN Inc Ramps Up Humanoid Robotics Production After New Business Wins](https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/)**<br><sub>本体与供应链 · Humanoid Robotics Technology · 2026‑12‑17</sub> |
+| 01<br>🔵&nbsp;`R` | **[WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085)**<br>`96.37%`&nbsp; `28.53%`&nbsp; `31.48%`<br><sub>仿真与评测 · arXiv 2612.48085 · 2026‑12‑30</sub> |
+| 02<br>🔵&nbsp;`R` | **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)**<br>`50,000 hours`&nbsp; `4,000 hours`&nbsp; `82.5%`<br><sub>数据引擎 · arXiv 2612.49157 · 2026‑12‑30</sub> |
+| 03<br>🔵&nbsp;`R` | **[TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800)**<br>`11.9%`&nbsp; `77.5%`<br><sub>仿真与评测 · arXiv 2612.47800 · 2026‑12‑30</sub> |
+| 04<br>🟢&nbsp;`O` | **[agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT](https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT)**<br><sub>基座模型 · Hugging Face official models · 2026‑12‑31</sub> |
+| 05<br>🟢&nbsp;`O` | **[limxdynamics dataset on Hugging Face: tron2-candy (+5 more)](https://huggingface.co/datasets/limxdynamics/tron2-candy)**<br>`5,156 episodes`&nbsp; `19.3 hours`&nbsp; `30 fps`<br><sub>数据引擎 · Hugging Face official datasets · 2026‑12‑02</sub> |
+| 06<br>🟢&nbsp;`O` | **[AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin](https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde)**<br><sub>本体与供应链 · AgiBot News · 2026‑12‑31</sub> |
+| 07<br>🟢&nbsp;`O` | **[BoosterRobotics repository on GitHub: BoosterRobotics](https://github.com/BoosterRobotics/BoosterRobotics)**<br><sub>本体与供应链 · GitHub official accounts · 2026‑12‑30</sub> |
+| 08<br>🟡&nbsp;`M` | **[Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering](https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/)**<br><sub>边缘与实时性 · Robotics & Automation News · 2026‑12‑30</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **BAAI REAL** — `AI 起草` 这篇预印本提醒部署方：验收不能只看任务成功率，执行质量、效率、成本、安全和稳定性也应列入放行条件。
-2. **Accelerating World Action Models at Test Time via Parallel Sampling** — `AI 起草` 若因迭代采样太慢而不敢把世界动作模型放进闭环，可把并行采样列为待测方案，并在自己的硬件上实测延迟后再定。
-3. **S$^2$Ctrl** — `AI 起草` 想用通用 VLM 监督实时控制的团队，可评估这种非阻塞引导路线；有害干预减少 90.4% 是作者自报，上真机前需自行复核。
-4. **limxdynamics dataset on Hugging Face** — `AI 起草` 用 LeRobot 或 openpi 做灵巧手操作的团队可以打开看看这份遥操作数据，先核对规模、格式和许可，再决定是否纳入训练。
-5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — `AI 起草` 考虑采购消费级人形机器人的团队，不宜仅凭这场下线交付仪式的报道判断供货能力，应向厂商核实实际到达用户的数量和交期。
-6. **X-Square-Robot repository on GitHub** — `AI 起草` 页面只显示该仓库已创建，在确认其中确有可运行的代码、文档和许可之前，不要把它排进 MuJoCo 仿真或评测计划。
-7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — `AI 起草` 想借助 NEURA Gym 让机器人学习实际作业任务的团队，应按 2027 年春季开放来排期，近期的训练数据仍需另找场地解决。
-8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — `AI 起草` 采购精密运动控制部件的人形机器人团队，可向供应商确认 2027 年还有多少可分配产能；这则二手报道的摘录未点名客户。
+1. **WeaveWAM** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注仿真结果对真机表现的预测有多准。
+2. **AnthroVLA** — 预印本，尚未经过同行评审；原文给出了真机结果、闭环结果、量化数据。关注这些数据能否在作者自己的机器人之外复用。
+3. **TOWER** — 预印本，尚未经过同行评审；原文未提及真机结果。关注仿真结果对真机表现的预测有多准。
+4. **agibot-world model on Hugging Face** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+5. **limxdynamics dataset on Hugging Face** — 一手官方发布；原文给出了量化数据。关注这些数据能否在作者自己的机器人之外复用。
+6. **AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Dro…** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+7. **BoosterRobotics repository on GitHub** — 一手官方发布；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+8. **Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在目标硬件和实际控制频率下加速是否成立。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2026-12-31.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2027-01-01.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

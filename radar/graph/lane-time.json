@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "first_run": "2026-09-19",
   "pool_since": "2026-11-16",
   "per_lane_cap": 2,
@@ -147,6 +147,16 @@
       "commit": "e554245",
       "title": "Stop reading MONOist (ITmedia, Japanese): the robots.txt of rss.itmedia.co.jp answered 200 but not as a robots.txt on 2026-11-17; the feed is switched off with enabled",
       "note": "the log of the 2026-11-17 run says only that the answer was 200 and not taken as a robots.txt (an HTML body, a final address that is not the host's /robots.txt, or a content type other than text/plain, checks added by #210); which one is not recorded, and the answer itself was not looked at. The host is not requested while the feed is off. No other feed in data/sources.json has lang ja, so this removes the radar's only Japanese-language feed",
+      "per_lane": 2,
+      "per_day": 8,
+      "show": true,
+      "effect_measured": false
+    },
+    {
+      "from": "2027-01-01",
+      "commit": "pending",
+      "title": "The model ranks the candidates and names their lane; caps, repeat window and evidence tags are unchanged; keyword rules are the fallback",
+      "note": "owner's decision on 2026-12-31; the effect has not been measured",
       "per_lane": 2,
       "per_day": 8,
       "show": true,
@@ -7290,8 +7300,75 @@
           "pool": 17
         }
       }
+    },
+    {
+      "date": "2027-01-01",
+      "ran": true,
+      "count": 8,
+      "picks_known": true,
+      "failed_sources": [],
+      "unavailable": [],
+      "fallback": [],
+      "lanes": {
+        "foundation": {
+          "O": 1,
+          "R": 0,
+          "M": 0,
+          "picked": 1,
+          "pool": 11
+        },
+        "data": {
+          "O": 1,
+          "R": 1,
+          "M": 0,
+          "picked": 2,
+          "pool": 13
+        },
+        "training": {
+          "O": 0,
+          "R": 0,
+          "M": 0,
+          "picked": 0,
+          "pool": 8
+        },
+        "simeval": {
+          "O": 0,
+          "R": 2,
+          "M": 0,
+          "picked": 2,
+          "pool": 48
+        },
+        "edge": {
+          "O": 0,
+          "R": 0,
+          "M": 1,
+          "picked": 1,
+          "pool": 17
+        },
+        "safety": {
+          "O": 0,
+          "R": 0,
+          "M": 0,
+          "picked": 0,
+          "pool": 4
+        },
+        "systems": {
+          "O": 0,
+          "R": 0,
+          "M": 0,
+          "picked": 0,
+          "pool": 5
+        },
+        "hardware": {
+          "O": 2,
+          "R": 0,
+          "M": 0,
+          "picked": 2,
+          "pool": 16
+        }
+      }
     }
   ],
-  "items_sha256": "cc6a65d2ca7be01c1a4ba720523bbe6df09040cbf667f0f6d274450efcb5f1d2",
-  "items_count": 741
+  "items_sha256": "084d0d7dca92f27d261e8bc6e600144dea5003fd819a4b4eae186f458939297b",
+  "items_count": 749
 }

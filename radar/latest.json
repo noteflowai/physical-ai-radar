@@ -1,175 +1,180 @@
 {
-  "date": "2026-12-31",
-  "generated": "2026-12-30 23:40 UTC",
-  "window": "papers 2026-12-24 → 2026-12-31 · posts 2026-12-01 → 2026-12-31 (UTC)",
+  "date": "2027-01-01",
+  "generated": "2026-12-31 23:40 UTC",
+  "window": "papers 2026-12-25 → 2027-01-01 · posts 2026-12-02 → 2027-01-01 (UTC)",
   "window_detail": {
-    "day": "2026-12-31",
-    "papers_from": "2026-12-24",
-    "posts_from": "2026-12-01",
+    "day": "2027-01-01",
+    "papers_from": "2026-12-25",
+    "posts_from": "2026-12-02",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.46224",
-      "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
-      "url": "https://arxiv.org/abs/2612.46224",
-      "publisher": "arXiv 2612.46224",
+      "id": "arxiv:2612.48085",
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "url": "https://arxiv.org/abs/2612.48085",
+      "publisher": "arXiv 2612.48085",
       "source_id": "arxiv",
       "evidence": "R",
-      "published": "2026-12-29",
-      "lane": "foundation",
-      "score": 3.5,
-      "numbers": [],
-      "signals": [
-        "closed_loop",
-        "real_robot"
-      ],
-      "heat": 0.0,
-      "summary": "High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual learning. We introduce REAL (Real-World Physical AI Evaluation Arena & Leaderboard), a unified framework for diagnosing Physical AI capabilities. REAL organizes 55 capabilities into 14 dimensions across five domains: Foundational Intelligence, Adaptive Learning, Human-Robot Coexistence, Safety and Reliability, and Practical Applicability. It explicitly maps capabilities to tasks and evaluation metrics, revealing strengths and weaknesses that aggregate scores can obscure. REAL supports evaluation of models, robotic systems, and applications in digital, simulated, physically replicated, and real-world environments. We introduce four benchmarks for world models (REAL-WM), embodied reasoning (REAL-ER), manipulation in simulation (REAL-MS), and manipulation on real robots (REAL-MR). We evaluate 59 distinct models, including 18 world models, and find substantial limitations in physical understanding and prediction, temporal reasoning, action execution, and generalization to novel tasks. Most models struggle to consistently satisfy safety constraints under the tested risk conditions. Vision-Language-Action (VLA) models and World Action Models (WAMs) often require substantial computation and prolonged post-training for task adaptation yet remain weak on unseen tasks. Control policies based on multimodal foundation models, exemplified by GPT-6 Astra, demonstrate strong generalization but still fall short of practical deployment requirements in task success rates, cost, efficiency, and safety."
-    },
-    {
-      "id": "arxiv:2612.46000",
-      "title": "Accelerating World Action Models at Test Time via Parallel Sampling",
-      "url": "https://arxiv.org/abs/2612.46000",
-      "publisher": "arXiv 2612.46000",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "lane": "simeval",
-      "score": 3.49,
-      "numbers": [],
-      "signals": [
-        "closed_loop",
-        "real_robot",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "World Action Models (WAMs) offer a promising approach to robot learning, but iterative sampling incurs substantial inference latency, limiting closed-loop responsiveness. Fast samplers and caching methods reduce the number or cost of model evaluations but typically retain sequential sampling dependencies. We present DASH, a training-free framework that accelerates pretrained WAMs through parallel trajectory refinement with action-aware acceptance. DASH initializes denoising states using joint video-action velocity extrapolation from the last accepted state and refines multiple positions concurrently through Picard iteration, reducing sequential execution depth. Its acceptance criterion uses offline-calibrated sensitivities to estimate how sampling inconsistencies in both modalities contribute to final-action deviation from sequential sampling. It accepts a contiguous prefix whose cumulative estimated contribution satisfies position-dependent budgets, determining how far the sampling window advances. Our approach achieves $1.89$-$2.66\\times$ wall-clock speedups on RoboTwin 2.0 and $1.75$-$2.04\\times$ on LIBERO-Plus over sequential sampling across multiple WAMs, while maintaining comparable task performance. Evaluation on three real-world manipulation tasks of increasing difficulty demonstrates a favorable performance-latency trade-off."
-    },
-    {
-      "id": "arxiv:2612.45130",
-      "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
-      "url": "https://arxiv.org/abs/2612.45130",
-      "publisher": "arXiv 2612.45130",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-28",
-      "lane": "edge",
-      "score": 3.46,
+      "score": 3.763,
       "numbers": [
-        "1.71M parameters",
-        "90.4%"
+        "96.37%",
+        "28.53%",
+        "31.48%",
+        "90.0%"
       ],
       "signals": [
         "numbers",
         "closed_loop",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "heat": 0.135,
+      "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates. Anchored at the sequence origin without task duration upfront, this self-generated goal decouples horizon from refresh rate, unifying episode-terminal and periodic local guidance while staying robust to imperfect goals via noisy and dropout training. Across four stages, a curated data engine processes 60,000+ hours of egocentric video via camera-jump filtering, 3D hand-camera reconstruction, and VLM-audited anti-hindsight captions with radial tanh PRoPE, then bridges low-motion hands to grippers and unifies filtered robot logs into observed end-effector trajectories. Downstream, WeaveWAM reaches 96.37% on RoboTwin 2.0 (highest overall among baselines), 28.53% bare (31.48% with low-touch harnesses) in exploratory RoboDojo evaluation, and 90.0% / 80.0% real-world dual-arm success on one RTX 5090 under W4A16 (37.8 to 50.0 actions/s). Together, weaving public human and robotic data builds a scalable foundation for generalist manipulation without proprietary teleoperation fleets."
+    },
+    {
+      "id": "arxiv:2612.49157",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "url": "https://arxiv.org/abs/2612.49157",
+      "publisher": "arXiv 2612.49157",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-30",
+      "lane": "data",
+      "score": 3.72,
+      "numbers": [
+        "50,000 hours",
+        "4,000 hours",
+        "82.5%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
         "latency"
       ],
       "heat": 0.0,
-      "summary": "General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control. We introduce S$^2$Ctrl, a speculative steering framework for non-blocking vision-language-action (VLA) control. While the VLA continuously executes actions, S$^2$Ctrl employs an independent VLM for asynchronous lookahead reasoning and a lightweight Cross-Temporal Semantic Alignment (CTSA) module to selectively apply external steering signals based on the current execution state. With both foundation models frozen, S$^2$Ctrl trains only 1.71M parameters, enabling concurrent reasoning and execution without blocking the control loop. Across 10,000 paired episodes on LIBERO and LIBERO-Pro, S$^2$Ctrl improves the average success rate of $π_{0.5}$ by 3.31 percentage points across four generalization perturbations -- including an average gain of 7.15 percentage points under position and task perturbations -- while maintaining comparable in-distribution performance. Ablation studies further show that CTSA reduces harmful interventions by 90.4%. Moreover, S$^2$Ctrl transfers across VLMs and VLA implementations without retraining, offering a lightweight, non-blocking, and transferable paradigm for coordinating independently pretrained VLMs and VLAs."
+      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation."
     },
     {
-      "id": "hf-datasets:f40e7ed3323b",
-      "title": "limxdynamics dataset on Hugging Face: tron2-beans",
-      "url": "https://huggingface.co/datasets/limxdynamics/tron2-beans",
+      "id": "arxiv:2612.47800",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "url": "https://arxiv.org/abs/2612.47800",
+      "publisher": "arXiv 2612.47800",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-30",
+      "lane": "simeval",
+      "score": 3.653,
+      "numbers": [
+        "11.9%",
+        "77.5%"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "heat": 0.097,
+      "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com."
+    },
+    {
+      "id": "hf-models:18b5c0f38e0a",
+      "title": "agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT",
+      "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT",
+      "publisher": "Hugging Face official models",
+      "source_id": "hf-models",
+      "evidence": "O",
+      "published": "2026-12-31",
+      "lane": "foundation",
+      "score": 2.0,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "Model repository created by agibot-world on 2026-12-31. Tags: safetensors, egocraft, robocasa, vision-language-action, robot-learning, flow-matching, robotics."
+    },
+    {
+      "id": "hf-datasets:67ad3aa630e6",
+      "title": "limxdynamics dataset on Hugging Face: tron2-candy (+5 more)",
+      "url": "https://huggingface.co/datasets/limxdynamics/tron2-candy",
       "publisher": "Hugging Face official datasets",
       "source_id": "hf-datasets",
       "evidence": "O",
-      "published": "2026-12-29",
+      "published": "2026-12-02",
       "lane": "data",
-      "score": 2.102,
+      "score": 1.902,
+      "numbers": [
+        "5,156 episodes",
+        "19.3 hours",
+        "30 fps"
+      ],
+      "signals": [
+        "numbers"
+      ],
+      "heat": 0.0,
+      "summary": "Robotics dataset repository created by limxdynamics on 2026-12-02. The authors describe it: Teleoperated demonstrations of a real LimX TRON 2 handing out candy of a requested color (white, green or yellow): 5,156 episodes, 2,079,340 frames (19.3 hours) at 30 fps, in LeRobot v2.1 format. Tags: LeRobot, robotics, manipulation, teleoperation, openpi, tron2, limx-dynamics."
+    },
+    {
+      "id": "agibot:7eb6d58f6001",
+      "title": "AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin",
+      "url": "https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde",
+      "publisher": "AgiBot News",
+      "source_id": "agibot",
+      "evidence": "O",
+      "published": "2026-12-31",
+      "lane": "hardware",
+      "score": 1.732,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "Robotics dataset repository created by limxdynamics on 2026-12-29. Tags: LeRobot, robotics, manipulation, teleoperation, dexterous-hand, openpi, tron2, limx-dynamics."
+      "summary": "【HENGQIN, China, December 31, 2026】 AGIBOT and Chimelong Group will kick off tonight’s New Year’s Eve celebrations at Chimelong Ocean Kingdom with “AGIBOT…"
     },
     {
-      "id": "qbitai:f894c1a36456",
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
-      "publisher": "量子位 QbitAI",
-      "source_id": "qbitai",
-      "evidence": "M",
-      "published": "2026-12-30",
-      "lane": "hardware",
-      "score": 1.915,
-      "numbers": [],
-      "signals": [
-        "industry_event"
-      ],
-      "heat": 0.0,
-      "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式"
-    },
-    {
-      "id": "github-accounts:cf75e59b70e7",
-      "title": "X-Square-Robot repository on GitHub: span-mujoco",
-      "url": "https://github.com/X-Square-Robot/span-mujoco",
+      "id": "github-accounts:4b40548ca7ad",
+      "title": "BoosterRobotics repository on GitHub: BoosterRobotics",
+      "url": "https://github.com/BoosterRobotics/BoosterRobotics",
       "publisher": "GitHub official accounts",
       "source_id": "github-accounts",
       "evidence": "O",
-      "published": "2026-12-29",
-      "lane": "simeval",
-      "score": 1.385,
+      "published": "2026-12-30",
+      "lane": "hardware",
+      "score": 1.333,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "Repository created by X-Square-Robot on 2026-12-29."
+      "summary": "Repository created by BoosterRobotics on 2026-12-30. The authors describe it: Explore Booster humanoid robots through 3v3 soccer, T2 manipulation, robot SDKs and motion training."
     },
     {
-      "id": "neura:4d3d52e89e90",
-      "title": "NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart",
-      "url": "https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/",
-      "publisher": "NEURA Robotics",
-      "source_id": "neura",
-      "evidence": "O",
-      "published": "2026-12-17",
-      "lane": "systems",
-      "score": 1.107,
-      "numbers": [],
-      "signals": [
-        "real_robot",
-        "trending"
-      ],
-      "heat": 0.133,
-      "summary": "Opening in spring 2027: In the Stuttgart economic region, robots will learn the tasks they will encounter in real-world operations […]",
-      "also": [
-        {
-          "publisher": "Humanoid Robotics Technology",
-          "url": "https://humanoidroboticstechnology.com/news/neura-robotics-unveils-neura-gym-stuttgart-for-physical-ai-robot-training/"
-        }
-      ]
-    },
-    {
-      "id": "humanoid-robotics-technology:712f19f4f1ae",
-      "title": "NN Inc Ramps Up Humanoid Robotics Production After New Business Wins",
-      "url": "https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/",
-      "publisher": "Humanoid Robotics Technology",
-      "source_id": "humanoid-robotics-technology",
+      "id": "robotics-automation-news:b2e4d813379a",
+      "title": "Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering",
+      "url": "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/",
+      "publisher": "Robotics & Automation News",
+      "source_id": "robotics-automation-news",
       "evidence": "M",
-      "published": "2026-12-17",
-      "lane": "hardware",
-      "score": 0.833,
+      "published": "2026-12-30",
+      "lane": "edge",
+      "score": 0.902,
       "numbers": [],
-      "signals": [
-        "industry_event"
-      ],
+      "signals": [],
       "heat": 0.0,
-      "summary": "NN Inc has secured multiple business awards with a leading humanoid robotics manufacturer and is ramping up production of precision motion control components into 2027."
+      "summary": "Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of vibration. Your lidar stack has no opinion about that. Your perception model has no opinion about […]"
     }
   ],
   "lane_counts": {
-    "foundation": 9,
-    "data": 3,
+    "foundation": 8,
+    "data": 4,
     "training": 1,
-    "simeval": 11,
-    "edge": 4,
+    "simeval": 12,
+    "edge": 5,
     "safety": 1,
     "systems": 1,
-    "hardware": 6
+    "hardware": 7
   },
   "evidence_mix": {
-    "O": 7,
-    "R": 23,
+    "O": 11,
+    "R": 22,
     "M": 6
   },
   "fetch": {
@@ -206,11 +211,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 25,
+      "hn_stories": 27,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 102,
+      "arxiv": 100,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -228,7 +233,7 @@
       "humanoid-robotics-technology": 12,
       "robohub": 75,
       "qbitai": 4,
-      "huxiu": 1,
+      "huxiu": 2,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
@@ -246,7 +251,7 @@
       "github-genie-sim": 1,
       "github-drake": 1,
       "github-maniskill": 1,
-      "hf-models": 95,
+      "hf-models": 96,
       "hf-datasets": 69,
       "waymo": 100,
       "hexagon-robotics": 10,
@@ -255,7 +260,6 @@
       "franka": 10,
       "shadow-robot": 40,
       "sony-ai": 3,
-      "amazon-news": 1,
       "rerun": 12,
       "foxglove": 100,
       "github-accounts": 28,
@@ -263,6 +267,7 @@
       "figure": 1,
       "1x": 2,
       "unitree": 1,
+      "agibot": 1,
       "generalist": 1
     },
     "page_watch": {
@@ -308,7 +313,7 @@
       "failed": [],
       "robots_skipped": [],
       "unavailable": false,
-      "items": 5
+      "items": 6
     }
   },
   "baseline_count": 29,

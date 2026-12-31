@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -13356,6 +13356,150 @@
       ],
       "numbers": [],
       "excerpt": "NN Inc has secured multiple business awards with a leading humanoid robotics manufacturer and is ramping up production of precision motion control components into 2027."
+    },
+    {
+      "id": "arxiv:2612.48085",
+      "date": "2027-01-01",
+      "published": "2026-12-30",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.48085",
+      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+      "url": "https://arxiv.org/abs/2612.48085",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "open_release",
+        "latency"
+      ],
+      "numbers": [
+        "96.37%",
+        "28.53%",
+        "31.48%",
+        "90.0%"
+      ],
+      "excerpt": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation."
+    },
+    {
+      "id": "arxiv:2612.49157",
+      "date": "2027-01-01",
+      "published": "2026-12-30",
+      "lane": "data",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.49157",
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "url": "https://arxiv.org/abs/2612.49157",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "real_robot",
+        "latency"
+      ],
+      "numbers": [
+        "50,000 hours",
+        "4,000 hours",
+        "82.5%"
+      ],
+      "excerpt": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion."
+    },
+    {
+      "id": "arxiv:2612.47800",
+      "date": "2027-01-01",
+      "published": "2026-12-30",
+      "lane": "simeval",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.47800",
+      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+      "url": "https://arxiv.org/abs/2612.47800",
+      "signals": [
+        "numbers",
+        "closed_loop"
+      ],
+      "numbers": [
+        "11.9%",
+        "77.5%"
+      ],
+      "excerpt": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly…"
+    },
+    {
+      "id": "hf-models:18b5c0f38e0a",
+      "date": "2027-01-01",
+      "published": "2026-12-31",
+      "lane": "foundation",
+      "evidence": "O",
+      "source_id": "hf-models",
+      "publisher": "Hugging Face official models",
+      "title": "agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT",
+      "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Model repository created by agibot-world on 2026-12-31. Tags: safetensors, egocraft, robocasa, vision-language-action, robot-learning, flow-matching, robotics."
+    },
+    {
+      "id": "hf-datasets:67ad3aa630e6",
+      "date": "2027-01-01",
+      "published": "2026-12-02",
+      "lane": "data",
+      "evidence": "O",
+      "source_id": "hf-datasets",
+      "publisher": "Hugging Face official datasets",
+      "title": "limxdynamics dataset on Hugging Face: tron2-candy (+5 more)",
+      "url": "https://huggingface.co/datasets/limxdynamics/tron2-candy",
+      "signals": [
+        "numbers"
+      ],
+      "numbers": [
+        "5,156 episodes",
+        "19.3 hours",
+        "30 fps"
+      ],
+      "excerpt": "Robotics dataset repository created by limxdynamics on 2026-12-02. The authors describe it: Teleoperated demonstrations of a real LimX TRON 2 handing out candy of a requested color (white, green or yellow): 5,156 episodes, 2,079,340…"
+    },
+    {
+      "id": "agibot:7eb6d58f6001",
+      "date": "2027-01-01",
+      "published": "2026-12-31",
+      "lane": "hardware",
+      "evidence": "O",
+      "source_id": "agibot",
+      "publisher": "AgiBot News",
+      "title": "AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin",
+      "url": "https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "【HENGQIN, China, December 31, 2026】 AGIBOT and Chimelong Group will kick off tonight’s New Year’s Eve celebrations at Chimelong Ocean Kingdom with “AGIBOT…"
+    },
+    {
+      "id": "github-accounts:4b40548ca7ad",
+      "date": "2027-01-01",
+      "published": "2026-12-30",
+      "lane": "hardware",
+      "evidence": "O",
+      "source_id": "github-accounts",
+      "publisher": "GitHub official accounts",
+      "title": "BoosterRobotics repository on GitHub: BoosterRobotics",
+      "url": "https://github.com/BoosterRobotics/BoosterRobotics",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Repository created by BoosterRobotics on 2026-12-30. The authors describe it: Explore Booster humanoid robots through 3v3 soccer, T2 manipulation, robot SDKs and motion training."
+    },
+    {
+      "id": "robotics-automation-news:b2e4d813379a",
+      "date": "2027-01-01",
+      "published": "2026-12-30",
+      "lane": "edge",
+      "evidence": "M",
+      "source_id": "robotics-automation-news",
+      "publisher": "Robotics & Automation News",
+      "title": "Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering",
+      "url": "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of…"
     }
   ]
 }
