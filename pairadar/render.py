@@ -118,7 +118,8 @@ def try_command(item: Item) -> str:
     tags = item.summary.rsplit("Tags: ", 1)
     if item.source_id != "hf-datasets" or not match or len(tags) != 2 or "lerobot" not in tags[1].lower():
         return ""
-    return f"robot-reel lerobot {match.group(1)} --episode 0 --output replay"
+    return (f"pip install 'robot-reel[lerobot]' && "
+            f"robot-reel lerobot {match.group(1)} --episode 0 --output replay")
 
 
 def item_block(

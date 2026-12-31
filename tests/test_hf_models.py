@@ -150,6 +150,7 @@ class TryItTests(unittest.TestCase):
                               published="2026-12-31", summary=summary)
         url = "https://huggingface.co/datasets/limxdynamics/tron2-beans"
         self.assertEqual(render.try_command(item("hf-datasets", url, "x Tags: LeRobot, robotics.")),
+                         "pip install 'robot-reel[lerobot]' && "
                          "robot-reel lerobot limxdynamics/tron2-beans --episode 0 --output replay")
         self.assertEqual(render.try_command(item("hf-datasets", url, "Mentions LeRobot. Tags: robotics.")), "")
         self.assertEqual(render.try_command(item("hf-datasets", url + "`;rm", "x Tags: LeRobot.")), "")
