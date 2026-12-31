@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **BAAI REAL** — Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-2. **Accelerating World Action Models at Test Time via Parallel Sampling** — Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-3. **S$^2$Ctrl** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-4. **limxdynamics dataset on Hugging Face** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
-6. **X-Square-Robot repository on GitHub** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — First-party release; the text gives no figures. Watch whether it holds up over long tasks without human resets.
-8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.
+1. **BAAI REAL** — `AI draft` The preprint argues against signing off a deployment on task success alone, so consider adding execution quality, efficiency, cost, safety and stability to your acceptance criteria.
+2. **Accelerating World Action Models at Test Time via Parallel Sampling** — `AI draft` If iterative sampling makes a World Action Model too slow for your closed loop, put parallel sampling on the test list and decide only after timing it on your own hardware.
+3. **S$^2$Ctrl** — `AI draft` Teams wanting VLM reasoning in real-time control could evaluate this non-blocking steering approach, but reproduce the self-reported 90.4% drop in harmful interventions on their own robot before relying on it.
+4. **limxdynamics dataset on Hugging Face** — `AI draft` If you run LeRobot or openpi for dexterous-hand manipulation, this teleoperation repository is worth opening, but check its size, format and license before putting it in a training plan.
+5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — `AI draft` Before treating M1 as available in volume, buyers should ask the maker how many units have reached customers and at what lead time, since this is secondary coverage of a delivery ceremony.
+6. **X-Square-Robot repository on GitHub** — `AI draft` The page shows only that the repository was created, so keep it out of your MuJoCo simulation or evaluation plans until you have confirmed it holds runnable code, documentation and a license.
+7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — `AI draft` Anyone hoping to train robots on operational tasks at NEURA Gym should schedule around its spring 2027 opening and source nearer-term training capacity elsewhere.
+8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — `AI draft` Humanoid builders sourcing precision motion control parts should ask NN Inc what capacity remains open into 2027; the excerpt shown here does not name the customer behind the ramp.
 
 </details>
 

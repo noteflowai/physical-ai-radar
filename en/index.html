@@ -78,7 +78,7 @@
 <a href="#p4" class="blip" style="--lane:#38bdf8;--delay:1.40s"><circle cx="79.4" cy="-79.4" r="11" class="halo"/><circle cx="79.4" cy="-79.4" r="5"/><title>limxdynamics dataset on Hugging Face: tron2-beans</title></a>
 <a href="#p5" class="blip" style="--lane:#22d3ee;--delay:1.75s"><circle cx="-82.3" cy="-69.0" r="11" class="halo"/><circle cx="-82.3" cy="-69.0" r="5"/><title>元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</title></a>
 <a href="#p6" class="blip" style="--lane:#fb923c;--delay:2.10s"><circle cx="60.2" cy="71.7" r="11" class="halo"/><circle cx="60.2" cy="71.7" r="5"/><title>X-Square-Robot repository on GitHub: span-mujoco</title></a>
-<a href="#p7" class="blip" style="--lane:#a3e635;--delay:2.45s"><circle cx="-86.4" cy="0.0" r="11" class="halo"/><circle cx="-86.4" cy="0.0" r="5"/><title>NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart</title></a>
+<a href="#p7" class="blip" style="--lane:#a3e635;--delay:2.45s"><circle cx="-86.5" cy="0.0" r="11" class="halo"/><circle cx="-86.5" cy="0.0" r="5"/><title>NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart</title></a>
 <a href="#p8" class="blip" style="--lane:#22d3ee;--delay:2.80s"><circle cx="-51.0" cy="-60.8" r="11" class="halo"/><circle cx="-51.0" cy="-60.8" r="5"/><title>NN Inc Ramps Up Humanoid Robotics Production After New Business Wins</title></a>
 <circle class="core" r="3"/></svg>
 <ul class="lane-legend"><li style="--lane:#8b5cf6">Foundation models <b>9</b></li><li style="--lane:#38bdf8">Data engine <b>3</b></li><li style="--lane:#34d399">Training &amp; self-improvement <b>1</b></li><li style="--lane:#fb923c">Simulation &amp; evaluation <b>11</b></li><li style="--lane:#f472b6">Edge &amp; real-time <b>4</b></li><li style="--lane:#facc15">Safety &amp; compliance <b>1</b></li><li style="--lane:#a3e635">Systems &amp; orchestration <b>1</b></li><li style="--lane:#22d3ee">Embodiment &amp; supply chain <b>6</b></li></ul>
@@ -98,7 +98,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.46224" rel="noopener" target="_blank">BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> The preprint argues against signing off a deployment on task success alone, so consider adding execution quality, efficiency, cost, safety and stability to your acceptance criteria.</p>
 <p class="excerpt">High task success rates alone do not guarantee that Physical AI systems are ready for real-world deployment. Practical applications also demand high-quality task execution, efficiency, cost-effectiveness, safety, stability, and continual…</p>
 <ul class="signals"><li>closed-loop success reported</li><li>real-robot experiments</li></ul>
 <footer>
@@ -113,7 +113,7 @@
 <span class="ev ev-R" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">R · Paper</span>
 </header>
 <h3><a href="https://arxiv.org/abs/2612.46000" rel="noopener" target="_blank">Accelerating World Action Models at Test Time via Parallel Sampling</a></h3>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If iterative sampling makes a World Action Model too slow for your closed loop, put parallel sampling on the test list and decide only after timing it on your own hardware.</p>
 <p class="excerpt">World Action Models (WAMs) offer a promising approach to robot learning, but iterative sampling incurs substantial inference latency, limiting closed-loop responsiveness.</p>
 <ul class="signals"><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -129,7 +129,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.45130" rel="noopener" target="_blank">S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control</a></h3>
 <p class="figure"><strong>1.71M parameters</strong><span class="context">“S$^2$Ctrl trains only 1.71M parameters”</span></p><p class="chips"><span class="chip">90.4% <span class="chip-context">“reduces harmful interventions by 90.4%”</span></span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Teams wanting VLM reasoning in real-time control could evaluate this non-blocking steering approach, but reproduce the self-reported 90.4% drop in harmful interventions on their own robot before relying on it.</p>
 <p class="excerpt">General-purpose vision-language models (VLMs) offer strong semantic understanding and reasoning, yet their high inference latency and potential for harmful interventions limit their deployment in real-time robot control.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -144,7 +144,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://huggingface.co/datasets/limxdynamics/tron2-beans" rel="noopener" target="_blank">limxdynamics dataset on Hugging Face: tron2-beans</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> If you run LeRobot or openpi for dexterous-hand manipulation, this teleoperation repository is worth opening, but check its size, format and license before putting it in a training plan.</p>
 <p class="excerpt">Robotics dataset repository created by limxdynamics on 2026-12-29. Tags: LeRobot, robotics, manipulation, teleoperation, dexterous-hand, openpi, tron2, limx-dynamics.</p>
 <footer>
 <span class="source">Hugging Face official datasets · 2026-12-29</span>
@@ -158,7 +158,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://www.qbitai.com/2026/12/520116.html" rel="noopener" target="_blank">元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Before treating M1 as available in volume, buyers should ask the maker how many units have reached customers and at what lead time, since this is secondary coverage of a delivery ceremony.</p>
 <p class="excerpt">12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>
@@ -173,7 +173,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://github.com/X-Square-Robot/span-mujoco" rel="noopener" target="_blank">X-Square-Robot repository on GitHub: span-mujoco</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> The page shows only that the repository was created, so keep it out of your MuJoCo simulation or evaluation plans until you have confirmed it holds runnable code, documentation and a license.</p>
 <p class="excerpt">Repository created by X-Square-Robot on 2026-12-29.</p>
 <footer>
 <span class="source">GitHub official accounts · 2026-12-29</span>
@@ -187,7 +187,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://neura-robotics.com/neura-gym-stuttgart-physical-ai-training/" rel="noopener" target="_blank">NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NEURA Gym in Stuttgart</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch whether it holds up over long tasks without human resets.</p>
+<p class="why"><span class="draft">AI draft</span> Anyone hoping to train robots on operational tasks at NEURA Gym should schedule around its spring 2027 opening and source nearer-term training capacity elsewhere.</p>
 <p class="excerpt">Opening in spring 2027: In the Stuttgart economic region, robots will learn the tasks they will encounter in real-world operations […]</p>
 <ul class="signals"><li>real-robot experiments</li><li>trending</li></ul>
 <footer>
@@ -202,7 +202,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://humanoidroboticstechnology.com/news/nn-inc-ramps-up-humanoid-robotics-production-after-new-business-wins/" rel="noopener" target="_blank">NN Inc Ramps Up Humanoid Robotics Production After New Business Wins</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Humanoid builders sourcing precision motion control parts should ask NN Inc what capacity remains open into 2027; the excerpt shown here does not name the customer behind the ramp.</p>
 <p class="excerpt">NN Inc has secured multiple business awards with a leading humanoid robotics manufacturer and is ramping up production of precision motion control components into 2027.</p>
 <ul class="signals"><li>industry event (funding, M&amp;A, listing, production, policy)</li></ul>
 <footer>

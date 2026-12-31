@@ -81,14 +81,14 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **BAAI REAL** — 预印本，尚未经过同行评审；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
-2. **Accelerating World Action Models at Test Time via Parallel Sampling** — 预印本，尚未经过同行评审；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
-3. **S$^2$Ctrl** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
-4. **limxdynamics dataset on Hugging Face** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
-5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
-6. **X-Square-Robot repository on GitHub** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
-7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — 一手官方发布；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
-8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注价格、供货以及谁在批量交付。
+1. **BAAI REAL** — `AI 起草` 这篇预印本提醒部署方：验收不能只看任务成功率，执行质量、效率、成本、安全和稳定性也应列入放行条件。
+2. **Accelerating World Action Models at Test Time via Parallel Sampling** — `AI 起草` 若因迭代采样太慢而不敢把世界动作模型放进闭环，可把并行采样列为待测方案，并在自己的硬件上实测延迟后再定。
+3. **S$^2$Ctrl** — `AI 起草` 想用通用 VLM 监督实时控制的团队，可评估这种非阻塞引导路线；有害干预减少 90.4% 是作者自报，上真机前需自行复核。
+4. **limxdynamics dataset on Hugging Face** — `AI 起草` 用 LeRobot 或 openpi 做灵巧手操作的团队可以打开看看这份遥操作数据，先核对规模、格式和许可，再决定是否纳入训练。
+5. **元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量…** — `AI 起草` 考虑采购消费级人形机器人的团队，不宜仅凭这场下线交付仪式的报道判断供货能力，应向厂商核实实际到达用户的数量和交期。
+6. **X-Square-Robot repository on GitHub** — `AI 起草` 页面只显示该仓库已创建，在确认其中确有可运行的代码、文档和许可之前，不要把它排进 MuJoCo 仿真或评测计划。
+7. **NEURA Robotics Expands Physical AI Training Infrastructure with Flagship NE…** — `AI 起草` 想借助 NEURA Gym 让机器人学习实际作业任务的团队，应按 2027 年春季开放来排期，近期的训练数据仍需另找场地解决。
+8. **NN Inc Ramps Up Humanoid Robotics Production After New Business Wins** — `AI 起草` 采购精密运动控制部件的人形机器人团队，可向供应商确认 2027 年还有多少可分配产能；这则二手报道的摘录未点名客户。
 
 </details>
 
