@@ -29,6 +29,8 @@ class GistTest(unittest.TestCase):
         document = {"notes": {PAPER: dict(LINE, zh_gist=" 作者发布了新评测框架。 ")}}
         self.assertEqual(note_gist(document, PAPER + "/", "zh"), "作者发布了新评测框架。")
         self.assertEqual(note_gist(document, PAPER, "en"), "")
+        broken = {"notes": {PAPER: {"zh_gist": "第一行\n第二行"}}}
+        self.assertEqual(note_gist(broken, PAPER, "zh"), "第一行 第二行", "a line break would end the table row")
         self.assertEqual(note_gist({"notes": {PAPER: {"zh": "值得跟进。"}}}, PAPER, "zh"), "")
         self.assertEqual(note_gist(None, PAPER, "zh"), "")
 

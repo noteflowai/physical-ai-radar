@@ -620,4 +620,4 @@ def note_gist(notes: dict[str, Any] | None, url: str, lang: str) -> str:
     if lang != "zh":
         return ""
     drafted = {url_key(key): value for key, value in (notes or {}).get("notes", {}).items()}
-    return str((drafted.get(url_key(url)) or {}).get("zh_gist") or "").strip()
+    return " ".join(str((drafted.get(url_key(url)) or {}).get("zh_gist") or "").split())
