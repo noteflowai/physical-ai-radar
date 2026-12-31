@@ -1,0 +1,597 @@
+{
+ "train_n": [
+  1,
+  5
+ ],
+ "test_episodes_per_seed": 200,
+ "seeds": 3,
+ "stack_frames": 8,
+ "numpy": "2.5.2",
+ "python": "3.12.3",
+ "results": {
+  "frame": {
+   "1": {
+    "wins": [
+     16,
+     37,
+     5
+    ],
+    "of": 600,
+    "rate": 0.097,
+    "wilson95_pooled": [
+     0.076,
+     0.123
+    ],
+    "failures": {
+     "stopped_early": 307,
+     "took_too_many": 235,
+     "no_stop_in_time": 0
+    }
+   },
+   "2": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "3": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "4": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "5": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "6": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "7": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "8": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   }
+  },
+  "frame_sampled": {
+   "1": {
+    "wins": [
+     49,
+     49,
+     45
+    ],
+    "of": 600,
+    "rate": 0.238,
+    "wilson95_pooled": [
+     0.206,
+     0.274
+    ],
+    "failures": {
+     "stopped_early": 307,
+     "took_too_many": 150,
+     "no_stop_in_time": 0
+    }
+   },
+   "2": {
+    "wins": [
+     30,
+     30,
+     27
+    ],
+    "of": 600,
+    "rate": 0.145,
+    "wilson95_pooled": [
+     0.119,
+     0.175
+    ],
+    "failures": {
+     "stopped_early": 396,
+     "took_too_many": 117,
+     "no_stop_in_time": 0
+    }
+   },
+   "3": {
+    "wins": [
+     18,
+     22,
+     17
+    ],
+    "of": 600,
+    "rate": 0.095,
+    "wilson95_pooled": [
+     0.074,
+     0.121
+    ],
+    "failures": {
+     "stopped_early": 354,
+     "took_too_many": 189,
+     "no_stop_in_time": 0
+    }
+   },
+   "4": {
+    "wins": [
+     11,
+     13,
+     12
+    ],
+    "of": 600,
+    "rate": 0.06,
+    "wilson95_pooled": [
+     0.044,
+     0.082
+    ],
+    "failures": {
+     "stopped_early": 367,
+     "took_too_many": 197,
+     "no_stop_in_time": 0
+    }
+   },
+   "5": {
+    "wins": [
+     6,
+     11,
+     7
+    ],
+    "of": 600,
+    "rate": 0.04,
+    "wilson95_pooled": [
+     0.027,
+     0.059
+    ],
+    "failures": {
+     "stopped_early": 409,
+     "took_too_many": 167,
+     "no_stop_in_time": 0
+    }
+   },
+   "6": {
+    "wins": [
+     14,
+     15,
+     14
+    ],
+    "of": 600,
+    "rate": 0.072,
+    "wilson95_pooled": [
+     0.054,
+     0.095
+    ],
+    "failures": {
+     "stopped_early": 387,
+     "took_too_many": 170,
+     "no_stop_in_time": 0
+    }
+   },
+   "7": {
+    "wins": [
+     12,
+     12,
+     14
+    ],
+    "of": 600,
+    "rate": 0.063,
+    "wilson95_pooled": [
+     0.046,
+     0.086
+    ],
+    "failures": {
+     "stopped_early": 386,
+     "took_too_many": 176,
+     "no_stop_in_time": 0
+    }
+   },
+   "8": {
+    "wins": [
+     7,
+     10,
+     11
+    ],
+    "of": 600,
+    "rate": 0.047,
+    "wilson95_pooled": [
+     0.032,
+     0.067
+    ],
+    "failures": {
+     "stopped_early": 384,
+     "took_too_many": 188,
+     "no_stop_in_time": 0
+    }
+   }
+  },
+  "stack": {
+   "1": {
+    "wins": [
+     200,
+     200,
+     200
+    ],
+    "of": 600,
+    "rate": 1.0,
+    "wilson95_pooled": [
+     0.994,
+     1.0
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 0,
+     "no_stop_in_time": 0
+    }
+   },
+   "2": {
+    "wins": [
+     71,
+     84,
+     44
+    ],
+    "of": 600,
+    "rate": 0.332,
+    "wilson95_pooled": [
+     0.295,
+     0.37
+    ],
+    "failures": {
+     "stopped_early": 301,
+     "took_too_many": 100,
+     "no_stop_in_time": 0
+    }
+   },
+   "3": {
+    "wins": [
+     34,
+     0,
+     34
+    ],
+    "of": 600,
+    "rate": 0.113,
+    "wilson95_pooled": [
+     0.09,
+     0.141
+    ],
+    "failures": {
+     "stopped_early": 118,
+     "took_too_many": 414,
+     "no_stop_in_time": 0
+    }
+   },
+   "4": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "5": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "6": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "7": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   },
+   "8": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   }
+  },
+  "gru": {
+   "1": {
+    "wins": [
+     200,
+     200,
+     200
+    ],
+    "of": 600,
+    "rate": 1.0,
+    "wilson95_pooled": [
+     0.994,
+     1.0
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 0,
+     "no_stop_in_time": 0
+    }
+   },
+   "2": {
+    "wins": [
+     200,
+     200,
+     200
+    ],
+    "of": 600,
+    "rate": 1.0,
+    "wilson95_pooled": [
+     0.994,
+     1.0
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 0,
+     "no_stop_in_time": 0
+    }
+   },
+   "3": {
+    "wins": [
+     200,
+     200,
+     200
+    ],
+    "of": 600,
+    "rate": 1.0,
+    "wilson95_pooled": [
+     0.994,
+     1.0
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 0,
+     "no_stop_in_time": 0
+    }
+   },
+   "4": {
+    "wins": [
+     200,
+     200,
+     200
+    ],
+    "of": 600,
+    "rate": 1.0,
+    "wilson95_pooled": [
+     0.994,
+     1.0
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 0,
+     "no_stop_in_time": 0
+    }
+   },
+   "5": {
+    "wins": [
+     200,
+     200,
+     200
+    ],
+    "of": 600,
+    "rate": 1.0,
+    "wilson95_pooled": [
+     0.994,
+     1.0
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 0,
+     "no_stop_in_time": 0
+    }
+   },
+   "6": {
+    "wins": [
+     195,
+     200,
+     199
+    ],
+    "of": 600,
+    "rate": 0.99,
+    "wilson95_pooled": [
+     0.978,
+     0.995
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 6,
+     "no_stop_in_time": 0
+    }
+   },
+   "7": {
+    "wins": [
+     7,
+     0,
+     6
+    ],
+    "of": 600,
+    "rate": 0.022,
+    "wilson95_pooled": [
+     0.013,
+     0.037
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 587,
+     "no_stop_in_time": 0
+    }
+   },
+   "8": {
+    "wins": [
+     0,
+     0,
+     0
+    ],
+    "of": 600,
+    "rate": 0.0,
+    "wilson95_pooled": [
+     0.0,
+     0.006
+    ],
+    "failures": {
+     "stopped_early": 0,
+     "took_too_many": 600,
+     "no_stop_in_time": 0
+    }
+   }
+  }
+ }
+}
