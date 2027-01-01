@@ -1,6 +1,8 @@
 """The model's order is used when it answers well, and the keyword order when it does not."""
 from __future__ import annotations
 
+import contextlib
+import io
 import json
 import sys
 import tempfile
@@ -43,6 +45,13 @@ class Selector(unittest.TestCase):
             ranked, by = selector.rank(items(), "2026-12-31", 2, ["systems"], set(), 0.9, self.answer(body))
             self.assertEqual((by, ranked[0].id), ("rules", "i0"))
         self.assertEqual(selector.rank(items(), "d", 2, [], set(), 0.9, "")[1], "rules")
+
+    def test_a_failure_says_why(self):
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            selector.rank(items(), "2026-12-31", 2, ["systems"], set(), 0.9,
+                          self.answer("import sys; sys.exit('no credits left')"))
+        self.assertIn("CalledProcessError: no credits left", out.getvalue())
 
 
 if __name__ == "__main__":
