@@ -5,6 +5,13 @@
     <link>https://noteflowai.github.io/physical-ai-radar/updates/</link>
     <description>New features with verified releases and usage documentation.</description>
     <item>
+      <title>fix: say on the Test chat page why answers may list no sources</title>
+      <link>https://noteflowai.github.io/physical-ai-radar/updates/ai-chat-for-amazon-bedrock/1.74.6/</link>
+      <guid>https://noteflowai.github.io/physical-ai-radar/updates/ai-chat-for-amazon-bedrock/1.74.6/</guid>
+      <description>In 1.74.6 the admin Test chat page shows one source status above the chat, based on the saved settings. It warns if neither site content nor a knowledge base is selected. If one is selected but Show sources is off, it warns that no source list appears. Otherwise it says sources can be listed when a question matches content that has a web page to link to. Each status links to the Answer grounding settings. The change adds no setting and promises no citation.</description>
+      <pubDate>Fri, 01 Jan 2027 14:09:01 +0000</pubDate>
+    </item>
+    <item>
       <title>fix: re-clone Git source caches made before 0.19.3 so they deliver committed line endings</title>
       <link>https://noteflowai.github.io/physical-ai-radar/updates/dsh-skills-anywhere/0.19.4/</link>
       <guid>https://noteflowai.github.io/physical-ai-radar/updates/dsh-skills-anywhere/0.19.4/</guid>
