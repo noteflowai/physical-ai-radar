@@ -56,7 +56,7 @@
 <a href="#p3" class="blip" style="--lane:#fb923c;--delay:1.05s"><circle cx="68.2" cy="81.3" r="11" class="halo"/><circle cx="68.2" cy="81.3" r="5"/><title>TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation</title></a>
 <a href="#p4" class="blip" style="--lane:#8b5cf6;--delay:1.40s"><circle cx="0.0" cy="-77.1" r="11" class="halo"/><circle cx="0.0" cy="-77.1" r="5"/><title>agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT</title></a>
 <a href="#p5" class="blip" style="--lane:#38bdf8;--delay:1.75s"><circle cx="57.7" cy="-48.4" r="11" class="halo"/><circle cx="57.7" cy="-48.4" r="5"/><title>limxdynamics dataset on Hugging Face: tron2-candy (+5 more)</title></a>
-<a href="#p6" class="blip" style="--lane:#22d3ee;--delay:2.10s"><circle cx="-55.5" cy="-46.5" r="11" class="halo"/><circle cx="-55.5" cy="-46.5" r="5"/><title>AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin</title></a>
+<a href="#p6" class="blip" style="--lane:#22d3ee;--delay:2.10s"><circle cx="-55.4" cy="-46.5" r="11" class="halo"/><circle cx="-55.4" cy="-46.5" r="5"/><title>AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin</title></a>
 <a href="#p7" class="blip" style="--lane:#22d3ee;--delay:2.45s"><circle cx="-42.0" cy="-50.1" r="11" class="halo"/><circle cx="-42.0" cy="-50.1" r="5"/><title>BoosterRobotics repository on GitHub: BoosterRobotics</title></a>
 <a href="#p8" class="blip" style="--lane:#f472b6;--delay:2.80s"><circle cx="0.0" cy="57.8" r="11" class="halo"/><circle cx="0.0" cy="57.8" r="5"/><title>Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering</title></a>
 <circle class="core" r="3"/></svg>

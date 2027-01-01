@@ -1,0 +1,66 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2027-01-01",
+  "generated": "2027-01-01 14:15 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-sonnet-5.6",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://arxiv.org/abs/2612.48085": {
+      "zh": "若遥操作数据已不够训练世界动作模型，可把混用公开人类、手持与机器人视频列为备选；但作者自报的 90.0% / 80.0% 真机数字，需回原文核对测试条件后再采信。",
+      "en": "If teleoperation alone cannot feed your world action model, consider mixing in public human, handheld and robot video, but check the conditions behind the self-reported 90.0% / 80.0% real-world figures before relying on them.",
+      "ja": "世界行動モデルの学習が遠隔操作データだけでは足りないなら、公開された人間・ハンドヘルド・ロボット動画の併用が候補になるが、自己報告の実機値 90.0% / 80.0% は原文で試験条件を確かめてから参考にしたい。",
+      "zh_gist": "作者提出 WeaveWAM，将公开人类与机器人数据织入因果世界动作模型。"
+    },
+    "https://arxiv.org/abs/2612.49157": {
+      "zh": "人形机器人移动操作的验收不应只看任务成功率，还要检查动作是否抖动、分块间是否停顿、行走时是否偏离轨迹；本文 82.5% 的平均成功率属作者自报。",
+      "en": "When accepting a humanoid loco-manipulation policy, check jerkiness, pauses between action chunks and trajectory drift during walking as well as task success; the 82.5% mean success here is the authors' own report.",
+      "ja": "ヒューマノイドの移動操作は成功率だけで合否を決めず、動きのぎくしゃく、アクションチャンク間の停止、歩行中の軌道ずれも確認したい。平均成功率 82.5% は著者の自己報告である。",
+      "zh_gist": "作者提出 AnthroVLA，目标是类人的全身智能。"
+    },
+    "https://arxiv.org/abs/2612.47800": {
+      "zh": "评测长程双臂操作时，建议在最终结果之外记录部分完成度：作者称发现了此前被掩盖的 11.9% 至 77.5% 部分完成情况。",
+      "en": "For long-horizon bimanual evaluation, consider logging partial completion alongside end results, since the authors report uncovering 11.9%-77.5% partial progress that had been hidden.",
+      "ja": "長期の両腕操作を評価するなら、最終結果に加えて部分達成度も記録したい。著者は、隠れていた 11.9%～77.5% の部分達成が明らかになったと報告している。",
+      "zh_gist": "作者发布 TOWER，一个接触丰富的长程双臂操作基准。"
+    },
+    "https://huggingface.co/agibot-world/egocraft-4b-robocasa365-sft": {
+      "zh": "做 RoboCasa 相关 VLA 实验的团队可把它列入待查权重；页面目前只给出标签，性能、训练细节和适用本体需自行核实后再排期。",
+      "en": "Teams running VLA experiments around RoboCasa can shortlist this repository to inspect, but the page shows only tags, so verify performance, training details and embodiment fit before planning around it.",
+      "ja": "RoboCasa 関連の VLA 実験では確認候補に入るが、ページにあるのはタグ情報が中心のため、性能・学習内容・対応機体を確かめてから計画に組み込みたい。",
+      "zh_gist": "agibot-world 在 Hugging Face 建立 EgoCraft-4B 模型仓库。"
+    },
+    "https://huggingface.co/datasets/limxdynamics/tron2-candy": {
+      "zh": "若要验证按颜色指令递物的数据流程，可用这批 TRON 2 真机遥操作示范试跑；任务单一，迁移到其他机体或任务前应先做小规模检验。",
+      "en": "This real-robot teleoperation set is a candidate for trying out a color-conditioned handover pipeline; tron2-candy covers a narrow task, so test transfer on a small scale before reusing it elsewhere.",
+      "ja": "色指定の受け渡しを扱うデータパイプラインの試行には使える候補だが、tron2-candy は対象タスクが狭いため、他の機体や作業への流用は小規模検証を先に行いたい。",
+      "zh_gist": "limxdynamics 发布 TRON 2 递糖果遥操作数据集，共 5,156 条。"
+    },
+    "https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde": {
+      "zh": "这是跨年庆典活动的官方预告，可见内容没有可靠性、价格或交付数据，不宜据此调整选型或采购判断。",
+      "en": "Treat this as an announcement of a holiday event: the visible text gives no reliability, price or delivery data that should move a platform or procurement decision.",
+      "ja": "年越しイベントの公式告知として扱うのが妥当で、掲載部分には信頼性・価格・納入のデータがなく、機種選定や調達の判断材料にはしにくい。",
+      "zh_gist": "AGIBOT 与长隆宣布在横琴举办机器人主题跨年庆典。"
+    },
+    "https://github.com/boosterrobotics/boosterrobotics": {
+      "zh": "评估 Booster 人形机器人的团队可从该仓库入手查看 SDK、T2 操作与运动训练资料；代码完整度和许可需进库确认。",
+      "en": "Teams evaluating Booster humanoids can start here for SDK, T2 manipulation and motion-training material, then confirm inside the repository how complete the code is and what license applies.",
+      "ja": "Booster のヒューマノイドを検討するなら SDK、T2 の操作、動作学習を調べる入口になる。コードの充実度とライセンスはリポジトリ内で確認したい。",
+      "zh_gist": "BoosterRobotics 在 GitHub 新建仓库，介绍其人形机器人。"
+    },
+    "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547": {
+      "zh": "自主平台的实时性验证应覆盖物理执行端：除软件控制回路外，还要在高海拔、长时间运行等条件下确认供油执行跟得上；此为媒体观点，需另行核实。",
+      "en": "Extend real-time validation past the software loop to the physical actuator, checking that fuel delivery still follows at altitude and after long running; this is a trade-press argument to verify independently.",
+      "ja": "自律プラットフォームのリアルタイム検証はソフトの制御ループで終わらせず、高地や長時間稼働でも燃料供給が追従するかまで確認したい。業界メディアの主張なので別途裏付けが必要だ。",
+      "zh_gist": "媒体撰文称模拟式燃油计量对自主载具仍然重要。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-sonnet-5.6",
+    "verdict": "APPROVE"
+  }
+}
