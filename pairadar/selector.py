@@ -48,7 +48,9 @@ def rank(items: list[Item], day: str, limit: int, lanes: list[str], published: s
         if len(chosen) < limit:
             raise ValueError("too few known candidates")
     except (subprocess.SubprocessError, OSError, ValueError, KeyError, TypeError) as error:
-        print(f"[selector] keeping the keyword order: {type(error).__name__}")
+        # The selector's own last words say why; without them a failed morning cannot be explained.
+        said = " ".join(str(getattr(error, "stderr", "") or error).split())[-600:]
+        print(f"[selector] keeping the keyword order: {type(error).__name__}: {said}")
         return items, "rules"
     taken = {id(item) for item in chosen}
     return chosen + [item for item in items if id(item) not in taken], "model"
