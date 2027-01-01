@@ -79,14 +79,14 @@ Python 標準ライブラリのみ、図は手書き SVG。`python3 -m pairadar 
 
 <details><summary><b>重要な理由</b> · 01–08</summary>
 
-1. **WeaveWAM** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-2. **AnthroVLA** — 査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。
-3. **TOWER** — 査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。
-4. **agibot-world model on Hugging Face** — 当事者による一次発表。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。
-5. **limxdynamics dataset on Hugging Face** — 当事者による一次発表。本文に定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。
-6. **AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Dro…** — 当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
-7. **BoosterRobotics repository on GitHub** — 当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。
-8. **Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering** — 二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。
+1. **WeaveWAM** — `AI 下書き` 世界行動モデルの学習が遠隔操作データだけでは足りないなら、公開された人間・ハンドヘルド・ロボット動画の併用が候補になるが、自己報告の実機値 90.0% / 80.0% は原文で試験条件を確かめてから参考にしたい。
+2. **AnthroVLA** — `AI 下書き` ヒューマノイドの移動操作は成功率だけで合否を決めず、動きのぎくしゃく、アクションチャンク間の停止、歩行中の軌道ずれも確認したい。平均成功率 82.5% は著者の自己報告である。
+3. **TOWER** — `AI 下書き` 長期の両腕操作を評価するなら、最終結果に加えて部分達成度も記録したい。著者は、隠れていた 11.9%～77.5% の部分達成が明らかになったと報告している。
+4. **agibot-world model on Hugging Face** — `AI 下書き` RoboCasa 関連の VLA 実験では確認候補に入るが、ページにあるのはタグ情報が中心のため、性能・学習内容・対応機体を確かめてから計画に組み込みたい。
+5. **limxdynamics dataset on Hugging Face** — `AI 下書き` 色指定の受け渡しを扱うデータパイプラインの試行には使える候補だが、tron2-candy は対象タスクが狭いため、他の機体や作業への流用は小規模検証を先に行いたい。
+6. **AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Dro…** — `AI 下書き` 年越しイベントの公式告知として扱うのが妥当で、掲載部分には信頼性・価格・納入のデータがなく、機種選定や調達の判断材料にはしにくい。
+7. **BoosterRobotics repository on GitHub** — `AI 下書き` Booster のヒューマノイドを検討するなら SDK、T2 の操作、動作学習を調べる入口になる。コードの充実度とライセンスはリポジトリ内で確認したい。
+8. **Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering** — `AI 下書き` 自律プラットフォームのリアルタイム検証はソフトの制御ループで終わらせず、高地や長時間稼働でも燃料供給が追従するかまで確認したい。業界メディアの主張なので別途裏付けが必要だ。
 
 </details>
 

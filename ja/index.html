@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.48085" rel="noopener" target="_blank">WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model</a></h3>
 <p class="figure"><strong>96.37%</strong><span class="context">“WeaveWAM reaches 96.37% on RoboTwin 2.0”</span></p><p class="chips"><span class="chip">28.53% <span class="chip-context">“28.53% bare (31.48% with”</span></span><span class="chip">31.48% <span class="chip-context">“28.53% bare ( 31.48% with low-touch harnesses)”</span></span><span class="chip">90.0% <span class="chip-context">“and 90.0% / 80.0% real-world”</span></span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 世界行動モデルの学習が遠隔操作データだけでは足りないなら、公開された人間・ハンドヘルド・ロボット動画の併用が候補になるが、自己報告の実機値 90.0% / 80.0% は原文で試験条件を確かめてから参考にしたい。</p>
 <p class="excerpt">Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>コードまたは重み公開</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.49157" rel="noopener" target="_blank">AnthroVLA: Towards Human-Like Whole-Body Intelligence</a></h3>
 <p class="figure"><strong>50,000 hours</strong><span class="context">“is pretrained on about 50,000 hours of egocentric human”</span></p><p class="chips"><span class="chip">4,000 hours <span class="chip-context">“trained once on over 4,000 hours of human motion”</span></span><span class="chip">82.5% <span class="chip-context">“mean success rate of 82.5% and chains all”</span></span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果、閉ループ評価の結果、定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> ヒューマノイドの移動操作は成功率だけで合否を決めず、動きのぎくしゃく、アクションチャンク間の停止、歩行中の軌道ずれも確認したい。平均成功率 82.5% は著者の自己報告である。</p>
 <p class="excerpt">Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li><li>実機実験あり</li><li>遅延・制御周期の数値あり</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.47800" rel="noopener" target="_blank">TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation</a></h3>
 <p class="figure"><strong>11.9%</strong><span class="context">“substantial partial completion ( 11.9% -77.5%) hidden by”</span></p><p class="chips"><span class="chip">77.5% <span class="chip-context">“uncover substantial partial completion (11.9%-77.5% ) hidden by”</span></span></p>
-<p class="why">査読前のプレプリント。本文に実機での結果の記載なし。シミュレーション結果が実機性能をどこまで予測できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 長期の両腕操作を評価するなら、最終結果に加えて部分達成度も記録したい。著者は、隠れていた 11.9%～77.5% の部分達成が明らかになったと報告している。</p>
 <p class="excerpt">Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly…</p>
 <ul class="signals"><li>定量結果あり</li><li>閉ループ成功率あり</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT" rel="noopener" target="_blank">agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。新しいタスクや機体に必要なデータが減るかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> RoboCasa 関連の VLA 実験では確認候補に入るが、ページにあるのはタグ情報が中心のため、性能・学習内容・対応機体を確かめてから計画に組み込みたい。</p>
 <p class="excerpt">Model repository created by agibot-world on 2026-12-31. Tags: safetensors, egocraft, robocasa, vision-language-action, robot-learning, flow-matching, robotics.</p>
 <footer>
 <span class="source">Hugging Face official models · 2026-12-31</span>
@@ -161,7 +161,7 @@
 </header>
 <h3><a href="https://huggingface.co/datasets/limxdynamics/tron2-candy" rel="noopener" target="_blank">limxdynamics dataset on Hugging Face: tron2-candy (+5 more)</a></h3>
 <p class="figure"><strong>5,156 episodes</strong></p><p class="chips"><span class="chip">19.3 hours <span class="chip-context">“340 frames ( 19.3 hours ) at 30”</span></span><span class="chip">30 fps <span class="chip-context">“frames (19.3 hours) at 30 fps”</span></span></p>
-<p class="why">当事者による一次発表。本文に定量データあり。著者自身の機体以外でもデータを再利用できるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 色指定の受け渡しを扱うデータパイプラインの試行には使える候補だが、tron2-candy は対象タスクが狭いため、他の機体や作業への流用は小規模検証を先に行いたい。</p>
 <p class="excerpt">Robotics dataset repository created by limxdynamics on 2026-12-02. The authors describe it: Teleoperated demonstrations of a real LimX TRON 2 handing out candy of a requested color (white, green or yellow): 5,156 episodes, 2,079,340…</p>
 <ul class="signals"><li>定量結果あり</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde" rel="noopener" target="_blank">AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 年越しイベントの公式告知として扱うのが妥当で、掲載部分には信頼性・価格・納入のデータがなく、機種選定や調達の判断材料にはしにくい。</p>
 <p class="excerpt">【HENGQIN, China, December 31, 2026】 AGIBOT and Chimelong Group will kick off tonight’s New Year’s Eve celebrations at Chimelong Ocean Kingdom with “AGIBOT…</p>
 <footer>
 <span class="source">AgiBot News · 2026-12-31</span>
@@ -190,7 +190,7 @@
 <span class="ev ev-O" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">O · 公式一次</span>
 </header>
 <h3><a href="https://github.com/BoosterRobotics/BoosterRobotics" rel="noopener" target="_blank">BoosterRobotics repository on GitHub: BoosterRobotics</a></h3>
-<p class="why">当事者による一次発表。本文に定量データの記載なし。価格、供給状況、量産出荷の主体に注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> Booster のヒューマノイドを検討するなら SDK、T2 の操作、動作学習を調べる入口になる。コードの充実度とライセンスはリポジトリ内で確認したい。</p>
 <p class="excerpt">Repository created by BoosterRobotics on 2026-12-30. The authors describe it: Explore Booster humanoid robots through 3v3 soccer, T2 manipulation, robot SDKs and motion training.</p>
 <footer>
 <span class="source">GitHub official accounts · 2026-12-30</span>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="根拠タグ：O = 一次情報 · R = 論文/プレプリント · M = メディア/二次情報">M · 報道</span>
 </header>
 <h3><a href="https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/" rel="noopener" target="_blank">Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering</a></h3>
-<p class="why">二次報道のため、引用前に一次情報の確認を推奨。本文に定量データの記載なし。目標ハードウェアと実際の制御周期で高速化が保たれるかに注目。</p>
+<p class="why"><span class="draft">AI 下書き</span> 自律プラットフォームのリアルタイム検証はソフトの制御ループで終わらせず、高地や長時間稼働でも燃料供給が追従するかまで確認したい。業界メディアの主張なので別途裏付けが必要だ。</p>
 <p class="excerpt">Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of…</p>
 <footer>
 <span class="source">Robotics &amp; Automation News · 2026-12-30</span>

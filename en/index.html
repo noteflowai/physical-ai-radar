@@ -99,7 +99,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.48085" rel="noopener" target="_blank">WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model</a></h3>
 <p class="figure"><strong>96.37%</strong><span class="context">“WeaveWAM reaches 96.37% on RoboTwin 2.0”</span></p><p class="chips"><span class="chip">28.53% <span class="chip-context">“28.53% bare (31.48% with”</span></span><span class="chip">31.48% <span class="chip-context">“28.53% bare ( 31.48% with low-touch harnesses)”</span></span><span class="chip">90.0% <span class="chip-context">“and 90.0% / 80.0% real-world”</span></span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> If teleoperation alone cannot feed your world action model, consider mixing in public human, handheld and robot video, but check the conditions behind the self-reported 90.0% / 80.0% real-world figures before relying on them.</p>
 <p class="excerpt">Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>open code or weights</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -115,7 +115,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.49157" rel="noopener" target="_blank">AnthroVLA: Towards Human-Like Whole-Body Intelligence</a></h3>
 <p class="figure"><strong>50,000 hours</strong><span class="context">“is pretrained on about 50,000 hours of egocentric human”</span></p><p class="chips"><span class="chip">4,000 hours <span class="chip-context">“trained once on over 4,000 hours of human motion”</span></span><span class="chip">82.5% <span class="chip-context">“mean success rate of 82.5% and chains all”</span></span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives real-robot results, closed-loop results and figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> When accepting a humanoid loco-manipulation policy, check jerkiness, pauses between action chunks and trajectory drift during walking as well as task success; the 82.5% mean success here is the authors&#x27; own report.</p>
 <p class="excerpt">Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li><li>real-robot experiments</li><li>latency or control-rate numbers</li></ul>
 <footer>
@@ -131,7 +131,7 @@
 </header>
 <h3><a href="https://arxiv.org/abs/2612.47800" rel="noopener" target="_blank">TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation</a></h3>
 <p class="figure"><strong>11.9%</strong><span class="context">“substantial partial completion ( 11.9% -77.5%) hidden by”</span></p><p class="chips"><span class="chip">77.5% <span class="chip-context">“uncover substantial partial completion (11.9%-77.5% ) hidden by”</span></span></p>
-<p class="why">Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch how well the simulated result predicts real-robot performance.</p>
+<p class="why"><span class="draft">AI draft</span> For long-horizon bimanual evaluation, consider logging partial completion alongside end results, since the authors report uncovering 11.9%-77.5% partial progress that had been hidden.</p>
 <p class="excerpt">Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly…</p>
 <ul class="signals"><li>quantitative results</li><li>closed-loop success reported</li></ul>
 <footer>
@@ -146,7 +146,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT" rel="noopener" target="_blank">agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.</p>
+<p class="why"><span class="draft">AI draft</span> Teams running VLA experiments around RoboCasa can shortlist this repository to inspect, but the page shows only tags, so verify performance, training details and embodiment fit before planning around it.</p>
 <p class="excerpt">Model repository created by agibot-world on 2026-12-31. Tags: safetensors, egocraft, robocasa, vision-language-action, robot-learning, flow-matching, robotics.</p>
 <footer>
 <span class="source">Hugging Face official models · 2026-12-31</span>
@@ -161,7 +161,7 @@
 </header>
 <h3><a href="https://huggingface.co/datasets/limxdynamics/tron2-candy" rel="noopener" target="_blank">limxdynamics dataset on Hugging Face: tron2-candy (+5 more)</a></h3>
 <p class="figure"><strong>5,156 episodes</strong></p><p class="chips"><span class="chip">19.3 hours <span class="chip-context">“340 frames ( 19.3 hours ) at 30”</span></span><span class="chip">30 fps <span class="chip-context">“frames (19.3 hours) at 30 fps”</span></span></p>
-<p class="why">First-party release; the text gives figures. Watch whether the data is reusable beyond the authors&#x27; own robot.</p>
+<p class="why"><span class="draft">AI draft</span> This real-robot teleoperation set is a candidate for trying out a color-conditioned handover pipeline; tron2-candy covers a narrow task, so test transfer on a small scale before reusing it elsewhere.</p>
 <p class="excerpt">Robotics dataset repository created by limxdynamics on 2026-12-02. The authors describe it: Teleoperated demonstrations of a real LimX TRON 2 handing out candy of a requested color (white, green or yellow): 5,156 episodes, 2,079,340…</p>
 <ul class="signals"><li>quantitative results</li></ul>
 <footer>
@@ -176,7 +176,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde" rel="noopener" target="_blank">AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Treat this as an announcement of a holiday event: the visible text gives no reliability, price or delivery data that should move a platform or procurement decision.</p>
 <p class="excerpt">【HENGQIN, China, December 31, 2026】 AGIBOT and Chimelong Group will kick off tonight’s New Year’s Eve celebrations at Chimelong Ocean Kingdom with “AGIBOT…</p>
 <footer>
 <span class="source">AgiBot News · 2026-12-31</span>
@@ -190,7 +190,7 @@
 <span class="ev ev-O" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">O · Official</span>
 </header>
 <h3><a href="https://github.com/BoosterRobotics/BoosterRobotics" rel="noopener" target="_blank">BoosterRobotics repository on GitHub: BoosterRobotics</a></h3>
-<p class="why">First-party release; the text gives no figures. Watch price, availability and who is shipping it in volume.</p>
+<p class="why"><span class="draft">AI draft</span> Teams evaluating Booster humanoids can start here for SDK, T2 manipulation and motion-training material, then confirm inside the repository how complete the code is and what license applies.</p>
 <p class="excerpt">Repository created by BoosterRobotics on 2026-12-30. The authors describe it: Explore Booster humanoid robots through 3v3 soccer, T2 manipulation, robot SDKs and motion training.</p>
 <footer>
 <span class="source">GitHub official accounts · 2026-12-30</span>
@@ -204,7 +204,7 @@
 <span class="ev ev-M" title="Evidence tags: O = first-party official · R = paper/preprint · M = media/secondary">M · Media</span>
 </header>
 <h3><a href="https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/" rel="noopener" target="_blank">Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering</a></h3>
-<p class="why">Secondary report, so check the primary source before citing; the text gives no figures. Watch whether the speed-up holds on the target hardware at control rate.</p>
+<p class="why"><span class="draft">AI draft</span> Extend real-time validation past the software loop to the physical actuator, checking that fuel delivery still follows at altitude and after long running; this is a trade-press argument to verify independently.</p>
 <p class="excerpt">Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of…</p>
 <footer>
 <span class="source">Robotics &amp; Automation News · 2026-12-30</span>
