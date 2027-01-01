@@ -27,6 +27,7 @@ Subscribe · 订阅 · 購読: Atom [en](feed.xml) · [zh](feed.zh.xml) · [ja](
 
 | Date | Items | Lanes touched | ZH | EN | JA |
 | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 | 8 | 6 | [zh](daily/2027-01-02.zh.md) | [en](daily/2027-01-02.en.md) | [ja](daily/2027-01-02.ja.md) |
 | 2027-01-01 | 8 | 5 | [zh](daily/2027-01-01.zh.md) | [en](daily/2027-01-01.en.md) | [ja](daily/2027-01-01.ja.md) |
 | 2026-12-31 | 8 | 6 | [zh](daily/2026-12-31.zh.md) | [en](daily/2026-12-31.en.md) | [ja](daily/2026-12-31.ja.md) |
 | 2026-12-30 | 8 | 6 | [zh](daily/2026-12-30.zh.md) | [en](daily/2026-12-30.en.md) | [ja](daily/2026-12-30.ja.md) |

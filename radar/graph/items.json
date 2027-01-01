@@ -1,6 +1,6 @@
 {
   "schema": "radar-graph-1",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "first_run": "2026-09-19",
   "backfill": {
     "source": "radar/daily/<day>.en.md, section Today's picks",
@@ -13500,6 +13500,132 @@
       "signals": [],
       "numbers": [],
       "excerpt": "Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of…"
+    },
+    {
+      "id": "github-accounts:5bcf1fa838ce",
+      "date": "2027-01-02",
+      "published": "2026-12-28",
+      "lane": "foundation",
+      "evidence": "O",
+      "source_id": "github-accounts",
+      "publisher": "GitHub official accounts",
+      "title": "XiaomiRobotics repository on GitHub: Xiaomi-Robotics-2",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Repository created by XiaomiRobotics on 2026-12-28. The authors describe it: A Generalist Robot Foundation Model for the Real World"
+    },
+    {
+      "id": "github-genesis:0b0acfc63a88",
+      "date": "2027-01-02",
+      "published": "2027-01-01",
+      "lane": "simeval",
+      "evidence": "O",
+      "source_id": "github-genesis",
+      "publisher": "Genesis releases (GitHub)",
+      "title": "Genesis v1.8.0",
+      "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0",
+      "signals": [],
+      "numbers": [],
+      "excerpt": ""
+    },
+    {
+      "id": "arxiv:2612.50598",
+      "date": "2027-01-02",
+      "published": "2026-12-31",
+      "lane": "edge",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.50598",
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "url": "https://arxiv.org/abs/2612.50598",
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "numbers": [
+        "52.8 ms",
+        "24.0 ms",
+        "2.9x",
+        "2.5x"
+      ],
+      "excerpt": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference."
+    },
+    {
+      "id": "github-accounts:4c97b6f1b684",
+      "date": "2027-01-02",
+      "published": "2026-12-25",
+      "lane": "data",
+      "evidence": "O",
+      "source_id": "github-accounts",
+      "publisher": "GitHub official accounts",
+      "title": "Open-X-Humanoid repository on GitHub: ArtModeling",
+      "url": "https://github.com/Open-X-Humanoid/ArtModeling",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Repository created by Open-X-Humanoid on 2026-12-25. The authors describe it: An Instance-Matched Dataset and Benchmark for Articulated-Object Perception and Dynamics"
+    },
+    {
+      "id": "arxiv:2612.49114",
+      "date": "2027-01-02",
+      "published": "2026-12-30",
+      "lane": "training",
+      "evidence": "R",
+      "source_id": "arxiv",
+      "publisher": "arXiv 2612.49114",
+      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.49114",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU."
+    },
+    {
+      "id": "hf-models:2009dc344d55",
+      "date": "2027-01-02",
+      "published": "2026-12-28",
+      "lane": "foundation",
+      "evidence": "O",
+      "source_id": "hf-models",
+      "publisher": "Hugging Face official models",
+      "title": "X-Humanoid model on Hugging Face: Pelican-Unify-2.0-Base (+1 more)",
+      "url": "https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base",
+      "signals": [],
+      "numbers": [],
+      "excerpt": "Model repository created by X-Humanoid on 2026-12-28. Tags: safetensors, video-generation, image-to-video, embodied-ai, robotics, world-model."
+    },
+    {
+      "id": "techcrunch-robotics:5090f6b18d17",
+      "date": "2027-01-02",
+      "published": "2027-01-01",
+      "lane": "systems",
+      "evidence": "M",
+      "source_id": "techcrunch-robotics",
+      "publisher": "TechCrunch (Robotics)",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "signals": [
+        "industry_event"
+      ],
+      "numbers": [],
+      "excerpt": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
+    },
+    {
+      "id": "qbitai:afc811269d6a",
+      "date": "2027-01-02",
+      "published": "2026-12-31",
+      "lane": "systems",
+      "evidence": "M",
+      "source_id": "qbitai",
+      "publisher": "量子位 QbitAI",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "signals": [
+        "industry_event",
+        "press_release"
+      ],
+      "numbers": [],
+      "excerpt": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资"
     }
   ]
 }

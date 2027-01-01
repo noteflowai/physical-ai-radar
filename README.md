@@ -62,37 +62,37 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 > **订阅：** [Atom（中文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml) · [JSON Feed（英文）](https://noteflowai.github.io/physical-ai-radar/radar/feed.json)，粘贴到任意 RSS 阅读器，每条都带主线、证据等级和关键数字。
 
 <!-- RADAR:START -->
-### 今日雷达 · 2027-01-01
+### 今日雷达 · 2027-01-02
 
-`生成时间: 2026-12-31 23:40 UTC` ｜ `统计窗口: 论文 2026-12-25 → 2027-01-01 · 博客与报道 2026-12-02 → 2027-01-01 · 30 天内不重复 (UTC)`
+`生成时间: 2027-01-01 23:40 UTC` ｜ `统计窗口: 论文 2026-12-26 → 2027-01-02 · 博客与报道 2026-12-03 → 2027-01-02 · 30 天内不重复 (UTC)`
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085)**<br>`AI 起草` 作者提出 WeaveWAM，将公开人类与机器人数据织入因果世界动作模型。<br>`96.37%`&nbsp; `28.53%`&nbsp; `31.48%`<br><sub>仿真与评测 · arXiv 2612.48085 · 2026‑12‑30</sub> |
-| 02<br>🔵&nbsp;`R` | **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)**<br>`AI 起草` 作者提出 AnthroVLA，目标是类人的全身智能。<br>`50,000 hours`&nbsp; `4,000 hours`&nbsp; `82.5%`<br><sub>数据引擎 · arXiv 2612.49157 · 2026‑12‑30</sub> |
-| 03<br>🔵&nbsp;`R` | **[TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800)**<br>`AI 起草` 作者发布 TOWER，一个接触丰富的长程双臂操作基准。<br>`11.9%`&nbsp; `77.5%`<br><sub>仿真与评测 · arXiv 2612.47800 · 2026‑12‑30</sub> |
-| 04<br>🟢&nbsp;`O` | **[agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT](https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT)**<br>`AI 起草` agibot-world 在 Hugging Face 建立 EgoCraft-4B 模型仓库。<br><sub>基座模型 · Hugging Face official models · 2026‑12‑31</sub> |
-| 05<br>🟢&nbsp;`O` | **[limxdynamics dataset on Hugging Face: tron2-candy (+5 more)](https://huggingface.co/datasets/limxdynamics/tron2-candy)**<br>`AI 起草` limxdynamics 发布 TRON 2 递糖果遥操作数据集，共 5,156 条。<br>`5,156 episodes`&nbsp; `19.3 hours`&nbsp; `30 fps`<br><sub>数据引擎 · Hugging Face official datasets · 2026‑12‑02</sub> |
-| 06<br>🟢&nbsp;`O` | **[AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin](https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde)**<br>`AI 起草` AGIBOT 与长隆宣布在横琴举办机器人主题跨年庆典。<br><sub>本体与供应链 · AgiBot News · 2026‑12‑31</sub> |
-| 07<br>🟢&nbsp;`O` | **[BoosterRobotics repository on GitHub: BoosterRobotics](https://github.com/BoosterRobotics/BoosterRobotics)**<br>`AI 起草` BoosterRobotics 在 GitHub 新建仓库，介绍其人形机器人。<br><sub>本体与供应链 · GitHub official accounts · 2026‑12‑30</sub> |
-| 08<br>🟡&nbsp;`M` | **[Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering](https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/)**<br>`AI 起草` 媒体撰文称模拟式燃油计量对自主载具仍然重要。<br><sub>边缘与实时性 · Robotics & Automation News · 2026‑12‑30</sub> |
+| 01<br>🟢&nbsp;`O` | **[XiaomiRobotics repository on GitHub: Xiaomi-Robotics-2](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)**<br><sub>基座模型 · GitHub official accounts · 2026‑12‑28</sub> |
+| 02<br>🟢&nbsp;`O` | **[Genesis v1.8.0](https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0)**<br><sub>仿真与评测 · Genesis releases (GitHub) · 2027‑01‑01</sub> |
+| 03<br>🔵&nbsp;`R` | **[Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes](https://arxiv.org/abs/2612.50598)**<br>`52.8 ms`&nbsp; `24.0 ms`&nbsp; `2.9x`<br><sub>边缘与实时性 · arXiv 2612.50598 · 2026‑12‑31</sub> |
+| 04<br>🟢&nbsp;`O` | **[Open-X-Humanoid repository on GitHub: ArtModeling](https://github.com/Open-X-Humanoid/ArtModeling)**<br><sub>数据引擎 · GitHub official accounts · 2026‑12‑25</sub> |
+| 05<br>🔵&nbsp;`R` | **[QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114)**<br><sub>训练与自我改进 · arXiv 2612.49114 · 2026‑12‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[X-Humanoid model on Hugging Face: Pelican-Unify-2.0-Base (+1 more)](https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base)**<br><sub>基座模型 · Hugging Face official models · 2026‑12‑28</sub> |
+| 07<br>🟡&nbsp;`M` | **[SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)**<br><sub>系统与编排 · TechCrunch (Robotics) · 2027‑01‑01</sub> |
+| 08<br>🟡&nbsp;`M` | **[Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」](https://www.qbitai.com/2026/12/520317.html)**<br><sub>系统与编排 · 量子位 QbitAI · 2026‑12‑31</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **WeaveWAM** — `AI 起草` 若遥操作数据已不够训练世界动作模型，可把混用公开人类、手持与机器人视频列为备选；但作者自报的 90.0% / 80.0% 真机数字，需回原文核对测试条件后再采信。
-2. **AnthroVLA** — `AI 起草` 人形机器人移动操作的验收不应只看任务成功率，还要检查动作是否抖动、分块间是否停顿、行走时是否偏离轨迹；本文 82.5% 的平均成功率属作者自报。
-3. **TOWER** — `AI 起草` 评测长程双臂操作时，建议在最终结果之外记录部分完成度：作者称发现了此前被掩盖的 11.9% 至 77.5% 部分完成情况。
-4. **agibot-world model on Hugging Face** — `AI 起草` 做 RoboCasa 相关 VLA 实验的团队可把它列入待查权重；页面目前只给出标签，性能、训练细节和适用本体需自行核实后再排期。
-5. **limxdynamics dataset on Hugging Face** — `AI 起草` 若要验证按颜色指令递物的数据流程，可用这批 TRON 2 真机遥操作示范试跑；任务单一，迁移到其他机体或任务前应先做小规模检验。
-6. **AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Dro…** — `AI 起草` 这是跨年庆典活动的官方预告，可见内容没有可靠性、价格或交付数据，不宜据此调整选型或采购判断。
-7. **BoosterRobotics repository on GitHub** — `AI 起草` 评估 Booster 人形机器人的团队可从该仓库入手查看 SDK、T2 操作与运动训练资料；代码完整度和许可需进库确认。
-8. **Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering** — `AI 起草` 自主平台的实时性验证应覆盖物理执行端：除软件控制回路外，还要在高海拔、长时间运行等条件下确认供油执行跟得上；此为媒体观点，需另行核实。
+1. **XiaomiRobotics repository on GitHub** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+2. **Genesis v1.8.0** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
+3. **Serving π0.5 on One Intel Arc Pro B70** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
+4. **Open-X-Humanoid repository on GitHub** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
+5. **QMimic** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
+6. **X-Humanoid model on Hugging Face** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
+7. **SPACs are back, and robot makers are lining up to use them** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
+8. **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
 
 </details>
 
-**[今日雷达 ›](radar/daily/2027-01-01.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
+**[今日雷达 ›](radar/daily/2027-01-02.zh.md)** · [每周汇总 ›](radar/weekly/2026-W53.zh.md) · [历史归档 ›](radar/INDEX.md)
 
 <img src="assets/cadence.zh.svg" width="100%" alt="每日节奏（每轮清出的条目）">
 <img src="assets/evidence-mix.zh.svg" width="100%" alt="来源构成">

@@ -60,37 +60,37 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 > **Subscribe:** [Atom](https://noteflowai.github.io/physical-ai-radar/radar/feed.xml) · [JSON Feed](https://noteflowai.github.io/physical-ai-radar/radar/feed.json). Paste a feed URL into any reader; each entry carries its lane, evidence tag and key numbers.
 
 <!-- RADAR:START -->
-### Today's radar · 2027-01-01
+### Today's radar · 2027-01-02
 
-`Generated: 2026-12-31 23:40 UTC` ｜ `Window: papers 2026-12-25 → 2027-01-01 · posts 2026-12-02 → 2027-01-01 · no repeats within 30 days (UTC)`
+`Generated: 2027-01-01 23:40 UTC` ｜ `Window: papers 2026-12-26 → 2027-01-02 · posts 2026-12-03 → 2027-01-02 · no repeats within 30 days (UTC)`
 
 | # | Item · Key numbers |
 | :-: | --- |
-| 01<br>🔵&nbsp;`R` | **[WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085)**<br>`96.37%`&nbsp; `28.53%`&nbsp; `31.48%`<br><sub>Simulation & evaluation · arXiv 2612.48085 · 2026‑12‑30</sub> |
-| 02<br>🔵&nbsp;`R` | **[AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)**<br>`50,000 hours`&nbsp; `4,000 hours`&nbsp; `82.5%`<br><sub>Data engine · arXiv 2612.49157 · 2026‑12‑30</sub> |
-| 03<br>🔵&nbsp;`R` | **[TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation](https://arxiv.org/abs/2612.47800)**<br>`11.9%`&nbsp; `77.5%`<br><sub>Simulation & evaluation · arXiv 2612.47800 · 2026‑12‑30</sub> |
-| 04<br>🟢&nbsp;`O` | **[agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT](https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT)**<br><sub>Foundation models · Hugging Face official models · 2026‑12‑31</sub> |
-| 05<br>🟢&nbsp;`O` | **[limxdynamics dataset on Hugging Face: tron2-candy (+5 more)](https://huggingface.co/datasets/limxdynamics/tron2-candy)**<br>`5,156 episodes`&nbsp; `19.3 hours`&nbsp; `30 fps`<br><sub>Data engine · Hugging Face official datasets · 2026‑12‑02</sub> |
-| 06<br>🟢&nbsp;`O` | **[AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin](https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde)**<br><sub>Embodiment & supply chain · AgiBot News · 2026‑12‑31</sub> |
-| 07<br>🟢&nbsp;`O` | **[BoosterRobotics repository on GitHub: BoosterRobotics](https://github.com/BoosterRobotics/BoosterRobotics)**<br><sub>Embodiment & supply chain · GitHub official accounts · 2026‑12‑30</sub> |
-| 08<br>🟡&nbsp;`M` | **[Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering](https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/)**<br><sub>Edge & real-time · Robotics & Automation News · 2026‑12‑30</sub> |
+| 01<br>🟢&nbsp;`O` | **[XiaomiRobotics repository on GitHub: Xiaomi-Robotics-2](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)**<br><sub>Foundation models · GitHub official accounts · 2026‑12‑28</sub> |
+| 02<br>🟢&nbsp;`O` | **[Genesis v1.8.0](https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0)**<br><sub>Simulation & evaluation · Genesis releases (GitHub) · 2027‑01‑01</sub> |
+| 03<br>🔵&nbsp;`R` | **[Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes](https://arxiv.org/abs/2612.50598)**<br>`52.8 ms`&nbsp; `24.0 ms`&nbsp; `2.9x`<br><sub>Edge & real-time · arXiv 2612.50598 · 2026‑12‑31</sub> |
+| 04<br>🟢&nbsp;`O` | **[Open-X-Humanoid repository on GitHub: ArtModeling](https://github.com/Open-X-Humanoid/ArtModeling)**<br><sub>Data engine · GitHub official accounts · 2026‑12‑25</sub> |
+| 05<br>🔵&nbsp;`R` | **[QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114)**<br><sub>Training & self-improvement · arXiv 2612.49114 · 2026‑12‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[X-Humanoid model on Hugging Face: Pelican-Unify-2.0-Base (+1 more)](https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base)**<br><sub>Foundation models · Hugging Face official models · 2026‑12‑28</sub> |
+| 07<br>🟡&nbsp;`M` | **[SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)**<br><sub>Systems & orchestration · TechCrunch (Robotics) · 2027‑01‑01</sub> |
+| 08<br>🟡&nbsp;`M` | **[Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」](https://www.qbitai.com/2026/12/520317.html)**<br><sub>Systems & orchestration · 量子位 QbitAI · 2026‑12‑31</sub> |
 
 🟢 `O` Official · 🔵 `R` Paper · 🟡 `M` Media
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **WeaveWAM** — `AI draft` If teleoperation alone cannot feed your world action model, consider mixing in public human, handheld and robot video, but check the conditions behind the self-reported 90.0% / 80.0% real-world figures before relying on them.
-2. **AnthroVLA** — `AI draft` When accepting a humanoid loco-manipulation policy, check jerkiness, pauses between action chunks and trajectory drift during walking as well as task success; the 82.5% mean success here is the authors' own report.
-3. **TOWER** — `AI draft` For long-horizon bimanual evaluation, consider logging partial completion alongside end results, since the authors report uncovering 11.9%-77.5% partial progress that had been hidden.
-4. **agibot-world model on Hugging Face** — `AI draft` Teams running VLA experiments around RoboCasa can shortlist this repository to inspect, but the page shows only tags, so verify performance, training details and embodiment fit before planning around it.
-5. **limxdynamics dataset on Hugging Face** — `AI draft` This real-robot teleoperation set is a candidate for trying out a color-conditioned handover pipeline; tron2-candy covers a narrow task, so test transfer on a small scale before reusing it elsewhere.
-6. **AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Dro…** — `AI draft` Treat this as an announcement of a holiday event: the visible text gives no reliability, price or delivery data that should move a platform or procurement decision.
-7. **BoosterRobotics repository on GitHub** — `AI draft` Teams evaluating Booster humanoids can start here for SDK, T2 manipulation and motion-training material, then confirm inside the repository how complete the code is and what license applies.
-8. **Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering** — `AI draft` Extend real-time validation past the software loop to the physical actuator, checking that fuel delivery still follows at altitude and after long running; this is a trade-press argument to verify independently.
+1. **XiaomiRobotics repository on GitHub** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+2. **Genesis v1.8.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
+3. **Serving π0.5 on One Intel Arc Pro B70** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
+4. **Open-X-Humanoid repository on GitHub** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
+5. **QMimic** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether the gain holds outside the training tasks.
+6. **X-Humanoid model on Hugging Face** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
+7. **SPACs are back, and robot makers are lining up to use them** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+8. **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
 
 </details>
 
-**[Today's radar ›](radar/daily/2027-01-01.en.md)** · [Weekly roundup ›](radar/weekly/2026-W53.en.md) · [Archive ›](radar/INDEX.md)
+**[Today's radar ›](radar/daily/2027-01-02.en.md)** · [Weekly roundup ›](radar/weekly/2026-W53.en.md) · [Archive ›](radar/INDEX.md)
 
 <img src="assets/cadence.en.svg" width="100%" alt="Daily cadence (items cleared per run)">
 <img src="assets/evidence-mix.en.svg" width="100%" alt="Source mix">

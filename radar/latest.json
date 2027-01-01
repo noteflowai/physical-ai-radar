@@ -1,181 +1,163 @@
 {
-  "date": "2027-01-01",
-  "generated": "2026-12-31 23:40 UTC",
-  "window": "papers 2026-12-25 → 2027-01-01 · posts 2026-12-02 → 2027-01-01 (UTC)",
+  "date": "2027-01-02",
+  "generated": "2027-01-01 23:40 UTC",
+  "window": "papers 2026-12-26 → 2027-01-02 · posts 2026-12-03 → 2027-01-02 (UTC)",
   "window_detail": {
-    "day": "2027-01-01",
-    "papers_from": "2026-12-25",
-    "posts_from": "2026-12-02",
+    "day": "2027-01-02",
+    "papers_from": "2026-12-26",
+    "posts_from": "2026-12-03",
     "repeat_days": 30
   },
   "picked": [
     {
-      "id": "arxiv:2612.48085",
-      "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
-      "url": "https://arxiv.org/abs/2612.48085",
-      "publisher": "arXiv 2612.48085",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-30",
-      "lane": "simeval",
-      "score": 3.763,
-      "numbers": [
-        "96.37%",
-        "28.53%",
-        "31.48%",
-        "90.0%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot",
-        "open_release",
-        "latency"
-      ],
-      "heat": 0.135,
-      "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates. Anchored at the sequence origin without task duration upfront, this self-generated goal decouples horizon from refresh rate, unifying episode-terminal and periodic local guidance while staying robust to imperfect goals via noisy and dropout training. Across four stages, a curated data engine processes 60,000+ hours of egocentric video via camera-jump filtering, 3D hand-camera reconstruction, and VLM-audited anti-hindsight captions with radial tanh PRoPE, then bridges low-motion hands to grippers and unifies filtered robot logs into observed end-effector trajectories. Downstream, WeaveWAM reaches 96.37% on RoboTwin 2.0 (highest overall among baselines), 28.53% bare (31.48% with low-touch harnesses) in exploratory RoboDojo evaluation, and 90.0% / 80.0% real-world dual-arm success on one RTX 5090 under W4A16 (37.8 to 50.0 actions/s). Together, weaving public human and robotic data builds a scalable foundation for generalist manipulation without proprietary teleoperation fleets."
-    },
-    {
-      "id": "arxiv:2612.49157",
-      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-      "url": "https://arxiv.org/abs/2612.49157",
-      "publisher": "arXiv 2612.49157",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-30",
-      "lane": "data",
-      "score": 3.72,
-      "numbers": [
-        "50,000 hours",
-        "4,000 hours",
-        "82.5%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop",
-        "real_robot",
-        "latency"
-      ],
-      "heat": 0.0,
-      "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), predicts only the poses of the wrists and ankles and is pretrained on about 50,000 hours of egocentric human video. Its whole-body tracker, System 0 (S0), is trained once on over 4,000 hours of human motion and generates human-like motion for the rest of the body. Because a walking robot predicts each action chunk in a body frame that keeps moving while the chunk is executed and continued, anchored real-time chunking (A-RTC) executes each chunk in the frame in which it was predicted and transitions to the next without pausing. We show that this requires localization to be consistent between training and deployment, not accurate, so that leg odometry suffices. On a Unitree G1, AnthroVLA completes four loco-manipulation tasks, learned from 200 robot and 1,000 human demonstrations each, with a mean success rate of 82.5% and chains all four in one episode. Its motion is smoother than human teleoperation of the same robot, and A-RTC transitions between chunks as smoothly as within them, whereas common execution schemes jump about ten times more in simulation."
-    },
-    {
-      "id": "arxiv:2612.47800",
-      "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
-      "url": "https://arxiv.org/abs/2612.47800",
-      "publisher": "arXiv 2612.47800",
-      "source_id": "arxiv",
-      "evidence": "R",
-      "published": "2026-12-30",
-      "lane": "simeval",
-      "score": 3.653,
-      "numbers": [
-        "11.9%",
-        "77.5%"
-      ],
-      "signals": [
-        "numbers",
-        "closed_loop"
-      ],
-      "heat": 0.097,
-      "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across twelve two- and three-layer configurations, with 6,000 teleoperated real and 6,000 scripted simulated demonstrations. A measurement-grounded Real2Sim pipeline calibrates scene geometry, camera views, robot dynamics, and contact friction to construct aligned simulated counterparts for scalable evaluation. Evaluating four policy architectures across 48 paired real-sim settings (960 human-scored rollouts), our progress and disturbance metrics uncover substantial partial completion (11.9%-77.5%) hidden by zero binary task success, lower progress in five of six tasks at greater height, and strong real-sim correspondence (Pearson r = 0.880, normalized MMRV 0.1217). TOWER provides a unified, reproducible testbed for studying how policies respond to interaction-induced structural change and supports systematic policy evaluation across reality and simulation. Project materials are available at https://tower-benchmark.com."
-    },
-    {
-      "id": "hf-models:18b5c0f38e0a",
-      "title": "agibot-world model on Hugging Face: EgoCraft-4B-Robocasa365-SFT",
-      "url": "https://huggingface.co/agibot-world/EgoCraft-4B-Robocasa365-SFT",
-      "publisher": "Hugging Face official models",
-      "source_id": "hf-models",
-      "evidence": "O",
-      "published": "2026-12-31",
-      "lane": "foundation",
-      "score": 2.0,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "Model repository created by agibot-world on 2026-12-31. Tags: safetensors, egocraft, robocasa, vision-language-action, robot-learning, flow-matching, robotics."
-    },
-    {
-      "id": "hf-datasets:67ad3aa630e6",
-      "title": "limxdynamics dataset on Hugging Face: tron2-candy (+5 more)",
-      "url": "https://huggingface.co/datasets/limxdynamics/tron2-candy",
-      "publisher": "Hugging Face official datasets",
-      "source_id": "hf-datasets",
-      "evidence": "O",
-      "published": "2026-12-02",
-      "lane": "data",
-      "score": 1.902,
-      "numbers": [
-        "5,156 episodes",
-        "19.3 hours",
-        "30 fps"
-      ],
-      "signals": [
-        "numbers"
-      ],
-      "heat": 0.0,
-      "summary": "Robotics dataset repository created by limxdynamics on 2026-12-02. The authors describe it: Teleoperated demonstrations of a real LimX TRON 2 handing out candy of a requested color (white, green or yellow): 5,156 episodes, 2,079,340 frames (19.3 hours) at 30 fps, in LeRobot v2.1 format. Tags: LeRobot, robotics, manipulation, teleoperation, openpi, tron2, limx-dynamics."
-    },
-    {
-      "id": "agibot:7eb6d58f6001",
-      "title": "AGIBOT and Chimelong Ring In 2027 with Robot-Themed Fireworks and a 600-Drone Show over Hengqin",
-      "url": "https://www.agibot.com/news/newsroom/agibot-and-chimelong-ring-in-2027-with-robot-the-2tjbde",
-      "publisher": "AgiBot News",
-      "source_id": "agibot",
-      "evidence": "O",
-      "published": "2026-12-31",
-      "lane": "hardware",
-      "score": 1.732,
-      "numbers": [],
-      "signals": [],
-      "heat": 0.0,
-      "summary": "【HENGQIN, China, December 31, 2026】 AGIBOT and Chimelong Group will kick off tonight’s New Year’s Eve celebrations at Chimelong Ocean Kingdom with “AGIBOT…"
-    },
-    {
-      "id": "github-accounts:4b40548ca7ad",
-      "title": "BoosterRobotics repository on GitHub: BoosterRobotics",
-      "url": "https://github.com/BoosterRobotics/BoosterRobotics",
+      "id": "github-accounts:5bcf1fa838ce",
+      "title": "XiaomiRobotics repository on GitHub: Xiaomi-Robotics-2",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
       "publisher": "GitHub official accounts",
       "source_id": "github-accounts",
       "evidence": "O",
-      "published": "2026-12-30",
-      "lane": "hardware",
-      "score": 1.333,
+      "published": "2026-12-28",
+      "lane": "foundation",
+      "score": 1.1,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "Repository created by BoosterRobotics on 2026-12-30. The authors describe it: Explore Booster humanoid robots through 3v3 soccer, T2 manipulation, robot SDKs and motion training."
+      "summary": "Repository created by XiaomiRobotics on 2026-12-28. The authors describe it: A Generalist Robot Foundation Model for the Real World"
     },
     {
-      "id": "robotics-automation-news:b2e4d813379a",
-      "title": "Why Analog Fuel Metering Still Matters in Autonomous Vehicle Engineering",
-      "url": "https://roboticsandautomationnews.com/2026/12/30/why-analog-fuel-metering-still-matters-in-autonomous-vehicle-engineering/109547/",
-      "publisher": "Robotics & Automation News",
-      "source_id": "robotics-automation-news",
-      "evidence": "M",
-      "published": "2026-12-30",
-      "lane": "edge",
-      "score": 0.902,
+      "id": "github-genesis:0b0acfc63a88",
+      "title": "Genesis v1.8.0",
+      "url": "https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0",
+      "publisher": "Genesis releases (GitHub)",
+      "source_id": "github-genesis",
+      "evidence": "O",
+      "published": "2027-01-01",
+      "lane": "simeval",
+      "score": 1.785,
       "numbers": [],
       "signals": [],
       "heat": 0.0,
-      "summary": "Every autonomous platform eventually meets the same boring brick wall: the control loop you published in software has to make a physical engine inhale the right amount of fuel at 14,000 feet, in 40-degree air, after eight hours of vibration. Your lidar stack has no opinion about that. Your perception model has no opinion about […]"
+      "summary": ""
+    },
+    {
+      "id": "arxiv:2612.50598",
+      "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+      "url": "https://arxiv.org/abs/2612.50598",
+      "publisher": "arXiv 2612.50598",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-31",
+      "lane": "edge",
+      "score": 3.95,
+      "numbers": [
+        "52.8 ms",
+        "24.0 ms",
+        "2.9x",
+        "2.5x"
+      ],
+      "signals": [
+        "numbers",
+        "closed_loop",
+        "latency"
+      ],
+      "heat": 0.0,
+      "summary": "Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference. We ask whether one Intel Arc Pro B70 GPU can serve π0.5 at published accuracy in real time, and what limits success on moving scenes. With vla.cpp's SYCL backend, graph replay and epilogue fusion, the engine answers in 52.8 ms (p50, 10 denoise steps, BF16) and in 24.0 ms with a hybrid of a FoldQuant W4A4 prefix and a 2-bit action expert. The RTX 5090 is a much faster card, with 2.9x the memory bandwidth and 2.5x the board power, yet the hybrid's engine latency is 1.14x lower than that of FlashRT BF16 on it (27.4 ms; protocols differ) and on par in the closed loop, where it meets the one-control-step deadline (p95 below 30 ms). By a rated-power proxy the hybrid uses 5.5 J per inference, less than every 5090 configuration (9.6-15.7 J). It reaches 98.1% standard-LIBERO success over 2,000 episodes, non-inferior to openpi's published 96.85% and to the same weights in BF16 on the same card (96.8%), and 476-483 of 500 on LIBERO-10, where the same harness gives openpi 464 on an H100. The public π0.5 LIBERO GGUF carries action statistics 0.46-0.84x as wide as those its weights were trained with; correcting them adds 15.0 points (95% CI 10.0-20.2) on moving-object tasks. A privileged look-ahead oracle adds 6.6 points (1.9-11.6). The same B70s fine-tune the model and serve it unchanged: a two-frame student gains 5.6 points (1.5-9.8)."
+    },
+    {
+      "id": "github-accounts:4c97b6f1b684",
+      "title": "Open-X-Humanoid repository on GitHub: ArtModeling",
+      "url": "https://github.com/Open-X-Humanoid/ArtModeling",
+      "publisher": "GitHub official accounts",
+      "source_id": "github-accounts",
+      "evidence": "O",
+      "published": "2026-12-25",
+      "lane": "data",
+      "score": 0.9,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "Repository created by Open-X-Humanoid on 2026-12-25. The authors describe it: An Instance-Matched Dataset and Benchmark for Articulated-Object Perception and Dynamics"
+    },
+    {
+      "id": "arxiv:2612.49114",
+      "title": "QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.49114",
+      "publisher": "arXiv 2612.49114",
+      "source_id": "arxiv",
+      "evidence": "R",
+      "published": "2026-12-30",
+      "lane": "training",
+      "score": 1.515,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. We present QMimic, which scales up HE-FastSAC, a recent off-policy method, and uses a simplified motion sampler. On the 129,514 motions of BONES-SEED, QMimic learns to track every motion with a simulated Unitree G1 in 10 minutes on one RTX 5090 GPU. Its accuracy is on par with that of MimicNow, a recent world-model-based method."
+    },
+    {
+      "id": "hf-models:2009dc344d55",
+      "title": "X-Humanoid model on Hugging Face: Pelican-Unify-2.0-Base (+1 more)",
+      "url": "https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base",
+      "publisher": "Hugging Face official models",
+      "source_id": "hf-models",
+      "evidence": "O",
+      "published": "2026-12-28",
+      "lane": "foundation",
+      "score": 1.083,
+      "numbers": [],
+      "signals": [],
+      "heat": 0.0,
+      "summary": "Model repository created by X-Humanoid on 2026-12-28. Tags: safetensors, video-generation, image-to-video, embodied-ai, robotics, world-model."
+    },
+    {
+      "id": "techcrunch-robotics:5090f6b18d17",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "publisher": "TechCrunch (Robotics)",
+      "source_id": "techcrunch-robotics",
+      "evidence": "M",
+      "published": "2027-01-01",
+      "lane": "systems",
+      "score": 1.35,
+      "numbers": [],
+      "signals": [
+        "industry_event"
+      ],
+      "heat": 0.0,
+      "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026."
+    },
+    {
+      "id": "qbitai:afc811269d6a",
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "publisher": "量子位 QbitAI",
+      "source_id": "qbitai",
+      "evidence": "M",
+      "published": "2026-12-31",
+      "lane": "systems",
+      "score": 0.9,
+      "numbers": [],
+      "signals": [
+        "industry_event",
+        "press_release"
+      ],
+      "heat": 0.0,
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资"
     }
   ],
   "lane_counts": {
-    "foundation": 8,
-    "data": 4,
-    "training": 1,
-    "simeval": 12,
+    "foundation": 9,
+    "data": 5,
+    "training": 2,
+    "simeval": 11,
     "edge": 5,
     "safety": 1,
-    "systems": 1,
-    "hardware": 7
+    "systems": 3,
+    "hardware": 6
   },
   "evidence_mix": {
-    "O": 11,
-    "R": 22,
-    "M": 6
+    "O": 15,
+    "R": 20,
+    "M": 7
   },
   "fetch": {
     "items": 1252,
@@ -211,11 +193,11 @@
       "robots_reasons": {},
       "robots_detail": {},
       "hf_papers": 50,
-      "hn_stories": 27,
+      "hn_stories": 26,
       "repos": 4
     },
     "per_source": {
-      "arxiv": 100,
+      "arxiv": 101,
       "aws-physical-ai": 10,
       "nvidia-developer-robotics": 100,
       "nvidia-blog": 18,
@@ -232,8 +214,8 @@
       "robotics-automation-news": 11,
       "humanoid-robotics-technology": 12,
       "robohub": 75,
-      "qbitai": 4,
-      "huxiu": 2,
+      "qbitai": 3,
+      "huxiu": 1,
       "import-ai": 2,
       "github-lerobot": 1,
       "github-isaaclab": 1,
@@ -251,7 +233,7 @@
       "github-genie-sim": 1,
       "github-drake": 1,
       "github-maniskill": 1,
-      "hf-models": 96,
+      "hf-models": 97,
       "hf-datasets": 69,
       "waymo": 100,
       "hexagon-robotics": 10,

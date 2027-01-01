@@ -3,7 +3,7 @@
   <id>tag:noteflowai.github.io,2026:physical-ai-radar:feed:zh</id>
   <title>Physical AI 前沿雷达</title>
   <subtitle>每日自动更新的具身智能前沿雷达：八条主线、三语精炼、证据可查。</subtitle>
-  <updated>2026-12-31T23:40:00Z</updated>
+  <updated>2027-01-01T23:40:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://noteflowai.github.io/physical-ai-radar/radar/feed.zh.xml" />
   <link rel="alternate" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/" />
   <author>
@@ -11,6 +11,140 @@
     <uri>https://github.com/noteflowai/physical-ai-radar</uri>
   </author>
   <generator uri="https://github.com/noteflowai/physical-ai-radar">pairadar</generator>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:github-accounts:5bcf1fa838ce</id>
+    <title>XiaomiRobotics repository on GitHub: Xiaomi-Robotics-2</title>
+    <link rel="alternate" href="https://github.com/XiaomiRobotics/Xiaomi-Robotics-2" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>GitHub official accounts</name>
+    </author>
+    <category term="foundation" label="基座模型（VLA / WAM）" />
+    <category term="O" label="[O]" />
+    <summary type="text">Repository created by XiaomiRobotics on 2026-12-28. The authors describe it: A Generalist Robot Foundation Model for the Real World</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 基座模型（VLA / WAM）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: GitHub official accounts · 2026-12-28&lt;/p&gt;
+&lt;blockquote&gt;Repository created by XiaomiRobotics on 2026-12-28. The authors describe it: A Generalist Robot Foundation Model for the Real World&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:github-genesis:0b0acfc63a88</id>
+    <title>Genesis v1.8.0</title>
+    <link rel="alternate" href="https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>Genesis releases (GitHub)</name>
+    </author>
+    <category term="simeval" label="仿真与评测（sim2real / 闭环）" />
+    <category term="O" label="[O]" />
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 仿真与评测（sim2real / 闭环）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: Genesis releases (GitHub) · 2027-01-01&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.50598</id>
+    <title>Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.50598" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.50598</name>
+    </author>
+    <category term="edge" label="边缘与实时性（端侧推理 / 控制频率）" />
+    <category term="R" label="[R]" />
+    <summary type="text">Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 边缘与实时性（端侧推理 / 控制频率）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.50598 · 2026-12-31&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 52.8 ms (the engine answers in 52.8 ms (p50) · 24.0 ms (BF16) and in 24.0 ms with a hybrid) · 2.9x (with 2.9x the memory bandwidth) · 2.5x (the memory bandwidth and 2.5x the board power)&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含闭环成功率 · 含延迟或控制频率&lt;/p&gt;
+&lt;blockquote&gt;Vision-language-action (VLA) policies such as π0.5 are reported on NVIDIA GPUs and evaluated with the world paused during inference.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:github-accounts:4c97b6f1b684</id>
+    <title>Open-X-Humanoid repository on GitHub: ArtModeling</title>
+    <link rel="alternate" href="https://github.com/Open-X-Humanoid/ArtModeling" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>GitHub official accounts</name>
+    </author>
+    <category term="data" label="数据引擎（采集 / 清洗 / scaling）" />
+    <category term="O" label="[O]" />
+    <summary type="text">Repository created by Open-X-Humanoid on 2026-12-25. The authors describe it: An Instance-Matched Dataset and Benchmark for Articulated-Object Perception and Dynamics</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 数据引擎（采集 / 清洗 / scaling）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: GitHub official accounts · 2026-12-25&lt;/p&gt;
+&lt;blockquote&gt;Repository created by Open-X-Humanoid on 2026-12-25. The authors describe it: An Instance-Matched Dataset and Benchmark for Articulated-Object Perception and Dynamics&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.49114</id>
+    <title>QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning</title>
+    <link rel="alternate" href="https://arxiv.org/abs/2612.49114" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>arXiv 2612.49114</name>
+    </author>
+    <category term="training" label="训练与自我改进（RL / 后训练）" />
+    <category term="R" label="[R]" />
+    <summary type="text">A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 训练与自我改进（RL / 后训练）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.49114 · 2026-12-30&lt;/p&gt;
+&lt;blockquote&gt;A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:hf-models:2009dc344d55</id>
+    <title>X-Humanoid model on Hugging Face: Pelican-Unify-2.0-Base (+1 more)</title>
+    <link rel="alternate" href="https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>Hugging Face official models</name>
+    </author>
+    <category term="foundation" label="基座模型（VLA / WAM）" />
+    <category term="O" label="[O]" />
+    <summary type="text">Model repository created by X-Humanoid on 2026-12-28. Tags: safetensors, video-generation, image-to-video, embodied-ai, robotics, world-model.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 基座模型（VLA / WAM）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: Hugging Face official models · 2026-12-28&lt;/p&gt;
+&lt;blockquote&gt;Model repository created by X-Humanoid on 2026-12-28. Tags: safetensors, video-generation, image-to-video, embodied-ai, robotics, world-model.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:techcrunch-robotics:5090f6b18d17</id>
+    <title>SPACs are back, and robot makers are lining up to use them</title>
+    <link rel="alternate" href="https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>TechCrunch (Robotics)</name>
+    </author>
+    <category term="systems" label="系统与编排（长程 / 多策略）" />
+    <category term="M" label="[M]" />
+    <summary type="text">Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 系统与编排（长程 / 多策略）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: TechCrunch (Robotics) · 2027-01-01&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 产业事件（融资、并购、上市、量产、政策）&lt;/p&gt;
+&lt;blockquote&gt;Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noteflowai.github.io,2026:physical-ai-radar:qbitai:afc811269d6a</id>
+    <title>Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」</title>
+    <link rel="alternate" href="https://www.qbitai.com/2026/12/520317.html" />
+    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html" />
+    <published>2027-01-01T23:40:00Z</published>
+    <updated>2027-01-01T23:40:00Z</updated>
+    <author>
+      <name>量子位 QbitAI</name>
+    </author>
+    <category term="systems" label="系统与编排（长程 / 多策略）" />
+    <category term="M" label="[M]" />
+    <summary type="text">Manifold AI流形空间宣布完成超 3 亿元 A1轮融资</summary>
+    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 系统与编排（长程 / 多策略）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: 量子位 QbitAI · 2026-12-31&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 产业事件（融资、并购、上市、量产、政策） · 新闻稿&lt;/p&gt;
+&lt;blockquote&gt;Manifold AI流形空间宣布完成超 3 亿元 A1轮融资&lt;/blockquote&gt;
+&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2027-01-02.zh.html"&gt;2027-01-02 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.48085</id>
     <title>WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model</title>
@@ -1568,141 +1702,5 @@
     <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 基座模型（VLA / WAM）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.26459 · 2026-12-16&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 87.5% · 96.55% · 95.75% · 97.00%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含闭环成功率 · 含真机实验 · 含延迟或控制频率&lt;/p&gt;
 &lt;blockquote&gt;Vision-language-action policies process long visual sequences each time they predict a new action chunk. Many tokens describe the same surface and add to prediction cost, while a few patches carry distinct cues about the end effector or…&lt;/blockquote&gt;
 &lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.26488</id>
-    <title>CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.26488" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html" />
-    <published>2026-12-17T23:40:00Z</published>
-    <updated>2026-12-17T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.26488</name>
-    </author>
-    <category term="edge" label="边缘与实时性（端侧推理 / 控制频率）" />
-    <category term="R" label="[R]" />
-    <summary type="text">World action models (WAMs) improve robotic action generation by jointly modeling future observations and actions, enabling policies to anticipate the consequences of their actions and act more robustly.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 边缘与实时性（端侧推理 / 控制频率）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.26488 · 2026-12-16&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含闭环成功率 · 含真机实验 · 含延迟或控制频率&lt;/p&gt;
-&lt;blockquote&gt;World action models (WAMs) improve robotic action generation by jointly modeling future observations and actions, enabling policies to anticipate the consequences of their actions and act more robustly.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.26675</id>
-    <title>Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.26675" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html" />
-    <published>2026-12-17T23:40:00Z</published>
-    <updated>2026-12-17T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.26675</name>
-    </author>
-    <category term="training" label="训练与自我改进（RL / 后训练）" />
-    <category term="R" label="[R]" />
-    <summary type="text">In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 训练与自我改进（RL / 后训练）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.26675 · 2026-12-16&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 2.1x&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含闭环成功率 · 含真机实验&lt;/p&gt;
-&lt;blockquote&gt;In vision-language-action (VLA) post-training, reinforcement learning (RL) with sparse rewards can penalize valid intermediate actions in failed trajectories, slowing early convergence.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.25745</id>
-    <title>Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.25745" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html" />
-    <published>2026-12-17T23:40:00Z</published>
-    <updated>2026-12-17T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.25745</name>
-    </author>
-    <category term="simeval" label="仿真与评测（sim2real / 闭环）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but…</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 仿真与评测（sim2real / 闭环）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.25745 · 2026-12-16&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 76.22%&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含量化指标 · 含闭环成功率 · 含真机实验 · 有开放代码或权重&lt;/p&gt;
-&lt;blockquote&gt;Generalist Vision-Language-Action (VLA) models remain bottlenecked by manipulation data scale and diversity: robot-aligned sources such as teleoperation, handheld interfaces, and curated egocentric recordings ease domain alignment but…&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:29a2384604cb</id>
-    <title>OpenAI Skydive 引爆具身圈，VLA、WAM 要完？</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html" />
-    <published>2026-12-17T23:40:00Z</published>
-    <updated>2026-12-17T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="foundation" label="基座模型（VLA / WAM）" />
-    <category term="M" label="[M]" />
-    <summary type="text">顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 基座模型（VLA / WAM）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-17&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含延迟或控制频率&lt;/p&gt;
-&lt;blockquote&gt;顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:nvidia-blog:baf7193e75c1</id>
-    <title>Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents</title>
-    <link rel="alternate" href="https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html" />
-    <published>2026-12-17T23:40:00Z</published>
-    <updated>2026-12-17T23:40:00Z</updated>
-    <author>
-      <name>NVIDIA Blog</name>
-    </author>
-    <category term="simeval" label="仿真与评测（sim2real / 闭环）" />
-    <category term="O" label="[O]" />
-    <summary type="text">Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 仿真与评测（sim2real / 闭环）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [O]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: NVIDIA Blog · 2026-12-17&lt;/p&gt;
-&lt;blockquote&gt;Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:944694e3531f</id>
-    <title>SuperMimic作者廖洽源开源roto，让动作重定向不再穿模</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html" />
-    <published>2026-12-17T23:40:00Z</published>
-    <updated>2026-12-17T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="data" label="数据引擎（采集 / 清洗 / scaling）" />
-    <category term="M" label="[M]" />
-    <summary type="text">顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 数据引擎（采集 / 清洗 / scaling）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-17&lt;/p&gt;
-&lt;blockquote&gt;顶会论文收官之夜交流会报名中，欢迎扫码报名。 捕捉到人类动作，不代表机器人就能照着做。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:leiphone:212209a89208</id>
-    <title>深圳让全球先见未来：一场 AI 硬件的 “提前上映”</title>
-    <link rel="alternate" href="https://www.leiphone.com/category/weiwu/4X5royw22oc0yZbg.html" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html" />
-    <published>2026-12-17T23:40:00Z</published>
-    <updated>2026-12-17T23:40:00Z</updated>
-    <author>
-      <name>雷峰网 Leiphone</name>
-    </author>
-    <category term="hardware" label="本体与供应链（硬件 / 成本）" />
-    <category term="M" label="[M]" />
-    <summary type="text">12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 本体与供应链（硬件 / 成本）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [M]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: 雷峰网 Leiphone · 2026-12-17&lt;/p&gt;
-&lt;blockquote&gt;12 月的深圳湾，海风里已经有了 CES 的味道。 12 月 14 日，首届 PULSE 2026 国际 AI 硬件科技大秀在深圳湾 BASE 数字艺术中心开场。&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-18.zh.html"&gt;2026-12-18 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <id>tag:noteflowai.github.io,2026:physical-ai-radar:arxiv:2612.23756</id>
-    <title>SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning</title>
-    <link rel="alternate" href="https://arxiv.org/abs/2612.23756" />
-    <link rel="related" type="text/html" href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.zh.html" />
-    <published>2026-12-16T23:40:00Z</published>
-    <updated>2026-12-16T23:40:00Z</updated>
-    <author>
-      <name>arXiv 2612.23756</name>
-    </author>
-    <category term="simeval" label="仿真与评测（sim2real / 闭环）" />
-    <category term="R" label="[R]" />
-    <summary type="text">Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce.</summary>
-    <content type="html">&lt;p&gt;&lt;b&gt;主线&lt;/b&gt;: 仿真与评测（sim2real / 闭环）&lt;br&gt;&lt;b&gt;证据&lt;/b&gt;: [R]&lt;br&gt;&lt;b&gt;来源&lt;/b&gt;: arXiv 2612.23756 · 2026-12-15&lt;br&gt;&lt;b&gt;关键数字&lt;/b&gt;: 20 tasks&lt;br&gt;&lt;b&gt;信号&lt;/b&gt;: 含真机实验 · 有开放代码或权重&lt;/p&gt;
-&lt;blockquote&gt;Autonomous surgical robotics has made signifi- cant progress in both ex vivo and in vivo settings. However, real-world surgical interaction data, particularly synchronized robot states, actions, and visual observations, remain scarce.&lt;/blockquote&gt;
-&lt;p&gt;&lt;a href="https://noteflowai.github.io/physical-ai-radar/radar/daily/2026-12-17.zh.html"&gt;2026-12-17 雷达全文&lt;/a&gt;&lt;/p&gt;</content>
   </entry>
 </feed>
