@@ -524,7 +524,8 @@
         "OpenDriveLab",
         "Dexmal",
         "limxdynamics",
-        "BeingBeyond"
+        "BeingBeyond",
+        "physical-intelligence"
       ],
       "evidence": "O",
       "weight": 0.9,
@@ -552,7 +553,8 @@
         "OpenDriveLab",
         "Dexmal",
         "limxdynamics",
-        "BeingBeyond"
+        "BeingBeyond",
+        "physical-intelligence"
       ],
       "evidence": "O",
       "weight": 0.9,
@@ -796,6 +798,7 @@
         {
           "name": "boston-dynamics"
         },
+        {"name": "Physical-Intelligence"},
         {
           "name": "BoosterRobotics"
         },
