@@ -112,6 +112,22 @@
     "released_at": "2026-12-29T15:04:36.342222+00:00"
   },
   {
+    "id": "ai-chat-for-amazon-bedrock/1.74.6",
+    "repo": "noteflowai/ai-chat-for-amazon-bedrock",
+    "version": "1.74.6",
+    "commit": "13639bb117936e9e06e7befaede79c64de8d2f51",
+    "feature_id": "2027-01-01-ai-chat-for-amazon-bedrock-133820629954",
+    "pr": 88,
+    "title": "fix: say on the Test chat page why answers may list no sources",
+    "summary": "In 1.74.6 the admin Test chat page shows one source status above the chat, based on the saved settings. It warns if neither site content nor a knowledge base is selected. If one is selected but Show sources is off, it warns that no source list appears. Otherwise it says sources can be listed when a question matches content that has a web page to link to. Each status links to the Answer grounding settings. The change adds no setting and promises no citation.",
+    "usage": "Automated check (needs PHP CLI and a checkout of the repository; no sample file or AWS access):\n\ngit checkout 6753cddf7f2d30ace4206cd3fc61fffb89e1e9a1\nphp -d zend.assertions=1 -d assert.exception=1 tests/test_feature_3e043fb20934.php\n\nExpected output: OK: Test chat source status checks passed\n\nManual example with synthetic content (needs a WordPress test site running 1.74.6, an administrator account and working Amazon Bedrock access for the answer):\n1. Publish a page titled \"Synthetic sample: opening hours\" with the text \"The sample shop opens at 9:00 on Mondays.\"\n2. Open wp-admin/admin.php?page=ai-chat-for-amazon-bedrock-test and read the notice above the chat.\n3. Follow \"Open the Answer grounding settings\", turn on site content and Show sources, then save.\n4. Return to Test chat and ask \"When does the sample shop open on Mondays?\"\nThe notice should now be informational. A source link depends on retrieval matching the page and is not guaranteed.",
+    "limitations": "The notice reflects saved settings when the page loads. It does not check published content, retrieval matches, indexing, credentials or model access, or passages added by third-party filters. It does not appear on the public chat.\n\nThe controller ran the checks: the new test failed in the before-implementation run and passed afterwards. The prerelease script (75 suites, script tests, phpcs), the tooling tests and the package build also passed. The core-ai-library suite was skipped. The official Plugin Check, live WordPress integration and translation template comparison were skipped because no WP-CLI was given.\n\nThe receipts include no browser run of this page, so desktop and mobile appearance and keyboard behavior are unverified. No live Bedrock answer was tested, and the manual example above was not run. zh_CN and ja strings are in docs/translations.json; their appearance in a localized WordPress admin and agreement with the translated setting names are unverified. The package build warned that it ships readable, unminified scripts and styles.",
+    "upgrade": "Install 1.74.6 through the usual plugin update once it is released; the controller's check built the package but these receipts do not show publication. The change needs no settings, data or schema migration. To roll back, reinstall the release before 1.74.6. The notice disappears and saved settings stay as they are.",
+    "release_url": "https://github.com/noteflowai/ai-chat-for-amazon-bedrock/releases/tag/1.74.6",
+    "source_url": "https://github.com/noteflowai/ai-chat-for-amazon-bedrock/pull/88",
+    "released_at": "2027-01-01T14:09:01.401186+00:00"
+  },
+  {
     "id": "dsh-skills-anywhere/0.16.0",
     "repo": "noteflowai/dsh-skills-anywhere",
     "version": "0.16.0",
