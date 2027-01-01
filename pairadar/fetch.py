@@ -1040,7 +1040,8 @@ def parse_new_repos(payload: bytes, name: str, since: str) -> list[tuple[str, st
             continue
         owner, _, short = full.partition("/")
         day = parse_date(created)
-        if (owner.lower() == name.lower() and _HF_NAME.fullmatch(short) and short != ".github"
+        # A repository named after its account is the profile page, not a release.
+        if (owner.lower() == name.lower() and _HF_NAME.fullmatch(short) and short.lower() not in (".github", name.lower())
                 and day and day >= since and repo.get("fork") is False and repo.get("archived") is False
                 and repo.get("private") is False):
             out.append((short, clean_text(repo.get("description") or "")[:200], day))

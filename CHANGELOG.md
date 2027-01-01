@@ -17,6 +17,7 @@ radar content itself is dated, not versioned.
 - **The daily notes timed out after two review rejections**: the full test suite ran twice per round. Rounds now run
   the notes, page and content tests; the full suite runs once, before publishing.
 - When the model selector fails, the publish log now says why (before: only the error type).
+- The model now ranks the whole day's pool (cap 400, was 220); an account's profile repository is no longer an item; Physical Intelligence's GitHub and Hugging Face releases are read.
 
 ## 1.4.2 — 2026-12-30
 

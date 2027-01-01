@@ -55,6 +55,12 @@ class GitHubAccounts(unittest.TestCase):
         (items, failed), asked = self.read(["Org", "Two", "Three"], None)
         self.assertEqual((items, failed, len(asked)), ([], ["github-accounts"], 1))
 
+class ProfileRepository(unittest.TestCase):
+    def test_a_repository_named_after_its_account_is_not_an_item(self):
+        payload = json.dumps([{"full_name": f"Org/{name}", "created_at": "2026-12-30T00:00:00Z", "fork": False,
+                               "archived": False, "private": False} for name in ("org", "robot")]).encode()
+        self.assertEqual([row[0] for row in fetch.parse_new_repos(payload, "Org", "2026-12-29")], ["robot"])
+
 
 if __name__ == "__main__":
     unittest.main()
