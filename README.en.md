@@ -79,14 +79,14 @@ Python standard library only, hand-written SVG charts; `python3 -m pairadar --of
 
 <details><summary><b>Why it matters</b> · 01–08</summary>
 
-1. **XiaomiRobotics repository on GitHub** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-2. **Genesis v1.8.0** — First-party release; the text gives no figures. Watch how well the simulated result predicts real-robot performance.
-3. **Serving π0.5 on One Intel Arc Pro B70** — Preprint, not yet peer-reviewed; the text gives no real-robot results. Watch whether the speed-up holds on the target hardware at control rate.
-4. **Open-X-Humanoid repository on GitHub** — First-party release; the text gives no figures. Watch whether the data is reusable beyond the authors' own robot.
-5. **QMimic** — Preprint, not yet peer-reviewed; the text gives no real-robot results, closed-loop results or figures. Watch whether the gain holds outside the training tasks.
-6. **X-Humanoid model on Hugging Face** — First-party release; the text gives no figures. Watch whether it cuts the data a new task or embodiment needs.
-7. **SPACs are back, and robot makers are lining up to use them** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
-8. **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」** — Secondary report, so check the primary source before citing; the text gives no figures. Watch whether it holds up over long tasks without human resets.
+1. **XiaomiRobotics repository on GitHub** — `AI draft` Add this repository to your model shortlist to inspect, but confirm weights, licence and evaluations before planning around it, since the page shows only the authors' one-line description of a generalist model.
+2. **Genesis v1.8.0** — `AI draft` If your evaluation pipeline depends on Genesis, read the release notes and rerun your reference scenes before upgrading, because this page does not say what changed.
+3. **Serving π0.5 on One Intel Arc Pro B70** — `AI draft` If you are weighing non-NVIDIA hardware for π0.5, read this preprint's self-reported 52.8 ms p50 engine response, then remeasure in your own control loop with the scene still moving during inference.
+4. **Open-X-Humanoid repository on GitHub** — `AI draft` Teams working on articulated-object perception or dynamics should check that the data files and licence are actually in the repository before adopting it as a benchmark.
+5. **QMimic** — `AI draft` If motion-tracking training time is your bottleneck, read the paper before switching methods: the quoted line about training within minutes on one GPU does not itself say that result is QMimic's.
+6. **X-Humanoid model on Hugging Face** — `AI draft` The tags point to video generation and world modelling, so if you need a policy that drives a robot, confirm it outputs actions before scheduling any integration.
+7. **SPACs are back, and robot makers are lining up to use them** — `AI draft` When choosing a robot supplier, check regulatory filings and actual deliveries for any company pursuing a SPAC, and do not treat the listing news as a sign of product maturity.
+8. **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」** — `AI draft` Log the funding round as supplier news, and hold any change to your technical roadmap until there is a product or public evaluation you can test it against.
 
 </details>
 

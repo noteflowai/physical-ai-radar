@@ -1,0 +1,66 @@
+{
+  "schema": "pairadar-notes-1",
+  "date": "2027-01-02",
+  "generated": "2027-01-02 14:40 UTC",
+  "author": {
+    "kind": "llm-draft",
+    "agent": "radar-analyst",
+    "model": "claude-sonnet-5.6",
+    "cli": "kiro-cli"
+  },
+  "notes": {
+    "https://github.com/xiaomirobotics/xiaomi-robotics-2": {
+      "zh": "选型时可把这个仓库列入待查清单；页面上只有作者“通用机器人基础模型”的自述，排期前应先核实权重、许可证和评测是否齐备。",
+      "en": "Add this repository to your model shortlist to inspect, but confirm weights, licence and evaluations before planning around it, since the page shows only the authors' one-line description of a generalist model.",
+      "ja": "モデル選定の確認候補には入れられるが、ページにあるのは汎用基盤モデルという著者の説明だけなので、計画に組み込む前に重み・ライセンス・評価の有無を確かめたい。",
+      "zh_gist": "XiaomiRobotics 在 GitHub 建立 Xiaomi-Robotics-2 仓库。"
+    },
+    "https://github.com/genesis-embodied-ai/genesis-world/releases/tag/v1.8.0": {
+      "zh": "若评测流程依赖 Genesis，升级到这一版前先读发布说明并重跑基准场景，本页没有说明改了什么。",
+      "en": "If your evaluation pipeline depends on Genesis, read the release notes and rerun your reference scenes before upgrading, because this page does not say what changed.",
+      "ja": "評価パイプラインが Genesis に依存するなら、このページには変更内容の記載がないため、更新前にリリースノートを読み、基準シーンを再実行したい。",
+      "zh_gist": "Genesis 项目在 GitHub 发布 v1.8.0 版本。"
+    },
+    "https://arxiv.org/abs/2612.50598": {
+      "zh": "若考虑在 NVIDIA 之外部署 π0.5，这篇预印本值得细读：作者自报引擎响应 p50 为 52.8 ms；采用前应在自己的控制环里、让场景在推理时继续运动的条件下复测。",
+      "en": "If you are weighing non-NVIDIA hardware for π0.5, read this preprint's self-reported 52.8 ms p50 engine response, then remeasure in your own control loop with the scene still moving during inference.",
+      "ja": "π0.5 を NVIDIA 以外で動かす検討なら、著者報告のエンジン応答 52.8 ms（p50）は参考になるが、推論中もシーンが動く条件で自分の制御ループで測り直したい。",
+      "zh_gist": "预印本研究在单张 Intel Arc Pro B70 上部署 π0.5。"
+    },
+    "https://github.com/open-x-humanoid/artmodeling": {
+      "zh": "做铰接物体感知或动力学建模的团队可以去查看该仓库，但应先确认数据文件和许可证确已提供，再决定是否纳入自己的基准。",
+      "en": "Teams working on articulated-object perception or dynamics should check that the data files and licence are actually in the repository before adopting it as a benchmark.",
+      "ja": "関節物体の認識や動力学に取り組むチームは、ベンチマークに採用する前に、データ本体とライセンスがリポジトリに揃っているかを確認したい。",
+      "zh_gist": "Open-X-Humanoid 建立关节物体数据集与基准仓库 ArtModeling。"
+    },
+    "https://arxiv.org/abs/2612.49114": {
+      "zh": "若人形动作跟踪的训练耗时是瓶颈，可以读这篇预印本，但引文中“单卡几分钟训练”的说法并未写明是 QMimic 的结果，换方案前需查正文。",
+      "en": "If motion-tracking training time is your bottleneck, read the paper before switching methods: the quoted line about training within minutes on one GPU does not itself say that result is QMimic's.",
+      "ja": "動作追従の学習時間がボトルネックなら読む価値はあるが、引用文の「単一 GPU で数分」が QMimic の結果だとは明記されていないため、乗り換え前に本文を確認したい。",
+      "zh_gist": "预印本提出 QMimic，用无模型离策略强化学习做人形动作跟踪。"
+    },
+    "https://huggingface.co/x-humanoid/pelican-unify-2.0-base": {
+      "zh": "仓库标签指向视频生成与世界模型，若要找可直接控制机器人的策略，应先确认它是否输出动作，再安排集成。",
+      "en": "The tags point to video generation and world modelling, so if you need a policy that drives a robot, confirm it outputs actions before scheduling any integration.",
+      "ja": "タグが示すのは動画生成と世界モデルなので、ロボットを直接動かす方策を探している場合は、行動を出力するかを確かめてから統合を計画したい。",
+      "zh_gist": "X-Humanoid 在 Hugging Face 建立 Pelican-Unify-2.0-Base 模型仓库。"
+    },
+    "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them": {
+      "zh": "若正在挑选机器人供应商，对借 SPAC 上市的公司应另查监管披露文件和实际交付情况，不要把上市消息当作产品成熟的依据。",
+      "en": "When choosing a robot supplier, check regulatory filings and actual deliveries for any company pursuing a SPAC, and do not treat the listing news as a sign of product maturity.",
+      "ja": "ロボットの調達先を選ぶ際、SPAC 上場を目指す企業は開示書類と納入実績を別途確認し、上場の話題を製品の成熟度の根拠にしないほうがよい。",
+      "zh_gist": "TechCrunch 报道机器人厂商正排队借 SPAC 上市。"
+    },
+    "https://www.qbitai.com/2026/12/520317.html": {
+      "zh": "这轮融资可作为供应商动态记录下来；在拿到可实测的产品和公开评测之前，不宜据此调整技术路线。",
+      "en": "Log the funding round as supplier news, and hold any change to your technical roadmap until there is a product or public evaluation you can test it against.",
+      "ja": "この資金調達は調達先の動向として記録にとどめ、実際に試せる製品や公開評価が出るまでは技術ロードマップを変えないのが妥当。",
+      "zh_gist": "流形空间 Manifold AI 宣布完成超 3 亿元 A1 轮融资。"
+    }
+  },
+  "review": {
+    "agent": "radar-reviewer",
+    "model": "claude-sonnet-5.6",
+    "verdict": "APPROVE"
+  }
+}

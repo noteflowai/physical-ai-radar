@@ -68,27 +68,27 @@ Product direction and acceptance milestones: [Roadmap](ROADMAP.md).
 
 | # | 条目 · 关键数字 |
 | :-: | --- |
-| 01<br>🟢&nbsp;`O` | **[XiaomiRobotics repository on GitHub: Xiaomi-Robotics-2](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)**<br><sub>基座模型 · GitHub official accounts · 2026‑12‑28</sub> |
-| 02<br>🟢&nbsp;`O` | **[Genesis v1.8.0](https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0)**<br><sub>仿真与评测 · Genesis releases (GitHub) · 2027‑01‑01</sub> |
-| 03<br>🔵&nbsp;`R` | **[Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes](https://arxiv.org/abs/2612.50598)**<br>`52.8 ms`&nbsp; `24.0 ms`&nbsp; `2.9x`<br><sub>边缘与实时性 · arXiv 2612.50598 · 2026‑12‑31</sub> |
-| 04<br>🟢&nbsp;`O` | **[Open-X-Humanoid repository on GitHub: ArtModeling](https://github.com/Open-X-Humanoid/ArtModeling)**<br><sub>数据引擎 · GitHub official accounts · 2026‑12‑25</sub> |
-| 05<br>🔵&nbsp;`R` | **[QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114)**<br><sub>训练与自我改进 · arXiv 2612.49114 · 2026‑12‑30</sub> |
-| 06<br>🟢&nbsp;`O` | **[X-Humanoid model on Hugging Face: Pelican-Unify-2.0-Base (+1 more)](https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base)**<br><sub>基座模型 · Hugging Face official models · 2026‑12‑28</sub> |
-| 07<br>🟡&nbsp;`M` | **[SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)**<br><sub>系统与编排 · TechCrunch (Robotics) · 2027‑01‑01</sub> |
-| 08<br>🟡&nbsp;`M` | **[Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」](https://www.qbitai.com/2026/12/520317.html)**<br><sub>系统与编排 · 量子位 QbitAI · 2026‑12‑31</sub> |
+| 01<br>🟢&nbsp;`O` | **[XiaomiRobotics repository on GitHub: Xiaomi-Robotics-2](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)**<br>`AI 起草` XiaomiRobotics 在 GitHub 建立 Xiaomi-Robotics-2 仓库。<br><sub>基座模型 · GitHub official accounts · 2026‑12‑28</sub> |
+| 02<br>🟢&nbsp;`O` | **[Genesis v1.8.0](https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0)**<br>`AI 起草` Genesis 项目在 GitHub 发布 v1.8.0 版本。<br><sub>仿真与评测 · Genesis releases (GitHub) · 2027‑01‑01</sub> |
+| 03<br>🔵&nbsp;`R` | **[Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes](https://arxiv.org/abs/2612.50598)**<br>`AI 起草` 预印本研究在单张 Intel Arc Pro B70 上部署 π0.5。<br>`52.8 ms`&nbsp; `24.0 ms`&nbsp; `2.9x`<br><sub>边缘与实时性 · arXiv 2612.50598 · 2026‑12‑31</sub> |
+| 04<br>🟢&nbsp;`O` | **[Open-X-Humanoid repository on GitHub: ArtModeling](https://github.com/Open-X-Humanoid/ArtModeling)**<br>`AI 起草` Open-X-Humanoid 建立关节物体数据集与基准仓库 ArtModeling。<br><sub>数据引擎 · GitHub official accounts · 2026‑12‑25</sub> |
+| 05<br>🔵&nbsp;`R` | **[QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning](https://arxiv.org/abs/2612.49114)**<br>`AI 起草` 预印本提出 QMimic，用无模型离策略强化学习做人形动作跟踪。<br><sub>训练与自我改进 · arXiv 2612.49114 · 2026‑12‑30</sub> |
+| 06<br>🟢&nbsp;`O` | **[X-Humanoid model on Hugging Face: Pelican-Unify-2.0-Base (+1 more)](https://huggingface.co/X-Humanoid/Pelican-Unify-2.0-Base)**<br>`AI 起草` X-Humanoid 在 Hugging Face 建立 Pelican-Unify-2.0-Base 模型仓库。<br><sub>基座模型 · Hugging Face official models · 2026‑12‑28</sub> |
+| 07<br>🟡&nbsp;`M` | **[SPACs are back, and robot makers are lining up to use them](https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/)**<br>`AI 起草` TechCrunch 报道机器人厂商正排队借 SPAC 上市。<br><sub>系统与编排 · TechCrunch (Robotics) · 2027‑01‑01</sub> |
+| 08<br>🟡&nbsp;`M` | **[Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」](https://www.qbitai.com/2026/12/520317.html)**<br>`AI 起草` 流形空间 Manifold AI 宣布完成超 3 亿元 A1 轮融资。<br><sub>系统与编排 · 量子位 QbitAI · 2026‑12‑31</sub> |
 
 🟢 `O` 官方一手 · 🔵 `R` 论文预印本 · 🟡 `M` 媒体二手
 
 <details><summary><b>为什么重要</b> · 01–08</summary>
 
-1. **XiaomiRobotics repository on GitHub** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
-2. **Genesis v1.8.0** — 一手官方发布；原文未提及量化数据。关注仿真结果对真机表现的预测有多准。
-3. **Serving π0.5 on One Intel Arc Pro B70** — 预印本，尚未经过同行评审；原文未提及真机结果。关注在目标硬件和实际控制频率下加速是否成立。
-4. **Open-X-Humanoid repository on GitHub** — 一手官方发布；原文未提及量化数据。关注这些数据能否在作者自己的机器人之外复用。
-5. **QMimic** — 预印本，尚未经过同行评审；原文未提及真机结果、闭环结果、量化数据。关注提升在训练任务之外是否依然成立。
-6. **X-Humanoid model on Hugging Face** — 一手官方发布；原文未提及量化数据。关注它能否减少新任务或新本体所需的数据。
-7. **SPACs are back, and robot makers are lining up to use them** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
-8. **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」** — 二手报道，引用前请核对原始来源；原文未提及量化数据。关注在没有人工重置的长程任务中是否可靠。
+1. **XiaomiRobotics repository on GitHub** — `AI 起草` 选型时可把这个仓库列入待查清单；页面上只有作者“通用机器人基础模型”的自述，排期前应先核实权重、许可证和评测是否齐备。
+2. **Genesis v1.8.0** — `AI 起草` 若评测流程依赖 Genesis，升级到这一版前先读发布说明并重跑基准场景，本页没有说明改了什么。
+3. **Serving π0.5 on One Intel Arc Pro B70** — `AI 起草` 若考虑在 NVIDIA 之外部署 π0.5，这篇预印本值得细读：作者自报引擎响应 p50 为 52.8 ms；采用前应在自己的控制环里、让场景在推理时继续运动的条件下复测。
+4. **Open-X-Humanoid repository on GitHub** — `AI 起草` 做铰接物体感知或动力学建模的团队可以去查看该仓库，但应先确认数据文件和许可证确已提供，再决定是否纳入自己的基准。
+5. **QMimic** — `AI 起草` 若人形动作跟踪的训练耗时是瓶颈，可以读这篇预印本，但引文中“单卡几分钟训练”的说法并未写明是 QMimic 的结果，换方案前需查正文。
+6. **X-Humanoid model on Hugging Face** — `AI 起草` 仓库标签指向视频生成与世界模型，若要找可直接控制机器人的策略，应先确认它是否输出动作，再安排集成。
+7. **SPACs are back, and robot makers are lining up to use them** — `AI 起草` 若正在挑选机器人供应商，对借 SPAC 上市的公司应另查监管披露文件和实际交付情况，不要把上市消息当作产品成熟的依据。
+8. **Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」** — `AI 起草` 这轮融资可作为供应商动态记录下来；在拿到可实测的产品和公开评测之前，不宜据此调整技术路线。
 
 </details>
 
