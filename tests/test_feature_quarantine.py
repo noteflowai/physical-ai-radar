@@ -9,7 +9,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts import develop_repos as controller
-from scripts.feature_quarantine import archive_terminal_active, before_new_task, terminal_quarantine
+from scripts.feature_quarantine import archive_terminal_active, before_new_task, staged, terminal_quarantine
 from scripts.nightly_batch import execute
 
 
@@ -242,6 +242,23 @@ class QuarantineAdapterTests(unittest.TestCase):
         with patch('scripts.feature_quarantine.terminal_quarantine') as adapter:
             before_new_task(clone, self.root, self.task['repo'])
         self.assertEqual(adapter.call_args.args[2], {'id': 'task', 'repo': self.task['repo']})
+
+
+class StagedClone(unittest.TestCase):
+    def test_only_a_staged_clone_asks_to_preserve_the_index(self):
+        with tempfile.TemporaryDirectory() as name:
+            root = Path(name)
+            git = lambda *a: subprocess.run(["git", "-c", "user.name=t", "-c", "user.email=t@example.org", *a],
+                                            cwd=root, check=True, capture_output=True)
+            self.assertFalse(staged(root))
+            git("init", "-q")
+            (root / "a").write_text("1")
+            git("add", "a")
+            git("commit", "-qm", "a")
+            (root / "a").write_text("2")
+            self.assertFalse(staged(root))
+            git("add", "a")
+            self.assertTrue(staged(root))
 
 
 if __name__ == '__main__':

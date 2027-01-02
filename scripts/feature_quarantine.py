@@ -28,7 +28,9 @@ def terminal_quarantine(root: Path | None, service_state: Path, task: dict, *, p
         raise ValueError("Terminal quarantine requires the original inherited lease") from error
     arguments = [str(path), "--root", str(root), "--service-state", str(service_state),
                  "--task-id", task["id"], "--repository", task["repo"], "--lock-fd", str(fd)]
-    if preserve_index:
+    # A task retired mid-implementation (main moved on) leaves its changes staged;
+    # without the flag the owner holds them and the task blocks every later night.
+    if preserve_index or staged(root):
         arguments.append("--preserve-index")
     response = subprocess.run(
         arguments,
@@ -42,6 +44,14 @@ def terminal_quarantine(root: Path | None, service_state: Path, task: dict, *, p
             or response.returncode or value.get("state") not in {"clean", "quarantined"}):
         raise ValueError("Terminal quarantine held; retain the original task and worktree")
     return value
+
+
+def staged(root: Path) -> bool:
+    """True when the clone's index differs from HEAD."""
+    if not (root / ".git").is_dir():
+        return False
+    return subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=root,
+                          capture_output=True, timeout=60).returncode == 1
 
 
 def before_new_task(root: Path, service_state: Path, repository: str):
